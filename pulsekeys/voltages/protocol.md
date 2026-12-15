@@ -1,0 +1,23 @@
+# Voltage test fixed before reducing new observations
+
+## Prior work and prediction
+
+[Li et al.](https://arxiv.org/abs/2305.15715) test parallactic-angle modulation. Earlier repository searches measured [orthogonal-state timing](../../chaos/polarization_clock/protocol.md) and [two-frequency angles](../../chaos/polarization_angle/protocol.md). Our earlier ATA pilot used six short recordings toward one field. Here we transport its 128 microsecond slot length to new stars, epochs and another instrument. We ask whether the two ordered triples of Stokes vectors in each six-slot word have equal determinant signs on a clock inferred in other channels. A fixed common change of basis within a channel preserves equality. A sequence of independent fair signs would give a 50% match rate. A detected excess would still need localization, instrument checks and independent replication.
+
+## Input selection and exposure
+
+Use the [Breakthrough Listen index](https://seti.berkeley.edu/opendata/) 1050–1500 MHz baseband query, as retrieved on 2026-12-15. From that snapshot, include every GBT Hipparcos label with at least two ON scans and two corresponding _OFF scans, at a file center of 1406.25 MHz, sequence 0000, file size 4232871936 and two-bit GUPPI encoding. Take the earliest two scans in each class, ordered by MJD then archive ID, including any interrupted cadences. Controls are separate visits and are not simultaneous. The sample is restricted to public files in the returned index page. No assumption of completeness.
+
+Read local blocks 8, 40, 72 and 104 of each file, each consisting of the 6400-byte header and the first six 516608-byte channels. Save and check byte ranges, packet indices, channelization, polarization metadata and SHA-256. Require no drops or overlap. Failed ranges or checks exclude a star from primary tests if retries fail. Record the failures and retain the original denominator for multiplicity. Metadata and header-only probes are allowed before the prediction is recorded.
+
+## Frozen receiver
+
+Decode X real, X imaginary, Y real, Y imaginary from low to high pairs of bits using levels 3.335875, 1, -1 and -3.335875, following the [GBT two-bit decoder](https://github.com/UCBerkeleySETI/gbt_seti/blob/f42056bea9b7e2ef94d5b7133b6cedd36b29cecb/src/guppi2spectra_gpu.cu#L87-L105). Use Q = |X|² − |Y|², U = 2 Re(XY*), V = 2 Im(XY*). Sum Stokes vectors in slots of 375 samples (128 microseconds at 2.9296875 MHz). Try whole slots and a 187-sample offset. Use the same count of complete words for all alignments, dropping terminal fragments. Omit zero determinants. No fine time adjustment, RF tuning, dedispersion, whitening or follow-up cuts.
+
+In each block choose the subslot offset and one of six word phases maximizing the match fraction in channels 0–2, resolving ties by the first grid point. Apply these settings to channels 3–5. Score a block by the chosen fraction minus the mean of the five other phases at the same subslot offset. Reacquire on every block, including OFF. Use equal weights across blocks. Report per-visit results, word counts, sign balance and per-source results.
+
+## Decision and controls
+
+For each star enumerate the 6^8 possible rotations of the eight held-out ON phase grids, including the observed settings. Rank the observed mean against the upper tail. This reference assumes independent blocks and approximate exchangeability of packet phase conditioned on the separate acquisition channels. Repeat independently for OFF. Require ON p ≤ 0.00625 divided by the original target count, both ON visits to show a positive excess, ON mean above 50%, ON excess above OFF, and OFF p > 0.00625. For the other 0.00625 test the mean ON minus OFF excess across stars with 99,999 random whole-star sign reversals and the observed statistic, requiring positive mean ON excess as well. This paired diagnostic assumes approximate ON/OFF exchangeability. The total allocation for the voltage family is 0.0125. Shared receivers, gain structure, timing differences, filter leakage and interference can invalidate either null.
+
+For sensitivity, add independent noise-like fields with fixed polarization per slot to reconstructed voltages in the first eligible star, then score the same eight blocks. Compare equal-power controls with independent polarization directions to the version that flips the last Stokes vector of each triple to encode one common random sign per word. Randomize phase, keep the same envelope and use at least two injected levels. Report detection under the individual threshold and check invariance to a common basis transformation. Such additions after quantization calibrate this receiver on this background only.
