@@ -1,0 +1,12 @@
+{
+  "physical_clocks": 1578,
+  "brute_force_phases": 6,
+  "quarters": 8,
+  "possible": 88,
+  "retained": 78,
+  "blank_rank": 0.94189453125,
+  "paired_rank": 0.003173828125,
+  "blank_score": -0.40272412848388284,
+  "one_end_score": 2.377980449055185,
+  "paired_score": 19.796296961478014
+}

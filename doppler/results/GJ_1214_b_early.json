@@ -1,0 +1,20 @@
+{
+  "planet": "GJ 1214 b",
+  "split": "early",
+  "scheduled": 33,
+  "n_wavelengths": 72207,
+  "input_hashes": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9"
+  },
+  "early_csv": "2852676c08dfef6974f0d6f54a898c34d31e67860dca9d276d7be79f3632037a",
+  "fraction_positive": 0.5221931391693326,
+  "true_max": 5.064470202766683,
+  "reversed_max": 4.620871801045104,
+  "static_max": 9.83027700531317,
+  "earth_max": 22.978250586152114,
+  "velocity_span": 206.80955003883952,
+  "median_smear": 6.663128465061931
+}
