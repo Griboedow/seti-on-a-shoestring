@@ -8,4 +8,4 @@ Use [QLP timing corrections](https://tess.mit.edu/qlp/) v02 for sectors 74–79.
 
 In [simulations](test_midpoint.py), a 0.4% step biased the predicted inner contact by 1.7 exposures. For early pairs passing the gate, add back both implied losses twice, refitting geometry each time. Use fresh copies of the early flux, the same outer duration and no inner step measurement. Freeze all later times.
 
-Run `sample.py` after the catalogue match, then `retrieve.py`, `run.py` and only after freezing the predictions, `run.py --late`. Use `python -m unittest test_midpoint` for the analytic checks.
+Run [`catalogue.py`](catalogue.py) for the ASAS-SN table and [38 QLP lists](sector_lists.csv), then `sample.py`, then `retrieve.py`, `run.py` and only after freezing the predictions, `run.py --late`. Use `python -m unittest test_midpoint` for the analytic checks.
