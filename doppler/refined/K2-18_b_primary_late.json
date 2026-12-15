@@ -1,0 +1,21 @@
+{
+  "planet": "K2-18 b",
+  "model": "primary",
+  "split": "late",
+  "inputs": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9",
+    "refined.py": "de9fe4273c822a5432c39bae06ab7a00da746310e311ebf36c45691b2a7af3c1",
+    "inject.py": "27d1f8e278b3fb01a91d5ad4544c8aa2fc92b521316cbc46f6f3c4e884c64ec8",
+    "../ellipses/velocity.py": "a69c4e29ae212b51b31bac4b02fd4ab5010f065a8ced4a0e7b84636bb129cbb9",
+    "refined.md": "ec817fdd0dfca3eb3584d99851a6f1dab9ad0850aca28ef636d726132cd60178"
+  },
+  "early": "21083fd73649e33bcfe6d1aa986808160d098f5733274f3e2efa98610b2e3459",
+  "n": 51,
+  "tested": 72555,
+  "max_score": 4.446739656610469,
+  "velocity_span": 101.18966366098687,
+  "median_smear": 0.10989568797487692
+}
