@@ -133,6 +133,7 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Could NEOWISE see an orbit reversed in infrared?](counterorbit/findings.md) | Only six of 3,743 precise Gaia orbits cleared the sensitivity cut. We stopped before retrieving infrared positions. |
 | [Does the power missing from a giant return as heat?](seismic/findings.md) | Seven of 7,194 giants met the dimming cuts. All seven fell below the 22 μm minimum for heat at 150–450 K. |
 | [Do both stars show infrared excess more often after a flyby?](encounters/findings.md) | Both were unusually red in 11/7,434 past and 13/7,842 future encounters. No detectable increase (p = 0.671). |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
@@ -174,7 +175,6 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
-- [Infrared orbits](counterorbit/protocol.md) test whether the same binary traces opposite paths in visible and infrared light.
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
 - [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
