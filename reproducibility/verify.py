@@ -61,7 +61,7 @@ def inputs():
                 )
 
     studies = {
-        "glint", "teeth", "seismic", "pilots", "midpoint", "chaos", "chaos/blind_radio", "chaos/extension",
+        "glint", "teeth", "seismic", "pilots", "midpoint", "footprints", "chaos", "chaos/blind_radio", "chaos/extension",
         "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
         "chaos/grammar_optical", "chaos/grammar_radio", "chaos/grammar_visits",
         "chaos/joint_optical", "chaos/joint_radio", "chaos/joint_visits",
