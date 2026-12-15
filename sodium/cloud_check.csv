@@ -1,0 +1,9 @@
+key,release,pixels,identical,accepted,relative_flux_change
+m5_0000,dr1,676,True,True,-9.145673107724406e-11
+m5_0001,dr1,676,True,True,-3.969946593684881e-11
+m5_0022,qr3,676,True,True,-1.8735346607456904e-11
+m5_0023,qr3,676,True,True,0.0
+m5_0042,dr1,676,True,True,4.366793593391094e-10
+m5_0043,dr1,676,True,True,-7.493949905068575e-11
+m5_0064,qr3,676,True,True,1.457922671477263e-11
+m5_0065,qr3,676,True,True,-5.642609712808166e-10
