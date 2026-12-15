@@ -72,6 +72,7 @@ Each entry links to the data, methods and limits of a test.
 | [Could steady beams look like flares?](footprints/findings.md) | Of 107 forecast crossings, 88 had coverage. None reached half the predicted peak in both reductions. We recovered 47 injected signals. |
 | [Does the same spatial pattern repeat when TESS crosses its path?](crossings/findings.md) | No match beat time shifts in 776 usable approaches. Other eclipses explain the strongest apparent repeat. |
 | [Do flares stop at a predictable brightness?](ceilings/findings.md) | No plateau repeated in 473 usable stars. Added pairs passed in 412. |
+| [Did both spacecraft see the flash?](parallax/findings.md) | Five brightenings at Gaia times versus none a day away in 58 reserved TESS pairs. No prediction was strong enough to test missing light. |
 | [Could two stars hide the same compact source?](midpoint/findings.md) | Fitted 4,065 binaries. None of 16 predicted step pairs repeated. We recovered 30 of 256 injected 1% signals on real data. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
@@ -272,4 +273,3 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Ground exposures](groundbeam/protocol.md) test whether a sustained TESS flare can be missing at Palomar.
-- [Two spacecraft](parallax/protocol.md) tests how much light from a Gaia flare should reach TESS.
