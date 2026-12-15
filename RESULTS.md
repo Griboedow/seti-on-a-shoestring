@@ -102,6 +102,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Stellar encounters](encounters/protocol.md) compare infrared excess at both stars before and after a close passage.
 - [Four pulsation periods](modes/forecast.md) must predict the relative velocity of two stars.
 - [Shared optical clocks](restclocks/protocol.md) compare repeated pairs of eclipses after correcting for stellar velocities.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
