@@ -64,6 +64,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the same optical clock predict a brightness rule and a code?](chaos/joint_optical/README.md) | No joint match in 2,029 usable follow-up sectors on 585 stars. Only HD 61518 repeated a parity rule. |
 | [Why did HD 61518 look coded?](chaos/joint_optical/README.md#six-further-visits) | On six additional visits, 537 of 705 tested six-bit words were all zeros or all ones. The full parity check also passed at alternative durations on four visits. |
 | [Did two stars time flashes to arrive together?](arrivals/findings.md) | No pair passed in 3,473 TESS trials. ZTF covered six full pairs and recovered three of six simulated 10% flashes. |
+| [Could a timing pulse mark a second channel?](pilots/findings.md) | Three of 22 X-ray delays repeated. All three appeared in background fields and other stars. None significantly favoured the predicted photon order. |
 | [Could one flash predict a second at the same star?](sync/findings.md) | Six strong peaks in 625 light curves matched the timing of a possible response to a gamma-ray burst. Random assignments produced 6.66 on average. No second response was confirmed. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
@@ -123,6 +124,5 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
-- [Two-colour X-ray timing](pilots/protocol.md) tests fixed delays across separate detectors at 36 stars.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
