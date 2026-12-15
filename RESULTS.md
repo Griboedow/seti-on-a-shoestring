@@ -195,6 +195,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Radio interception](beyond/protocol.md) tests whether the future motion of another possible receiver predicts a carrier here.
 - [Projected paths](crossings/protocol.md) predict two stellar observing windows without selecting a flare first.
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
