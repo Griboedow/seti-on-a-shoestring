@@ -16,7 +16,7 @@ used. This is a local design record, without an external timestamp.
    correction. The older orbital solution, different stellar mass and
    RV-only solution are diagnostics only.
 2. For K2-18 b use the nominal joint two-planet HARPS and CARMENES
-   [Cloutier et al. 2019, Table 3](https://www.aanda.org/articles/aa/pdf/2019/01/aa33995-18.pdf#page=13)
+   [Cloutier et al. 2019, Table 3](https://arxiv.org/pdf/1810.04731#page=13)
    shape from h = 0.30 and k = −0.05. Use the photometric
    [Benneke et al. 2019](https://arxiv.org/pdf/1909.04642#page=4)
    epoch, converted from BJD UTC to BJD TDB, and period. Adopt the

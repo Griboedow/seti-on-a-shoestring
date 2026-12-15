@@ -1,0 +1,12 @@
+host,truth,template,at_zero,best_constant_shift
+GJ 436,primary,primary,0.871881188,0.871881188
+GJ 436,primary,catalog_circle,0.024831840,0.108597404
+GJ 436,primary,new_circle,0.018631699,0.132735901
+K2-18,primary,primary,0.999336261,0.999336261
+K2-18,primary,catalog_circle,0.066617133,0.235023306
+K2-18,primary,new_circle,0.077321365,0.333599972
+K2-18,primary,sarkis,0.067111724,0.264325214
+K2-18,sarkis,primary,0.067106655,0.264323163
+K2-18,sarkis,catalog_circle,0.030979219,0.189996578
+K2-18,sarkis,new_circle,0.039441553,0.161034577
+K2-18,sarkis,sarkis,0.999248959,0.999248959

@@ -1,0 +1,3 @@
+planet,n_selected,n_nearest_within_300s,median_published_minus_calc_s,median_abs_s,p95_abs_s,max_abs_s,max_abs_kms
+GJ 436 b,135,113,0.106014,9.806304,61.289316,231.454508,0.392368
+K2-18 b,102,101,-69.724868,69.724868,124.084340,194.934127,0.014627

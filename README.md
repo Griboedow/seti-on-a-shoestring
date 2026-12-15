@@ -37,6 +37,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 - [A test of eight published radio candidates](ridges/protocol.md) predicts exactly where to look for faint continuations during observations of other stars.
 - [A search for radio carriers following known planets](carriers/protocol.md) uses their measured orbits to predict both frequency and drift across three visits.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
+- [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [The LHS 1817 background test](binary/protocol.md) uses the binary’s motion to look for an unrelated emitter near its former sky position.
 - [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
 

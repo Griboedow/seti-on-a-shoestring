@@ -33,7 +33,9 @@ class Orbit:
     def krel(self):
         """Relative orbital RV semi-amplitude in km/s, including mass ratio."""
         if not (0 <= self.ecc < 1 and self.period > 0 and self.mstar > 0):
-            raise ValueError("An elliptic orbit and positive period and mass are required")
+            raise ValueError(
+                "An elliptic orbit and positive period and mass are required"
+            )
         base = (TAU * GM_SUN * self.mstar / (self.period * DAY_S)) ** (1 / 3)
         base *= np.sin(np.deg2rad(self.inc)) / np.sqrt(1 - self.ecc**2)
         # q = Mp/Mstar = Kstar / (Krel - Kstar). Here q < 0.0002.
@@ -50,8 +52,15 @@ GJ = Orbit(2.643897528, 2454873.015821, 0.1634, 327.31, 86.87, 0.441, 17.59)
 # Shape and inclination from Cloutier et al. (2019) Table 3.
 # Turtelboom et al. (2026) Table 4 supplies the host mass.
 H, K = 0.30, -0.05
-K2 = Orbit(32.940045, 2457725.5519781564, H**2 + K**2,
-           np.degrees(np.arctan2(K, H)), 89.5785, 0.44, 2.75)
+K2 = Orbit(
+    32.940045,
+    2457725.5519781564,
+    H**2 + K**2,
+    np.degrees(np.arctan2(K, H)),
+    89.5785,
+    0.44,
+    2.75,
+)
 # Sarkis et al. (2018), Table 3. Their angle is in *radians*.
 K2_ALT = replace(K2, ecc=0.20, omega=np.degrees(-0.10), kstar=3.55)
 MODELS = {
@@ -63,8 +72,7 @@ MODELS = {
 
 def mean_at_true(nu, e):
     """Mean anomaly (radians) for a given true anomaly (radians)."""
-    E = 2 * np.arctan2(np.sqrt(1 - e) * np.sin(nu / 2),
-                       np.sqrt(1 + e) * np.cos(nu / 2))
+    E = 2 * np.arctan2(np.sqrt(1 - e) * np.sin(nu / 2), np.sqrt(1 + e) * np.cos(nu / 2))
     return E - e * np.sin(E)
 
 
