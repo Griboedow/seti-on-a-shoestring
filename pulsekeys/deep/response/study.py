@@ -7,7 +7,6 @@ import json
 from pathlib import Path
 
 import numpy as np
-
 from receiver import METHODS, directions, evaluate, robust
 
 HERE = Path(__file__).resolve().parent

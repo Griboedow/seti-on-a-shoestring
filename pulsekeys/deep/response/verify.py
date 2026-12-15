@@ -6,7 +6,6 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import numpy as np
-
 from direct import check
 from receiver import METHODS, aligned, all_shifts, evaluate, score
 from reduce import from_archive, limits, rows

@@ -23,6 +23,8 @@ The [post hoc stability check](stability.json) keeps the training grid fixed. Ea
 
 The mean contrast difference was +0.04890. These diagnostics describe an object chosen after examining all 78 results. An independent test would require another observation.
 
+In a [fixed-grid follow-up](../tail/README.md), the 110 rotations left outside the original analysis produced a contrast of −0.00606. This short stretch did not reproduce the positive alignment advantage.
+
 ## Sensitivity
 
 For each of the first twelve eligible pulsars in name order, four paired trials used the first 1,024 rotations. We added isotropic polarization vectors in one-bin slots and repeated the full search. The amplitude unit is the median off-pulse vector length in the training half.
