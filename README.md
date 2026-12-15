@@ -28,6 +28,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 
 ## Ongoing tests
 
+- [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations.
 - Do predicted alignments of planets in the TRAPPIST-1 system coincide with short optical signals?
 - Can an apparent return to a transit schedule be distinguished from natural orbital interactions or errors in timing?
 
