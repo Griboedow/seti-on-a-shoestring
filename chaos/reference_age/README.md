@@ -35,6 +35,8 @@ In an [ideal replay](injections.csv) we reversed whole tails in training and tes
 
 ## Reproduction
 
+The example, projections and tables are derived from Nikhil Mahajan's [PSR B1937+21 Giant Pulse Baseband Data Release, v1](https://doi.org/10.5281/zenodo.7901384), available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We extracted windows, fitted the filters and added the simulated sign tests.
+
 The [local lock](plan.json) covers the test, [scoring conventions](scoring.md) and receiver code. It was created before measuring the additional recordings. The separate [agreement check](agreement.csv) followed that lock. The compressed input prefixes could be downloaded independently of scoring. The archive reader parses number buffers without executing serialized objects. The [range manifest](ranges.csv) includes the first study's 17 ranges and 144 additional 12.5 MB ranges (1.80 GB new). Full archive checksums are outside this partial read.
 
 Run `python verify.py` offline in the [project environment](../../requirements.txt). It audits [chronology](layout.csv), [calibration sections](sections.csv), [events](events.csv), [age bins](age.csv), [forecast decisions](forecast.csv), sign and pairing summaries and an independent SVD on a [compact section](example.npz). The [projections](projections.npz) preserve all test measurements. For the full replay, run `python cache.py`, `python replay.py`, `python agreement.py`, `python plot.py` and `python verify.py --raw`. The original arrays are cached locally. Use one BLAS thread for deterministic replay.
