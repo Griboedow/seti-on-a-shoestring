@@ -60,6 +60,7 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Could two stars hide the same compact source?](midpoint/findings.md) | Fitted 4,065 binaries. None of 16 predicted step pairs repeated. We recovered 30 of 256 injected 1% signals on real data. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
 | [Can we learn the optical period and the brightness rule together?](chaos/optical_blind/findings.md) | None of 70 usable TESS pairs showed matching clocks. At 0.3% peak brightness the receiver recovered 16 of 48 simulations with unfamiliar update rules. |
@@ -178,5 +179,4 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
-- [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
