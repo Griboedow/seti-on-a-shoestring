@@ -1,0 +1,45 @@
+[
+  {
+    "visit": 10,
+    "earth_minus_old_max": 6.113242150537768e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 22
+  },
+  {
+    "visit": 12,
+    "earth_minus_old_max": 5.319137954706843e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 23
+  },
+  {
+    "visit": 16,
+    "earth_minus_old_max": 6.303624867670665e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 35
+  },
+  {
+    "visit": 19,
+    "earth_minus_old_max": 2.824438295939702e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 24
+  },
+  {
+    "visit": 20,
+    "earth_minus_old_max": 3.8005279134056824e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 24
+  },
+  {
+    "visit": 22,
+    "earth_minus_old_max": 2.0339852187106766e-06,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 23
+  },
+  {
+    "visit": 23,
+    "earth_minus_old_max": 3.929400017366191e-06,
+    "max_circular_velocity_error_ms": 9.119503374677151e-09,
+    "full_insertions_checked": 36,
+    "full_insertions_recovered_and_vetoed": 36
+  }
+]

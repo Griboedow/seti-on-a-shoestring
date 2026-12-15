@@ -1,0 +1,38 @@
+{
+  "channel_hz": [
+    2.835503418452676,
+    2.7939677238464355
+  ],
+  "seconds_per_spectrum": [
+    17.986224128,
+    18.253611008
+  ],
+  "ideal_step": [
+    0.009853038769677466,
+    0.009566489757225039
+  ],
+  "measured_rate_count": 773,
+  "min_rate": -1.9993959665298462,
+  "max_rate": 1.9993959665298462,
+  "max_step_error": 5.319505547163317e-07,
+  "excluded_stars": [
+    "HIP114622",
+    "HIP12493",
+    "HIP1532",
+    "HIP31635",
+    "HIP43587",
+    "HIP54906",
+    "HIP74981",
+    "HIP98505"
+  ],
+  "forward": {
+    "pairs": 392038,
+    "stars": 681,
+    "above_smear": 367116
+  },
+  "reverse": {
+    "pairs": 760,
+    "stars": 157,
+    "above_smear": 533
+  }
+}

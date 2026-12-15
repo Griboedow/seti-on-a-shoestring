@@ -1,0 +1,69 @@
+{
+  "total_primary_triples": 931,
+  "any_prediction_30": 931,
+  "all_predictions_30": 931,
+  "cross_band_max_Hz": 4.246753215789795,
+  "fixed_max": 160,
+  "L1": {
+    "lines": 707,
+    "spacing_Hz": 1000.0,
+    "offset_Hz": 162.94785416222183,
+    "heldout": 353,
+    "within15": 352,
+    "shifted_within15": 0
+  },
+  "L5": {
+    "lines": 215,
+    "spacing_Hz": 500.0,
+    "offset_Hz": 363.23574381615447,
+    "heldout": 107,
+    "within15": 106,
+    "shifted_within15": 0
+  },
+  "n_quad_15": [
+    0,
+    0,
+    2,
+    929
+  ],
+  "n_plus_15": [
+    931,
+    0,
+    0,
+    0
+  ],
+  "n_minus_15": [
+    931,
+    0,
+    0,
+    0
+  ],
+  "pairs_20": {
+    "n": 83,
+    "low_Hz": 1602419244.0,
+    "high_Hz": 1602696233.0,
+    "median_other_OFF": 131.0,
+    "min_other_OFF": 97,
+    "median_low_control": 0.0,
+    "median_high_control": 0.0,
+    "missing_visit_min_Hz": 993.242041588
+  },
+  "pairs_22": {
+    "n": 23,
+    "low_Hz": 1174684722.0,
+    "high_Hz": 1576097651.0,
+    "median_other_OFF": 190.0,
+    "min_other_OFF": 83,
+    "median_low_control": 59.0,
+    "median_high_control": 2.0,
+    "missing_visit_min_Hz": 20.1666584015
+  },
+  "HD97658_fractional_grid": {
+    "lines": 83,
+    "spacing_Hz": 100.0,
+    "offset_Hz": 33.565217040836394,
+    "heldout": 41,
+    "within15": 40,
+    "shifted_within15": 3
+  }
+}

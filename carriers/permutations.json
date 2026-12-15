@@ -1,0 +1,9 @@
+{
+  "primary": 0,
+  "permutations": 279936,
+  "greater_equal": 279936,
+  "tail": 1.0,
+  "counts": {
+    "0": 279936
+  }
+}

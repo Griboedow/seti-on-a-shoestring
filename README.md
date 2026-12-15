@@ -10,15 +10,17 @@ We use public observations and let AI suggest unusual connections. Each idea has
 
 ## Start with a prediction
 
-An unpredictable stellar flare makes a useful test signal. If a reflector or repeater returns a faint copy, the shape of the flare tells us what to look for. We estimated a delay on early TESS observations, then searched for that same delay in later flares from the same star. No delay repeated convincingly. The experiment also showed how easily weak copies could slip through. [Inspect the stellar light curves, controls and simulated signals](echoes/findings.md).
+Can one radio line predict another 61 MHz away? We took a strong line near 1,375 MHz and multiplied its frequency and drift by **919/880**. In each of six scans, the strongest response in a separate band landed on the predicted channel of a published candidate called MLc6. Three scans pointed at other stars about 29° away. This points to a common source of interference. [See how the prediction was made and tested](ridges/findings.md).
 
-![Early and late TESS flare tests and recovery of simulated optical echoes](echoes/echo_check.png)
+![Predicting MLc6 across four different sky directions](ridges/continuation.png)
 
 ## What we have tested
 
 | Question | Strongest check so far |
 |---|---|
+| [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
 | [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
+| [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
@@ -34,8 +36,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 
 ## Ongoing tests
 
-- [A test of eight published radio candidates](ridges/protocol.md) predicts exactly where to look for faint continuations during observations of other stars.
-- [A search for radio carriers following known planets](carriers/protocol.md) uses their measured orbits to predict both frequency and drift across three visits.
+- [Four more predictions from the 1,375 MHz band](ridges/extension.md) test whether the same method works on other stars.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [The LHS 1817 background test](binary/protocol.md) uses the binary’s motion to look for an unrelated emitter near its former sky position.
