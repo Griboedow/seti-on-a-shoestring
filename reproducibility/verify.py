@@ -63,6 +63,8 @@ def inputs():
         "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
         "chaos/grammar_optical", "chaos/grammar_radio", "chaos/grammar_visits",
         "chaos/joint_optical", "chaos/joint_radio", "chaos/joint_visits",
+        "chaos/phase_window", "chaos/return_epochs", "chaos/return_optical",
+        "chaos/return_phase", "chaos/return_radio", "chaos/return_visits",
     ):
         base = ROOT / study
         manifests = sorted(base.glob("*lock.json"))
