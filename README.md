@@ -42,6 +42,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
+- [Would a star respond twice to independent astronomical events?](sync/protocol.md) For 694 stars we predict when a prompt optical response to a distant gamma-ray burst could arrive. For 248 stars a different burst provides a second test of the same distance.
 - [A search below the original radio catalogue threshold](eight/protocol.md) follows HD 219134 and its planets through 48 spectra over six months. The [first twelve predictions](https://github.com/Griboedow/seti-on-a-shoestring/commit/ca4026e) are fixed.
 - [A wider search for copies of MLc1](trace/design.md) tests predicted frequencies in 17 separate bands of the original observations.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.

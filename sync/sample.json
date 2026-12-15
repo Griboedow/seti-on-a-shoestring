@@ -1,0 +1,31 @@
+{
+  "bright_precise_pairs": 814,
+  "unique_stars": 708,
+  "prior_TICs": 8,
+  "removed_close": 6,
+  "discovery": 694,
+  "independent": 397,
+  "repeat_targets": 248,
+  "distinct_clocks": 197,
+  "primary_clocks": 95,
+  "unique_sectors": 88,
+  "bright_h": 151,
+  "primary_very_bright": 385,
+  "primary_mean_exp_2sd": 3.915226236011759,
+  "primary_median_sigma_d": 1.0144047592779348,
+  "primary_motion_h_absmax": 12.336766608801554,
+  "primary_motion_h_absmedian": 0.5403178524184113,
+  "primary_median_pos_min": 22.487594698596816,
+  "primary_median_plx_d": 1.0142896391277638,
+  "primary_max_curvature_s": 10.556296552563799,
+  "excluded_prior_ids": [
+    47423224,
+    142086812,
+    142086813,
+    154101678,
+    233193964,
+    282501711,
+    283410775,
+    365670764
+  ]
+}
