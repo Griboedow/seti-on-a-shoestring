@@ -7,5 +7,6 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [HARPS laser survey](https://arxiv.org/abs/2508.08628) | A narrow-line scan already covers 2,821 stars. |
 | [Project Hephaistos II](https://arxiv.org/abs/2405.02927) | The Gaia, 2MASS and WISE excess search already covers five million sources. |
 | [SN 1987A and TESS](https://arxiv.org/abs/2402.11037) | The 32 well-timed stars in the continuous viewing zone were checked. |
+| [Accelerated stars in Gaia DR3](https://arxiv.org/abs/2608.16060) | The nearby-star acceleration screen already covers 406,984 sources. |
 | [Quantum SETI](https://arxiv.org/abs/2104.06446) | Photon antibunching and time-bin spectral combs are published proposals. A proposal alone does not establish an observational result. |
 | [Paired classical and quantum channels](https://arxiv.org/pdf/2205.11816#page=11) | This indirect signature of teleportation is already proposed. Neither the delay nor the two energies are fixed. |
