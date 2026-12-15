@@ -40,8 +40,8 @@ Each entry links to the data, methods and limits of a test.
 | [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
 | [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
-| [Do orbit-locked flashes recur?](facets/checked.csv) | One of twelve predictions from 283 planets passed. [TOI-1408 b has two different period estimates](clockwork/protocol.md). |
-| [Did Kepler see the same peaks?](precedent/observed.csv) | Four tests failed. An eclipse mask blocked the fifth. All four testable simulated signals passed at the original brightness. |
+| [Do orbit-locked flashes recur?](facets/findings.md) | One of twelve predictions from 283 planets passed. [A misplaced transit mask](clockwork/findings.md) explains it. Adding only dimmings made 8/12 control stars pass. |
+| [Did Kepler see the same peaks?](precedent/findings.md) | Four tests failed. An eclipse mask blocked the fifth. All four testable simulated signals passed at the original brightness. |
 
 ## Timing, transits and multiple planets
 
