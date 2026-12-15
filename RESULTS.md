@@ -121,6 +121,7 @@ Each entry links to the data, methods and limits of a test.
 | [Was LHS 1817 unusually bright before WISE?](longwave/findings.md) | Spitzer measured 8.22 ± 0.64 mJy at 24 μm in 2008. This is roughly 30% above matched stars and below the 10.69 mJy [constant-ring prediction](ring/predictions.md) after colour correction. |
 | [Did LHS 1817 leave a warm source behind as it moved?](binary/findings.md) | At the old position, SPHEREx measures +0.11 mJy after a local control, against 4.39 mJy predicted for a fixed 582 K source. The large 2010 modulation also failed to recur. |
 | [Does the current spectrum of LHS 1817 match the 2010 dust model?](colour/findings.md) | The broad 4.45–4.98 μm flux was 0.35% above matched stars in SPHEREx DR1. The model predicted 4.27%. The red end of the spectrum rises in both releases. |
+| [How unusual is the rise beyond 4.8 µm?](edge/findings.md) | It exceeded all 85 new stars over DR1. Two individual seasons elsewhere rose more. Changing aperture affected the rank. CO did not predict the order. |
 | [Can ordinary stellar chemistry account for the rise at LHS 1817?](absorption/findings.md) | Strong carbon monoxide absorption near 2.3 μm follows a relation with sodium tested on another 40 stars. A simple model explains only part of the change near 4.8 μm. |
 | [Does the 2010 oscillation extend to 3.4 μm?](wings/findings.md) | Removing saturated pixels did not reveal the predicted oscillation. The same procedure missed part of a known signal at 4.6 μm, so the shorter-wavelength test is inconclusive. |
 | [Which star produces the hydrogen emission at LHS 1817?](chromosphere/README.md) | The line moves with the red dwarf. The later calcium spectra showed no convincing enhancement at the phase of the 2010 infrared signal. |
@@ -134,4 +135,3 @@ Each entry links to the data, methods and limits of a test.
 
 - [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
-- [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
