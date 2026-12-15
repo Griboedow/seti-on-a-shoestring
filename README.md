@@ -4,7 +4,7 @@ We take an optimistic view of the Fermi paradox. If technological life is common
 
 [Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
 
-**No confirmed technosignature.** Our strongest open lead is [LHS 1817](phase/findings.md). Its infrared brightness varied with the 7.44-hour orbit of a known stellar binary. [Two thermal components](radiance/findings.md) fit the strongest bands. What made the infrared light vary so much remains open.
+**No confirmed technosignature.** Our strongest open lead is [LHS 1817](phase/findings.md). Its infrared brightness varied with the binary’s 7.44-hour orbit in 2010. The variation weakened and [mean brightness fell by 4–5%](floor/findings.md) at 4.6 µm. [Thermal models](radiance/findings.md) can fit the strongest bands. The cause remains open.
 
 ## How we search
 
