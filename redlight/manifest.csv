@@ -1,0 +1,4 @@
+series,url,bytes,sha256
+early,https://lweb.cfa.harvard.edu/MEarth/DR2/2008-2010/lc/LSPMJ0605+6049_tel06_2008-2010.txt,102620,23783c9a852e27e2d3118e915e1e9b94c0fbf72bed683045182e77665cfebc41
+later2,https://lweb.cfa.harvard.edu/MEarth/DR11/north2011-2022/lc/LSPMJ0605+6049_tel02_2011-2022.txt,553202,af4ebd7f28a2a707ed1ceef77d8ef19f117681f06d3ee894a2c9e601f66998d5
+later6,https://lweb.cfa.harvard.edu/MEarth/DR11/north2011-2022/lc/LSPMJ0605+6049_tel06_2011-2022.txt,593958,bcf67ce4aa4c4d44956f3e415059d292dfb7b5381896fc67b29673e656a1d023
