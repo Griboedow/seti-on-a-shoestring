@@ -1,0 +1,17 @@
+{
+  "rows": 1930,
+  "native_dt": 6.4e-05,
+  "rebin": 16,
+  "dm": 478.6,
+  "channels": 855,
+  "min_mhz": 1185.3203125,
+  "max_mhz": 1518.9140625,
+  "accepted_channel_rows": 1650150,
+  "all_channel_rows": 1650150,
+  "max_delay_bins": 540,
+  "samples": 246500,
+  "seconds": 252.416,
+  "clipped_samples": 0,
+  "min_weight": 855.0,
+  "max_weight": 855.0
+}
