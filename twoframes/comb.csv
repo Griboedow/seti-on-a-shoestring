@@ -1,0 +1,4 @@
+scan,hip,anchor,median_slope,assigned,max_abs_residual,new_predictions,confirmed,with_similar_slope,minus250,plus250
+1872,11915,1602387047,-0.12808999,21,1,206,103,103,0,0
+1872,11915,1602292148,-0.137943,21,2,206,71,71,0,0
+3847,73005,1380394487,-0.062182,4,1,200,18,11,0,0

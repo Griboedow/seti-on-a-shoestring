@@ -1,0 +1,267 @@
+{
+  "all": {
+    "before_stars": {
+      "observed": 23,
+      "mean": 26.2890625,
+      "p05_p50_p95": [
+        20.0,
+        26.0,
+        34.0
+      ],
+      "ties_or_larger": 831
+    },
+    "before_scans": {
+      "observed": 33,
+      "mean": 34.861328125,
+      "p05_p50_p95": [
+        28.0,
+        35.0,
+        43.0
+      ],
+      "ties_or_larger": 690
+    },
+    "before_pairs": {
+      "observed": 131,
+      "mean": 161.556640625,
+      "p05_p50_p95": [
+        93.0,
+        152.0,
+        260.8499999999999
+      ],
+      "ties_or_larger": 698
+    },
+    "after_stars": {
+      "observed": 2,
+      "mean": 3.9736328125,
+      "p05_p50_p95": [
+        1.0,
+        4.0,
+        7.0
+      ],
+      "ties_or_larger": 928
+    },
+    "after_scans": {
+      "observed": 2,
+      "mean": 4.0791015625,
+      "p05_p50_p95": [
+        1.0,
+        4.0,
+        8.0
+      ],
+      "ties_or_larger": 930
+    },
+    "after_pairs": {
+      "observed": 23,
+      "mean": 14.5673828125,
+      "p05_p50_p95": [
+        1.0,
+        10.0,
+        40.0
+      ],
+      "ties_or_larger": 225
+    }
+  },
+  "on": {
+    "before_stars": {
+      "observed": 11,
+      "mean": 12.830078125,
+      "p05_p50_p95": [
+        9.0,
+        13.0,
+        17.0
+      ],
+      "ties_or_larger": 819
+    },
+    "before_scans": {
+      "observed": 19,
+      "mean": 19.6552734375,
+      "p05_p50_p95": [
+        14.0,
+        20.0,
+        25.0
+      ],
+      "ties_or_larger": 641
+    },
+    "before_pairs": {
+      "observed": 49,
+      "mean": 87.3623046875,
+      "p05_p50_p95": [
+        39.0,
+        74.0,
+        189.0
+      ],
+      "ties_or_larger": 845
+    },
+    "after_stars": {
+      "observed": 1,
+      "mean": 2.9287109375,
+      "p05_p50_p95": [
+        1.0,
+        3.0,
+        6.0
+      ],
+      "ties_or_larger": 976
+    },
+    "after_scans": {
+      "observed": 1,
+      "mean": 3.025390625,
+      "p05_p50_p95": [
+        1.0,
+        3.0,
+        6.0
+      ],
+      "ties_or_larger": 976
+    },
+    "after_pairs": {
+      "observed": 2,
+      "mean": 8.876953125,
+      "p05_p50_p95": [
+        1.0,
+        5.0,
+        28.0
+      ],
+      "ties_or_larger": 888
+    }
+  },
+  "reference": {
+    "before_stars": {
+      "observed": 12,
+      "mean": 13.458984375,
+      "p05_p50_p95": [
+        9.0,
+        13.0,
+        19.0
+      ],
+      "ties_or_larger": 736
+    },
+    "before_scans": {
+      "observed": 14,
+      "mean": 15.2060546875,
+      "p05_p50_p95": [
+        10.0,
+        15.0,
+        21.0
+      ],
+      "ties_or_larger": 708
+    },
+    "before_pairs": {
+      "observed": 82,
+      "mean": 74.1943359375,
+      "p05_p50_p95": [
+        30.0,
+        70.0,
+        132.8499999999999
+      ],
+      "ties_or_larger": 363
+    },
+    "after_stars": {
+      "observed": 1,
+      "mean": 1.044921875,
+      "p05_p50_p95": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "ties_or_larger": 717
+    },
+    "after_scans": {
+      "observed": 1,
+      "mean": 1.0537109375,
+      "p05_p50_p95": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "ties_or_larger": 717
+    },
+    "after_pairs": {
+      "observed": 21,
+      "mean": 5.6904296875,
+      "p05_p50_p95": [
+        0.0,
+        2.0,
+        26.0
+      ],
+      "ties_or_larger": 70
+    }
+  },
+  "geometric_support": {
+    "scans": 3648,
+    "stars": 1997,
+    "mean_band_fraction": 0.8263797077802381
+  },
+  "outside_two_bands": {
+    "before_stars": {
+      "observed": 17,
+      "mean": 18.2890625,
+      "p05_p50_p95": [
+        14.0,
+        18.0,
+        24.0
+      ],
+      "ties_or_larger": 713
+    },
+    "before_scans": {
+      "observed": 27,
+      "mean": 26.4365234375,
+      "p05_p50_p95": [
+        21.0,
+        26.0,
+        33.0
+      ],
+      "ties_or_larger": 486
+    },
+    "before_pairs": {
+      "observed": 94,
+      "mean": 108.671875,
+      "p05_p50_p95": [
+        67.0,
+        102.0,
+        171.8499999999999
+      ],
+      "ties_or_larger": 630
+    },
+    "after_stars": {
+      "observed": 0,
+      "mean": 1.171875,
+      "p05_p50_p95": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "ties_or_larger": 1024
+    },
+    "after_scans": {
+      "observed": 0,
+      "mean": 1.2275390625,
+      "p05_p50_p95": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "ties_or_larger": 1024
+    },
+    "after_pairs": {
+      "observed": 0,
+      "mean": 1.7158203125,
+      "p05_p50_p95": [
+        0.0,
+        1.0,
+        5.0
+      ],
+      "ties_or_larger": 1024
+    }
+  },
+  "both_vetoed": 99,
+  "one_vetoed": 9,
+  "total": {
+    "rows": 26051900,
+    "band": 20058266,
+    "b": 262739,
+    "g": 199902,
+    "clean_b": 15516,
+    "clean_g": 14342
+  },
+  "translated_matches_in_two_bands": 13160,
+  "translated_matches": 14917
+}

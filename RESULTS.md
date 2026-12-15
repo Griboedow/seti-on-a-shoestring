@@ -13,6 +13,7 @@ Each entry links to the data, methods and limits of a test.
 | [What about the two fast drifts, MLc1 and MLc2?](fastdrift/README.md) | A radio frequency grid inferred from distant bands predicts MLc2 and a second sideband. MLc1 is about 100 Hz wide. Its origin remains unclear, with no independent link to the star. |
 | [Does the 1,375 MHz prediction transfer to other signals?](ridges/findings.md#can-the-same-recipe-predict-four-other-candidates) | It predicted nine of twelve target frequencies within one channel. All three misses were for MLc7, where clipping distorted the reference. |
 | [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
+| [Could two radio carriers identify Earth as the addressee?](twoframes/findings.md) | Of 1,997 stars, two matched. All 23 pairs fall on regular 1 kHz grids in known interference bands. |
 | [What if the source is a comparison star?](returns/findings.md) | Of 188 stars, 115 served only as references. No pair survived all cuts. Eight predictions tested below the catalogue threshold yielded no steady or brief return. |
 | [Can a strong radio line predict a missing one?](offset/findings.md) | In ten other directions the predicted copy of a line near 1,692 MHz ranked first of 2,551 placements every time. Its median relative power was 7.91% against a forecast of 8.02%. |
 | [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
@@ -132,6 +133,5 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
-- [Two radio carriers](twoframes/protocol.md) could identify Earth through their changing frequency separation.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
