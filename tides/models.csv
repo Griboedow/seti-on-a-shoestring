@@ -1,0 +1,11 @@
+name,url,bytes,sha256
+lte03200-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,https://phoenix.astro.physik.uni-goettingen.de/data/v3.0/SpecIntFITS/Z-0.0/lte03200-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,34024320,509a77307fc781597230e3240826e0fd4f8082c5c51fec5b389e19a1009164a5
+lte03100-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,https://phoenix.astro.physik.uni-goettingen.de/data/v3.0/SpecIntFITS/Z-0.0/lte03100-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,34024320,dafcf6eeafe1edc71f79a26693e881f8cb18d33c051c9d947effd366eca57063
+lte03300-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,https://phoenix.astro.physik.uni-goettingen.de/data/v3.0/SpecIntFITS/Z-0.0/lte03300-5.00-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,34024320,79e14005c2059471924a6132a59f6b2b3f9ceb033a33a2c6b6f4afb3f11d02fc
+lte03200-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,https://phoenix.astro.physik.uni-goettingen.de/data/v3.0/SpecIntFITS/Z-0.0/lte03200-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,34024320,4d90535773b840c71b734f23a95da45218fb55b6ddd164a0c42df3b78424c63a
+lte03200-5.50-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,https://phoenix.astro.physik.uni-goettingen.de/data/v3.0/SpecIntFITS/Z-0.0/lte03200-5.50-0.0.PHOENIX-ACES-AGSS-COND-2011-SpecInt.fits,34024320,095d834c21cd93d61f837ee8f6af86324e03889501e31aa2272e499a0214552d
+tess.csv,https://heasarc.gsfc.nasa.gov/docs/tess/data/tess-response-function-v2.0.csv,7700,0751093d8e3384719ead1d1e82bc6423d97c52e602d80fa11176112d0b541928
+RSR-W2.txt,https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/figures/RSR-W2.txt,11618,b0a86a7e86b07713cecfe9c853292d56f19da6c385de45f6265b676cc1330f2a
+e3.zip,https://www.cosmos.esa.int/documents/29201/4226701/GaiaEDR3_passbands_zeropoints.zip/b03ab6ac-8b02-9850-7586-7dd7cdbc84c9?t=1603980987171,27941,d22a1d765a2e3e6815a9cb7e9bf0cf999c4bd1473148c0b031e57e6aac0e3b8f
+Table_DA,https://www.astro.umontreal.ca/~bergeron/CoolingModels/Tables/Table_DA,103976,85017c5d59255aa81d378b7e7ad32b8c3345bc07b3e01a5ced4dadcc97fa342b
+xpdr3.zip,https://gea.esac.esa.int/data-server/data?ID=1005873614080407296&RELEASE=Gaia+DR3&DATA_STRUCTURE=DATAMODEL_STANDARD&FORMAT=votable&RETRIEVAL_TYPE=XP_SAMPLED&USE_ZIP_ALWAYS=true,5995,0acba60b2a5eae800a4971351de8ec4f8c0590b511d53d426dc68688bdf3e0c0
