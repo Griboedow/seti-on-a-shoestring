@@ -1,0 +1,10 @@
+{
+  "protocol.md": "d889ab2b395934d16aec7421fb95fa473fa85da88b7e0d128871fe203997e681",
+  "bank.py": "f23d416ea5736e2989b4d1975eaea6ca5cc70c50c8b554a4961dd0fa6e4737c8",
+  "device.py": "e74f29f24e21b1fb39702a637327f67ac0c81a60d3fca74bf6c72acddef8b366",
+  "count.cl": "6bab5dcecea8bda062518ae69d3eeab6c4ab560baf0c8dc12d1ede5d1d8a4d69",
+  "../word_channel/parity_lock.json": "74205e22550d76ad1ec32c9100794d1cdd664970c52230c05a6cb094c912b85e",
+  "../isolated_peaks/linear.npz": "e4eb1ff1fc7ee1163d52fe96d8ed9a939adc50aaf38e8f9011981662b02bab36",
+  "../isolated_peaks/peaks.csv": "d724cd96f5fee14f987ee30b0b067e08c3f292120efe1a99f68f9fc7bc282576",
+  "../isolated_peaks/phase.json": "262efa40f76651d1ee16b2b455b66bcaad64e139b1840c043e0ecff65e1cbb17"
+}
