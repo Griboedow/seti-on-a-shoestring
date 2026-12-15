@@ -1,0 +1,5 @@
+amplitude,trials,coverage,nominated,both,passed,strict
+0.025,512,53,0,0,0,0
+0.05,512,53,6,0,0,0
+0.1,512,53,24,2,1,0
+0.2,512,53,45,17,14,14

@@ -61,6 +61,7 @@ Each entry links to the data, methods and limits of a test.
 | Question | Strongest check so far |
 |---|---|
 | [Could steady beams look like flares?](footprints/findings.md) | Of 107 forecast crossings, 88 had coverage. None reached half the predicted peak in both reductions. We recovered 47 injected signals. |
+| [Does the same spatial pattern repeat when TESS crosses its path?](crossings/findings.md) | No match beat time shifts in 776 usable approaches. Other eclipses explain the strongest apparent repeat. |
 | [Could two stars hide the same compact source?](midpoint/findings.md) | Fitted 4,065 binaries. None of 16 predicted step pairs repeated. We recovered 30 of 256 injected 1% signals on real data. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
@@ -170,6 +171,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the prediction survive closer optical matches?](photosphere/findings.md) | HD 202410 B ranks ninth of 20 at 4.45–4.98 µm. The earlier 12 µm excess remains about 33%, with unresolved origin. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Does the infrared light rise during optical dips?](reprocess/README.md) | In 49 of 56 events both infrared bands faded. Two simultaneous rises above 2% occurred at different young stars. Neither repeated. |
+| [Does an eclipse dim one infrared band and brighten another?](reversal/findings.md) | None of 1,911 systems reached 2.5% in both bands against both shoulders. Sampling hid most injected signals. |
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
@@ -203,6 +205,4 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Radio interception](beyond/protocol.md) tests whether the future motion of another possible receiver predicts a carrier here.
-- [Projected paths](crossings/protocol.md) predict two stellar observing windows without selecting a flare first.
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
-- [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.

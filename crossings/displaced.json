@@ -1,0 +1,15 @@
+{
+  "trials": 4095,
+  "eligible_approaches": 2094632,
+  "eligible_departures": 2094160,
+  "median_eligible_approaches": 512.0,
+  "top12_over_threshold": 12371,
+  "over_both": 6384,
+  "trials_with_any": 136,
+  "passes": 139,
+  "stars_passing": 23,
+  "cpu_check": {
+    "comparisons": 67390,
+    "max_abs_error": 1.6570633754042774e-12
+  }
+}
