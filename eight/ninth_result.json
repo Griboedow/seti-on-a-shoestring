@@ -1,0 +1,9 @@
+{
+  "reference_hz": 1420503996.4,
+  "target": -1.7739012111279278,
+  "n_controls": 6,
+  "control_total": 1.7129684133685583,
+  "control_rank_fraction": 0.042861042861042864,
+  "max_control": 1.9777321209113217,
+  "supports": false
+}
