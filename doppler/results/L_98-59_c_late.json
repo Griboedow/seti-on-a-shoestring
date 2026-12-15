@@ -1,0 +1,20 @@
+{
+  "planet": "L 98-59 c",
+  "split": "late",
+  "scheduled": 54,
+  "n_wavelengths": 72398,
+  "input_hashes": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9"
+  },
+  "early_csv": "fdb89ae4ab4a4e85e015d5dce8d05a9b406f681c741ff9eacc4706b18427ba27",
+  "fraction_positive": 0.5135915356777812,
+  "true_max": 4.470970580802977,
+  "reversed_max": 4.401914330122007,
+  "static_max": 4.072017555395782,
+  "earth_max": 4.9565420210892945,
+  "velocity_span": 182.7978892324852,
+  "median_smear": 1.225646688105936
+}
