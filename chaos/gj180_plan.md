@@ -1,0 +1,7 @@
+# Does the GJ 180 pattern persist in disjoint times?
+
+GJ 180 missed both rank cuts in the [multiplanet search](extension/README.md). It was the only coverage-qualified field with positive median target score in that sample. Selection is retrospective. This check cannot promote a failed prediction. We have not inspected powers in the extra windows. As in [Breakthrough Listen's verification procedure](https://seti.berkeley.edu/blc1/flowchart.html), time and direction controls can expose terrestrial signals. Our new prediction concerns the sign and persistence of a particular alternating covariance.
+
+Use the same six files, zero-based tile 11 (1,484.070 MHz) and half-length 32 (11.185 ms). For each scan use windows k = 20 + 24j for j from 0 to 15, with the original 2,048 samples per window, disjoint from k = 64, 160, 256, 352. Divide them chronologically into four groups of four. Keep the [quantization-aware mask](quantization.md), scoring and three-window minimum. Do not optimize the frequency or clock again.
+
+For persistence, require both a positive target median score and a higher score than the corresponding comparison group in at least nine of twelve paired groups, with at least two such groups in every target scan. Treat fewer than nine usable pairs as inconclusive. The groups share the same instrument, date and selection. There is no independent false-alarm probability. Repeat with synthetic paired tent references at 0.5 and 1 local rms in each target group, leaving comparison samples unchanged, as sensitivity checks at known parameters.

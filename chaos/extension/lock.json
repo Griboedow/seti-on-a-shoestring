@@ -1,0 +1,17 @@
+{
+  "protocol.md": "be62e1c497ea174cc8c969fb6352f1a637cdcf7f33454e754dcd10d675df6ea0",
+  "run.py": "730579e59a5755134ad25139b71ed8077de75f5fd4434ab00d3d8ca221eb085a",
+  "select_hosts.py": "948d422411f7896f345aef591a35d1fbb4be69d8cd0d023ac1df30304d7a4607",
+  "schedule.csv": "db2828386a874d4ec0dc17fc370bcbf071286c51d6f287e1d3b2e7023320c7f7",
+  "archive.csv": "c0559e4cd29fa972a9880d279acc2700ffee104937a2da87661d2d472c879e28",
+  "manifest.csv": "0690be61a5c44ee666646f27ffb51f17ce32400a1ff5686a067841ad59b9ff69",
+  "forecasts.csv": "c18c84b1cb4f525fe2c81a53d13c0fcbca5c3365e613aee79d850adb5f5cb993",
+  "discovery.csv": "75da392b82c4cc0b751510a6a4cfaa69778c5eba83c7d3258bfd42eb3e5a1cfd",
+  "../protocol.md": "98a2d2bf87089ec8dca8befbe9f348f074a46cfe8bea15c814b8d2e6d6803d7f",
+  "../quantization.md": "442fae529df43ff6109ecccfeb9267f983f8739b6ff1480e70672e5f8efd12a3",
+  "../pairs.py": "bfeeec8d41d1198fc34dfb059913959361e99fa3f64147ffb7fb0b42ad9f39fa",
+  "../collect.py": "7489a6441fa7bd8dc15a3e04ec5a089aa37c0d06a141b8863c191f14aa8afc96",
+  "../archive.py": "4d64ff141cf2ed158af92e29a4391f414d43ef2ba99eed7bbc220985c670b260",
+  "../survey.py": "c63c50f2a1656b3c1f5d5fb9c1f3e1a6cc0d065fa92fb7dc2c5f083c4bca8423",
+  "../inject.py": "397645fe4f8edf605272d71495c474fc26051fc0e6196dd130ef1fca222774a9"
+}

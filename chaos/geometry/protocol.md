@@ -1,0 +1,5 @@
+# How much dispersion can one tile tolerate?
+
+Before querying parallaxes or calculating limits, fix the six target identifiers in the [radio plan](../protocol.md). Use the [new Hipparcos reduction](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/I/311?format=html) by exact HIP number. Record parallax and formal uncertainty. Use inverse parallax for positive measurements with fractional error below 10%, leaving other distances unset.
+
+[Messerschmitt](https://arxiv.org/abs/1111.0547) discusses the dispersion cost of wideband interstellar links. The [earlier burst study](../../postcursors/protocol.md) used already dedispersed intensity. Here the prediction is conditional. For a common envelope emitted simultaneously across a tile, a cold plasma below a calculable column will delay its two edges by at most one **unsmoothed sample**. Calculate that ceiling across 16 channels at 1,420 MHz, the extreme tiles in the fixed 32-tile grid and the entire 512-channel band. Translate it to a path-mean electron density at each stellar distance. Do not infer the actual electron column or inspect any radio powers. This contextual calculation does not select or veto candidates.

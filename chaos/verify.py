@@ -1,0 +1,91 @@
+"""Reconcile the reports with their tables and run all offline study checks."""
+import math
+import re
+import subprocess
+import sys
+
+from archive import HERE, read
+
+
+def verify_radio():
+    all_files, stars = set(), set()
+    tried = eligible = recovered = evaluated = 0
+    for folder in (HERE, HERE / "extension"):
+        manifest = read(folder / "manifest.csv")
+        files = read(folder / "archive.csv")
+        assert len(files) == len(manifest) == 84
+        for item, record in zip(files, manifest, strict=True):
+            assert (item["key"], item["md5"]) == (record["key"], record["md5"])
+            assert item["url"] not in all_files
+            all_files.add(item["url"])
+        for r in read(folder / "validation.csv"):
+            if r["mode"] == "quantized":
+                assert r["star"] not in stars
+                stars.add(r["star"])
+                assert r["outcome"] != "pass"
+                evaluated += r["outcome"] == "failed"
+        for r in read(folder / "injections.csv"):
+            if r["model"] == "tent" and float(r["rms"]) == 1:
+                tried += 1
+                eligible += int(r["eligible"])
+                recovered += int(r["recovered"])
+    assert (len(stars), evaluated, tried, eligible, recovered) == (20, 8, 640, 256, 237)
+    print(f"{len(all_files)} scans, {evaluated}/{len(stars)} fields testable, "
+          f"{recovered}/{eligible} eligible recoveries in {tried} placements.")
+    rows = read(HERE / "shape_trials.csv")
+    for model, rms, offset, pair, both in [
+        ("tent", 1, 0, 59, 59), ("copied_noise", 1, 0, 59, 0),
+        ("tent", 1, .5, 47, 0), ("tent", .5, 0, 36, 0),
+    ]:
+        group = [r for r in rows if r["model"] == model and float(r["rms"]) == rms
+                 and float(r["offset"]) == offset]
+        assert len(group) == 64
+        assert sum(int(r["pair"]) for r in group) == pair
+        assert sum(int(r["both"]) for r in group) == both
+        for r in group:
+            expected = int(r["pair"]) and float(r["min_target"]) >= .1 and float(r["max_control"]) < .1
+            assert int(r["both"]) == expected
+
+
+def verify_followup():
+    headers = read(HERE / "gj180_manifest.csv")
+    inputs = {r["key"]: r for r in read(HERE / "extension/archive.csv")}
+    assert len(headers) == len({r["sha256"] for r in headers}) == 24
+    pred = next(r for r in read(HERE / "extension/forecasts.csv") if r["star"] == "HIP22762")
+    assert (int(pred["tile"]), int(pred["lag"])) == (11, 32)
+    for i, r in enumerate(headers):
+        key, group = r["key"].rsplit("_", 1)
+        assert r["md5"] == inputs[key]["md5"]
+        assert key == f"HIP22762_{i//4}" and int(group) == i % 4
+        windows = list(map(int, r["windows"].split()))
+        assert windows == [20 + 24*(4*int(group)+j) for j in range(4)]
+        assert not {64, 160, 256, 352}.intersection(windows)
+    rows = read(HERE / "gj180.csv")
+    for a, higher, counts in [(0, 9, [1, 1, 0]), (.5, 11, [3, 4, 4]), (1, 12, [4, 4, 4])]:
+        r = [v for v in rows if float(v["injected_rms"]) == a]
+        assert len(r) == len({(v["scan"], v["group"]) for v in r}) == 12
+        assert all(math.isfinite(float(v["target"]) + float(v["control"])) for v in r)
+        assert sum(float(v["target"]) > float(v["control"]) for v in r) == higher
+        for scan, n in zip((0, 2, 4), counts):
+            assert sum(float(v["target"]) > max(0, float(v["control"]))
+                       for v in r if int(v["scan"]) == scan) == n
+
+
+def main():
+    if not __debug__:
+        raise RuntimeError("Run checks without Python optimization")
+    for folder, args in [(".", ["-m", "unittest", "test_pairs"]), ("optical", ["-m", "unittest", "test_fold"]),
+                         ("extension", ["verify.py"]), ("geometry", ["limits.py"])]:
+        subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
+    verify_radio()
+    verify_followup()
+    for folder in (HERE, HERE / "geometry", HERE / "extension", HERE / "optical"):
+        for doc in folder.glob("*.md"):
+            for dest in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
+                if not dest.startswith(("https://", "http://", "#")):
+                    assert (doc.parent / dest.split("#")[0]).exists(), (doc, dest)
+    print("Combined counts, separate GJ 180 windows and local document links verified.")
+
+
+if __name__ == "__main__":
+    main()
