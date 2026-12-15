@@ -1,7 +1,7 @@
 """The prespecified last-integration contrast and diagnostics at the exact doubled frequencies."""
 from search import *
-from last_row import EXTRA
 from stack import line
+EXTRA=SCR/"last"
 FR=FRAMES+["fixed_receiver"]
 MID=len(OFFSETS)//2
 

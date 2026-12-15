@@ -27,6 +27,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
 | [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
+| [Did a transmitter near Fomalhaut compensate for our orbit?](southern/findings.md) | None of 16 emission predictions passed. An unexpected [dip at the exact harmonics](southern/deficit.md) also missed its follow-up threshold. Ordinary starlight is far too faint to explain it by absorption. |
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
@@ -52,7 +53,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
 
-- [What if the sender corrects for Earth's orbit?](southern/protocol.md) Two frequency windows at Parkes test whether the signal stays fixed at Earth's centre or moves with Fomalhaut.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
