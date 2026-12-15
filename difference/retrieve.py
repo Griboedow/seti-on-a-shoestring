@@ -15,7 +15,7 @@ LOCK = ['protocol.md','methods.md','spectra.csv','targets.csv.gz','rank.py','red
 def sha(name):
     b = (ROOT/name).read_bytes()
     if name.endswith('.gz'):
-        b = gzip.decompress(b)
+        return hashlib.sha256(b).hexdigest()
     return hashlib.sha256(b.replace(b'\r\n',b'\n')).hexdigest()
 
 def verify(create=False):
