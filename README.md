@@ -21,7 +21,8 @@ Two fast radio bursts had very similar timing and frequency patterns. A fourth g
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Can a nearby moving infrared source mimic a radiator?](infrared/findings.md) | An excellent WISE match was 128 times brighter than predicted at J. Another 21 objects needed better short-wave data. |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. A single excess near HD 202410 needs follow-up. |
-| [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. Two positions of 2013 XY20 warrant a model check. |
+| [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. |
+| [Did 2013 XY20 change course?](xy20/README.md) | Four archival images and a smooth acceleration model show how the apparent discrepancy depends on the orbit fit. |
 
 ## Ongoing tests
 
