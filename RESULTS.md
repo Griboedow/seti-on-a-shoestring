@@ -222,5 +222,6 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Variable heat](difference/protocol.md) predicts individual 22 µm scans from two shorter bands.
 - [Flare ceilings](ceilings/protocol.md) predict the height of flat peaks on 512 stars.
 - [Radio interception](beyond/protocol.md) tests whether the future motion of another possible receiver predicts a carrier here.

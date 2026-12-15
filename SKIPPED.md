@@ -28,3 +28,4 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [Beam interception](https://arxiv.org/abs/1410.7796) | Simulations already estimated the chance of crossing a beam between stars. |
 | [Flat-topped flares](https://doi.org/10.3847/1538-4357/ac426e) | A sample of 24 is known. [Generic shape anomalies](https://arxiv.org/abs/2606.23482) were also surveyed. |
 | [Fixed-delay flare echoes](echoes/findings.md) | The earlier two-epoch test already searched for copies of individual flares. |
+| [WISE band correlations](https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/sec2_2a.html) | The archive already gives adjacent-band correlations and their significance. |
