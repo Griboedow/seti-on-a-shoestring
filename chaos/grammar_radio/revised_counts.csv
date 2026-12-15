@@ -1,0 +1,13 @@
+model,rms,attempted,usable,primary,revised
+ternary,0.5,112,96,0,0
+ternary,1.0,112,96,14,14
+ternary,2.0,112,96,82,80
+ternary,4.0,112,96,78,78
+four,2.0,112,96,94,94
+fractional,2.0,112,96,36,14
+shared,2.0,112,96,2,0
+independent,2.0,112,96,4,0
+sticky,2.0,112,96,25,0
+oscillator,2.0,112,96,2,0
+cycle,2.0,112,96,96,0
+random_rule,2.0,112,96,83,81

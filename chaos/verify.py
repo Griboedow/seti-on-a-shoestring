@@ -95,11 +95,12 @@ def verify_shared_data():
             scans[row["md5"]] = i % 2, float(row["dt"])
             account(row, WINDOWS)
     for path, key in [("gj180_manifest.csv", "windows"), ("blind_radio/new_manifest.csv", "blocks"),
-                      ("joint_radio/manifest.csv", "blocks")]:
+                      ("joint_radio/manifest.csv", "blocks"), ("grammar_radio/manifest.csv", "blocks"),
+                      ("grammar_radio/recheck_manifest.csv", "blocks")]:
         for row in read(HERE / path):
             account(row, map(int, row[key].split()))
-    assert len(scans) == 168 and len(seen) == 1408
-    assert [round(t, 2) for t in seconds] == [503.94, 503.94]
+    assert len(scans) == 168 and len(seen) == 1928
+    assert [round(t, 2) for t in seconds] == [690.06, 690.06]
     print(f"{len(seen)} disjoint time blocks, {seconds[0]:.2f} s per direction class.")
     shared = read(HERE / "blind_radio/shared_clock.csv")
     assert len({(r["star"], r["scan"], r["tile"]) for r in shared}) == 96
@@ -117,7 +118,8 @@ def main():
               ("blind_radio", ["test_bank.py"])]
     suites.extend((d, ["verify.py"]) for d in
                   ("extension", "blind_radio", "intervals", "half_sample", "moments", "moment_match",
-                   "skewness", "joint_radio", "joint_visits", "joint_optical"))
+                   "skewness", "joint_radio", "joint_visits", "joint_optical",
+                   "grammar_radio", "grammar_visits", "grammar_optical", "grammar_transits"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

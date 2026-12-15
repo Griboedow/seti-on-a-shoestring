@@ -1,0 +1,2 @@
+TICID,sector,track,stage,pdc,local_ge,local_max,fourier_ge,fourier_max,spectral_error,clear
+270577175,87,memory,C,0.8610280043919,0,-1.092127557706,0,0.6841561282309,0.0566704113182,True

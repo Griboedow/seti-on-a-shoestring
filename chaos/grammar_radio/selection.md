@@ -1,0 +1,5 @@
+# Fixed sample and acquisition
+
+Use all 28 groups of six Green Bank pointings on 20 stars from the [pilot](../archive.csv) and [multiplanet list](../extension/archive.csv). Keep the first target and comparison as discovery scans using blocks 64, 160, 256, 352. Retrieve four previously unused 2,048-sample blocks per subsequent scan from the [public archive](https://seti.berkeley.edu/opendata/), numbered **48, 120, 192, 264**. These differ from all previous times used here, including the [joint search](../joint_radio/selection.md), the [copy search](../blind_radio/README.md) and GJ 180 follow-up. Retain the same 512 channels, a subset of the [Green Bank survey](https://arxiv.org/abs/1709.03491). The dates, pointings and receiver are shared across studies.
+
+Acquisition reads raw bytes, file attributes and checksums. Record the analysis plan and freeze discovery choices before evaluating any new sample. Retain all groups with data and report all coverage losses. No substitution of other times.

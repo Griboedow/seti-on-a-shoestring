@@ -1,0 +1,6 @@
+{
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "select pl_name,hostname,tic_id,ra,dec,sy_dist,sy_pnum,sy_tmag,pl_orbper,\npl_rade,pl_insol,pl_eqt,tran_flag,pl_controv_flag\nfrom pscomppars where tic_id is not null and sy_dist > 0 and sy_dist <= 100\norder by sy_dist,hostname,pl_name",
+  "sha256": "18e0404d6787997fda1e8f833faff8559a613023a3de563e79daf9ee6c7e2720",
+  "pointings_sha256": "2f446e9132e745eb1eba7cb6cccbba6583f0cb6048520d8c9dc3c91366d31a28"
+}

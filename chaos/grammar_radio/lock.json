@@ -1,0 +1,17 @@
+{
+  "protocol.md": "532e9f5d9b797f82ece3f444c88b1e5c33b465e3a89877f565b3b774bc026bae",
+  "selection.md": "97bb139915aaef0bfcc5c9a82063d404c2bce98f307436be2dde4cc8143ed8f0",
+  "grammar.py": "84a6359727c3f42d65e8df02d29d6181d7184409abda213e8fd160e42419389d",
+  "acquire.py": "f8bd51e5ce23fb648c62833c21f70e3cc97d62f97ab8bec1d2d802665f599cc1",
+  "search.py": "bd5c6a0616271122b67ff798769a8b04fc05cac363fbb4016d6708df6cb05ba9",
+  "simulate.py": "62e1cd9c78a0a939f7633dfdd278df432845a63515d08cab0b48c8841795ae7a",
+  "../joint_radio/inputs.py": "faeab3f5fddbba5df14d7705908ad5ba89e04f8d5ebe777e48e9065948dd6e3b",
+  "../collect.py": "7489a6441fa7bd8dc15a3e04ec5a089aa37c0d06a141b8863c191f14aa8afc96",
+  "../pairs.py": "bfeeec8d41d1198fc34dfb059913959361e99fa3f64147ffb7fb0b42ad9f39fa",
+  "../archive.csv": "a50af8024305094c6f6a1c2f48f7c852746e95d08ebba1202c4e25249d441bbb",
+  "../extension/archive.csv": "c0559e4cd29fa972a9880d279acc2700ffee104937a2da87661d2d472c879e28",
+  "../manifest.csv": "9408c06d9f4e8231dec2e18bd51bc438a905960800166e3f59403be53aedbcf0",
+  "../extension/manifest.csv": "0690be61a5c44ee666646f27ffb51f17ce32400a1ff5686a067841ad59b9ff69",
+  "forecast.csv": "1000318378d3b7fd061e908c65311b2f7da1a5ccf2cc277222956a36be52c156",
+  "models.json": "d82ed24928a8b5e60b63f64f373ea65fc80eb6134fac47515d6d3636943a65f7"
+}

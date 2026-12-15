@@ -1,0 +1,27 @@
+TICID,clear,sector,planets,full,primary,state,kept,original,shift_wins,shift_usable,median_shift,selective,eclipses,quarters
+22529346,True,61,WASP-121 b,0.1489323736373,-0.1526269439565,margin,44,73,7,9,0.1587318258535,True,margin,pass
+25559430,False,82,,,,no_ephemeris,,,,,,,,
+31381302,True,37,,,,no_ephemeris,,,,,,,,
+32869782,False,87,,,,no_ephemeris,,,,,,,,
+35516889,True,63,WASP-19 b,0.1127325839921,-0.158718732476,margin,45,81,5,9,0.04851377208874,True,coverage,coverage
+100100827,True,30,WASP-18 b,0.1007981425804,-0.06823946348036,margin,178,238,8,9,0.1233560720894,True,margin,pass
+134537478,True,61,KELT-14 b,0.0893920336659,-0.09580366596444,margin,57,75,7,9,0.08705734751986,True,margin,pass
+150359500,True,5,,,,no_ephemeris,,,,,,,,
+160423277,False,86,,,,no_ephemeris,,,,,,,,
+160519380,True,86,,,,no_ephemeris,,,,,,,,
+219463771,True,41,,,,no_ephemeris,,,,,,,,
+219873323,False,86,,,,no_ephemeris,,,,,,,,
+267537284,False,89,,,,no_ephemeris,,,,,,,,
+288312840,True,86,,,,no_ephemeris,,,,,,,,
+289972535,True,60,,,,no_ephemeris,,,,,,,,
+321979116,True,69,,,,no_ephemeris,,,,,,,,
+354572301,True,33,,,,no_ephemeris,,,,,,,,
+371761127,True,82,,,,no_ephemeris,,,,,,,,
+376637093,True,78,TOI-1516 b,0.1412050046146,-0.1556092638515,margin,16,28,8,9,0.116449847888,True,coverage,coverage
+388104525,False,61,WASP-119 b,0.03652208499042,-0.131035463744,margin,24,34,6,9,0.0524527197615,True,margin,pass
+406854936,False,86,,,,no_ephemeris,,,,,,,,
+415692633,True,72,,,,no_ephemeris,,,,,,,,
+417860263,False,85,,,,no_ephemeris,,,,,,,,
+437041669,True,46,,,,no_ephemeris,,,,,,,,
+459837008,False,53,TOI-2267 b; TOI-2267 c,0.03166557368748,0.03999854007889,pass,20,31,8,9,0.03213407280107,False,pass,margin
+468574941,True,79,TOI-2046 b,0.07105654501728,,coverage,3,18,0,0,,False,coverage,coverage

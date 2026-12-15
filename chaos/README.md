@@ -1,6 +1,6 @@
 # When would a chaotic transmission leave a visible trace?
 
-**No candidate repeated a clock, a nonlinear prediction and a code together.** The [joint radio search](joint_radio/README.md) found 20 persistent clocks before checking other directions. All 20 failed that check. The [joint optical search](joint_optical/README.md) found one apparently persistent code. Six more visits to HD 61518 showed how slowly changing brightness can produce the same result.
+**No candidate survived the follow-up checks.** We let the receiver learn which symbols can follow a short history, even without a known code. One [radio pattern](grammar_radio/README.md) transferred to an unrelated pointing. Among [182 new planetary systems](grammar_visits/README.md), only Beta Pictoris repeated a longer-memory rule in all three visits. [Known pulsations reproduced it](grammar_optical/README.md).
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |
 |---|---:|---:|---:|
@@ -12,12 +12,22 @@
 | [Learn the optical period and the update rule](optical_blind/findings.md) | 93 of those stars | 70 | 0 |
 | [Radio clock, magnitude law and parity](joint_radio/README.md) | 20 stars | 756 of 896 sequence–tile combinations | 0 |
 | [Optical clock, magnitude law and parity](joint_optical/README.md) | 775 stars | 585 stars with 2,029 usable follow-up sectors | 0 |
+| [Learn radio symbol restrictions](grammar_radio/README.md) | 20 stars | 758 of 896 sequence–tile combinations | 1 before follow-up, 0 after |
+| [Learn optical symbol restrictions](grammar_optical/README.md) | 182 additional systems | 170 with three usable visits for memory, 171 for framing | 1 stellar pattern, 0 frames |
 
-The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180), 68.72 seconds for the eight-star search and 160.35 seconds for the joint test. In total we used **503.94 seconds on target** plus equal comparison time before masking. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
+The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180), 68.72 seconds for the eight-star search, 160.35 seconds for the joint test and 186.12 seconds for learning and rechecking symbol restrictions. In total we used **690.06 seconds on target** plus equal comparison time before masking, calculated before rounding. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
+
+## Can an unfamiliar code look random?
+
+Yes. With three levels, each pair can permit two of the three possible next levels. A fair choice can carry one bit while all nine adjacent pairs occur equally often in the population. Longer histories then reveal a restriction. An autonomous random process can follow exactly the same rule. The mathematical companion in `Griboedow/chaos-attractor-lab` derives a conditional comparison that preserves every adjacent pair count (`docs/frontier-grammar.md`).
+
+On the earlier 775 stars, 17 longer-memory patterns beat two sets of randomized controls. Each lost the crossing after removing either [periodic variation](grammar_optical/periods.md) or [predicted transit windows](grammar_transits/README.md). In new simulations on different stars, rejecting spectra dominated by a few frequencies removed 35 of 38 smooth or multimode mimics while keeping all 82 exact recoveries. [WASP-18](grammar_optical/README.md#an-untouched-star-that-still-passed) shows why even that improvement needs a separate transit check.
+
+**The chaotic perturbation gave no clear advantage in this receiver.** In [128 paired transmission simulations](grammar_optical/README.md#did-the-chaos-help), a receiver with a known bit convention delivered 40.70% of all bits correctly with the perturbation, 42.01% after scrambling it and 41.43% without it. The comparison holds the symbol rule and measured energy fixed. It includes losses from gaps and failed acquisition.
 
 ## What can a receiver learn without a template?
 
-We tested all three conditions on the same extracted symbols. Brightness above or below a local baseline supplies a bit. Its distance from that baseline supplies a magnitude. On the first visit the receiver learns a nonlinear predictor of magnitudes and a parity rule for groups of bits. On later visits only timing and word alignment can change within the stated limits.
+In an earlier search we tested clock, nonlinear prediction and parity on the same extracted symbols. Brightness above or below a local baseline supplies a bit. Its distance from that baseline supplies a magnitude. On the first visit the receiver learns a nonlinear predictor of magnitudes and a parity rule for groups of bits. On later visits only timing and word alignment can change within the stated limits.
 
 - **Radio.** Near 1,542.66 MHz, all 33 later observations with a strong peak near 4.615 ms had strong power at the same rate in the adjacent comparison direction. The [joint test](joint_radio/README.md) recovered 90 of 91 covered simulations at four times the background rms but only one at unit rms. Removing parity or substituting independent magnitudes eliminated joint recovery in these controls.
 - **Optical.** At [HD 61518](joint_optical/README.md#the-apparent-code-at-hd-61518), six-bit even parity recurred despite a 27.5% change in the strongest estimated duration. At the original duration 537 of 705 checked words in six further sectors were all zeros or all ones. Every such word has even parity. In the [new sample](joint_visits/README.md), 271 of 272 additional TESS light curves were obtained only after the discovery forecasts were fixed.

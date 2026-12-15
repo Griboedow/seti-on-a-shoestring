@@ -1,0 +1,16 @@
+{
+  "plans.md": "a21c6d122000b73f8e934eb0ca3ed90a33e07fde72dec9e7566fd98c9761c956",
+  "metadata.py": "d4df16378326da8a704ee7b6d5d1b81e1600eb17f6be55c08ec8ac0b394ad2af",
+  "select_hosts.py": "2431b9ec4b5fac0d39c73c0172df7072a03e287f4d671f1ac3c285606b2dc3e2",
+  "fetch.py": "49edf15486cb1749acc6d6a36646f1818bdb8e52f6e1040aa121d3498cf51836",
+  "sources.json": "d4c9563822324c9b7d2453da56bc5dd121f26921bf81a8951b7f740d51f7d131",
+  "selection.csv": "1e6444dd7a7e22cf3105876a92d1aed1d7a0f5359288a3483bbec5d75e42618f",
+  "patterns.csv": "fb9d959078c8b86778d7c0e88f86264711f34aeecba6edd44237b79a4aa190d5",
+  "planets.csv.gz": "263a74690b9f1fcf30daf0e4bc1747508b344dae268d466b734f6692b9ad4b8c",
+  "pointings.csv.gz": "e4117ff888f51feec7cad7828e09047eae7b6122cd04ca930c41fe8cd634c3bc",
+  "../joint_optical/forecast.csv": "faf5eb360b416ec4b9264967d73ab537fea2b6a6ce7b535ed928faea64f52592",
+  "../../sync/source_hashes.json": "2e08b8d2e16a21f49f7480ad1819fff5bc1648ec837a7868f172f3c48cc7f229",
+  "../../sync/spans.csv": "c3fd2c181f20288e4b8e381ad23cf8f22b031c74d0fd99897955873edc086f41",
+  "../../sync/metadata.py": "a931ec48fe6367584b35957ddb11de91f8334d960b0d7838ddde5692377ce978",
+  "../../sync/archive.py": "b6b05946d598d2e8539d9ac1ed4af2f0625777e874c9f52e17078787b963676c"
+}
