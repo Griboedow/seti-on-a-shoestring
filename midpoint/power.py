@@ -7,16 +7,28 @@ from types import SimpleNamespace
 
 AMPS=[0.,.001,.003,.01,.03]
 CASES=['real','circular','eccentric']
+CONTINUOUS='--continuous' in sys.argv
+PREFIX='continuous_' if CONTINUOUS else ''
+
+def timing(o,j,half,truth,p,lo,hi):
+    errors=[]
+    for h,u in zip((-half,half),truth):
+        k=np.arange(np.ceil((lo-u)/p),np.floor((hi-u)/p)+1.)
+        delta=wrap((u+p*k-o.centre(j)-h)/o.p)*o.p/STEP
+        errors.append(float(np.max(abs(delta))) if len(k) else np.inf)
+    return errors
 
 def evaluate(r,t,y,mid,p,edges,others):
     first=t<mid
     a=SimpleNamespace(**learn(t[first],y[first],r,mid))
     out=dict(fit=a.status=='ok',nominated=False,geometry=False,gate=False,accepted=False,recovered=False)
-    if a.status!='ok':return out
+    if a.status!='ok':return dict(out,all_times=False,timed_recovery=False)
     rank=1+int(((others.score>a.score)|((others.score==a.score)&(others.tic<a.tic))).sum())
     o=read_orbit(a)
     err=[]
+    actual=[]
     for j,h,uv in [(a.j,a.wide,edges[0]),(1-a.j,a.narrow,edges[1])]:
+        actual.extend(timing(o,j,h,uv,p,t[~first][0],t[-1]))
         ctr=.5*sum(uv)
         # Match the orientation independently of which eclipse is deeper.
         phase=abs(wrap((o.centre(j)-ctr)/p))
@@ -24,12 +36,15 @@ def evaluate(r,t,y,mid,p,edges,others):
     v=validate(t[~first],y[~first],a)
     ok=bool(v['passed'] and rank<=16)
     return dict(fit=True,rank=rank,nominated=rank<=16,gate=a.gate,accepted=ok,
+                outer_in=actual[0],outer_out=actual[1],inner_in=actual[2],inner_out=actual[3],
+                all_times=max(actual)<=1.,timed_recovery=ok and max(actual)<=1.,
                 error_outer=err[0],error_inner=err[1],geometry=max(err)<=1.,recovered=ok and max(err)<=1.)
 
 def test_one(r,original,others,seed):
     rng=np.random.default_rng(seed)
     q=[dict(tic=r.tic,case=case,amp=amp,available=False,fit=False,nominated=False,
-            geometry=False,gate=False,accepted=False,recovered=False) for case in CASES for amp in AMPS]
+            geometry=False,gate=False,accepted=False,recovered=False,
+            all_times=False,timed_recovery=False) for case in CASES for amp in AMPS]
     if not name(r.tic,r.sector)[0].exists():return q
     a,x,m=light(r)
     b,y,_=light(r,True)
@@ -48,7 +63,8 @@ def test_one(r,original,others,seed):
         model=read_orbit(original) if case=='real' else synth
         choices,_=grid(model)
         if not len(choices):continue
-        w=sep(choices[int(pos*len(choices))],model.p,model.b)
+        width=choices[0]+pos*(choices[-1]-choices[0]) if CONTINUOUS else choices[int(pos*len(choices))]
+        w=sep(width,model.p,model.b)
         if case=='real':
             f=ys
             beam,edges=real(t,model,orientation,w)
@@ -79,12 +95,12 @@ def run():
         tab.extend(part)
         if i%10==0 or i in [1,len(data)]:
             print(time.strftime('%H:%M:%S',time.gmtime()),i,len(data),flush=True)
-            save(pd.DataFrame(tab),'scratch/simulated.csv')
+            save(pd.DataFrame(tab),'scratch/'+PREFIX+'simulated.csv')
     trial=pd.DataFrame(tab)
-    cols=['available','fit','geometry','gate','nominated','accepted','recovered']
+    cols=['available','fit','geometry','gate','nominated','accepted','recovered','all_times','timed_recovery']
     summary=trial.groupby(['case','amp'])[cols].sum().reset_index()
-    save(trial,'injections.csv')
-    save(summary,'power.csv')
+    save(trial,PREFIX+'injections.csv')
+    save(summary,PREFIX+'power.csv')
     print(summary.to_string(index=False),flush=True)
     verify()
 
