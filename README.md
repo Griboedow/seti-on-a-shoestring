@@ -35,6 +35,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [The LHS 1817 background test](binary/protocol.md) uses the binary’s motion to look for an unrelated emitter near its former sky position.
+- [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
 - [Predictions at two Spitzer wavelengths](ring/predictions.md) test whether warm material could have been present around LHS 1817 before WISE.
 
 ## Earlier work
