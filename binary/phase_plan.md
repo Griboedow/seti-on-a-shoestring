@@ -1,0 +1,10 @@
+# A later test of the orbital modulation
+
+The WISE reanalysis suggests increased infrared light near phase 0.95 of the 0.30992678-day orbit in 2010. The independent ephemeris is from [Winters et al.](https://arxiv.org/pdf/2004.11225#page=15). An additional test asks whether the modulation persisted until 2025–26.
+
+These choices were made after inspecting the source positions and flux range in the first two D6 visits. The 2010 phase and approximate W2 semi-amplitude are known. No SPHEREx flux-versus-phase fit has yet been evaluated. The third D6 visit, QR3, and the shorter-wavelength detectors were not used for choosing the test.
+
+- Convert geocentric exposure midpoints to approximate BJD TDB. Use the extra sinusoidal flux template cos[2π(phase − 0.95)] and a fixed period and zero time of BJD 2458357.72859. For the main band take D6, where the proposed additional source is expected to be easiest to detect. D5 to D3 are additional controls.
+- A spectrum is sampled at different wavelengths on different dates, so fit log flux with a separate offset for each wavelength channel and for each observing visit. A wavelength channel groups measurements to their nearest nominal detector channel. Compare to the same test using a low-order smooth spectral curve per visit. Report the rank and leverage of the fit and exclude poorly supported configurations.
+- Compare to the simultaneously fitted, much fainter western neighbor and the star-to-neighbor ratio. Injections of 5.7% at the same phase establish what these sampling times and estimators can recover. Check sensitivity to the phase uncertainty, neighboring frequencies, individual dates and the detector flags. Do not equate agreement of two reductions of the same pixels with independent confirmation.
+- Calibration and spectrum sampling errors can be shared over many exposures. Three seasonal groups provide limited independent replication. This follow-up concerns 2025–26. It cannot rule out state changes between 2010 and the later missions.
