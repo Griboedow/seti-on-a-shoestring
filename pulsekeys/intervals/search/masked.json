@@ -1,0 +1,225 @@
+{
+  "name": "J1643-4505",
+  "fit_bins_per_turn": 610,
+  "rotations": 832,
+  "frequency_Hz": 2.19746241594515,
+  "period_s": 0.45507035421576947,
+  "excluded_starts": [
+    246,
+    342,
+    641,
+    737
+  ],
+  "pre": {
+    "all": {
+      "correlation": 0.7328033008471893,
+      "variance_removed": 0.5359322134758941,
+      "r2": 0.5353577026379303,
+      "original": {
+        "z": -3.8731915319439185,
+        "p": 1.9073486328125e-05,
+        "positive": 4,
+        "negative": 22,
+        "nonzero": 26
+      },
+      "predicted": {
+        "z": -4.457345008892837,
+        "p": 2.9802322387695312e-08,
+        "positive": 0,
+        "negative": 26,
+        "nonzero": 26
+      },
+      "residual": {
+        "z": -0.03809696588797297,
+        "p": 0.9800839126110077,
+        "positive": 10,
+        "negative": 16,
+        "nonzero": 26
+      }
+    },
+    "first": {
+      "correlation": 0.7712886942427435,
+      "variance_removed": 0.592666014566468,
+      "r2": 0.5912250337439504,
+      "original": {
+        "z": -3.1099116822750243,
+        "p": 0.00048828125,
+        "positive": 1,
+        "negative": 12,
+        "nonzero": 13
+      },
+      "predicted": {
+        "z": -3.1797973380564852,
+        "p": 0.000244140625,
+        "positive": 0,
+        "negative": 13,
+        "nonzero": 13
+      },
+      "residual": {
+        "z": -0.03494282789073061,
+        "p": 1.0,
+        "positive": 5,
+        "negative": 8,
+        "nonzero": 13
+      }
+    },
+    "second": {
+      "correlation": 0.6838506438705467,
+      "variance_removed": 0.46746035701611355,
+      "r2": 0.4673858640802697,
+      "original": {
+        "z": -2.411055124460412,
+        "p": 0.013427734375,
+        "positive": 3,
+        "negative": 10,
+        "nonzero": 13
+      },
+      "predicted": {
+        "z": -3.1797973380564852,
+        "p": 0.000244140625,
+        "positive": 0,
+        "negative": 13,
+        "nonzero": 13
+      },
+      "residual": {
+        "z": 0.03494282789073061,
+        "p": 1.0,
+        "positive": 5,
+        "negative": 8,
+        "nonzero": 13
+      }
+    },
+    "half_cycle": {
+      "correlation": 0.012179873749399857,
+      "variance_removed": -0.4532800853499246,
+      "r2": -0.4533843797105295,
+      "original": {
+        "z": -3.8731915319439185,
+        "p": 1.9073486328125e-05,
+        "positive": 4,
+        "negative": 22,
+        "nonzero": 26
+      },
+      "predicted": {
+        "z": -4.431947031634189,
+        "p": 5.960464477539063e-08,
+        "positive": 1,
+        "negative": 25,
+        "nonzero": 26
+      },
+      "residual": {
+        "z": 0.393668647509054,
+        "p": 0.7078457474708557,
+        "positive": 14,
+        "negative": 12,
+        "nonzero": 26
+      }
+    }
+  },
+  "post": {
+    "all": {
+      "correlation": 0.7210466795597972,
+      "variance_removed": 0.5193404684131158,
+      "r2": 0.5191011429696843,
+      "original": {
+        "z": -4.101773327271756,
+        "p": 3.2782554626464844e-06,
+        "positive": 4,
+        "negative": 22,
+        "nonzero": 26
+      },
+      "predicted": {
+        "z": -4.40654905437554,
+        "p": 8.940696716308594e-08,
+        "positive": 1,
+        "negative": 25,
+        "nonzero": 26
+      },
+      "residual": {
+        "z": -0.26667876121581074,
+        "p": 0.8028007447719574,
+        "positive": 12,
+        "negative": 14,
+        "nonzero": 26
+      }
+    },
+    "first": {
+      "correlation": 0.7019212903284107,
+      "variance_removed": 0.49269252647139117,
+      "r2": 0.49161238380104144,
+      "original": {
+        "z": -2.690597747586257,
+        "p": 0.004638671875,
+        "positive": 2,
+        "negative": 11,
+        "nonzero": 13
+      },
+      "predicted": {
+        "z": -3.040026026493563,
+        "p": 0.000732421875,
+        "positive": 1,
+        "negative": 12,
+        "nonzero": 13
+      },
+      "residual": {
+        "z": -0.10482848367219183,
+        "p": 0.946044921875,
+        "positive": 5,
+        "negative": 8,
+        "nonzero": 13
+      }
+    },
+    "second": {
+      "correlation": 0.7401921541037899,
+      "variance_removed": 0.5459719898186556,
+      "r2": 0.5459688853389038,
+      "original": {
+        "z": -2.9701403707121017,
+        "p": 0.001220703125,
+        "positive": 2,
+        "negative": 11,
+        "nonzero": 13
+      },
+      "predicted": {
+        "z": -3.1797973380564852,
+        "p": 0.000244140625,
+        "positive": 0,
+        "negative": 13,
+        "nonzero": 13
+      },
+      "residual": {
+        "z": -0.3144854510165755,
+        "p": 0.786865234375,
+        "positive": 7,
+        "negative": 6,
+        "nonzero": 13
+      }
+    },
+    "half_cycle": {
+      "correlation": 0.02095501489410076,
+      "variance_removed": -0.4331554845098857,
+      "r2": -0.4331704133040388,
+      "original": {
+        "z": -4.101773327271756,
+        "p": 3.2782554626464844e-06,
+        "positive": 4,
+        "negative": 22,
+        "nonzero": 26
+      },
+      "predicted": {
+        "z": -4.457345008892837,
+        "p": 2.9802322387695312e-08,
+        "positive": 0,
+        "negative": 26,
+        "nonzero": 26
+      },
+      "residual": {
+        "z": 0.1650868521812162,
+        "p": 0.8809217512607574,
+        "positive": 13,
+        "negative": 13,
+        "nonzero": 26
+      }
+    }
+  }
+}

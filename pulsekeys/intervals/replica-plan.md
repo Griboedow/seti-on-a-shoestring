@@ -1,0 +1,7 @@
+# A periodic source with no message
+
+A secondary pulse train fits both pairs of quiet windows. Its estimated period is shorter than two rotations of the target by about 19.7 ms. The two gate centers differ by 22.3 ms. A pulse in the later gate can therefore appear near the earlier gate two rotations later.
+
+As an explanatory simulation after selecting the source, take the mean of all 460 profiles in the [separate November observation](instrument/comparison.csv) of J1644−4559. Repeat that one fixed profile at the period estimated in the [masked fit](search/masked.json) with no changing pulse amplitude and no code. For each of 512 uniform random starting phases sample it by circular linear interpolation at the centers of the 32 native bins of all four gates across the same 832 rotations. Keep the actual target rotation period. Use the same starting phase for both pairs.
+
+Match the post-pulse contrast standard deviation of the repeated waveform to the standard deviation of the post-pulse prediction from the masked fit. Keep that multiplier for the other pair. Add independent Gaussian noise to each contrast, matching the corresponding residual standard deviation. Use PCG64 seed 16434505. Repeat the original 124-source screen, including the comparison to the other pair and 3/4 control. Report the two-rotation and five-rotation autocorrelations and hit counts. This experiment is conditional on parameters measured after selection. It addresses whether the ordinary waveform can cause a flag, not its prevalence in the survey.
