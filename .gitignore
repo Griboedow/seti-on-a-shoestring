@@ -23,3 +23,9 @@
 /multiplets/matches.csv
 
 /twins/data/
+/echoes/stars.tsv.gz
+/echoes/table3.tsv.gz
+/companion/data/
+/atmospheres/cache/
+*.env
+*.pem

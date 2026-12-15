@@ -1,21 +1,37 @@
-# Searching for overlooked signatures of technology
+# SETI on a Shoestring
 
-This is a time-bounded, exploratory analysis of public observations. The motivating hypothesis is that a search optimized for a persistent beacon may miss infrastructure, short transmissions, shared standards or controlled dynamics. Each hypothesis must make predictions that can fail. A small p-value is never a probability of technological origin.
+What would we see if a technology never sent a message to Earth? We look for side effects in public observations, from a clock shared by two transmitters to an object tracking the Sun’s gravitational focus. This is an exploratory, AI-assisted search. The observations are real and the hypotheses are speculative.
 
-The 24-hour study window runs from 2026-12-15 00:30:58 UTC through 2026-12-16 00:30:58 UTC. Preliminary analyses started at about 00:16 UTC. This is a local Git repository. The tables and scripts record both successful checks and failed predictions.
+**No candidate has established an extraterrestrial technology or an independent detection of life.** The 24-hour study runs from 2026-12-15 00:30:58 UTC through 2026-12-16 00:30:58 UTC. The first exploratory checks started around 00:16 UTC. The initial local commits were prepared for public sharing with a GitHub email alias and two source catalogs excluded. Their order and timestamps were preserved. Design notes are internal records, not independent preregistrations.
 
-## Field notes
+## Start with a prediction
 
-- [Radio line families](radio/) follows intermittent lines in the moving reference frame of 3I/ATLAS and compares harmonics across simultaneous MeerKAT beams.
-- [Common carriers](network/) compares intermittent GBT hits across stars after correcting for observer and stellar motion.
-- [Radio packets](bursts/) looks for shared, redshift-invariant timing and spectral structure in CHIME/FRB Catalog 2.
-- [Transits](transits/) tests repeatable changes in occultation depth at independent Kepler stars.
-- [Infrared](infrared/) tests whether moving red objects have a thermal spectrum across independent bands.
-- [Orbital dynamics](dynamics/) looks for evidence of a restoring acceleration and checks predictions on omitted observations.
+Two fast radio bursts had very similar timing and frequency patterns. A fourth gap made a natural test. One burst waited 12.59 milliseconds, the other 7.77. [See the measured data, controls and failed prediction](bursts/findings.md).
+
+![Measured CHIME data and the intervals that cease to agree](bursts/comparison.png)
+
+## What we have tested
+
+| Question | Strongest check so far |
+|---|---|
+| [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
+| [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
+| [Does a radio line follow 3I/ATLAS?](radio/findings.md) | The drift prediction failed. Related harmonics also appear across all 64 beams of comparison scans. |
+| [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
+| [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
+| [Can a nearby moving infrared source mimic a radiator?](infrared/findings.md) | An excellent WISE match was 128 times brighter than predicted at J. Another 21 objects needed better short-wave data. |
+| [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. A single excess near HD 202410 needs follow-up. |
+| [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. Two positions of 2013 XY20 warrant a model check. |
+
+## Ongoing tests
+
+- [Solar focal lines](lens/protocol.md) tests predicted WISE tracks in 36 nearby directions over 552 observing epochs.
+- [Short-wave spectra](spherex/protocol.md) uses SPHEREx DR1 to check the 21 unresolved infrared candidates and 12 comparison objects.
+- [Weak burst companions](postcursors/protocol.md) tests for small delayed copies of apparently single pulses, separating discovery and validation by source.
 
 ## Reproduction
 
-Use an isolated Python environment. Install the packages in [requirements.txt](requirements.txt) and run each study from its own directory. Large source archives are kept out of Git. The individual study directories document how to fetch them and which observables were used. A table of hits is already the output of an instrument and a detection algorithm. No result here rules out signals lost earlier in that process.
+Use an isolated Python environment. Install the packages in [requirements.txt](requirements.txt) and run each study from its own directory. Start with its findings or protocol. Most results can be inspected without downloading the large archives. Fetching the full Green Bank hit table alone transfers about 10.77 GB. The cited surveys retain their own attribution and data-use terms. A table of hits is already the output of an instrument and a detection algorithm. No result here rules out signals lost earlier in that process.
 
 ## Evidence standard
 
