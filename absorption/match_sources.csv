@@ -1,0 +1,9 @@
+url,bytes,sha256
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F147%2F20%2Ftable6&-out.max=1500&-out.all=1,104003,5bd93df80afe2f00b117826261637538819ba9fd93cda31bde82f2cd474b62ce
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J0605+6049_tc.fits,83520,9a267b8c2ab27dd269539ac9471d67cac2fddc820014d0a46c5275da5a8f49c3
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J2144+1703_tc.fits,83520,c57ab95adc51ece3966a59afd927b8d646493941a93ca0bd990eedb71aa7437b
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J0212+0000_tc.fits,83520,4adebd8df44ddb483ff057e5f202b83ae4abab3b00a975f99d27cf748600d077
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J0758+4939_tc.fits,83520,6e580cd1ea169af13087c0d28e045d6e6b48184a13a6d303d83dc1b1a69f35d6
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J1205+6932_tc.fits,83520,5aa0b4a41227230427dd039885fd775432fd3a9b5e01b130a3f9e6f60fd88cdb
+https://irsa.ipac.caltech.edu/data/IRTF_Extra/MEarth/spectra/J1813+2601_tc.fits,83520,d21825c8dc6504a9c7b4661026e445836903e469472aec68893de317bdab071d
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F220%2F16%2Ftable4&-out.max=1500&-out.all=1,412380,a7d83f80d75b4bcb824c728650863e9526e26e75d82c0de2b0a617e386b61d66
