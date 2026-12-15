@@ -28,11 +28,13 @@ def projection(p):
     np.clip(r,-7.,7.,out=r)
     c=int(np.argmin(abs(t-center)))
     l,h=c-10,c+11
-    assert l>=60 and h+60<=len(t)
+    if l<60 or h+60>len(t):
+        return dict(rejected=np.array('insufficient symmetric support'),samples=len(t))
     total=np.sum(np.where(v,m*m,0),dtype=float)
     core=np.ascontiguousarray(np.where(v[:,l:h],m[:,l:h],0))
     norm=float(np.sum(core**2,dtype=float))
-    assert norm>0
+    if not norm>0:
+        return dict(rejected=np.array('empty valid template'),samples=len(t))
     # Compact channels store a negligible fraction of the template at each tail.
     powf=np.sum(core*core,axis=1)
     sel=(powf>1.e-9*norm/len(core))&(powf>0)

@@ -14,6 +14,9 @@ def load(split,partial=False):
             continue
         meta.append(json.loads((CACHE/(r.tns_name+'.json')).read_text()))
         with np.load(p) as g:
+            if 'rejected' in g.files:
+                rejected.append(r.tns_name)
+                continue
             assert np.array_equal(g['lag'],LAGS)
             if np.min(g['coverage'])<.8 or g['core_fraction']<.90 or g['n_effective']<100 or not np.isfinite(g['score']).all():
                 rejected.append(r.tns_name)
