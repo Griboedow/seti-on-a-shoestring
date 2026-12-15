@@ -1,0 +1,16 @@
+{
+  "errors_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckoi_period%2Ckoi_period_err1%2Ckoi_period_err2%2Ckoi_time0bk%2Ckoi_time0bk_err1%2Ckoi_time0bk_err2+from+cumulative+where+koi_disposition%3D%27CONFIRMED%27&format=csv",
+  "sha256_tables_uncompressed": {
+    "table3.tsv.gz": "1f9cab377a153de53e634a9dd074ee004462163007857e3aa8a43f25edfc4d90",
+    "timing.tsv.gz": "324de38789cce7f52d03bd47267b0307a2a817ed8744702335747d4a926423ac",
+    "events.tsv.gz": "3ddf6982e6d05e2aba96bc43ae3020f601c0fed7470f1936a085714e3ca7d656"
+  },
+  "sha256_inputs_lf": {
+    "planets.csv": "c39f490ed524c9a15684d17d29e5cd3301a9686bd1027e898d672ff619bce2c6",
+    "schedules.csv": "0ac49cad2ad56a3ed2b817d773bb18513e6b26c5e043647b16d9fb9763d9b8f8",
+    "catalog_errors.csv": "67efaa51357cd9bf676d946f248066340d1c7c4d24fecfebcec48f96acf15ac4"
+  },
+  "early_known_records": 44421,
+  "common_records": 44421,
+  "clean_records": 30439
+}

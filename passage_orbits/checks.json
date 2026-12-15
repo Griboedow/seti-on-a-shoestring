@@ -1,0 +1,25 @@
+{
+  "maximum_linear_shift_difference_min": 1.14670228867908e-09,
+  "box_fraction_differences": {
+    "early": {
+      "directions": 10,
+      "net_count_changes_summed_absolute": 10
+    },
+    "late": {
+      "directions": 18,
+      "net_count_changes_summed_absolute": 19
+    }
+  },
+  "precise_screen_changes": 0,
+  "max_cadence_fraction_error": 9.008316610104039e-06,
+  "eccentric": {
+    "0.001": {
+      "grid_eight_minus_sixteen": -2.5748849597804352e-05,
+      "max_scalar_error_min": 1.4422241179090634e-11
+    },
+    "0.01": {
+      "grid_eight_minus_sixteen": -0.0014235338898456185,
+      "max_scalar_error_min": 2.426077116979286e-10
+    }
+  }
+}
