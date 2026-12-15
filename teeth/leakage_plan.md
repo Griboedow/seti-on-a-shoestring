@@ -1,0 +1,12 @@
+# Can we identify a terrestrial laser in starlight?
+
+The [first comparison](calibration.csv) used the first available HD 75289 observation on each of two observing nights in the [ESO commissioning series](https://www.hq.eso.org/sci/activities/instcomm/harps_lfc.html). The simultaneous reference fibre in both files gives its strongest two-band response at the nominal laser spacing. At the reference frequency and phase the star shows weak projections of +0.61 and +0.18 on the 25 GHz night, then +7.43 and +2.92 on the 18 GHz night. This last result suggests a plausible route to a false positive.
+
+Use **all eight remaining HD 75289 files** in the [package](https://archive.eso.org/wdb/wdb/eso/pkg_cont/query?pkg_id=162427). We have seen their names and times. We have not opened their data. These are exposures at the same star on four observing nights, including the two above. They are correlated tests.
+
+1. Find the strongest common peak of the reference in each archive using [the same code](calibrate.py). The 9 April UTC exposures should give 25 GHz, all later ones 18 GHz. Apply the velocity from the stellar header to return the star to the observatory frame. Use the reference delay index and phase exactly.
+2. Count positive stellar projections in both bands and pairs with both projections at least two local scales above zero. Report their minimum and its rank at all 60,294 delays at the same phase. Compute the same values at zero and reversed velocity. Report the ratios of the raw, unstandardized Fourier amplitudes along the reference phase to the reference magnitude, in continuum-normalized spectra. These ratios cannot measure a physical fraction of stray photons.
+3. At each exposure test the frequency **from the other laser**, keeping its phase from the initial two spectra. All seven further files after the first night share the same nominal spacing. Spectral structures on different nights can remain aligned. No binomial significance will be calculated from eight exposures.
+4. Predict that at least one of the seven further 18 GHz exposures will exceed both two-scale thresholds in the local frame at the correct setting. A positive result would demonstrate that an apparent optical clock can occur in real stellar spectra during laser calibration. It cannot by itself distinguish light leakage, electronic cross-talk and calibration or extraction errors.
+
+These measurements are based on public data released from the HARPS LFC commissioning observations at the ESO 3.6-metre telescope under Programme ID 60.A-9036.
