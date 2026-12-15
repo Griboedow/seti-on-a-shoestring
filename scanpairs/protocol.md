@@ -1,0 +1,19 @@
+# Do other Gaia pairs also vary most when both stars cross the detector together?
+
+## Clue from HD 139139
+
+The [grouped scan-angle tests](../gaiapair/angle_plan.md) did **not** meet their thresholds. The two groups with faint visits differ by 2.53° in orientation, but 50 of 465 group pairs are that close. The five-neighbor predictions of signed and absolute deviations gave permutation ranks 0.202 and 0.134.
+
+A different pattern appeared after opening the angles. Of 63 visits to B with usable directions, ten put the two stars within **0.5 arcsecond along the scan**, even though their true sky separation is 3.3 arcseconds. All three faint excursions and both bright ones fell in those ten visits. This cut was chosen after seeing the data. A real occultation has no obvious reason to select the angle of Gaia's camera. The two stars can pass through the detector nearly side by side at this angle, potentially affecting the estimated sky background or each other's image wings. We do not assume a particular instrument mechanism.
+
+## Independent prediction on 40 other pairs
+
+Use the [Gaia Catalogue of Nearby Stars](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A+A/649/A6) average magnitudes and binary list already downloaded for the [wide-pair study](../twins/findings.md). Require angular separation 2.4–4.5 arcseconds, G of the brighter star 8.7–10.6, G of the fainter star 12.05–12.99 and magnitude difference 2.2–4.2. Prefer the closest analogue when pairs share a component. Confirm DR4 identifiers at positions propagated to epoch 2017.5. We have checked only the catalogue columns for these [40 systems](systems.csv) and have not retrieved their individual epoch data.
+
+Use the fainter component's [Gaia DR4 photometry](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_photometry/ssec_dm_epoch_photometry.html) and [astrometric scan angles](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_astrometry/ssec_dm_epoch_astrometry.html). Require positive finite G flux and uncertainty, at least eight samples and at least one valid scan position angle for the same transit. Use the same angle projection and median flux reference as for component B. Absolute fractional deviation is |flux / median − 1|. The uncertainty proxy is formal G error divided by median flux.
+
+* Compare observations with absolute along-scan separation ≤0.5 arcsecond to those ≥1.0 arcsecond. Ignore the intermediate region for testing. Split visits at gaps exceeding one day. Take medians within each group separately on each side of the cut and then the median across groups. Require at least two groups in the close category and four in the far category.
+* Predict an increase for **both** absolute fractional deviation and reported fractional uncertainty. Count one sign per eligible system for each endpoint. Use one-sided exact binomial upper tails against 1/2, conservatively treating ties as failures. Require at least eight eligible systems and each rank ≤0.025. Report the median ratio and each individual comparison regardless of outcome. This tests the direction and reproducibility of the effect in these stars. Correlated instrumental errors can couple observations.
+* As descriptive checks, count excursions at the same 3.5-scale threshold used for HD 139139 and those exceeding 1.5% in either direction. Report bright and faint excursions separately. Compare the position of HD 139139 in the distribution of ratios. Report missing data and failure to obtain an angle. A secondary control rotates the orientation of each pair independently, preserving the measured scatter, time clusters and scan angles.
+
+An effect in other systems would make a geometric or photometric explanation for the Gaia outliers more plausible. It cannot explain the independent K2 light curve directly. A null result would leave a selected anomaly subject to further checks.
