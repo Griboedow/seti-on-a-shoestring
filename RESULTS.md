@@ -107,6 +107,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Two-colour X-ray timing](pilots/protocol.md) tests fixed delays across separate detectors at 36 stars.
 - [Stellar encounters](encounters/protocol.md) compare infrared excess at both stars before and after a close passage.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
