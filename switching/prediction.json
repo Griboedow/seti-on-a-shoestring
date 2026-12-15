@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "stars.py": "03e342c3df69207eb92184e140f769dd36109b3ce766592b368e2716178cc229",
+    "visits.py": "b4fe01caaeab9d8f0e177daaf4d8dc246905292846fd2aca771cfc7d81468980",
+    "levels.py": "ac6a95c67798421064a081a4f5ed5f9408c7199ca8d4dbbb5836f40c932e2115",
+    "protocol.md": "04a4d886a5330ef1eed00deadd53cc9d2b3d76b63bc7961db2998938a87699a7",
+    "cohort.csv": "282a9ba705dd90d40fd8daeb60636ca8b2ae2ee9429edc559e3978ba85f93fde",
+    "fields.csv": "aaeb736659e88173d99a37ee0ac79020d8304d30c7fe653c0ac9d595721a7860",
+    "early_raw.csv": "6001ac1d77457bec011e2dc1c6edb70e0957afef84cd842874c610b8706e66d2",
+    "early_visits.csv": "a5c5ce4ca1ac80a8d139a2e22ccb6546b600a363f20a733c809e2418b8a78a33",
+    "early_manifest.csv": "2472d2a639622d973d25753ff76d63b7578988e521caff41b5f61a8e6959c723"
+  },
+  "levels": "ebba8f01626ffbc5b82bf68c7375f7ba7cae942195d62f1f9efed7900e050f53",
+  "predictions": "2857d5e747614ca2ec4c76d628db80c81df53b4d6b4d470cdb0c9abebe362e23",
+  "selected": [
+    "C41",
+    "C05",
+    "C37"
+  ]
+}
