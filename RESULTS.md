@@ -8,6 +8,8 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Do longer records reveal the four-pulse relation?](pulsekeys/deep/response/README.md) | No pass on 77 fresh pulsars. With all pairs, 548/616 weak injections passed on long records and 111/616 passed on the first 1,024 rotations. |
+| [Does the polarization alignment recur in longer records?](pulsekeys/deep/polarization/README.md) | None of 78 new pulsars passed. The best adjusted p was 0.03928 against 0.00625. The advantage disappeared in [110 additional rotations of J1836−1324](pulsekeys/deep/tail/README.md). |
 | [Can two triples of polarization vectors share a hidden sign?](pulsekeys/README.md) | No source passed among [26 Green Bank stars](pulsekeys/voltages/README.md) or [191 MeerKAT pulsars](pulsekeys/handedness/README.md). Combined p values were 0.891 and 0.732. |
 | [Do four successive pulses predict a later response?](pulsekeys/response/README.md) | None of 191 pulsars passed. The combined p was 0.0742 against a threshold of 0.0125. Weak responses in ten pulsars were recovered in 7.45% of simulated populations. |
 | [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
