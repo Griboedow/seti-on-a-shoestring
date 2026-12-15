@@ -20,6 +20,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 |---|---|
 | [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
 | [Does a different extraction give the same answer?](offcheck/findings.md) | Six predicted paths rank first in the combined comparison scans. All 196,608 MLc6 comparison pixels match the original telescope archive. |
+| [What about the two fast drifts, MLc1 and MLc2?](fastdrift/README.md) | A radio frequency grid inferred from distant bands predicts MLc2 and a second sideband. MLc1 is about 100 Hz wide. Its origin remains unclear, with no independent link to the star. |
 | [Does the 1,375 MHz prediction transfer to other signals?](ridges/findings.md#can-the-same-recipe-predict-four-other-candidates) | It predicted nine of twelve target frequencies within one channel. All three misses were for MLc7, where clipping distorted the reference. |
 | [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
 | [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |

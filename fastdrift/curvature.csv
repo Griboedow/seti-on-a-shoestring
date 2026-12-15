@@ -1,0 +1,2 @@
+weight_last,contrast_hz_s,min_period_s,q025_error,q975_error,n_synthetic,n_synthetic_ge,max_synthetic_error
+0.50351124,0.40546436,2848.00000065,-0.13151931,0.14192604,256,0,0.19737409

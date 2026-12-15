@@ -1,0 +1,5 @@
+candidate,model,n_shifts,min_target_score,best_other_min,n_alignment_controls,n_control_as_high,n_min_over_4,n_min_over_5
+mlc1,same,1038985,6.739713,2.494984,2000,686,0,0
+mlc1,mirror,1038985,6.739713,2.184007,2000,1871,0,0
+mlc2,same,1039690,10.041190,32.784496,2000,0,13,13
+mlc2,mirror,1039690,10.041190,2.479891,2000,626,0,0
