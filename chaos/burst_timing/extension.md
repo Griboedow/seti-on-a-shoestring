@@ -1,0 +1,15 @@
+# Revision after the two-branch control failed
+
+This is a new local decision record, made **after** the original search and its single-slot controls, before fitting or testing this revision. The original prediction and tables stand. No new sky claims will be made from either original target using the revised gate.
+
+Write `w = ln b − 2 ln a` for consecutive elapsed times a,b. The original allowed set `f w − phase = integer + bit/2` is exactly `2 f w − 2 phase = integer`. A transmitter that only ever uses one slot at f = 24 produces both apparent branches at f = 12 by the parity of that integer. All 80 single-slot simulations passed. A balanced histogram at an unknown scale cannot establish a second degree of freedom.
+
+## Additional prediction
+
+Use offsets zero and **one third** instead of zero and one half. Reserve the final third as a forbidden choice. The time bound and one-bit payload are unchanged. Doubling now propagates the chosen bit to the subsequent phase. A single uniform finer lattice would tend to occupy the third slot too. This check targets that ambiguity. Biased triggering or a structured oscillator can also leave a slot empty.
+
+Search the same bank using the third harmonic in discovery. Set the origin from its argument divided by 6π. Assign pairs to the nearest third and sum `cos(6π r)` in each slot divided by the total number of pairs. Declare the weakest slot forbidden and rotate the origin so it is slot 2. Freeze the same choices separately for k = 1 and k = 0. For validation let T be twice the smaller of the two allowed components, minus twice the positive part of the forbidden component. Require T ≥ 0.12, each allowed slot to contain ≥ 25% of pairs and the forbidden one ≤ 25%. Retain the original minimum sample, comparison models, reverse-time, two conditional tails and joint replication gates. As before, all figures are conditional diagnostics.
+
+Use new simulation seeds and 20 full trials per condition on each of the two primary samples and one previously observed source. Replay two-of-three, 10 and 30 ms timing scatter, 20% and 50% independent loss, prior antipodal binary timing, one slot only, all three uniformly occupied, an ordinary clock, a log lattice, a fixed ratio, permuted intervals and correlated stochastic gaps. Use f = 24, 2 ms rms unless specified, matched to the earlier replay procedure. No thresholds will be fitted to these diagnostics.
+
+The additional source is [Li et al.'s FAST sample](https://arxiv.org/abs/2107.08205) of FRB 121102 (FRB 20121102A). Its 1,652 rows were previously used in [a fluence and period study](../repeat_frb/README.md) and have **no new exposure** to count. The preceding protocol and receiver never scored these intervals. Split complete integer-MJD groups chronologically at the first day reaching one third and two thirds of raw event count. Use the same eligibility rules and two separate holdouts. This is a retrospective check of a revised method on a different repeater, without independent multi-observatory coverage. The associated local lock binds the source, constructor, receiver and simulation code before calculating either holdout.

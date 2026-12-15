@@ -26,6 +26,14 @@ The strongest evidence for different parts of a possible channel occurs in diffe
 
 These are different receivers and sensitivity limits. The counts cannot be combined into a population bound. Even a message-free expanding process passes some phase tests. Recovered bits in those studies come only from synthetic additions. The separate radio exposure totals below refer to the stellar intensity surveys.
 
+## What did a second path or an irregular clock buy?
+
+| Situation | Measured opportunity | Main limitation |
+|---|---|---|
+| An unknown illumination field and a moving second path | [Three lines in earlier W3 voltages](maser_targets/README.md) qualified. In [simulations with tracking](drifting_echo/README.md), accepted 40% chaotic copies gave 5.3% sign errors versus 48.3% with a fixed axis. | No moving phase rule repeated in the 2016 lines. An ordinary random reference worked comparably well. |
+| An irregular source whose pulse intervals should stay broadly similar | In [Kepler data](stellar_timing/README.md) a simulated 192 s timing grid increased the width of V445 Lyr intervals by 11%, versus factors of 9–10 in two quieter stars. | No grid recurred in 1,761 measured intervals. The irregular star was harder to read at small displacements. |
+| An emitter that can delay a burst more easily than produce a new one | [Two repeating FRBs at four telescopes](burst_timing/README.md) supplied 1,107 validation pairs of waits. A reserved timing slot rejected the single-slot imitation in simulations. | No prediction transferred. With 20% simulated burst loss a timing signature survived while correct symbol coverage fell to 40–47%. |
+
 ## Survey results
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |

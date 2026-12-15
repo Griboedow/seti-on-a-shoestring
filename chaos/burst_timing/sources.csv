@@ -1,0 +1,7 @@
+raw,url,hash_scope,sha256
+fast22.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJ/955/142&-out.all=1&-out.max=unlimited,"MJD values in service order, LF joined",94304a464f3821674781c3de3651138686d20db28cc9b6d56dd42a34c3dcf025
+fast24.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/278/49&-out.all=1&-out.max=unlimited,"MJD values in service order, LF joined",d547557139999d311ecf7c04deff839de81d90229d3f956f9948dfb2c2f6ec49
+eff.tsv,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/709/A47&-out.all=1&-out.max=unlimited,"MJD values in service order, LF joined",f31db5d830c92c3aa259e08590c9994baa8d7a9659b9f05fd7442e356cb4deeb
+log.txt,https://zenodo.org/api/records/13889738/files/Observation%20times.txt/content,whole file,b2c258e10ce4d91dfdaf6a0477251842ef952f16fcaa8956805b6c186df02b43
+nrt.csv,https://zenodo.org/api/records/13889738/files/NRT_bursts_with_corrected_drift.csv/content,whole file,205dcb6735fa56e04700764ca0f65372fdad1fab308ca6f4ab33adb7a9a4a7db
+supp.csv,https://zenodo.org/api/records/13889738/files/Supplementary%20Material%20(online).csv/content,whole file,8f2a6e5b4687c0a8f457b8d1c8be134f651c376fb48c86d8a625c45696b93a72

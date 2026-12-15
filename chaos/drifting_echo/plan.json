@@ -1,0 +1,13 @@
+{
+  "design.md": "803fbab637e583c7d9e0e9753e829df3c9baf35b4b814fd8098d4e7f49a4da83",
+  "protocol.md": "9796b7148ea2933ca830ec7011790b37e40b55d7dea0691d1b49d21785305e3d",
+  "detector.py": "857dad5dc37146ff35cbcbdc4c53132887130f8efb9b362424e6017716e605b1",
+  "capture.py": "b6e68a476eedc4d8ea644f17d6f46d3a17a3828c21e24ac9bf6032fe3b5d4e82",
+  "survey.py": "fbc814698657430951eb8d55d0685674c561dc9f2fa5e39721b2c359d9edbc1c",
+  "simulate.py": "84412e7755a9e804eb24cd9f6479e5053fe8d5cc2d184d693d5747d05cb6d457",
+  "development.csv": "b97d4c0b7ce75c00abd3f29ea6ee0324786a8b26994e9bb66246eefdfb7dc9aa",
+  "../maser_targets/source.py": "3ebac6c61e83c9cc556d4c4cfe30a3550aff36ad98701634afe682b5719aa8aa",
+  "../maser_targets/files.csv": "074da260e98cf05363aa950dd064337034fea97ff22b68562d07bb697df0ab3e",
+  "../maser_targets/forecast.json": "e1983c074e5e818afdec95c771ada207fed227f43ed380c0c5f6142165904d3a",
+  "../maser_targets/results.csv": "3c273c74f2ecfab33637add4ccc659a51169706d2bcf269e20456e769b17793d"
+}

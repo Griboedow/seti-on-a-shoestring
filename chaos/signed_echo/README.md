@@ -1,6 +1,6 @@
 # Can an unpredictable OH field carry a signed echo?
 
-**All four lines were bright enough. The one discovery crossing failed both tests.** At 1667 MHz toward W3(OH), a 10.49 ms delay and 22.37 ms symbol gave an apparent pair of opposite phases. On both unused intervals, adjacent frequencies scored higher than that line. A shared reference worked in favorable simulations, with similar recovery for chaotic and independent random innovations.
+**All four lines were bright enough. The one discovery crossing failed both tests.** At 1667 MHz toward W3(OH), a 10.49 ms delay and 22.37 ms symbol gave an elongation along one axis of the complex lag products. On both unused intervals, an adjacent frequency scored higher than that line. A shared reference worked in favorable simulations, with similar recovery for chaotic and independent random innovations.
 
 ![Measured scores, paired sensitivity curves, and the number of longer symbol periods wrongly selected](echo.png)
 
@@ -8,7 +8,7 @@
 
 A relay could sample the illuminating wave, delay it and change its sign. The receiver would see the direct field plus a weaker delayed copy. It would have no need to reconstruct an unpredictable trajectory at a distant site. In an ordinary long autocorrelation the positive and negative copies could cancel. We measured the correlation in short windows instead. Two opposite values should fall along one axis of the complex plane. After subtracting the mean, call each complex result z. Our score R is the magnitude of the mean of z² divided by mean squared magnitude. It runs from zero for a circular distribution to one for points exactly on a line.
 
-An axis alone is insufficient. We required a broad separation of the two lobes, changes of sign, adequate line contrast, weaker sidebands and agreement on the next two stretches. The [protocol](protocol.md) gives the physical hypothesis, prior work, score and controls. The detector is insensitive to the difference between many kinds of reference, including deterministic chaos and ordinary noise.
+An axis alone is insufficient. We limited the kurtosis of the projection and required balanced signs, changes of sign, adequate line contrast, weaker sidebands and agreement on the next two stretches. These conditions do not establish two resolved modes. The [protocol](protocol.md) gives the physical hypothesis, prior work, score and controls. The detector is insensitive to the difference between many kinds of reference, including deterministic chaos and ordinary noise.
 
 ## Observations
 

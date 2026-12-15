@@ -1,0 +1,44 @@
+{
+  "sha256": {
+    "lock.json": "9ada383a0f2fef5d260b7fcb621688a7323dd1d51417555ebf62c37bb679b3a6",
+    "extension.md": "266244172a93bffc02afb3b409b56f273aabf020e17e0661948f950e0394faae",
+    "revision.py": "f12b54556521c165a907775fb2cafc53684e9b4d49767071a7785ac56c28683b",
+    "new_trials.py": "23de27491737c1aeca87481edb9f5c8f1791c3a81c38fe0688a70942c8735773",
+    "archive.csv": "9701431ca4a8bdef3c97c9b3094cd258f2e61852ce34e7f5764b72d187d1a667"
+  },
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/other/Nat/598.267&-out.all=1&-out.max=unlimited",
+  "integer_ns_hash": "8285bdb1ed9d09db92cdf495f3e14b7abd0f0c79599efff6dee17df37d04630d",
+  "models": [
+    {
+      "k": 2,
+      "f": 30.359375,
+      "phase": 0.9638936491710521,
+      "amplitude": 0.1830235443991744
+    },
+    {
+      "k": 1,
+      "f": 45.59375,
+      "phase": 0.38942033604183085,
+      "amplitude": 0.14498694422557712
+    },
+    {
+      "k": 0,
+      "f": 58.4375,
+      "phase": 0.9447538705164755,
+      "amplitude": 0.15661302887001227
+    }
+  ],
+  "discovery": {
+    "pairs": 303,
+    "t": 0.053874299464918673,
+    "slot0": 119,
+    "slot1": 84,
+    "forbidden": 100,
+    "ratio": 0.05101881693474328,
+    "lattice": 0.02554127315185227,
+    "backward": -0.06077386648859967,
+    "shuffle": null,
+    "cell": null,
+    "passes": false
+  }
+}

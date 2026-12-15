@@ -138,7 +138,8 @@ def main():
                    "grammar_radio", "grammar_visits", "grammar_optical", "grammar_transits",
                    "return_visits", "return_epochs", "return_optical", "return_radio",
                    "return_phase", "phase_window", "pulsar_order", "pulsar_field", "pulsar_map",
-                   "masers", "repeat_frb", "accretion", "signed_echo"))
+                   "masers", "repeat_frb", "accretion", "signed_echo", "maser_targets",
+                   "drifting_echo", "burst_timing", "stellar_timing"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

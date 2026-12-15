@@ -1,0 +1,27 @@
+# Receiver frozen after A
+
+The [design](design.md) and metadata were fixed before retrieving photometry. A is development data. We inspected its scatter, ran trial timing injections and selected the cuts below. The largest A concentrations alone were weak. We keep all three forecasts for an independent test and for measurement of sensitivity. This local lock predates downloading B and C. It is not external registration.
+
+## Time measurements
+
+Use finite positive [SAP and PDCSAP](https://keplergo.github.io/KeplerScienceWebsite/pipeline.html) flux at unflagged short cadences and barycentric times. Number cycles by the integer part of Kepler time divided by the [tabulated period](selection.csv). Require 90% coverage and no gap (including either edge) above 4% of one period. Fit 12 sine and cosine harmonics plus a constant to each cycle. Average the fractional complex Fourier coefficients of the two interleaved SAP series across A cycles to define one fixed shape per star. Measure the continuous shift that maximizes correlation with that template within about 0.22 cycles. Keep separate even and odd exposure estimates, a PDCSAP estimate, and shape checks from harmonics 1–3 and 4–12 near the combined lag (±0.04 cycles). The latter high harmonics are only diagnostic because their alignment can jump between features in V445 Lyr. These are estimates of optical waveform shifts. Nonradial modes and shape changes can move them.
+
+Take adjacent differences in estimated shifts, giving interval residuals x relative to the reference period, in seconds. Use uninterrupted runs of at least seven retained cycles in a single monthly file. Never fill gaps. The primary x is the mean of the disjoint SAP estimates. The split half-difference gives a measure of timing imprecision under comparable independent errors. The reductions share the same star, processing and detector.
+
+## One prediction per star
+
+For spacing Δ use M = mean exp(2πi x/Δ). Test Δ = 8 × 2^(j/96) seconds for j = 0 to 576, omitting values within 0.6% of 58.84876 × p/q seconds for p = 1 to 9 and q = 1 to 4. In A maximize |M| among the spacings with the magnitude of the half-frequency moment ≤0.30. A tie favors smaller spacing. If none qualify use the smallest half-frequency moment for diagnosis. Freeze Δ and θ = arg M. Measure the mean cosine relative to θ for each series. Assign the nearest integer to x/Δ − θ/(2π). Even and odd indices are the two possible symbols, up to convention.
+
+Require all of the following in A, B and C separately.
+
+* At least 60 intervals, mean cosine ≥0.28 for the combined times, ≥0.15 for each SAP split, ≥0.24 for PDCSAP and ≥0.08 for harmonics 1–3.
+* Half-frequency magnitude ≤0.30, odd fraction 0.30–0.70, split parity agreement ≥0.70 and ≥8% of intervals outside the two most populated grid cells. A single smooth clock and simple alternation do not suffice. The last condition avoids requiring frequent repeats of particular cells in a star spanning many grid steps.
+* Center the ±1 parity values. Require their largest nonzero Fourier amplitude on the actual cycle numbers (4,096 point transform divided by interval count) ≤0.45. Require the same amplitude at the first three harmonics of cadence phase ≤0.35. Approximate cadence phase at reference cycle start from the first observed exposure and nominal cadence. Absolute mean product with the standardized change of pulsation amplitude must be ≤0.40. These checks cover some orbital, sampling, shape and period-doubling alternatives.
+
+## Conditional reference
+
+For each frozen forecast score the weaker primary projection in B and C. Generate 999 paired surrogates by randomizing Fourier phases of interval residuals within each uninterrupted run, independently across runs, stars and visits. Keep the DC component, periods of at least eight cycles and the even-length Nyquist component unchanged. Common rotations of the split spectra commute with their mean. The reference preserves each run's power spectrum, slow modulation, exact alternating component and observing mask. It assumes exchangeable remaining Fourier phases. It need not preserve non-Gaussian jitter, intermittent modulation or arbitrary instrumental effects. Compare to the maximum over the three stars in each draw. Require (1 + number at least as large)/1,000 ≤0.01 as well as all cuts above. The comparison conditions on the A choices and does not use A as validation.
+
+## Sensitivity
+
+Use the measured pulse lags as a proxy for the natural trajectory, displace each successive pulse by at most Δ toward the nearest interval allowed for a fresh random bit, and restart after gaps. Set the offset to 0.19Δ. Add common timing error by resampling empirical SAP split half-differences and preserve the measured spread between channels. Test 24, 48, 96, 192 and 384 s, with 32 seeds per star. Repeat the blind A search and B/C cuts. Count spacing recovery within 5% and validation bit errors among passing simulations. At 192 s include a shifted origin in C, alternating bits, a repeated sinusoidal perturbation, and a message-free process snapping to the nearest grid point of either parity. Repeat with simulated clock rounding at the spacecraft cadence. Sensitivity is conditional on the cycle extraction and evaluated before the family surrogate test. Independently check the transfer of imposed delays through fits on the observed exposure times. Synthetic timing shifts are not models of stellar actuation.

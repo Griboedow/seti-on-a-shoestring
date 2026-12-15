@@ -1,0 +1,10 @@
+label,records,raw,hdf5,raw_centers_mhz,ids,url
+W75N,4,4,0,8118.75 8306.25 8493.75 8681.25,8 9 10 11,https://seti.berkeley.edu/opendata/api/query-files?target=W75N&limit=30000
+ON1,6,0,6,,527443 527444 527445 527446 527447 527448,https://seti.berkeley.edu/opendata/api/query-files?target=ON1&limit=30000
+SGR_B2,6,0,6,,528325 528326 528327 528328 528329 528330,https://seti.berkeley.edu/opendata/api/query-files?target=SGR_B2&limit=30000
+CIT3,3,0,3,,526208 526209 526210,https://seti.berkeley.edu/opendata/api/query-files?target=CIT3&limit=30000
+NGC7027,15,0,15,,527449 527450 527451 527452 527453 527454 527455 527456 527457 527458 527459 527460 527461 527462 527463,https://seti.berkeley.edu/opendata/api/query-files?target=NGC7027&limit=30000
+W3OH_OFF,9,0,9,,523610 523611 523612 523616 523617 523618 523622 523623 523624,https://seti.berkeley.edu/opendata/api/query-files?target=W3OH_OFF&limit=30000
+W49N,0,0,0,,,https://seti.berkeley.edu/opendata/api/query-files?target=W49N&limit=30000
+W51M,0,0,0,,,https://seti.berkeley.edu/opendata/api/query-files?target=W51M&limit=30000
+ORION-KL,0,0,0,,,https://seti.berkeley.edu/opendata/api/query-files?target=ORION-KL&limit=30000

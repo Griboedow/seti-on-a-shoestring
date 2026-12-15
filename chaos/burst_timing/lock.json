@@ -1,0 +1,80 @@
+{
+  "sha256": {
+    "protocol.md": "ab393c2ef9c8782f43749791a2e1f43abf47503a16fa2a48f862ab2c7be0b71b",
+    "replay_plan.md": "807e842b56242298878b60cdb923e547f4036994bffda3684a43286f7b357adb",
+    "catalogue.py": "22214e323979c9fbfbb157aa1cb0f6d99f3938f2a81c7f25d41a91f58652d71a",
+    "receiver.py": "12c085ff3a0d909d2af61b684c4438620982ff0454873ca83619b41983986e4e",
+    "study.py": "04995b7a17aae42a7f445a911b1f8821faaca1aa332466f055e73f705ee0c264",
+    "replay.py": "7bab83ad2bc09dc090aff4cc4523a2bcb27ccf55e44d1ee064f179d23fe8756b",
+    "sources.csv": "4de1e229dd5a9e6368fba83e23b1014f73f4625b83fa86a2a6934dd15b900cb6",
+    "sessions.csv": "badf6b7d8c855cd34e3c98dcbf9f261c6de9e06605adf318064fdc558784e2ff"
+  },
+  "fits": {
+    "20220912A": {
+      "part": "F1",
+      "models": [
+        {
+          "k": 2,
+          "f": 21.640625,
+          "phase": 0.40772671293062124,
+          "amplitude": 0.14246573403032298
+        },
+        {
+          "k": 1,
+          "f": 61.71875,
+          "phase": 0.30926562101099225,
+          "amplitude": 0.1438245581661376
+        },
+        {
+          "k": 0,
+          "f": 9.171875,
+          "phase": 0.11242718425439834,
+          "amplitude": 0.14545757729649417
+        }
+      ],
+      "discovery": {
+        "pairs": 317,
+        "slot0": 162,
+        "slot1": 155,
+        "score": 0.09667394853130415,
+        "ratio": 0.11113900962020679,
+        "lattice": 0.11632340737915194,
+        "backward": -0.0009633021451432024,
+        "shape": false
+      }
+    },
+    "20240114A": {
+      "part": "G",
+      "models": [
+        {
+          "k": 2,
+          "f": 54.40625,
+          "phase": 0.38697866958692395,
+          "amplitude": 0.1394227490122998
+        },
+        {
+          "k": 1,
+          "f": 31.234375,
+          "phase": 0.37175523309000236,
+          "amplitude": 0.15455931565929543
+        },
+        {
+          "k": 0,
+          "f": 46.234375,
+          "phase": 0.4222595952877404,
+          "amplitude": 0.16068243633189025
+        }
+      ],
+      "discovery": {
+        "pairs": 313,
+        "slot0": 145,
+        "slot1": 168,
+        "score": 0.07546806163850116,
+        "ratio": 0.1180301186145035,
+        "lattice": 0.122890937953143,
+        "backward": -0.0606101913867264,
+        "shape": false
+      }
+    }
+  }
+}
