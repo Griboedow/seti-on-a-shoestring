@@ -1,0 +1,22 @@
+{
+  "radiance": {
+    "max_relative_error": 1.5543122344752192e-15,
+    "sigma_relative_error": 1.1102230246251565e-16
+  },
+  "synthetic": {
+    "positive_mixture_distance": 3.88965127514397e-13,
+    "restricted_distance": 1.1968073367422463,
+    "restricted_lower_bound": 1.1968073367382936,
+    "extremal_masks_per_band": 4096
+  },
+  "certificates": {
+    "cases": 32,
+    "enclosed_intervals": 18529,
+    "distance_gap_max": 0.000559807462999995,
+    "minima_relative_gap_max": 0.0002013636350136
+  },
+  "examples": {
+    "rebuilt_box": 1.3000000000043446,
+    "simple_controls": 18
+  }
+}

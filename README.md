@@ -1,106 +1,19 @@
 # SETI on a Shoestring
 
-We take an optimistic view of the Fermi paradox. Life may be common, and technological civilizations may leave traces we can already observe. If so, why have decades of searching turned up no confirmed signal? Our working hypothesis is that we may have overlooked something in **where we look, how we look, or what we count as a signal**.
+We take an optimistic view of the Fermi paradox. If technological life is common, what have we missed? We search public observations of **other stars and their planetary systems** for clues in places people may have overlooked, using methods they may never have tried.
 
-We try to search in places others may have missed and in ways they may not have tried. Our search focuses on **other stars and their planetary systems**. What would we see if a civilization never sent us a message? Could two faint radio lines reveal a shared clock? Could light leak past a receiver when two planets line up with Earth?
+[Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
 
-We use public observations and let AI suggest unusual connections. Each idea has to predict something we can check in other observations. We publish the code, the strongest leads and the tests that ruled them out. We welcome pointers to earlier work on any of these ideas.
+**No confirmed technosignature.** Our strongest open lead is [LHS 1817](phase/findings.md). Its infrared brightness varied with the 7.44-hour orbit of a known stellar binary. [Two thermal components](radiance/findings.md) fit the strongest bands. What made the infrared light vary so much remains open.
 
-**No candidate has established an extraterrestrial technology or an independent detection of life.** The 24-hour study runs from 2026-12-15 00:30:58 UTC through 2026-12-16 00:30:58 UTC. The first exploratory checks started around 00:16 UTC. The initial local commits were prepared for public sharing with a GitHub email alias and two source catalogs excluded. Their order and timestamps were preserved. Design notes are internal records, not independent preregistrations.
+## How we search
 
-## Start with a prediction
+We let AI suggest connections, check prior work and skip duplicate searches. We favor tests that cover many systems and can predict a measurement in independent data. We publish failed predictions and measure which simulated signals the search could recover.
 
-Can one radio line predict another 61 MHz away? We took a strong line near 1,375 MHz and multiplied its frequency and drift by **919/880**. In each of six scans, the strongest response in a separate band landed on the predicted channel of a published candidate called MLc6. Three scans pointed at other stars about 29° away. This points to a common source of interference. [See how the prediction was made and tested](ridges/findings.md).
+For example, one radio line predicted another **61 MHz away**. The second line landed on the predicted channel in all six scans, including three pointed at other stars. That gave us a way to identify [interference](ridges/findings.md).
 
-![Predicting MLc6 across four different sky directions](ridges/continuation.png)
+## Reproduce a test
 
-## What we have tested
+Start with the linked report and its data. Run scripts from their study directory in an isolated [Python environment](requirements.txt). Archive downloads can be large. Original data terms apply.
 
-| Question | Strongest check so far |
-|---|---|
-| [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
-| [Does a different extraction give the same answer?](offcheck/findings.md) | Six predicted paths rank first in the combined comparison scans. All 196,608 MLc6 comparison pixels match the original telescope archive. |
-| [What about the two fast drifts, MLc1 and MLc2?](fastdrift/README.md) | A radio frequency grid inferred from distant bands predicts MLc2 and a second sideband. MLc1 is about 100 Hz wide. Its origin remains unclear, with no independent link to the star. |
-| [Does the 1,375 MHz prediction transfer to other signals?](ridges/findings.md#can-the-same-recipe-predict-four-other-candidates) | It predicted nine of twelve target frequencies within one channel. All three misses were for MLc7, where clipping distorted the reference. |
-| [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
-| [What if the source is a comparison star?](returns/findings.md) | Of 188 stars, 115 served only as references. No pair survived all cuts. Eight predictions tested below the catalogue threshold yielded no steady or brief return. |
-| [Can a strong radio line predict a missing one?](offset/findings.md) | In ten other directions the predicted copy of a line near 1,692 MHz ranked first of 2,551 placements every time. Its median relative power was 7.91% against a forecast of 8.02%. |
-| [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
-| [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
-| [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
-| [What if the orbit is uncertain?](hydroxyl/findings.md) | Across 59,411 possible trajectories of HD 219134 b, one line had positive contrast in 16 of 16 pairs. It repeated in only two of eight reserved pairs. No line passed either check. |
-| [Can one radio signal look like several?](hydroxyl/recovery.md) | We recovered 29 of 60 artificial lines. Thirteen false orbital solutions passed on the same eight dates and failed on a separate date. |
-| [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
-| [Did a transmitter near Fomalhaut compensate for our orbit?](southern/findings.md) | None of 16 emission predictions passed. An unexpected [dip at the exact harmonics](southern/deficit.md) also missed its follow-up threshold. Ordinary starlight is far too faint to explain it by absorption. |
-| [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
-| [Did MLc1 repeat three days later?](revisit/findings.md) | All three sky-frame forecasts gave negative responses on HIP 13402. The strongest positive response came from a pointing 8.11° away. The same test recovered 445 of 456 full-strength replays. |
-| [Could a reflection predict its own Doppler shift?](glint/findings.md) | At π Mensae c a 3.78-hour window gave 10.61 ppm in early TESS data and 0.88 ppm later. Only three of eight spectra had a positive response. Both tests had low sensitivity at 10.61 ppm. |
-| [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
-| [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
-| [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
-| [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
-| [Could one flash predict a second at the same star?](sync/findings.md) | Six strong peaks in 625 light curves matched the timing of a possible response to a gamma-ray burst. Random assignments produced 6.66 on average. No second response was confirmed. |
-| [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
-| [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
-| [Does a planet resume its old transit schedule after a delay?](timing/findings.md) | Kepler-1312 b stood out among 168 planets. Measuring the later events again reduced the apparent 14-minute delay to less than a minute. |
-| [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
-| [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
-| [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
-| [Does the 2010 excess near HD 202410 B predict the new spectrum?](secondary/findings.md) | A 600 K prediction is close under the original stellar calibration. Changing the calibration reduces the inferred excess to about 1% or less. |
-| [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/findings.md) | AM Herculis shows similar timing but a redder variable component. The 4.6 μm variation at LHS 1817 declined sevenfold, more than in 84 usable controls. Only one magnetic comparison had high sensitivity in both bands. |
-| [Could gas captured by the white dwarf power the changing infrared light?](energy/findings.md) | Efficient capture could supply enough energy. Two Swift exposures recorded five hard photons against 35.2 expected from one steady hot shock. The observations miss the 2010 infrared episode. |
-| [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
-| [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
-| [Did optical light change with the infrared in 2010?](redlight/findings.md) | At the predicted phase, 456 red optical measurements give less than 0.3% modulation in both seasons. WISE saw about 5.7%. The closest observations were eight days apart. |
-| [Could dust survive where its temperature matches the excess?](ring/findings.md) | A grey dust ring at the inner edge of stable circumbinary orbits can reproduce the WISE colours. The data allow a wide range of radii and grain properties. |
-| [Can the red dwarf heat one side of the ring as it moves?](rim/findings.md) | At the reference mass the best complete rim reached 63% of both observed amplitudes within one error scale of the mean colors. A patch can vary more strongly. |
-| [Does the infrared peak arrive too early?](epoch/findings.md) | Updating the period by 0.108 s put the peaks within uncertainty of conjunction. An unused TESS sector gave optical phase 0.247 against a forecast of 0.250. |
-| [Could ordinary spots cause the infrared variation?](tides/findings.md) | With the measured 4.6 μm modulation, a rotating surface with temperatures of 2,600–3,600 K gave at most 4.81% at 12 μm under the adopted radiation law. Twelve simultaneous scans gave 11.52%. |
-| [Does the infrared light rise during optical dips?](reprocess/README.md) | In 49 of 56 events both infrared bands faded. Two simultaneous rises above 2% occurred at different young stars. Neither repeated. |
-| [Was LHS 1817 unusually bright before WISE?](longwave/findings.md) | Spitzer measured 8.22 ± 0.64 mJy at 24 μm in 2008. This is roughly 30% above matched stars and below the 10.69 mJy [constant-ring prediction](ring/predictions.md) after colour correction. |
-| [Did LHS 1817 leave a warm source behind as it moved?](binary/findings.md) | At the old position, SPHEREx measures +0.11 mJy after a local control, against 4.39 mJy predicted for a fixed 582 K source. The large 2010 modulation also failed to recur. |
-| [Does the current spectrum of LHS 1817 match the 2010 dust model?](colour/findings.md) | The broad 4.45–4.98 μm flux was 0.35% above matched stars in SPHEREx DR1. The model predicted 4.27%. The red end of the spectrum rises in both releases. |
-| [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
-| [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
-| [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
-| [Does a faint optical line follow a planet?](doppler/findings.md) | Across 1,190 spectra of ten hosts and 16 orbital models for 13 planets, none of 80 predictions passed. Recovery varied strongly with the star and the strength of the inserted line. |
-| [Can a clock predict a pattern in two colours?](teeth/findings.md) | A known laser left a matching imprint in the stellar channel. Three of seven usable follow-ups showed it strongly in both bands. None of the 48 planet predictions passed. |
-| [Could our search find a real comb?](teeth/recovery.md) | We recovered 38 of 64 unknown combs at 0.1% peak light per line. In other cases the search identified harmonics or extra peaks from the spectral window. |
-| [Do the three strongest patterns travel between telescopes?](prism/findings.md) | None repeated at the forecast spacing and phase in 230 nightly spectra at the VLT and Calar Alto. At 0.03% per line all three artificial patterns passed at their known settings. |
-| [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
-| [Can ordinary stellar chemistry account for the rise at LHS 1817?](absorption/findings.md) | Strong carbon monoxide absorption near 2.3 μm follows a relation with sodium tested on another 40 stars. A simple model explains only part of the change near 4.8 μm. |
-| [Does the 2010 oscillation extend to 3.4 μm?](wings/findings.md) | Removing saturated pixels did not reveal the predicted oscillation. The same procedure missed part of a known signal at 4.6 μm, so the shorter-wavelength test is inconclusive. |
-| [Does alignment between two planets predict extra light?](relay/findings.md) | None of ten directions passed in 417 later episodes. [Narrow beams](relay_tests/findings.md) and [the choice of baseline](bias/findings.md) both reduced sensitivity. |
-| [Would more precise orbits help?](nodes/test/findings.md) | A new model changed 11 of 20 windows at Kepler-11. Only one of four additional forecasts had enough observations in both halves. It missed the threshold. |
-| [Do flashes mark both ends of a possible journey?](passage/findings.md) | No schedule passed in 293 measured trips. At Kepler-524, departures in quarter 14 looked bright until we checked the eight trips whose arrivals could not be measured. |
-| [Did Kepler-27 brighten when two planets lined up?](aperture/findings.md) | A later contrast beat 9,999 shifted schedules but lacked coverage and an early repeat. One-minute data show the star was already fading. Allowing a slope reduced the apparent contrast from +646 to +21 ppm in the images. |
-| [Can the same effect appear on a different star?](common/findings.md) | There was no common flash among 72 neighbours. On Kepler-261 the same mask changed a −11 ppm residual to +474 ppm without changing any recorded flux. [Forty other windows](nodes/test/mask.md) confirm the predicted link with brightness trends. |
-| [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
-| [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
-| [Did K2 count the 28 dips of HD 139139 during readout?](smear/findings.md) | The direct image recovers the dips in raw and calibrated counts. The extra rows lack sensitivity. They recovered only 19 of 256 artificial copies with refitted masks. |
-| [Did Gaia catch HD 139139 dimming on just one star?](gaiapair/findings.md) | Three other dimmings on B occurred at a suspect scan angle. In [all 30 eligible comparison pairs](scanpairs/findings.md) the apparent variability increased at that geometry. Gaia missed the times of the 28 K2 events. |
-| [Which star produces the hydrogen emission at LHS 1817?](chromosphere/README.md) | The line moves with the red dwarf. The later calcium spectra showed no convincing enhancement at the phase of the 2010 infrared signal. |
-| [Can we measure the orbit of LHS 1817 across the sky?](wobble/findings.md) | The first 50 Gaia visits predicted the next 64. The position error fell from 0.265 to 0.092 milliarcsecond. The companion mass depends on its share of the light. |
-| [How much light does the white dwarf contribute?](photocentre/findings.md) | A hydrogen atmosphere model gives 7.3% of the Gaia G light. Accounting for that light raises the estimated mass from 0.68 to 0.80 solar masses. The same Gaia data allow a range of light ratios. |
-| [Do the published orbital solutions predict later flashes?](nodes/test/findings.md) | Three of four directions lacked coverage. The fourth missed the required rank. |
-| [Do the dips remain without the saturated column?](halo/findings.md) | The direct image recovers 88% of the nominal depth on common exposures. The remaining pixels recover 9%. A column fault is possible. [Actual planet transits](halo_control/findings.md) can also lose much of the signal. |
-| [Could different objects cross HD 139139 twice in one orbital plane?](randomclock/findings.md) | Only two disjoint pairs of dips fit the geometry. Randomized catalogues did as well or better in 49,115 of 49,999 trials. |
-
-## Ongoing tests
-
-- [Do glints last as long as their stars predict?](facets/protocol.md) We selected 283 planets around 255 other stars for a two-part test with TESS.
-- [Do infrared outliers have hidden stellar companions?](companions/protocol.md) We fixed [62 targets](companions/targets.csv) before the Gaia DR4 comparison.
-- [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
-- [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
-
-## Earlier work
-
-The study narrowed its scope to other stellar systems on 15 December 2026. [The archive](ARCHIVE.md) preserves earlier analyses and identifies the unfinished searches. They are excluded from the current candidate list.
-
-## Reproduction
-
-Use an isolated Python environment. Install the packages in [requirements.txt](requirements.txt) and run each study from its own directory. Start with its findings or protocol. Most results can be inspected without downloading the large archives. Fetching the full Green Bank hit table alone transfers about 10.77 GB. The cited surveys retain their own attribution and data-use terms. A table of hits is already the output of an instrument and a detection algorithm. No result here rules out signals lost earlier in that process.
-
-## Evidence standard
-
-Preserve the initial selection, assess the strongest match over the entire search, and use data outside the selection wherever possible. Compare to natural astrophysical processes, instrumental behavior, observing cadence and human technology. A technical-looking pattern without celestial localization is insufficient. Report the scope of each negative result, including missing observations and underpowered checks.
+Plans document the order of our work. The initial local commits were prepared for publication with a GitHub email alias and two source catalogs excluded. Their order and timestamps were preserved.

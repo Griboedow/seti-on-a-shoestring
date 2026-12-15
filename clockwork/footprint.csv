@@ -1,0 +1,16 @@
+sector,new,bytes,url
+16,False,149760,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0016/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0016_tess_v1_lc.fits
+17,False,149760,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0017/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0017_tess_v1_lc.fits
+18,False,146880,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0018/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0018_tess_v1_lc.fits
+19,False,149760,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0019/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0019_tess_v1_lc.fits
+24,False,158400,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0024/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0024_tess_v1_lc.fits
+25,False,152640,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0025/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0025_tess_v1_lc.fits
+52,False,383040,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0052/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0052_tess_v1_lc.fits
+57,False,1272960,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0057/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0057_tess_v1_lc.fits
+58,False,1226880,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0058/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0058_tess_v1_lc.fits
+59,False,1172160,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0059/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0059_tess_v1_lc.fits
+73,False,1189440,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0073/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0073_tess_v1_lc.fits
+76,False,1200960,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0076/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0076_tess_v1_lc.fits
+77,False,1244160,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0077/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0077_tess_v1_lc.fits
+78,False,694080,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0078/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0078_tess_v1_lc.fits
+79,False,1203840,https://stpubdata.s3.amazonaws.com/mast/hlsp/tess-spoc/s0079/target/0000/0003/6418/6197/hlsp_tess-spoc_tess_phot_0000000364186197-s0079_tess_v1_lc.fits

@@ -1,0 +1,10 @@
+name,url,sha256,bytes
+a_crit.txt,https://raw.githubusercontent.com/saturnaxis/CBP_stability/cfc30980a0189a082b8ee0f244c388aeb6f789de/a_crit.txt,c9732ae6affe7f2ee16bc0afe13341185edb914bb800b98ac951356da53b9b13,66126
+Table_DA,https://www.astro.umontreal.ca/~bergeron/CoolingModels/Tables/Table_DA,85017c5d59255aa81d378b7e7ad32b8c3345bc07b3e01a5ced4dadcc97fa342b,103976
+vega.fits,https://ssb.stsci.edu/trds/calspec/alpha_lyr_stis_011.fits,60aebf5c193223f69061cd176d6309730c3210051fffad0dd6ad44475199ceaa,288000
+sec6_4a.tbl3.html,https://irsa.ipac.caltech.edu/data/2MASS/docs/releases/allsky/doc/sec6_4a.tbl3.html,660b50954d0e93a86cc38b4aeec3691ef33b396604b29334eb8e2b6b46c74e7d,1186
+Ks.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=2MASS/2MASS.Ks,ac4009af55a5dabbebfc04a40440075d41c36aceb78da3f240a314b8998ec7ac,13567
+RSR-W1.txt,https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/figures/RSR-W1.txt,6ade5b074dc7652e08c4de7767969126b7e48fdf4b6295bbf7f44e22d33ec1e9,8468
+RSR-W2.txt,https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/figures/RSR-W2.txt,b0a86a7e86b07713cecfe9c853292d56f19da6c385de45f6265b676cc1330f2a,11618
+RSR-W3.txt,https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/figures/RSR-W3.txt,8b22f32cc64d82aaf2fa3e7360cea220fc808c62823c5220b6c88b46c74bdb8b,53849
+RSR-W4.txt,https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/figures/RSR-W4.txt,4ca190e312c8eefba40f068e5443fe2e1a01389dfac03cc73ecf938aa38a7f8c,53849

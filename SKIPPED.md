@@ -1,0 +1,10 @@
+# Searches we skipped
+
+We skip a repeat of an existing test. A related idea can proceed if it makes a distinct, testable prediction.
+
+| Existing search | Why skip this version? |
+|---|---|
+| [HARPS laser survey](https://arxiv.org/abs/2508.08628) | A narrow-line scan already covers 2,821 stars. |
+| [Project Hephaistos II](https://arxiv.org/abs/2405.02927) | The Gaia, 2MASS and WISE excess search already covers five million sources. |
+| [SN 1987A and TESS](https://arxiv.org/abs/2402.11037) | The 32 well-timed stars in the continuous viewing zone were checked. |
+| [Quantum SETI](https://arxiv.org/abs/2104.06446) | Photon antibunching and time-bin spectral combs are published proposals. A proposal alone does not establish an observational result. |

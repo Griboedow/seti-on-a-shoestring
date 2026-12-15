@@ -10,7 +10,7 @@ Use Python with NumPy, pandas, requests and Astropy. Run from this directory. Th
 
 1. The supplied CSV files are the frozen cohort. To rebuild them, use the NASA Exoplanet Archive cumulative table and the [query and digest](../transits/manifest.json) from our earlier work. Place the gzipped reply in the transits directory as koi.csv.gz and run `python sample.py`. The live catalog can change.
 2. Run `python checks.py` to test the four-way cancellation, an isolated pulse, gaps, orientation and 160 direct comparisons to the FFT rotation statistic. Run `python quarters.py` and `python survey.py` for the first half. The survey supports `--watch` while the download runs.
-3. Keep the ten directions, file hashes and code unchanged. Run `python quarters.py --late` and `python survey.py --late` for validation. The original campaign has a time limit. For later reproduction append `--replay` to both fetch commands, and run each survey after its download finishes.
+3. Keep the ten directions, file hashes and code unchanged. Run `python quarters.py --late` and `python survey.py --late` for validation. Run each survey after its download finishes.
 
 ## Implementation notes
 
