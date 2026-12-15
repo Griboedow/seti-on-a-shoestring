@@ -1,0 +1,16 @@
+mode,amplitude,trials,selected,third,june,both
+bank,2,12,0,0,0,0
+bank,4,12,0,0,0,0
+bank,8,12,8,8,6,6
+bank,16,12,12,12,11,11
+bank,32,12,12,12,12,12
+known,2,12,12,3,2,1
+known,4,12,12,10,8,7
+known,8,12,12,11,12,11
+known,16,12,12,12,12,12
+known,32,12,12,12,12,12
+nominal,2,12,0,0,0,0
+nominal,4,12,0,0,0,0
+nominal,8,12,0,0,0,0
+nominal,16,12,0,0,0,0
+nominal,32,12,0,0,0,0

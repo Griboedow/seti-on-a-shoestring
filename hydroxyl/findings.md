@@ -29,7 +29,7 @@ The June scan took place **before** the eight main dates. The third pairs share 
 - [Forecast by scan](expected.csv) · [all early frequency maxima](maxima.csv) · [frozen orbit parameters](predictions.csv) · [input hashes](lock.json).
 - Direct results for [selection](fit_scores.csv), [the third pairs](third_scores.csv) and [June](june_scores.csv). The per-scan, per-integration and offset-profile CSV files are included for each split.
 - The [interpolation check](interpolation.csv) compares 15 scan and orbit combinations against direct convolution. Recomputing the selected trajectories directly changed their selection scores by at most 0.11. The follow-ups used direct summation throughout, with no change to the orbit, frequency, drift or timing.
-- The [measured-noise challenge](recovery_plan.md) separately tests the full selection cost using artificial signals. The geometry result alone cannot establish that the bank is sensitive enough in the presence of real interference.
+- The [measured-noise challenge](recovery.md) recovered 29 of 60 artificial lines with the bank, zero with the single nominal orbit and 43 with the exact track supplied. Thirteen incorrect alternatives passed the third pairs before failing on the separate June date.
 
 ### Reproduction
 

@@ -29,6 +29,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
 | [What if the orbit is uncertain?](hydroxyl/findings.md) | Across 59,411 possible trajectories of HD 219134 b, one line had positive contrast in 16 of 16 pairs. It repeated in only two of eight reserved pairs. No line passed either check. |
+| [Can one radio signal look like several?](hydroxyl/recovery.md) | We recovered 29 of 60 artificial lines. Thirteen false orbital solutions passed on the same eight dates and failed on a separate date. |
 | [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
 | [Did a transmitter near Fomalhaut compensate for our orbit?](southern/findings.md) | None of 16 emission predictions passed. An unexpected [dip at the exact harmonics](southern/deficit.md) also missed its follow-up threshold. Ordinary starlight is far too faint to explain it by absorption. |
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
@@ -85,7 +86,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
-- [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do infrared outliers have hidden stellar companions?](companions/protocol.md) We fixed [62 targets](companions/targets.csv) before the Gaia DR4 comparison.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
