@@ -1,0 +1,20 @@
+{
+  "all": {
+    "rows": 3972,
+    "pairs": 48,
+    "crossday": 0,
+    "scans": 38
+  },
+  "no_veto_or_clean": {
+    "rows": 413,
+    "pairs": 11,
+    "crossday": 0,
+    "scans": 21
+  },
+  "clean": {
+    "rows": 44,
+    "pairs": 0,
+    "crossday": 0,
+    "scans": 5
+  }
+}

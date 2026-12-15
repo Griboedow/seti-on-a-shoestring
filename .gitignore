@@ -18,5 +18,6 @@
 /transits/koi.csv.gz
 /transits/mast_samples.csv.gz
 /transits/tess_samples.csv.gz
-/dynamics/raw/
+/bursts/*.h5
+/network/xhip.tsv
 
