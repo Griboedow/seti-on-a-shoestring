@@ -30,3 +30,4 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [Fixed-delay flare echoes](echoes/findings.md) | The earlier two-epoch test already searched for copies of individual flares. |
 | [WISE band correlations](https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/sec2_2a.html) | The archive already gives adjacent-band correlations and their significance. |
 | [Simultaneous Gaia and TESS flares](https://arxiv.org/pdf/2612.02744#page=13) | Six catalogue events already match by time. |
+| [Infrared orbits of polars](https://doi.org/10.1088/0067-0049/219/2/32) | WISE already measured orbital brightness changes in magnetic binaries. |
