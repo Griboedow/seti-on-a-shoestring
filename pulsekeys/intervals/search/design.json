@@ -1,0 +1,122 @@
+[
+  {
+    "injected": 0.0,
+    "receiver": 0.75,
+    "trials": 512,
+    "nominal": 22,
+    "strict": 1,
+    "median_z": 0.03733266964732787
+  },
+  {
+    "injected": 0.0,
+    "receiver": 1.5,
+    "trials": 512,
+    "nominal": 28,
+    "strict": 0,
+    "median_z": 0.03733266964732787
+  },
+  {
+    "injected": 0.0,
+    "receiver": 2.25,
+    "trials": 512,
+    "nominal": 28,
+    "strict": 0,
+    "median_z": -0.03733266964732787
+  },
+  {
+    "injected": 0.75,
+    "receiver": 0.75,
+    "trials": 512,
+    "nominal": 63,
+    "strict": 1,
+    "median_z": 0.7093207232992295
+  },
+  {
+    "injected": 0.75,
+    "receiver": 1.5,
+    "trials": 512,
+    "nominal": 58,
+    "strict": 1,
+    "median_z": 0.7093207232992295
+  },
+  {
+    "injected": 0.75,
+    "receiver": 2.25,
+    "trials": 512,
+    "nominal": 50,
+    "strict": 0,
+    "median_z": 0.6906543884755656
+  },
+  {
+    "injected": 1.0,
+    "receiver": 0.75,
+    "trials": 512,
+    "nominal": 155,
+    "strict": 3,
+    "median_z": 1.4559741162457869
+  },
+  {
+    "injected": 1.0,
+    "receiver": 1.5,
+    "trials": 512,
+    "nominal": 159,
+    "strict": 3,
+    "median_z": 1.5306394555404426
+  },
+  {
+    "injected": 1.0,
+    "receiver": 2.25,
+    "trials": 512,
+    "nominal": 140,
+    "strict": 2,
+    "median_z": 1.4559741162457869
+  },
+  {
+    "injected": 1.5,
+    "receiver": 0.75,
+    "trials": 512,
+    "nominal": 479,
+    "strict": 124,
+    "median_z": 3.061278911080885
+  },
+  {
+    "injected": 1.5,
+    "receiver": 1.5,
+    "trials": 512,
+    "nominal": 491,
+    "strict": 137,
+    "median_z": 3.135944250375541
+  },
+  {
+    "injected": 1.5,
+    "receiver": 2.25,
+    "trials": 512,
+    "nominal": 486,
+    "strict": 133,
+    "median_z": 3.061278911080885
+  },
+  {
+    "injected": 2.0,
+    "receiver": 0.75,
+    "trials": 512,
+    "nominal": 512,
+    "strict": 444,
+    "median_z": 3.770599634380115
+  },
+  {
+    "injected": 2.0,
+    "receiver": 1.5,
+    "trials": 512,
+    "nominal": 512,
+    "strict": 466,
+    "median_z": 3.789265969203779
+  },
+  {
+    "injected": 2.0,
+    "receiver": 2.25,
+    "trials": 512,
+    "nominal": 512,
+    "strict": 457,
+    "median_z": 3.770599634380115
+  }
+]

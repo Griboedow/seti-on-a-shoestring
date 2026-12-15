@@ -1,0 +1,146 @@
+[
+  {
+    "level": 0.5,
+    "kind": "linked",
+    "trials": 256,
+    "clock": 26,
+    "training_clock": 20,
+    "passed": 0,
+    "words": 4074,
+    "words_with_clock": 336,
+    "accuracy": {
+      "reference": 0.7201767304860088,
+      "local_0": 0.9123711340206185,
+      "local_125": 0.832351497299951,
+      "local_250": 0.7363770250368189,
+      "local_500": 0.4877270495827197,
+      "acquired_correct": 0.05915562101129111
+    }
+  },
+  {
+    "level": 0.5,
+    "kind": "unrelated",
+    "trials": 256,
+    "clock": 5,
+    "training_clock": 7,
+    "passed": 0,
+    "words": 4074,
+    "words_with_clock": 125,
+    "accuracy": {
+      "reference": 0.4943544428080511,
+      "local_0": 0.502454590083456,
+      "local_125": 0.5027000490918017,
+      "local_250": 0.49828178694158076,
+      "local_500": 0.5009818360333824,
+      "acquired_correct": 0.014972999509081984
+    }
+  },
+  {
+    "level": 1.0,
+    "kind": "linked",
+    "trials": 256,
+    "clock": 224,
+    "training_clock": 156,
+    "passed": 21,
+    "words": 4074,
+    "words_with_clock": 2525,
+    "accuracy": {
+      "reference": 0.9513991163475699,
+      "local_0": 0.9933726067746687,
+      "local_125": 0.9538537064310261,
+      "local_250": 0.8514972999509082,
+      "local_500": 0.49091801669121254,
+      "acquired_correct": 0.5888561610211095
+    }
+  },
+  {
+    "level": 1.0,
+    "kind": "unrelated",
+    "trials": 256,
+    "clock": 6,
+    "training_clock": 3,
+    "passed": 0,
+    "words": 4074,
+    "words_with_clock": 45,
+    "accuracy": {
+      "reference": 0.4958271968581247,
+      "local_0": 0.5009818360333824,
+      "local_125": 0.508100147275405,
+      "local_250": 0.5108001963672066,
+      "local_500": 0.5041728031418753,
+      "acquired_correct": 0.004172803141875307
+    }
+  },
+  {
+    "level": 1.5,
+    "kind": "linked",
+    "trials": 256,
+    "clock": 255,
+    "training_clock": 231,
+    "passed": 94,
+    "words": 4074,
+    "words_with_clock": 3690,
+    "accuracy": {
+      "reference": 0.9926362297496318,
+      "local_0": 0.9977908689248896,
+      "local_125": 0.9810996563573883,
+      "local_250": 0.8934707903780069,
+      "local_500": 0.4958271968581247,
+      "acquired_correct": 0.8988708885616102
+    }
+  },
+  {
+    "level": 1.5,
+    "kind": "unrelated",
+    "trials": 256,
+    "clock": 8,
+    "training_clock": 8,
+    "passed": 0,
+    "words": 4074,
+    "words_with_clock": 136,
+    "accuracy": {
+      "reference": 0.49729995090819834,
+      "local_0": 0.5031909671084929,
+      "local_125": 0.509327442317133,
+      "local_250": 0.5198821796759941,
+      "local_500": 0.5112911143838978,
+      "acquired_correct": 0.01644575355915562
+    }
+  },
+  {
+    "level": 2.0,
+    "kind": "linked",
+    "trials": 256,
+    "clock": 255,
+    "training_clock": 247,
+    "passed": 126,
+    "words": 4074,
+    "words_with_clock": 3931,
+    "accuracy": {
+      "reference": 0.9960726558664703,
+      "local_0": 0.998772704958272,
+      "local_125": 0.9887088856161022,
+      "local_250": 0.9104074619538537,
+      "local_500": 0.49779086892488955,
+      "acquired_correct": 0.9609720176730486
+    }
+  },
+  {
+    "level": 2.0,
+    "kind": "unrelated",
+    "trials": 256,
+    "clock": 9,
+    "training_clock": 6,
+    "passed": 0,
+    "words": 4074,
+    "words_with_clock": 106,
+    "accuracy": {
+      "reference": 0.5019636720667648,
+      "local_0": 0.5009818360333824,
+      "local_125": 0.5073637702503682,
+      "local_250": 0.5166912125675013,
+      "local_500": 0.5078546882670594,
+      "acquired_correct": 0.011291114383897889
+    }
+  }
+]
