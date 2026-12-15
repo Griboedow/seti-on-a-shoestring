@@ -4,6 +4,8 @@
 
 The [Spitzer predictions](predictions.md) were [published](https://github.com/Griboedow/seti-on-a-shoestring/commit/16f942a) before the modeler received the photometry. The image analyst had seen raw pixel values and kept them separate. The primary total flux predictions are **10.76 mJy at 23.68 µm** with a grey ring and **7.20 mJy** from the stars alone. That comparison tests whether the excess persists at a different epoch. W4 influenced the initial hypothesis, so predicting W4 from W3 here is an internal check.
 
+**Subsequent check.** The [2008 Spitzer measurement](../longwave/findings.md) gave 8.22 ± 0.64 mJy. The constant ring predicts 10.69 mJy on the instrument's calibration scale, about 2.1 combined uncertainty scales higher. The observation samples one orbital phase.
+
 ![Binary stability, likelihoods, predicted WISE colours and model spectra](ring.png)
 
 ## From a spectroscopic orbit to a radius

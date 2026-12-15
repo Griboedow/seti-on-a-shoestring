@@ -29,6 +29,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
 | [Could dust survive where its temperature matches the excess?](ring/findings.md) | A grey dust ring at the inner edge of stable circumbinary orbits can reproduce the WISE colours. The data allow a wide range of radii and grain properties. |
+| [Was LHS 1817 unusually bright before WISE?](longwave/findings.md) | Spitzer measured 8.22 ± 0.64 mJy at 24 μm in 2008. This is roughly 30% above matched stars and below the 10.69 mJy [constant-ring prediction](ring/predictions.md) after colour correction. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
@@ -36,7 +37,6 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [The LHS 1817 background test](binary/protocol.md) uses the binary’s motion to look for an unrelated emitter near its former sky position.
 - [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
-- [Predictions at two Spitzer wavelengths](ring/predictions.md) test whether warm material could have been present around LHS 1817 before WISE.
 
 ## Earlier work
 

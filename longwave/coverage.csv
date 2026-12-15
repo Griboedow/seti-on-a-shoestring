@@ -1,0 +1,13 @@
+name,method,table,year,ra,dec,radius_arcsec,n_rows,nearest_arcsec
+JWST_images,ESASky pointing centre,observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw,2024.5,91.37655783,60.81753866,600,0,
+JWST_spectra,ESASky pointing centre,observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw,2024.5,91.37655783,60.81753866,600,0,
+Herschel_images,ESASky pointing centre,observations.mv_v_v_hsa_esasky_photo_fdw_fdw,2011.5,91.37440857,60.82038704,1800,0,
+Herschel_spectra,ESASky pointing centre,observations.mv_v_v_hsa_esasky_spectra_fdw_fdw,2011.5,91.37440857,60.82038704,1200,0,
+ISO_images,ESASky pointing centre,observations.mv_ida_data_fdw,1997,91.37201131,60.82356408,720,0,
+ISO_spectra,ESASky pointing centre,observations.mv_iso_spectra_fdw,1997,91.37201131,60.82356408,720,0,
+AKARI_pointings,ESASky pointing centre,observations.mv_akari_irc_fdw,2007,91.37366459,60.82137302,1260,0,
+AKARI_IRC,IRSA catalogue,akari_irc,2006.7,91.37361499,60.82143875,30,0,
+AKARI_FIS,IRSA catalogue,akari_fis,2006.7,91.37361499,60.82143875,60,0,
+IRAS_PSC,IRSA catalogue,iraspsc,1983.5,91.36977938,60.82652201,90,0,
+IRAS_FSC,IRSA catalogue,irasfsc,1983.5,91.36977938,60.82652201,90,0,
+MSX,IRSA catalogue,msxc6,1996.5,91.37192864,60.82367363,45,0,
