@@ -30,6 +30,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
+| [Could one flash predict a second at the same star?](sync/findings.md) | Six strong peaks in 625 light curves matched the timing of a possible response to a gamma-ray burst. Random assignments produced 6.66 on average. No second response was confirmed. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
 | [Does a planet resume its old transit schedule after a delay?](timing/findings.md) | Kepler-1312 b stood out among 168 planets. Measuring the later events again reduced the apparent 14-minute delay to less than a minute. |
@@ -45,7 +46,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
-- [Would a star respond twice to independent astronomical events?](sync/protocol.md) For 694 stars we predict when a prompt optical response to a distant gamma-ray burst could arrive. For 248 stars a different burst provides a second test of the same distance.
 - [What if the sender corrects for Earth's orbit?](southern/protocol.md) Two frequency windows at Parkes test whether the signal stays fixed at Earth's centre or moves with Fomalhaut.
 - [A wider search for copies of MLc1](trace/design.md) tests predicted frequencies in 17 separate bands of the original observations.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
