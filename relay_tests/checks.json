@@ -1,0 +1,10 @@
+{
+  "directional_cadences": 403968,
+  "illuminated_subsamples": 25768,
+  "max_coordinate_discrepancy": 2.842170943040401e-14,
+  "visibility_mismatches": 0,
+  "simultaneous_opposite_subsamples": 0,
+  "mask_tests": 32,
+  "white_noise_draws": 8192,
+  "measured_to_predicted_noise": 1.0099363310967
+}
