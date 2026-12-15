@@ -148,8 +148,9 @@ def main():
                    "source_phase", "word_channel", "isolated_peaks", "word_bank",
                    "maser_phase_control", "spin_harmonics", "two_sites", "paired_pulses",
                    "permutation", "pump_memory", "parkes_count", "sample_gate", "gate_stars",
-                   "mv_gate", "word_clock", "uv_gate"))
+                   "mv_gate", "word_clock", "uv_gate", "qcl_light", "qcl_bits"))
     suites.append(("gate_stars", ["pulsations.py"]))
+    suites.append(("qcl_bits", ["check_fusion.py"]))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

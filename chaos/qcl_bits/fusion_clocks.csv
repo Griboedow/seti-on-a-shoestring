@@ -1,0 +1,6 @@
+panel,period,n,ones,cycle_errors,delayed_difference_errors,difference_errors,source_errors,receiver_errors
+fig2b,50,741,165,0,55,55,160,198
+fig2d,50,141,33,0,15,16,37,60
+fig2f,50,141,33,0,7,7,34,75
+fig2h,50,141,33,0,40,40,37,76
+fig3b,100,91,40,0,7,5,38,33

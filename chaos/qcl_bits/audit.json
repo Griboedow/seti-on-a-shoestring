@@ -1,0 +1,263 @@
+{
+  "source_pdf": "https://www.nature.com/articles/s41467-021-23527-9.pdf",
+  "source_sha256": "42805aae7c31687b4778ef7f4f3463cc9281289b8a9f030bb2536cdc524aea79",
+  "source_bytes": 2199270,
+  "panels": {
+    "fig2b": {
+      "decisions": 791,
+      "tick_labels": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "traces": {
+        "original": {
+          "vertices": 414,
+          "run_decoder_length": 791,
+          "ones": 176,
+          "max_vertex_error_cells": 0.090445,
+          "min_midlevel_margin": 0.42006,
+          "max_tick_error_cells": 0.074906,
+          "errors_vs_original": 0
+        },
+        "transmitter": {
+          "vertices": 527,
+          "run_decoder_length": 791,
+          "ones": 269,
+          "max_vertex_error_cells": 0.090445,
+          "min_midlevel_margin": 0.42006,
+          "max_tick_error_cells": 0.074906,
+          "errors_vs_original": 171
+        },
+        "receiver": {
+          "vertices": 561,
+          "run_decoder_length": 791,
+          "ones": 290,
+          "max_vertex_error_cells": 0.090445,
+          "min_midlevel_margin": 0.42006,
+          "max_tick_error_cells": 0.074906,
+          "errors_vs_original": 212
+        },
+        "difference": {
+          "vertices": 382,
+          "run_decoder_length": 791,
+          "ones": 132,
+          "max_vertex_error_cells": 0.090445,
+          "min_midlevel_margin": 0.42006,
+          "max_tick_error_cells": 0.074906,
+          "errors_vs_original": 56
+        }
+      }
+    },
+    "fig2d": {
+      "decisions": 191,
+      "tick_labels": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140,
+        160,
+        180
+      ],
+      "traces": {
+        "original": {
+          "vertices": 102,
+          "run_decoder_length": 191,
+          "ones": 44,
+          "max_vertex_error_cells": 0.022732,
+          "min_midlevel_margin": 0.478087,
+          "max_tick_error_cells": 0.022738,
+          "errors_vs_original": 0
+        },
+        "transmitter": {
+          "vertices": 135,
+          "run_decoder_length": 191,
+          "ones": 78,
+          "max_vertex_error_cells": 0.022732,
+          "min_midlevel_margin": 0.479633,
+          "max_tick_error_cells": 0.022738,
+          "errors_vs_original": 48
+        },
+        "receiver": {
+          "vertices": 136,
+          "run_decoder_length": 191,
+          "ones": 126,
+          "max_vertex_error_cells": 0.022732,
+          "min_midlevel_margin": 0.479323,
+          "max_tick_error_cells": 0.022738,
+          "errors_vs_original": 88
+        },
+        "difference": {
+          "vertices": 91,
+          "run_decoder_length": 191,
+          "ones": 28,
+          "max_vertex_error_cells": 0.022738,
+          "min_midlevel_margin": 0.478087,
+          "max_tick_error_cells": 0.022738,
+          "errors_vs_original": 18
+        }
+      }
+    },
+    "fig2f": {
+      "decisions": 191,
+      "tick_labels": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140,
+        160,
+        180
+      ],
+      "traces": {
+        "original": {
+          "vertices": 102,
+          "run_decoder_length": 191,
+          "ones": 44,
+          "max_vertex_error_cells": 0.020835,
+          "min_midlevel_margin": 0.480335,
+          "max_tick_error_cells": 0.016452,
+          "errors_vs_original": 0
+        },
+        "transmitter": {
+          "vertices": 128,
+          "run_decoder_length": 191,
+          "ones": 80,
+          "max_vertex_error_cells": 0.02216,
+          "min_midlevel_margin": 0.479387,
+          "max_tick_error_cells": 0.016452,
+          "errors_vs_original": 44
+        },
+        "receiver": {
+          "vertices": 112,
+          "run_decoder_length": 191,
+          "ones": 146,
+          "max_vertex_error_cells": 0.02216,
+          "min_midlevel_margin": 0.478601,
+          "max_tick_error_cells": 0.016452,
+          "errors_vs_original": 102
+        },
+        "difference": {
+          "vertices": 100,
+          "run_decoder_length": 191,
+          "ones": 43,
+          "max_vertex_error_cells": 0.021312,
+          "min_midlevel_margin": 0.479387,
+          "max_tick_error_cells": 0.016452,
+          "errors_vs_original": 9
+        }
+      }
+    },
+    "fig2h": {
+      "decisions": 191,
+      "tick_labels": [
+        20,
+        40,
+        60,
+        80,
+        100,
+        120,
+        140,
+        160,
+        180
+      ],
+      "traces": {
+        "original": {
+          "vertices": 102,
+          "run_decoder_length": 191,
+          "ones": 44,
+          "max_vertex_error_cells": 0.020727,
+          "min_midlevel_margin": 0.480116,
+          "max_tick_error_cells": 0.018035,
+          "errors_vs_original": 0
+        },
+        "transmitter": {
+          "vertices": 135,
+          "run_decoder_length": 191,
+          "ones": 78,
+          "max_vertex_error_cells": 0.01961,
+          "min_midlevel_margin": 0.480672,
+          "max_tick_error_cells": 0.018035,
+          "errors_vs_original": 48
+        },
+        "receiver": {
+          "vertices": 116,
+          "run_decoder_length": 191,
+          "ones": 145,
+          "max_vertex_error_cells": 0.021331,
+          "min_midlevel_margin": 0.479042,
+          "max_tick_error_cells": 0.018035,
+          "errors_vs_original": 101
+        },
+        "difference": {
+          "vertices": 143,
+          "run_decoder_length": 191,
+          "ones": 82,
+          "max_vertex_error_cells": 0.020839,
+          "min_midlevel_margin": 0.47951,
+          "max_tick_error_cells": 0.018035,
+          "errors_vs_original": 52
+        }
+      }
+    },
+    "fig3b": {
+      "decisions": 191,
+      "tick_labels": [
+        7,
+        19,
+        59,
+        99,
+        119,
+        159,
+        191
+      ],
+      "traces": {
+        "original": {
+          "vertices": 157,
+          "run_decoder_length": 191,
+          "ones": 84,
+          "max_vertex_error_cells": 0.021722,
+          "min_midlevel_margin": 0.478967,
+          "max_tick_error_cells": 0.016669,
+          "errors_vs_original": 0
+        },
+        "transmitter": {
+          "vertices": 131,
+          "run_decoder_length": 191,
+          "ones": 72,
+          "max_vertex_error_cells": 0.02269,
+          "min_midlevel_margin": 0.479609,
+          "max_tick_error_cells": 0.016669,
+          "errors_vs_original": 86
+        },
+        "receiver": {
+          "vertices": 128,
+          "run_decoder_length": 191,
+          "ones": 115,
+          "max_vertex_error_cells": 0.021722,
+          "min_midlevel_margin": 0.479609,
+          "max_tick_error_cells": 0.016669,
+          "errors_vs_original": 75
+        },
+        "difference": {
+          "vertices": 153,
+          "run_decoder_length": 191,
+          "ones": 74,
+          "max_vertex_error_cells": 0.021722,
+          "min_midlevel_margin": 0.479738,
+          "max_tick_error_cells": 0.016669,
+          "errors_vs_original": 12
+        }
+      }
+    }
+  }
+}
