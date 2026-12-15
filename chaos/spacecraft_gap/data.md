@@ -1,0 +1,32 @@
+# Record provenance and checks
+
+## Observing arrangement
+
+The source is NASA PDS, [Cassini Radio Science Saturn Gravity Science Enhancement Experiment](https://pds.nasa.gov/ds-view/pds/viewProfile.jsp?dsid=CO-S-RSS-1-SAGR1-V1.0), CO-S-RSS-1-SAGR1-V1.0, volume CORS_0103, 2 May 2005. Two NASA Deep Space Network Radio Science Receivers (RSRs) at Goldstone recorded the X-band spacecraft downlink with frequency predictions already applied. We read only [two products](https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/) and used their one-second packet times. The stations share a site, source, uplink and much of the propagation path. No assumption of independent phase noise or of exactly coincident wavefronts enters the counts. We applied the simulated phase changes in software.
+
+| Station | Data and PDS3 metadata | First UTC record | Declared records | File bytes |
+|---|---|---:|---:|---:|
+| DSS-14 | [2A1](https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2111x14x14rd.2a1), [label](https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2111x14x14rd.lbl) | 21:11:47 | 17,293 | 73,671,680 |
+| DSS-25 | [1A1](https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2140x14x25rd.1a1), [label](https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2140x14x25rd.lbl) | 21:40:01 | 15,599 | 66,452,480 |
+
+At both receivers each valid record is 4,260 bytes. Files have trailing padding beyond the number of records specified by the labels. For UTC second s, the first byte is 4260 times (s − first UTC second). The [pilot](pilot_ranges.json), [early](early_ranges.json), [late](late_ranges.json) and [follow-up](check_ranges.json) receipts record those zero-based offsets, byte counts, URLs and SHA-256 digests. Online acquisition required exact HTTP 206 ranges and sizes. The eight reads total 4,498,560 bytes. No whole-file digest is claimed.
+
+All 1,056 record headers gave the expected UTC second, year and day, sequence index, X-band identifiers, spacecraft 82, station, sampling rate, 16-bit word length, zero data errors and matching payload length. The mode bytes were 2 at DSS-14 and 3 at DSS-25 with uplink from DSS-14. The [Cassini guide](https://pds.nasa.gov/data/pds4/misc/document_cassini/Cassini_Radio_Science_Users_Guide_30Sep2018.pdf) describes the station receiver's frequency steering. Frequencies of 12, 10 or 9 Hz here describe only residual digital offsets after that steering. We inspected no message or telemetry content.
+
+## Quadratures, clocks and masks
+
+Skip 260 bytes of header, then use pairs of big-endian signed 16-bit integers Q, I at 1,000 pairs/s. [DSN 820-013, 0159-Science, Table 3-2](https://pds-geosciences.wustl.edu/grail/grail-l-lgrs-5-rdr-v1/grail_1001/document/dsn_0159-science.2001-02-28.pdf#page=42) specifies the ordering and truncation correction. Convert each signed integer k to 2k+1 before forming I+iQ. The uncalibrated amplitude units are receiver counts. We never compare their absolute scale between sites.
+
+The original pilot contains 16 disjoint seconds. Its reduction stores mean Fourier power. For each receiver take the largest bin on the signed 1 Hz grid and mix at its negative frequency. A new constant phase origin every second cancels within each four-slot packet. None crosses a second boundary. [Early](early.npz) and [late](late.npz) reductions contain 5 ms complex means for the fixed mixer, 10 ms means for its +100 Hz comparison and the independent paid schedule, and the 16 separate station pilot power spectra per interval. The [follow-up](check.npz) has 10 ms means for all three schedules and the 32 separate station pilot spectra. Averages are local to each slot and combined before extracting angles. Different slot-duration experiments reuse the same time spans. Paid calibration seconds are wholly absent from the corresponding decision arrays.
+
+The missing-slot path uses only the first, second and fourth average in each packet. The complete comparison operates separately. In the raw audit we replace all omitted observations at each duration by nonfinite values before mixing and averaging, retaining only the dedicated pilot seconds in the paid schedule. All three-read residuals and retained-slot power agree within floating-point summation tolerance. The original voltages remain in ignored storage.
+
+## Interpretation
+
+Let r be the measured residual. For an injected command s = ±1 and kick δ, the three-read negative and passive decisions use sin(r+4sδ) and sin(−r+2sδ). Complete reversal uses sin(q₀−q₁−q₂+q₃+2sδ). The sign of each sine decides the synthetic command. Testing both signs gives a paired comparison. If a reader is right or wrong at both stations the arms agree. Joint correctness counts only the first of those outcomes. The field-phase command here is directly in radians. A conversion to a polarization position angle would be inappropriate.
+
+For independent equal-variance phase errors, the variance of r is 14 times the per-slot variance. The four-read reversal has a factor of four. It trades a smaller response for noise suppression. Internal oscillator error is excluded. Applying twice the input to the passive reader produces the same aggregate joint accuracy as the negative doubler by exchanging the two sign trials. Equal performance therefore requires no particular oscillator.
+
+For π/32 the mean of cos(8r) is also the expected negative eighth-cosine contrast of the simulated responses, since either shift contributes a half turn at that harmonic. At 10 ms the late contrasts are 0.054 and 0.008, below the [burst recognition benchmark](../missing_phase/protocol.md) of 0.35. This explains why partial recovery on a calibrated sign trial need not allow acquisition of a grid. No test of native spacecraft signs was made.
+
+On the two 128-second intervals together, including the shared 16-second startup in the active-time cost, fixed calibration gives 16.009 jointly correct decisions per second at π/32 and 8.800 at π/128. Periodic updates give 15.002 and 8.243 respectively. We divide the joint count by two before dividing by active seconds, since one actual command could occupy each packet. The intervening hour is outside the active time. This metric includes chance successes. It is neither information rate nor capacity.

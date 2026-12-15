@@ -1,0 +1,34 @@
+[
+  {
+    "station": 14,
+    "url": "https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2111x14x14rd.2a1",
+    "total": 73671680,
+    "start": 37884180,
+    "count": 1090560,
+    "first_utc_s": 85200,
+    "seconds": 256,
+    "sha256": "1ce6be2ac27722478588557458bc504189b2da7c3a5f508447d8590e9907a2cb",
+    "mode_and_uplink": [
+      [
+        2,
+        255
+      ]
+    ]
+  },
+  {
+    "station": 25,
+    "url": "https://atmos.nmsu.edu/pdsd/archive/data/co-s-rss-1-sagr1-v10/cors_0103/sagr1_122/rsr/s10sags2005122_2140x14x25rd.1a1",
+    "total": 66452480,
+    "start": 30667740,
+    "count": 1090560,
+    "first_utc_s": 85200,
+    "seconds": 256,
+    "sha256": "67cca6352231fe985de015cea1cfd283bfed74fbf1bffaf5f69f0a2be25cff37",
+    "mode_and_uplink": [
+      [
+        3,
+        14
+      ]
+    ]
+  }
+]

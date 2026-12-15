@@ -1,0 +1,25 @@
+{
+  "sha256": "ebfd90484f2190f01cbed494e2f7db97d7a8efc1733d01d2c661e5ea23de0a2d",
+  "winner": {
+    "s": 8,
+    "a": 2.0,
+    "k": 1.5,
+    "n": 4096,
+    "available": 8192,
+    "weak": 0,
+    "nonfinite": 0,
+    "coverage": 1.0,
+    "gross": 0.9827029396950603,
+    "given": 0.9827029396950603,
+    "free": 4096,
+    "pairs": 8192,
+    "rms": 1.2111336668152697,
+    "close": 1.0
+  },
+  "device": [
+    "NVIDIA GeForce GTX 1080",
+    "582.28",
+    "2026.1.5"
+  ],
+  "duration_s": 23.702645999845117
+}

@@ -1,0 +1,37 @@
+{
+  "contrast": [
+    97.98016187693594,
+    21.259911508154236
+  ],
+  "paid_frequencies_hz": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ]
+  ],
+  "stage": "late",
+  "primary": 0.68203125,
+  "passive": 0.48078125,
+  "small": 0.370625,
+  "passive_difference": 0.054531249999999976,
+  "complete_difference": 0.0006249999999999867,
+  "acquisition": true,
+  "uniform": 0.25390625,
+  "coverage": true
+}

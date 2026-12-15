@@ -1,0 +1,9 @@
+{
+  "device": "NVIDIA GeForce GTX 1080",
+  "driver": "582.28",
+  "pyopencl": "2026.1.5",
+  "elapsed_seconds": 0.5425277999602258,
+  "initial_states": 16384,
+  "cycles": 32,
+  "steps": 732954624
+}

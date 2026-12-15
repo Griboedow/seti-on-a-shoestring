@@ -1,0 +1,7 @@
+{
+  "../pump_kick/cycle.cl": "a5d9152df6dc921b05a6630a0cdfd2eb223d24f53ba396737ebcaf30e97b149a",
+  "../pump_kick/model.py": "a5028e8d4dcd00d74104018ae8c8f28a570860d16d42853be6b2390a13e81cc7",
+  "../pump_kick/output_lock.json": "8f4bffde9995559727fdf6f5de9535d5e53bab46c018c0e46f572257dc329f89",
+  "../pump_kick/readout.py": "698ace8d09d1ec8151cbb415fc509e09bf539f70f40e59aa6fd4edb3bc4675b0",
+  "protocol.md": "e9c6ac5b9ac066c381634cae33cd40b96d4c52b373be9ce33252ee762e8e042c"
+}

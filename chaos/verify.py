@@ -154,7 +154,8 @@ def main():
                    "spatial_phase", "spatial_control", "site_geometry",
                    "sector_reference", "sector_pulsar", "sector_sky", "bright_grid",
                    "duplex", "duplex_balance", "circuit_memory", "sky_memory",
-                   "slope_pulsar", "kick_reference", "kick_sky", "missing_phase"))
+                   "slope_pulsar", "kick_reference", "kick_sky", "missing_phase",
+                   "phase_winding", "pump_kick", "pump_window", "spacecraft_gap"))
     suites.append(("gate_stars", ["pulsations.py"]))
     suites.append(("qcl_bits", ["check_fusion.py"]))
     for folder, args in suites:
