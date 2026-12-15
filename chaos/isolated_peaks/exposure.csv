@@ -1,0 +1,3 @@
+group,spins,selected,usable,active,median,quarter,half,short,weak,clipped,passed
+A,64,143,105,52,0.35403332178709,77,20,0,13,25,True
+B,64,146,106,54,0.38128852642202,94,20,0,9,31,True

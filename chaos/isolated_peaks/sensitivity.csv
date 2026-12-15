@@ -1,0 +1,13 @@
+model,generator,trials,n,hits,shared,one,two,joint
+full,binary,64,13504,13407,64,0,0,0
+full,independent,64,13504,12655,64,0,0,0
+full,map,64,13504,12632,64,64,11,11
+full,one_step,64,13504,12655,64,63,0,0
+full,separate,64,13504,-1,0,0,0,0
+full,timer,1,211,209,1,0,0,0
+local,binary,64,13504,12322,64,0,0,0
+local,independent,64,13504,10991,62,0,0,0
+local,map,64,13504,11008,59,3,0,0
+local,one_step,64,13504,11006,62,2,0,0
+local,separate,64,13504,-1,0,0,0,0
+local,timer,1,211,191,1,0,0,0

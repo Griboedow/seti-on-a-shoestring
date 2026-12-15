@@ -1,0 +1,5 @@
+# From the 96 ms sweep to short Vela windows
+
+The [pilot sweep](sweep.npz) at an approximate topocentric period of 89,397 µs showed an I peak at 35,216 µs after removing the frequency-dependent delay. Separate peaks between 2.1 and 4 GHz fell within 128 µs of this phase. The lowest frequencies peaked about 700 µs earlier, possibly on a different spin or because of profile evolution. Use the fixed 2316, 2308, 2300 and 2292 MHz channels only. These lie close to [Kramer et al.'s 2.30 GHz sample](https://arxiv.org/abs/astro-ph/0203126).
+
+Pilot file 0 spins 4, 12, 24, 40, 56, 72, 88, 104, 120, 136 and 152 use ±3,072 µs windows around 35,216 + 89,397 n µs at 2316 MHz, with 1,120 µs extra at the end for other channels. Keep 1 µs resolution in the four channels. Estimate a rough interval from median intensity peak motion, retaining the original seed if it is adequate. These pilots can be used to evaluate a selection rule and assess clipping. Their Q,U,V products are reserved until an angle test is specified. Any later samples will use a separate prediction based on these data and the reported timing. Timing is local to this file.

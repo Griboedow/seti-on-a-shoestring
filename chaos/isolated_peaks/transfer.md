@@ -1,0 +1,11 @@
+# Transfer of a four-bit communication comparison to Vela
+
+The [Nançay study](../word_channel/README.md) introduced a parity condition after finding that the original map loses its first bit if the first observation disappears. The two revised improvements on the original were 12.7 and 14.3 points on familiar backgrounds. Neither conventional competitor was beaten by five points on both bursts. A genuine transfer should use new events and different hardware. We have seen the Vela pilots in total intensity, and the later raw ranges may be downloading. The larger Vela sample has not yet been scored.
+
+## Prediction
+
+Keep the five [encoder definitions](../word_channel/protocol.md), the [fixed parity revision](../word_channel/parity.md), A = 12°, the four-symbol word size and all earlier erasure criteria. Require at least eight complete four-peak blocks in both groups. Use **all** accepted intensity peaks in chronological order, dropping only an incomplete final word in each group. Retain all the f values, even zeros. Neither the order nor the slots are chosen by polarization.
+
+Use measured differential linear polarization as the background, summing the calibrated-by-baseline but instrument-frame peak times conjugate-reference products within their own frequency channels. Combine all eight channels to read a word. Evaluate every four-bit word on each block under the same four fractions (all, quarter, tenth, individual local estimates). Assume the receiver knows f and which position is lost. Average erasures over all four positions for the primary test. This is a receiver model, not an actual change applied to the pulsar.
+
+Count a transfer from the original map to the parity version only if complete word recovery improves by at least five percentage points on **each** Vela group with one erasure at the individual local fractions, losing no more than five points with every reading present. Apply the same decision to each other scheme as a separate comparator. Report 1,999 paired block resamples. The two groups sample the same observation, and even nonoverlapping blocks can share pulse times or reference bins. This test assumes noiseless initialization of the encoder. It cannot establish a sky transmission, an advantage per unit energy or a unique benefit from deterministic chaos.

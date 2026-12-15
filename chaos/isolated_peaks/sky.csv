@@ -1,0 +1,3 @@
+group,n,a,b,agree,upper,expected,shared,one,two,passed,off_agree,median_a,median_b,median_gap,clean,clean_agree,with_endpoint
+A,105,50,51,64,0.028803021812596,53.458333333333,False,False,False,False,54,2.2219924317793,2.0360302624529,2.5831828706629,20,11,24
+B,106,63,54,61,0.049959176078018,51.975,False,False,False,False,47,1.8139123461554,1.8863160865247,2.4245593111675,17,11,13
