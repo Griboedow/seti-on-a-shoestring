@@ -58,6 +58,27 @@ def inputs():
                     base / filename,
                 )
 
+    for study in (
+        "glint", "teeth", "seismic", "chaos", "chaos/blind_radio", "chaos/extension",
+        "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
+    ):
+        base = ROOT / study
+        manifest = json.loads((base / "lock.json").read_bytes())
+        for name, digest in manifest.items():
+            yield base / name, digest, False
+
+    base = ROOT / "facets"
+    manifest = json.loads((base / "lock.json").read_bytes())
+    for section in ("inputs", "outputs"):
+        for name, digest in manifest[section].items():
+            yield base / name, digest, False
+
+    base = ROOT / "lowmass"
+    manifest = json.loads((base / "continuum_lock.json").read_bytes())
+    for name, kind in (("continuum_fit.csv", "fit"), ("continuum.py", "script"),
+                       ("continuum_plan.md", "plan")):
+        yield base / name, manifest[kind + "_sha256"], False
+
     scores = ROOT / "nodes/test/scores.json"
     d = json.loads(scores.read_bytes())
     for name, value in d["results"].items():
