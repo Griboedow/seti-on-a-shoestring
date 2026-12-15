@@ -1,0 +1,16 @@
+{
+  "aligned_quadrature_antipodal_delay_pc": [
+    0.0,
+    10.0,
+    20.0
+  ],
+  "max_astropy_difference_over_timing_sigma": 0.0005070781323157365,
+  "max_astropy_propagation_difference_s": 38.67061061610002,
+  "median_astropy_propagation_difference_s": 0.026467096904525533,
+  "median_20uas_shift_hours": 17.431863967066434,
+  "median_zero_point_effect_hours": 20.102421909837304,
+  "median_fractional_parallax_error": 0.0009907759803078743,
+  "min_same_star_separation_days": 30.213421203899998,
+  "synthetic_detector_checks": "both signs recovered, single-bin and simultaneous background excursions rejected",
+  "toy_3_star_identity_p": 0.16678332166783322
+}
