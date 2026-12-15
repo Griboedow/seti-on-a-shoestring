@@ -1,0 +1,12 @@
+{
+  "selection.csv": "973239b726b2dc8f9291999b2182f63941073a8ebd313db389b5d251ed4e29e7",
+  "visits.csv": "d50f3b8aad20bf3b7e9b979f464c5c2342dd99007159c804b4884578b6e31828",
+  "select_visits.py": "9cca76c3ba0a98fa875ff72100adb9d1aeca67c794ff5f43fae1ecd1ab56b497",
+  "fetch.py": "180a8579d48c7b3bc530eb74c2d33fd1ed84160543dbc0c6871fc8bcd7b9bf87",
+  "patterns.csv": "e913c31a16e3afffec4716c013371144187e3119725528a9b1f74bb1d7073b2a",
+  "../joint_optical/lock.json": "67d34893f23d7c749d682cec59f1814b1b06df707a8fe5946c0783c47704c072",
+  "../../sync/archive.py": "b6b05946d598d2e8539d9ac1ed4af2f0625777e874c9f52e17078787b963676c",
+  "../../sync/metadata.py": "a931ec48fe6367584b35957ddb11de91f8334d960b0d7838ddde5692377ce978",
+  "../../sync/manifest_discovery.csv": "8ab61850fc05b8e257e287d34aaee8bc3eda66562ddab7ff77a960b36952c91b",
+  "../../sync/manifest_holdout.csv": "7e8d1d086c421d1bed45a50d5fe127df2f7b27bb3bb1fa54747737e68c5b037f"
+}

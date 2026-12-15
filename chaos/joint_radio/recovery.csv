@@ -1,0 +1,9 @@
+model,rms,attempted,usable,clock,law,code,joint,location,rule,recovered
+coded,1,112,91,87,3,1,1,87,80,1
+coded,2,112,91,91,70,66,59,91,101,59
+coded,4,112,91,91,90,91,90,91,101,90
+uncoded,4,112,91,91,90,0,0,91,9,0
+independent,4,112,91,91,0,91,0,91,101,0
+periodic,4,112,91,34,0,38,0,0,10,0
+both,4,112,91,0,90,91,0,91,101,0
+shift,4,112,91,0,90,91,0,0,101,0

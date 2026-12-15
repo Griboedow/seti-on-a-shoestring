@@ -1,0 +1,17 @@
+{
+  "stars": 775,
+  "hashes": {
+    "protocol.md": "e0231d1ba0262a545549bda0e5502b397ef32ed33b3c869581f709ba3288b650",
+    "survey.py": "a03215342cf15e95ccac0610b3fd3473d8ace6fb9073a23d54a551a251f781a7",
+    "receiver.py": "4a293ad1e0c1b536cf4997a2a25d500c19cc69ec0f12bac11b14fcc8edd53442",
+    "../optical_blind/detector.py": "2b65a5c61e79f7e247c964ecf22171256519ba989ec0b3d16eeaa4537f7a4eab",
+    "../../facets/early_files.csv": "524312cd7f88b0ac01103d54563d3b8ba6d02a34bb33b02a7b575d04530de2c8",
+    "../../facets/late_files.csv": "860c78cd40b91e089dbfb2ca3d475ecefa4bbcd51fc32dde1cd99293aae28190",
+    "../../sync/manifest_discovery.csv": "8ab61850fc05b8e257e287d34aaee8bc3eda66562ddab7ff77a960b36952c91b",
+    "../../sync/manifest_holdout.csv": "7e8d1d086c421d1bed45a50d5fe127df2f7b27bb3bb1fa54747737e68c5b037f",
+    "../joint_visits/selection.csv": "973239b726b2dc8f9291999b2182f63941073a8ebd313db389b5d251ed4e29e7",
+    "forecast.csv": "faf5eb360b416ec4b9264967d73ab537fea2b6a6ce7b535ed928faea64f52592",
+    "training.csv": "7d2e593e2b690fd670406689cae338dbf9e5be70b62b600d20c6d4f559ba168a",
+    "models.json.gz": "0206f518e2a44425ae7919da44ce23799048bd3224a06880477248abd1cbdd95"
+  }
+}

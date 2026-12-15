@@ -1,0 +1,5 @@
+# Secondary check for a shared frame rate
+
+After the first-pair table, before viewing the later scores, nine of its ten strongest target clock peaks occurred in disjoint tile 1 near 13.205 samples. That is close to an ordinary satellite standard. [ETSI GMR-2 05.001](https://www.etsi.org/deliver/etsi_ts/101300_101399/1013770501/01.01.01_60/ts_1013770501v010101p.pdf) specifies a 120/26 ms frame and L-band forward channels. The [earlier copy test](../blind_radio/README.md) saw a separate, longer delay in overlapping frequencies.
+
+Count later target visits with a free strongest period within 0.1% of 120/26 ms in tile 1, power at least 8. Among those, count comparisons with power at least 8 at the same frequency. Predict at least half the strong matches have such a comparison. Check the same counts in adjacent tiles 0 and 2. Use only the already defined visits with a valid fit. This diagnostic is conditional on discovery. It does not identify a satellite or the modulation of an individual carrier. The validation process was already running when this extra diagnostic was written.

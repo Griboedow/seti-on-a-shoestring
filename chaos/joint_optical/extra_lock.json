@@ -1,0 +1,12 @@
+{
+  "persistence_plan.md": "1df406d27c23f89d7cf1432000c305405376671820ae64dcb56d8d2e937e6804",
+  "persistence.py": "d6f1f7451f856a029ed5372cd87ac92a772dc14615ae6e36bfbdb716ccabe0e9",
+  "singles.py": "dd9a276ff372eeb1b31de6f5a2295fb785ee2e7784c1c3c29286927bfc65ba2e",
+  "singles_plan.md": "4f8368f2ad33c301bec6323fa284d4c4c441c21e94c1664d37e0062b20631705",
+  "singles.csv": "2170fbcf687e9ae5f1d5a4a2adc38aee6b9c9c5968215f409f79fbd9958fb1b8",
+  "lock.json": "67d34893f23d7c749d682cec59f1814b1b06df707a8fe5946c0783c47704c072",
+  "validation.csv": "e4e27d5a73bd183e036be067e9561abadcc4cb22cdd243b5a73f59926ed49615",
+  "../joint_visits/visits.csv": "d50f3b8aad20bf3b7e9b979f464c5c2342dd99007159c804b4884578b6e31828",
+  "../joint_visits/manifest.csv": "f22de701d8610db2d208d1a4e9a8dd3d7467c49580870e5bea2c600a509b0985",
+  "../../sync/archive.py": "b6b05946d598d2e8539d9ac1ed4af2f0625777e874c9f52e17078787b963676c"
+}

@@ -1,6 +1,6 @@
 # When would a chaotic transmission leave a visible trace?
 
-**No candidate survived validation.** A repeat at 9.09 ms appeared in several radio fields. It ranked more highly in comparison directions. Optical data let us test whether an unknown clock and a brightness rule would recur together. Neither recurred as required. Simulated signals added to those observations show which kinds of link we could have seen.
+**No candidate repeated a clock, a nonlinear prediction and a code together.** The [joint radio search](joint_radio/README.md) found 20 persistent clocks before checking other directions. All 20 failed that check. The [joint optical search](joint_optical/README.md) found one apparently persistent code. Six more visits to HD 61518 showed how slowly changing brightness can produce the same result.
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |
 |---|---:|---:|---:|
@@ -10,18 +10,25 @@
 | [Pulse intervals](intervals/README.md) | The same 20 stars | 18 with a long enough target sequence | No forecast qualified |
 | [Two possible updates of optical brightness](optical/findings.md) | 248 stars | 178 | 0 |
 | [Learn the optical period and the update rule](optical_blind/findings.md) | 93 of those stars | 70 | 0 |
+| [Radio clock, magnitude law and parity](joint_radio/README.md) | 20 stars | 756 of 896 sequence–tile combinations | 0 |
+| [Optical clock, magnitude law and parity](joint_optical/README.md) | 775 stars | 585 stars with 2,029 usable follow-up sectors | 0 |
 
-The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180) and 68.72 seconds for the eight-star search, bringing the total to **343.60 seconds on target** plus equal comparison time before masking. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
+The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180), 68.72 seconds for the eight-star search and 160.35 seconds for the joint test. In total we used **503.94 seconds on target** plus equal comparison time before masking. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
 
 ## What can a receiver learn without a template?
 
-The useful distinction is between finding a clock, predicting a signal and recognizing a code. We tested the first two in the archive. The coding experiment in the companion mathematical study uses synthetic data only.
+We tested all three conditions on the same extracted symbols. Brightness above or below a local baseline supplies a bit. Its distance from that baseline supplies a magnitude. On the first visit the receiver learns a nonlinear predictor of magnitudes and a parity rule for groups of bits. On later visits only timing and word alignment can change within the stated limits.
+
+- **Radio.** Near 1,542.66 MHz, all 33 later observations with a strong peak near 4.615 ms had strong power at the same rate in the adjacent comparison direction. The [joint test](joint_radio/README.md) recovered 90 of 91 covered simulations at four times the background rms but only one at unit rms. Removing parity or substituting independent magnitudes eliminated joint recovery in these controls.
+- **Optical.** At [HD 61518](joint_optical/README.md#the-apparent-code-at-hd-61518), six-bit even parity recurred despite a 27.5% change in the strongest estimated duration. At the original duration 537 of 705 checked words in six further sectors were all zeros or all ones. Every such word has even parity. In the [new sample](joint_visits/README.md), 271 of 272 additional TESS light curves were obtained only after the discovery forecasts were fixed.
+
+## What did the earlier component tests show?
 
 - **A clock can be common to several directions.** With 799 durations and 63 frequency tiles per field, [the radio search](blind_radio/README.md) selected one prediction per star. At 1,545.59 MHz, the 9.09 ms feature ranked in the top percentile in 16 of 24 comparison visits and 6 of 24 target visits on fresh samples. Shared interference is plausible. At unit rms the same search recovered 55 of 64 simulated chaotic pairs and 54 of 64 pairs made from copied noise.
 - **A learned rule has to transfer.** The [optical search](optical_blind/findings.md) measured the period separately in each sector between 5 and 24 minutes. We fixed a nonlinear predictor on the first sector. Even the closest observed period estimates differed by 1.43%, outside the 0.5% tolerance. With added signals from two unfamiliar maps, recovery was 16/48 at 0.3% peak brightness and 31/48 at 1%. Periodic and shuffled controls passed the clock test 67/72 times and the combined test zero times.
 - **A timing rule needs resolved peaks.** In [the pulse search](intervals/README.md), 266 target and 331 comparison window–tile combinations had enough peaks to test consecutive intervals. None fit the two predicted branches. At six times the background rms the receiver recovered 198 of 236 covered simulations, or 198 of all 280 attempted. At 4.5 times the rms it recovered none. HIP 62207 and HIP 78459 each recovered all ten six-rms trials.
 
-The mathematical companion in `Griboedow/chaos-attractor-lab` gives the assumptions for learning a period through fixed propagation delays, identifying a blurred skew tent, and testing parity separately from predictability (`docs/blind-clock/manuscript.md`). It also shows how two receivers can synchronize with each other while tracking the wrong trajectory (`docs/frontier-clock-sync.md`). For unknown propagation speed or clock scaling only the received period is directly observable. The radio tests above require the chosen delay to persist. The optical test allows a small change between visits.
+The mathematical companion in `Griboedow/chaos-attractor-lab` gives the assumptions for learning a period through fixed propagation delays, identifying a blurred skew tent and testing parity separately from predictability (`docs/blind-clock/manuscript.md`). It also shows how two receivers can synchronize while tracking the wrong trajectory (`docs/frontier-clock-sync.md`) and how persistent signs mimic a code (`docs/frontier-clock-code.md`). With unknown clock scaling only the received period is directly observable.
 
 ## What might an engineer choose?
 

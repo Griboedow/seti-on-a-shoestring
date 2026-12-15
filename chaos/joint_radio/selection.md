@@ -1,0 +1,5 @@
+# Fixed sample and acquisition
+
+Use all 28 six-scan groups of 20 stars from the [pilot](../archive.csv) and [extension](../extension/archive.csv), in their original order. Train on the first target and first comparison using existing blocks 64, 160, 256, 352. For each of the four subsequent scans fetch blocks 72, 144, 216, 288, disjoint from all prior windows in the paired-envelope studies, GJ 180 follow-up and [clock search](../blind_radio/README.md). Each block has 2,048 samples, with 512 channels starting at channel 1,024. Use all 32 disjoint tiles in the quantization-aware reduction. Acquisition reads raw bytes and metadata only. Freeze the clock, rule and parity forecasts before reducing or scoring any of the new blocks. If any scan is missing, report that group separately and do not substitute other blocks.
+
+The [survey](https://arxiv.org/abs/1709.03491) and [public data](https://seti.berkeley.edu/opendata/) cover the same original pointing sequences. These are fresh slices of existing scans, not new observing sessions.
