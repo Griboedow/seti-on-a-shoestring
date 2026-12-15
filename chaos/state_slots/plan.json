@@ -1,0 +1,13 @@
+{
+  "protocol.md": "d4269e7964b6e444fdcbbda3a0bb44c748d85de948dacb0c3ccf07341fd38cbb",
+  "survey.py": "c759c86fcada4517770a27e38117535ba1459d54e2e13eb04b6c6fdf8f3a7e72",
+  "slots.py": "1ca76f122c05ce8efe83aed84e85466a7cecc113c0a70e1bacf5c61266a4bc9e",
+  "../return_visits/selection.csv": "f3bab7676e66b0379c252ab7d919c3b2205b36be6e91e47fdb330d45a921ea7f",
+  "../return_visits/A.csv": "c2b9747021c779c32e514557eb28c81215e41fa04c211a662931f058645a3be7",
+  "../return_visits/B.csv": "0b7d4a2ae826fc698780302dd12af0df30f0def0643532a1d50c6dfdc1319619",
+  "../return_visits/C.csv": "59cecf0d425b1cdf6cfc00b5b42648af45cdcc34be8074d400808e9de9aad39d",
+  "../grammar_visits/selection.csv": "1e6444dd7a7e22cf3105876a92d1aed1d7a0f5359288a3483bbec5d75e42618f",
+  "../grammar_visits/A.csv": "0aed4826e4260e1e667583ea8a9ef049eed6b77b294c4ceaa3eb86e45891823f",
+  "../grammar_visits/B.csv": "7bba18ed6c6b424dd1335e9c2f46c1f4dc2053fd1c1be222f4cf613b1658b8d4",
+  "../grammar_visits/C.csv": "25085649a68df386b98d0b41b4e1d7258dab8d69a80e235d36a62d6b7f190c89"
+}

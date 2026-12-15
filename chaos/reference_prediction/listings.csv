@@ -1,0 +1,6 @@
+kic,count,url,sha256
+6183128,6,https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0061/006183128/,6fa5f047309e3c0de5641afad9196cf8bf09b5183bfad039385410bbd957d0f6
+7446357,42,https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0074/007446357/,70bafd777bf37b08e1d8274aad733b9c5a19265143ba421ba9693443b66786c5
+7659570,42,https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0076/007659570/,01673f52817e9604f6ba2238bc1751a0bf0bfa80ce32cfbc5c3e829140701408
+8153411,42,https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0081/008153411/,de7080b59b79aa587e691c16b5f2b6d5f6cbc62c96b7071e0ea68aa9f3e8a628
+12155928,6,https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0121/012155928/,7db1aff870a4ee06f6e70b2c2b8b854a7b2381cb0cc54612103cc35b369b59b6

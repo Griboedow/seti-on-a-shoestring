@@ -1,0 +1,16 @@
+kic,name,stage,index,product,bytes,url
+6183128,V354 Lyr,A,0,kplr006183128-2010203174610_slc.fits,4008960,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006183128/kplr006183128-2010203174610_slc.fits
+6183128,V354 Lyr,B,3,kplr006183128-2011208035123_slc.fits,4452480,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006183128/kplr006183128-2011208035123_slc.fits
+6183128,V354 Lyr,C,5,kplr006183128-2011271113734_slc.fits,4464000,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0061/006183128/kplr006183128-2011271113734_slc.fits
+7446357,V1504 Cyg,A,0,kplr007446357-2009201121230_slc.fits,4550400,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0074/007446357/kplr007446357-2009201121230_slc.fits
+7446357,V1504 Cyg,B,21,kplr007446357-2011177032512_slc.fits,4608000,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0074/007446357/kplr007446357-2011177032512_slc.fits
+7446357,V1504 Cyg,C,41,kplr007446357-2013098041711_slc.fits,4705920,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0074/007446357/kplr007446357-2013098041711_slc.fits
+7659570,V344 Lyr,A,0,kplr007659570-2009201121230_slc.fits,4550400,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007659570/kplr007659570-2009201121230_slc.fits
+7659570,V344 Lyr,B,21,kplr007659570-2011177032512_slc.fits,4608000,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007659570/kplr007659570-2011177032512_slc.fits
+7659570,V344 Lyr,C,41,kplr007659570-2013098041711_slc.fits,4705920,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0076/007659570/kplr007659570-2013098041711_slc.fits
+8153411,MV Lyr,A,0,kplr008153411-2009201121230_slc.fits,4550400,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0081/008153411/kplr008153411-2009201121230_slc.fits
+8153411,MV Lyr,B,21,kplr008153411-2011177032512_slc.fits,4608000,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0081/008153411/kplr008153411-2011177032512_slc.fits
+8153411,MV Lyr,C,41,kplr008153411-2013098041711_slc.fits,4705920,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0081/008153411/kplr008153411-2013098041711_slc.fits
+12155928,V1104 Cyg,A,0,kplr012155928-2010296114515_slc.fits,4452480,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0121/012155928/kplr012155928-2010296114515_slc.fits
+12155928,V1104 Cyg,B,3,kplr012155928-2011116030358_slc.fits,5376960,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0121/012155928/kplr012155928-2011116030358_slc.fits
+12155928,V1104 Cyg,C,5,kplr012155928-2011177032512_slc.fits,4608000,https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0121/012155928/kplr012155928-2011177032512_slc.fits

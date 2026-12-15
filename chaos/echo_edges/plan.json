@@ -1,0 +1,13 @@
+{
+  "protocol.md": "0df89c1e0505045c987ac2ebda8215b36c8c20f59f4f839dae628f6283317e9d",
+  "edges.py": "9373cf63261a8a69e82c4bfc170b4b220fccd066a60964dacac0970c808895ec",
+  "../drifting_echo/detector.py": "857dad5dc37146ff35cbcbdc4c53132887130f8efb9b362424e6017716e605b1",
+  "../drifting_echo/survey.py": "fbc814698657430951eb8d55d0685674c561dc9f2fa5e39721b2c359d9edbc1c",
+  "../drifting_echo/challenge_motion.py": "3f310d65bb8724d8079396d2c58ce9d6328bc1d3da12e323e9e18792aac98afb",
+  "../drifting_echo/simulate.py": "84412e7755a9e804eb24cd9f6479e5053fe8d5cc2d184d693d5747d05cb6d457",
+  "../drifting_echo/stress.py": "874650adcba171a3b4bda0153c4309cdd4c227bcea516b10c5dc9c1b9b3af769",
+  "../signed_echo/challenge.py": "7494ee2499eda46d58a48d2fd4c232952120cc85d0fbb07dc0be88ab73ffe539",
+  "../signed_echo/fit.npz": "7380d4037e67d51ef0de0ada83b0731627778e8e55af3e356f404ebbb3af1615",
+  "../signed_echo/near.npz": "3ad4ffc1529020eb3ebf8b3f6c87154a6a3d8701aa2b9439277a43fa70240942",
+  "../signed_echo/far.npz": "67315fc1a197df29160a677fe902457ea6b5b6a44f1b80cbd1641b63226b00b3"
+}

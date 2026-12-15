@@ -34,6 +34,14 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | An irregular source whose pulse intervals should stay broadly similar | In [Kepler data](stellar_timing/README.md) a simulated 192 s timing grid increased the width of V445 Lyr intervals by 11%, versus factors of 9–10 in two quieter stars. | No grid recurred in 1,761 measured intervals. The irregular star was harder to read at small displacements. |
 | An emitter that can delay a burst more easily than produce a new one | [Two repeating FRBs at four telescopes](burst_timing/README.md) supplied 1,107 validation pairs of waits. A reserved timing slot rejected the single-slot imitation in simulations. | No prediction transferred. With 20% simulated burst loss a timing signature survived while correct symbol coverage fell to 40–47%. |
 
+## Can the receiver use irregular light without an exact replica?
+
+| Design | What worked | Limitation |
+|---|---|---|
+| Learn the next intensity from clean pilots | On a [recorded chaotic laser](reference_prediction/README.md) a simulated shutter needed 7.3–7.7% attenuation for 10% bit error, versus 27% with linear prediction. | A known waveform needed only 2.5%. The nonlinear advantage did not repeat on five Kepler stars. |
+| Wait until the next sample looks predictable | [241 TESS stars](state_slots/README.md) supported three comparisons. The local predictor gained a median 1.14% over using all times in later visits. | A linear predictor usually beat it on the same slots. Extra receiver noise of 5% of the calibration scatter halved slot agreement in simulations. |
+| Require changes at learned boundaries in a moving echo | A [boundary check](echo_edges/README.md) rejected all four smooth imitations and kept 76/96 chaotic trials at 40% amplitude. | Random references worked as well. A deterministic counter passed 16/96 times without an external message. |
+
 ## Survey results
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |

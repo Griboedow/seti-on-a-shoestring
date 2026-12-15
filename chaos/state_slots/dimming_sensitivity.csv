@@ -1,0 +1,7 @@
+case,depth,eligible,joint
+binary,0.005,276,139
+binary,0.01,276,190
+binary,0.03,276,267
+binary,0.1,276,275
+steady,0.03,276,18
+timer,0.03,276,266
