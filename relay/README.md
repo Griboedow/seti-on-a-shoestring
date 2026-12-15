@@ -1,5 +1,7 @@
 # Can we cancel ordinary planetary phase curves?
 
+[Results and plots](findings.md) · [Observing schedules](predictions.csv) · [Tests on other fields in the light curves](channels.csv)
+
 We look for light that depends on the positions of two planets at once. The [frozen design](protocol.md) explains the four-time difference, the test geometry and the later checks. The [initial sample](planets.csv) and [transit masks](mask.csv) were published before the first light curve retrieval.
 
 ## Reproduction
