@@ -21,3 +21,5 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [Processed material in white dwarfs](https://arxiv.org/abs/2605.29811) | A meteorite comparison exists. [Rechecking the same candidates](https://seticommons.org/problems/fu-art-polluted-wd-processed-composition) is proposed. |
 | [Duplicate eclipse clocks](https://arxiv.org/abs/1401.1240) | Matching periods and epochs already identifies contamination in Kepler and [K2](https://arxiv.org/abs/2402.07903). |
 | [Wavelength-dependent orbits](https://arxiv.org/abs/1203.0341) | Ordinary companions can reverse the apparent orbit. The sign change alone has already been modelled. |
+| [Signals at Earth mid-transit](https://arxiv.org/abs/2610.07065) | The Allen Telescope Array already surveys the antisolar direction. |
+| [Sub-minute TESS flashes](https://seticommons.org/problems/cg-tess-20s-subminute-flashes) | A search of 20-second data is already proposed. |

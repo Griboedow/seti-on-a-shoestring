@@ -178,5 +178,6 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Steady beams](footprints/protocol.md) could look like stellar flares each time TESS crosses the same patch of space.
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
