@@ -140,6 +140,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Infrared orbits](counterorbit/protocol.md) test whether the same binary traces opposite paths in visible and infrared light.
 - [M5 spectral matches](sodium/protocol.md) test whether the red rise at LHS 1817 repeats in other stars across two releases.
 - [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
