@@ -1,0 +1,2 @@
+run,band,scan_id,frame_num,phase,method,designation,role,x,y,mag,ok,raw,added,shift_x,shift_y,pixels,near_pixels,n_other,neighbor_ratio,sat_core,sat_annulus,nearest,max_pixel,wing_weight,sky,residual_rms,inj,n_cal,conversion,flux,flux_added
+three,1,08564a,69,0.93432246921,outer,J060944.99+604737.5,test,0.13158699601,175.93495337,7.225,False,,,,,,,,,,,,,,,,,96,663.22060032,,

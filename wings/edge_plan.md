@@ -1,0 +1,9 @@
+# Exploratory detector-edge check
+
+This diagnostic was motivated by the March repeat, after reading the March results. The September downloads and reduction had started. I had not inspected any September stellar photometry or its summary when defining this check. This file records a local analysis choice only.
+
+In scan 02773a the star moved from y ≈ 86 to y ≈ 1001 in about 11 seconds. The W1 wing estimate dropped 13.7% relative to the pair mean. Nine of ten other matched sources also dropped. The one independent bright control fell 19.6%. Neither exposure has a saturation flag in the central two pixels of LHS 1817. The W2 target estimates changed by only +2.8%. An astronomical clock cannot explain the simultaneous changes in several field stars.
+
+If a detector-coupled W1 response contributes, **calibration stars at y ≥ 984 on the 1016-row image should be fainter relative to the frame calibration than those at 32 ≤ y < 96 in September**, as in the March repeat. Use the same detector coordinates in both campaigns, even though the scan direction on the sky changes. For each calibrator observation divide its fitted counts by static catalog flux, then divide by the median of those ratios across the whole detector in the same frame and band. Report the two medians, their difference, observation and star counts, and the same result for W2 and both alternate radii. Use every eligible measurement without brightness-residual cuts. Frame median calculations include these field stars and create shared errors.
+
+This auxiliary check cannot replace the original primary limit. There is only one matched pair of frames on the target. An image-edge decrement might arise from the PSF library, field projection, flat-fielding, centroid errors or the particular wing reduction. It need not occur in the catalog measurements.

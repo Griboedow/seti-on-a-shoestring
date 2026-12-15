@@ -58,17 +58,17 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Can a clock predict a pattern in two colours?](teeth/findings.md) | A known laser left a matching imprint in the stellar channel. Three of seven usable follow-ups showed it strongly in both bands. None of the 48 planet predictions passed. |
 | [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
 | [Can ordinary stellar chemistry account for the rise at LHS 1817?](absorption/findings.md) | Strong carbon monoxide absorption near 2.3 μm follows a relation with sodium tested on another 40 stars. A simple model explains only part of the change near 4.8 μm. |
+| [Does the 2010 oscillation extend to 3.4 μm?](wings/findings.md) | Removing saturated pixels did not reveal the predicted oscillation. The same procedure missed part of a known signal at 4.6 μm, so the shorter-wavelength test is inconclusive. |
 | [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
 
 ## Ongoing tests
 
 - [Can the best optical clocks travel between telescopes?](prism/protocol.md) Of the three most promising HARPS predictions, two can be tested at the VLT using 167 nights of ESPRESSO spectra.
-- [Is the 2010 infrared signal a smooth continuum?](wings/protocol.md) The signal predicts a 4.7% oscillation near 3.4 μm. We can check it in the outer parts of the stellar images where saturation has less effect.
 - [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) We fixed [eight flight schedules](passage/predictions.csv). We also measured [errors in the timing](passage_orbits/README.md) and [false pairs caused by one flash](passage/sensitivity.md).
 - [Can light require two planets in just the right positions?](relay/protocol.md) We fixed [ten directions](relay/predictions.csv) for later tests. [Injected signals](relay_tests/findings.md) reveal a blind spot near whole-number ratios of orbital periods.
-- [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual.
+- [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
 
 ## Earlier work
 
