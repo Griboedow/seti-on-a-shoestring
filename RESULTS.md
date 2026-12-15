@@ -40,6 +40,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
 | [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
+| [Can four pulsations predict relative stellar velocities?](modes/findings.md) | Only 115 of 59,225 sources met the precision requirements. The minimum was 500, so the velocity test stayed closed. |
 | [Do orbit-locked flashes recur?](facets/findings.md) | One of twelve predictions from 283 planets passed. [A misplaced transit mask](clockwork/findings.md) explains it. Adding only dimmings made 8/12 control stars pass. |
 | [Did Kepler see the same peaks?](precedent/findings.md) | Four tests failed. An eclipse mask blocked the fifth. All four testable simulated signals passed at the original brightness. |
 
@@ -103,7 +104,6 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Stellar encounters](encounters/protocol.md) compare infrared excess at both stars before and after a close passage.
-- [Four pulsation periods](modes/forecast.md) must predict the relative velocity of two stars.
 - [Shared optical clocks](restclocks/protocol.md) compare repeated pairs of eclipses after correcting for stellar velocities.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
