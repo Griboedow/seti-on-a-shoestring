@@ -1,9 +1,10 @@
 """Compute orbital coverage bounds, without reading any observed radio power."""
 from archive import *
+from reproducibility.frozen_inputs import locked_sha256
 from bank.basis import parameters,iter_batches,predict,KEYS,TIMES
 
 def sha(path):
-    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n",b"\n")).hexdigest()
+    return locked_sha256(path)
 
 def tracks():
     n=len(parameters())

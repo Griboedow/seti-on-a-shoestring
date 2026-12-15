@@ -1,8 +1,8 @@
 """Matched filter on the released intensity filterbanks. No model selection here."""
-import datetime as dt,time,sys,json,traceback
+import time,sys,json,traceback
 from pathlib import Path
 import numpy as np,pandas as pd,h5py
-from fetch import CACHE,ROOT,DEADLINE,stamp
+from fetch import CACHE,ROOT,stamp
 LAGS=np.arange(15,61)
 OUT=CACHE/'projections'
 def projection(p):
@@ -98,7 +98,7 @@ def main():
             except Exception:
                 traceback.print_exc()
                 failed.add(name)
-        if not watch or not todo or dt.datetime.now(dt.timezone.utc)>=DEADLINE:
+        if not watch or not todo:
             break
         if (ROOT/'fetch.log').exists() and ' complete ' in (ROOT/'fetch.log').read_text()[-100:]:
             break

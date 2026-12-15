@@ -84,7 +84,7 @@ def main():
     loc.mkdir(exist_ok=True)
     tag=file_hash(__file__)[:10]
     while not (ROOT/"late.json").exists():
-        if "--watch" not in sys.argv or datetime.now(timezone.utc)>=datetime(2026,12,15,23,0,tzinfo=timezone.utc):
+        if "--watch" not in sys.argv:
             raise SystemExit("Waiting for unmodified data")
         time.sleep(60)
     p=json.loads((ROOT/"late.json").read_text())

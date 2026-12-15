@@ -1,7 +1,6 @@
 """Fetch only the 73 different nights specified in the published manifest."""
 from sample_repeat import *
 import sys,time,json,requests
-from datetime import datetime,timezone
 sys.path.insert(0,str(DOP))
 import fetch
 fetch.DATA=ROOT/'scratch'/'spectra'
@@ -19,7 +18,6 @@ def run():
     for rep in range(3):
         for r in q.itertuples():
             if fetch.path(r).exists():continue
-            if '--campaign' in sys.argv and datetime.now(timezone.utc)>=datetime(2026,12,16,0,0,tzinfo=timezone.utc):return
             start=time.monotonic()
             try:fetch.get(s,r)
             except Exception as e:

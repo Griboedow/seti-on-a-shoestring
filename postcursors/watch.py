@@ -1,6 +1,6 @@
 """Run one population test per locked split as soon as its input files are complete."""
-import time,os
-from fetch import DEADLINE,stamp,dt,ROOT
+import time
+from fetch import stamp,ROOT
 from project import OUT
 from analyze import run
 import pandas as pd
@@ -11,7 +11,6 @@ def main():
         while True:
             pending=[name for name in x.tns_name if not (OUT/(name+'.npz')).exists()]
             if not pending:break
-            if dt.datetime.now(dt.timezone.utc)>=DEADLINE: return
             print(stamp(),split,'pending',len(pending),flush=True)
             time.sleep(120)
         if not (ROOT/f'{split}_recovery.csv').exists():

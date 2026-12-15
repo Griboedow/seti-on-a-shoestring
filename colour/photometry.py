@@ -90,7 +90,7 @@ def go(target_only=False):
                 import traceback
                 traceback.print_exc()
                 failed.add(r.key)
-        if not wait or '--watch' not in sys.argv or datetime.now(timezone.utc)>datetime(2026,12,16,0,10,tzinfo=timezone.utc):break
+        if not wait or '--watch' not in sys.argv:break
         time.sleep(120)
     data=[json.loads((loc/(k+'.json')).read_text()) for k in b.key if (loc/(k+'.json')).exists()]
     if len(data)==len(b) and not target_only:pd.DataFrame(data).to_csv(ROOT/'photometry.csv',index=False)

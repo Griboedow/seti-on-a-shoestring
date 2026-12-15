@@ -3,6 +3,8 @@ import numpy as np,pandas as pd,sys,json,hashlib,warnings
 from scipy import ndimage as ndi
 from pathlib import Path
 from fetch import ROOT,SCR,path
+sys.path.insert(0,str(ROOT.parent))
+from reproducibility.frozen_inputs import locked_sha256
 C=299792.458
 STEP=1.0 # km/s grid
 SCALE=256
@@ -13,7 +15,9 @@ MASK=np.ones(N,bool)
 for lo,hi in [(5295,5345),(5863,5965),(6260,6340),(6450,6615)]:
     MASK[(WAVE>=lo)&(WAVE<=hi)]=False
 def label(name):return name.replace(' ','_')
-def digest(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def digest(p):
+    # The archived HARPS tables used CRLF even when a checkout uses LF.
+    return locked_sha256(p, csv_crlf=True)
 def ingredients():
     return {f:digest(ROOT/f) for f in ('stack.py','test.py','orbits.csv','selection.csv')}
 def data_for(planet,split):

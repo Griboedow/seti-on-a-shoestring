@@ -14,6 +14,6 @@ For example, one radio line predicted another **61 MHz away**. The second line l
 
 ## Reproduce a test
 
-Start with the linked report and its data. Run scripts from their study directory in an isolated [Python environment](requirements.txt). Archive downloads can be large. Original data terms apply.
+Start with the linked report and its data. Run scripts from their study directory in an isolated [Python environment](requirements.txt). Archive downloads can be large. Original data terms apply. Run `python reproducibility/verify.py` to check the archived inputs and [exact script revisions](reproducibility/frozen_inputs.py) accepted for replay.
 
 Plans document the order of our work. The initial local commits were prepared for publication with a GitHub email alias and two source catalogs excluded. Their order and timestamps were preserved.

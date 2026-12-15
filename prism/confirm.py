@@ -56,7 +56,6 @@ def run():
     assert json.loads(cs.LOCK.read_text())==cs.fingerprints()
     while not (ROOT/'manifest.csv').exists():
         if '--watch' not in sys.argv:raise RuntimeError('Run retrieve.py first')
-        if datetime.now(timezone.utc)>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):return
         time.sleep(120)
     manifest=pd.read_csv(ROOT/'manifest.csv')
     sel=pd.read_csv(ROOT/'selection.csv')

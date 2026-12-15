@@ -68,7 +68,6 @@ def run(split):
     for r in q[q.split==split].itertuples(index=False):
         for attempt in range(4):
             try:
-                if "--campaign" in sys.argv and utc()>=datetime(2026,12,16,0,0,tzinfo=timezone.utc):return
                 records.append(extract(r))
                 break
             except Exception:

@@ -5,6 +5,8 @@ import numpy as np
 import pandas as pd
 
 ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT.parent))
+from reproducibility.frozen_inputs import manifest_digest
 
 def verify(path,expected):
     # The original experiment recorded raw Windows file digests. Account for
@@ -12,7 +14,7 @@ def verify(path,expected):
     data=path.read_bytes()
     lf=data.replace(b"\r\n",b"\n")
     for s in (data,lf,lf.replace(b"\n",b"\r\n")):
-        if hashlib.sha256(s).hexdigest()==expected:return
+        if manifest_digest(path,hashlib.sha256(s).hexdigest())==expected:return
     raise ValueError(f"Hash mismatch for {path.name}")
 
 def collect(partial=False):

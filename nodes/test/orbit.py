@@ -13,7 +13,8 @@ SCR.mkdir(exist_ok=True)
 NODES = HERE.parent
 RELAY = NODES.parent/"relay"
 sys.dont_write_bytecode = True
-sys.path[:0] = [str(NODES),str(RELAY)]
+sys.path[:0] = [str(NODES),str(RELAY),str(NODES.parent)]
+from reproducibility.frozen_inputs import locked_sha256
 import model as survey
 from dynamics import System, STARS, R_EARTH, FITS, align
 from response import PRED, CAT, Response, beam
@@ -36,7 +37,7 @@ def write(data,path):
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes().replace(b"\r\n",b"\n")).hexdigest()
+    return locked_sha256(path)
 
 
 def lock():

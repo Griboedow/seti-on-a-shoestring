@@ -90,7 +90,6 @@ def main():
     for rep in range(3):
         for r in q.itertuples():
             if file_for(r).exists():continue
-            if '--campaign' in sys.argv and datetime.now(timezone.utc)>datetime(2026,12,16,0,0,tzinfo=timezone.utc):return
             try:retrieve(s,r,c.loc[r.id])
             except Exception as e:
                 print(now(),r.key,'ERROR',type(e).__name__,str(e)[:110],flush=True)

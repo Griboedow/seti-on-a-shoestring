@@ -112,6 +112,5 @@ def main():
                     for k in MODELS[p.pl_name]:
                         if not output(p,k,'injections').exists():recovery(p,k,841370+i)
         if not pending or '--watch' not in sys.argv:break
-        if datetime.now(timezone.utc)>=datetime(2026,12,16,0,20,tzinfo=timezone.utc):break
         time.sleep(150)
 if __name__=='__main__':main()

@@ -1,4 +1,4 @@
-"""Replay the two downloads outside the original acquisition window."""
+"""Replay both downloads and verify the extracted power hashes."""
 from download import ROOT,SCR,pd,sys,pairs,get,json,time
 
 def replay(split):

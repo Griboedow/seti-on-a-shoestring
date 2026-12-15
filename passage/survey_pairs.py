@@ -1,10 +1,12 @@
 """Rank early orbital clocks, save predicted dates and check eight untouched schedules."""
 from pairs import *
-import json,hashlib,time
+import json,hashlib,sys,time
+sys.path.insert(0,str(ROOT.parent))
+from reproducibility.frozen_inputs import locked_sha256
 from datetime import datetime,timezone
 
 def sha(path):
-    return hashlib.sha256((ROOT/path).read_bytes().replace(b'\r\n',b'\n')).hexdigest()
+    return locked_sha256(ROOT/path)
 
 def inputs():
     return {f:sha(f) for f in ['protocol.md','schedules.csv','pairs.py','clocks.py','survey_pairs.py',
@@ -76,7 +78,7 @@ def run(split,watch=False):
                 print(utc().isoformat(timespec='seconds'),split,kic,len(pending)-1,flush=True)
             pending.remove(kic)
         if pending:
-            if not watch or utc()>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):return
+            if not watch:return
             time.sleep(120)
     assert meta==inputs()
     rows=[];ev=[]

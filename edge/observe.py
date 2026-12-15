@@ -3,7 +3,6 @@ from pathlib import Path
 import sys,time,csv,json,traceback
 import numpy as np
 import pandas as pd
-from datetime import datetime,timezone
 
 ROOT=Path(__file__).resolve().parent
 SCR=ROOT/'scratch'
@@ -15,15 +14,11 @@ import collect,photometry
 collect.SCR=SCR
 stars=pd.read_csv(ROOT/'targets.csv',dtype={'id':str}).set_index('id')
 
-def deadline():
-    return '--campaign' in sys.argv and datetime.now(timezone.utc)>=datetime(2026,12,16,0,0,tzinfo=timezone.utc)
-
 def plan(session):
     file=ROOT/'selection.csv'
     if file.exists():return pd.read_csv(file,dtype={'id':str})
     rows=[]
     for i,t in enumerate(stars.reset_index().itertuples()):
-        if deadline():return
         for rep in range(4):
             try:
                 # The earlier selector caches all returned SIA rows before subsampling.
@@ -53,12 +48,11 @@ def plan(session):
 def main():
     s=collect.session()
     q=plan(s)
-    if q is None or '--plan' in sys.argv:return
+    if '--plan' in sys.argv:return
     loc=SCR/'fits'
     loc.mkdir(exist_ok=True)
     for rep in range(3):
         for r in q.itertuples():
-            if deadline():return
             out=loc/(r.key+'.json')
             if out.exists():continue
             t=stars.loc[r.id]

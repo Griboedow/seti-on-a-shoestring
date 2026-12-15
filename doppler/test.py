@@ -1,6 +1,5 @@
 """Lock every early peak prior to reading that planet's later spectra."""
 from stack import *
-from datetime import datetime,timezone
 import time,traceback
 RESULT=ROOT/'results'
 RESULT.mkdir(exist_ok=True)
@@ -74,7 +73,6 @@ def monitor():
                     failed.add(key)
                     break
         if not pending or '--watch' not in sys.argv:break
-        if datetime.now(timezone.utc)>=datetime(2026,12,16,0,20,tzinfo=timezone.utc):break
         time.sleep(120)
     print('Completed observer. Failed',sorted(failed),flush=True)
 if __name__=='__main__':monitor()

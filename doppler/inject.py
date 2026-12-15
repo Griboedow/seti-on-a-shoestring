@@ -1,7 +1,6 @@
 """Injection/recovery benchmark, run only after both time splits are scored."""
 from stack import *
 from test import fn,RESULT
-from datetime import datetime,timezone
 import time,traceback
 AMPLITUDES=np.array([.002,.005,.01,.02,.05,.10,.20,.50])
 def proposals(seed):
@@ -83,6 +82,5 @@ def run():
                 traceback.print_exc()
                 failed.add(i)
         if not pending or '--watch' not in sys.argv:break
-        if datetime.now(timezone.utc)>=datetime(2026,12,16,0,20,tzinfo=timezone.utc):break
         time.sleep(150)
 if __name__=='__main__':run()

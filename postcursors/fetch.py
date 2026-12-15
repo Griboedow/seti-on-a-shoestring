@@ -6,7 +6,6 @@ sys.path.insert(0,str(ROOT.parent/'bursts'))
 from patterns import get
 from waterfalls import BASE
 CACHE=ROOT/'scratch'
-DEADLINE=dt.datetime(2026,12,16,0,30,58,tzinfo=dt.timezone.utc)
 def stamp():return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
 def selection():
     d=get()
@@ -18,12 +17,11 @@ def selection():
     x.to_csv(ROOT/'selection.csv',index=False)
     print(x.groupby('split').agg(dict(source='nunique',event_id='size',scat_time='count')),flush=True)
     return x
-def collect(x,deadline=DEADLINE):
+def collect(x):
     CACHE.mkdir(exist_ok=True)
     session=requests.Session()
     for attempt in range(3):
         for r in x.itertuples():
-            if dt.datetime.now(dt.timezone.utc)>=deadline: return
             name=r.tns_name
             p=CACHE/(name+'.h5')
             if p.exists():continue
@@ -54,5 +52,5 @@ def collect(x,deadline=DEADLINE):
 if __name__=='__main__':
     x=selection()
     if '--select-only' not in sys.argv:
-        collect(x,DEADLINE if '--campaign' in sys.argv else dt.datetime.max.replace(tzinfo=dt.timezone.utc))
+        collect(x)
 

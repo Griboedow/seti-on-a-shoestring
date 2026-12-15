@@ -1,6 +1,5 @@
 """Calibrate velocity signs using independent Earth and stellar absorption features."""
 from stack import *
-from datetime import datetime,timezone
 import time
 BANDS={'stellar':(5164.,5187.),'oxygen':(6867.,6888.)}
 GRID=np.arange(-60,81)/50.
@@ -74,6 +73,5 @@ def main():
             out=pd.concat(ready,ignore_index=True)
             out.to_csv(ROOT/'frame_checks.csv' if len(out)==40 else SCR/'frames_partial.csv',index=False)
         if len(ready)==20 or '--watch' not in sys.argv:break
-        if datetime.now(timezone.utc)>datetime(2026,12,16,0,15,tzinfo=timezone.utc):break
         time.sleep(150)
 if __name__=='__main__':main()

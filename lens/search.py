@@ -144,7 +144,6 @@ def main():
         if not all(file_for(r).exists() for r in obs.itertuples()):
             if '--wait' not in sys.argv:continue
             while not all(file_for(r).exists() for r in obs.itertuples()):
-                if (Time.now().mjd>Time('2026-12-16T00:26:00').mjd):return
                 time.sleep(120)
         out,detail,score=one(t,obs)
         pd.DataFrame(out).to_csv(p.with_suffix('.csv'),index=False)

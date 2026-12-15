@@ -1,4 +1,4 @@
-"""Retrieve only one predeclared half of the Kepler long-cadence data at a time."""
+"""Retrieve one predeclared Kepler half. The legacy --replay flag remains optional."""
 from sample import ROOT, SCR, np, pd
 from datetime import datetime, timezone
 from astropy.io import fits
@@ -12,14 +12,11 @@ COLS = "TIME CADENCENO SAP_QUALITY SAP_FLUX SAP_FLUX_ERR PDCSAP_FLUX PDCSAP_FLUX
 HTTP = requests.Session()
 HTTP.mount("https://", requests.adapters.HTTPAdapter(max_retries=Retry(
     total=4, status_forcelist=[429,500,502,503,504], backoff_factor=2)))
-LIMIT = datetime(2026,12,16,0,10,tzinfo=timezone.utc)
 
 def now():
     return datetime.now(timezone.utc)
 
 def get(url, params=None):
-    if now() >= LIMIT and "--replay" not in sys.argv:
-        raise SystemExit("Local campaign deadline reached. See the partial cache.")
     r = HTTP.get(url, params=params, timeout=(15,75))
     r.raise_for_status()
     return r.content

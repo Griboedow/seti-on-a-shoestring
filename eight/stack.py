@@ -7,6 +7,7 @@ ROOT=Path(__file__).resolve().parent
 SCR=ROOT/'scratch'
 sys.path.insert(0,str(ROOT.parent))
 from velocities.model import frequency_ratio
+from reproducibility.frozen_inputs import locked_sha256
 FRAMES=('system','star','b','c')
 CENTER=1420495000.
 STEP=1.4
@@ -78,7 +79,7 @@ def row_score(z,first,channel,ratios,grid=GRID):
     assert start>=0 and stop<len(z)
     f=correlate1d(z[start:stop],h,mode='constant')
     return np.interp(ix-start,np.arange(len(f)),f).astype('f4')
-def file_hash(p):return hashlib.sha256(Path(p).read_bytes().replace(b'\r\n',b'\n')).hexdigest()
+def file_hash(p):return locked_sha256(p)
 def inputs():
     return {s:file_hash(ROOT/s) for s in ['archive.csv','headers.csv','stack.py','protocol.md','experiment.py',
         '../velocities/fit.json','../velocities/model.py','../velocities/core.py','../velocities/astrometry.csv','coverage.csv']}

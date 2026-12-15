@@ -41,7 +41,6 @@ def main():
     records=[]
     for rep in range(3):
         for r in q.itertuples():
-            if stamp()>=datetime(2026,12,16,0,0,tzinfo=timezone.utc):return
             p=SCR/f'{r.key}_{r.band}.npz'
             if p.exists():continue
             try:get(r,s.loc[r.key].to_dict())

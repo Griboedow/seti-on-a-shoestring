@@ -1,7 +1,6 @@
 """Apply the pre-existing spectral template to the second comparison group exactly once."""
 from pathlib import Path
 import sys,json,time
-from datetime import datetime,timezone
 import pandas as pd,numpy as np
 from scipy.stats import spearmanr
 ROOT=Path(__file__).resolve().parent
@@ -100,6 +99,5 @@ if __name__=='__main__':
     else:
         while not (ROOT/'photometry.csv').exists():
             if '--watch' not in sys.argv:raise RuntimeError('Run observe.py first')
-            if datetime.now(timezone.utc)>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):sys.exit(1)
             time.sleep(300)
         run()

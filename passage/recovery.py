@@ -57,7 +57,7 @@ def sensitivity(watch):
                 print(utc().isoformat(timespec='seconds'),r.kic,len(ready)+1,flush=True)
             ready.append(r.kic)
         if len(ready)==len(cases):break
-        if not watch or utc()>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):return
+        if not watch:return
         time.sleep(150)
     assert meta==dict(inputs=inputs(),code=sha('recovery.py'))
     d=pd.DataFrame([x for k in cases.kic for x in json.loads((folder/f'{k}.json').read_text())])

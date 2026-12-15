@@ -3,10 +3,11 @@ from model import *
 from datetime import datetime,timezone
 from itertools import combinations
 import hashlib,sys,time
+sys.path.insert(0,str(ROOT.parent))
+from reproducibility.frozen_inputs import locked_sha256
 
 def digest(p):
-    data=(ROOT/p).read_bytes().replace(b"\r\n",b"\n")
-    return hashlib.sha256(data).hexdigest()
+    return locked_sha256(ROOT/p)
 
 def inputs():
     return {f:digest(f) for f in ["model.py","survey.py","protocol.md","planets.csv","mask.csv","fetch.py"]}
@@ -58,7 +59,7 @@ def run(split,watch=False):
                 print(when().isoformat(timespec="seconds"),split,kic,len(s),sum(v["eligible"] for v in s),flush=True)
             todo.remove(kic)
         if not todo and (ROOT/f"{split}_files.csv").exists():break
-        if not watch or when()>=datetime(2026,12,16,0,20,tzinfo=timezone.utc):
+        if not watch:
             print("Outstanding hosts",len(todo))
             return
         time.sleep(60)

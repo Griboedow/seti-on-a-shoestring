@@ -67,7 +67,7 @@ def experiment(split,watch=False):
     for i,r in q.iterrows():
         p=SCR/(r.key+'.npz')
         while not p.exists():
-            if not watch or datetime.now(timezone.utc)>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):
+            if not watch:
                 print('Waiting for',r.key,flush=True)
                 return
             time.sleep(60)

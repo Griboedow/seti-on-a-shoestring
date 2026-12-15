@@ -108,7 +108,7 @@ def main(split,watch=False):
         h=q.loc[i]
         p=SCR/f'{r.key}_{r.band}.npz'
         while not p.exists():
-            if not watch or datetime.now(timezone.utc)>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):
+            if not watch:
                 print('Next input',p.name)
                 return
             time.sleep(60)

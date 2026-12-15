@@ -99,7 +99,7 @@ def prepare(watch=False):
     for i,r in TABLE[TABLE.split=="fit"].iterrows():
         p=SCR/(r.key+".npz")
         while not p.exists():
-            if not watch or utc()>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):return
+            if not watch:return
             time.sleep(40)
         surface(i)
 

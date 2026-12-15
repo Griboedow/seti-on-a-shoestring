@@ -47,7 +47,7 @@ def main():
     tracks=forecast16(q)
     records=[];dates=[];old=[];new=[]
     while not (ROOT/"manifest_last.csv").exists():
-        if "--watch" not in sys.argv or datetime.now(timezone.utc)>=datetime(2026,12,16,0,10,tzinfo=timezone.utc):
+        if "--watch" not in sys.argv:
             raise SystemExit("Waiting for last integrations")
         time.sleep(45)
     for band in [0,1]:

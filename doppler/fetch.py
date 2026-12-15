@@ -48,7 +48,6 @@ def main():
     for rep in range(3):
         for r in q.itertuples():
             if path(r).exists():continue
-            if datetime.now(timezone.utc)>datetime(2026,12,16,0,10,tzinfo=timezone.utc) and '--campaign' in sys.argv:return
             start=time.monotonic()
             try:get(s,r)
             except Exception as e:

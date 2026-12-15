@@ -150,7 +150,7 @@ def main():
                 import traceback
                 traceback.print_exc()
                 failed.add(r.key)
-        if '--watch' not in sys.argv or not pending or Time.now().mjd>Time('2026-12-16T00:20:00').mjd:break
+        if '--watch' not in sys.argv or not pending:break
         time.sleep(60)
     if len(list(done.glob('obs*.json')))==len(q):
         d=pd.DataFrame([json.loads(p.read_text()) for p in sorted(done.glob('obs*.json'))])

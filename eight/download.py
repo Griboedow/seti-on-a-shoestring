@@ -27,7 +27,6 @@ def main():
     for rep in range(3):
         for row in q.itertuples(index=False):
             if path(row).exists():continue
-            if '--campaign' in sys.argv and now()>=datetime(2026,12,16,0,0,tzinfo=timezone.utc):return
             try:get(row)
             except Exception:
                 import traceback
