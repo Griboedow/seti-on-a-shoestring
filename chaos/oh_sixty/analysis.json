@@ -1,0 +1,20 @@
+{
+  "../maser_phase_control/A_HIP9480.npz": "3bc1b977d9d7c07eeeea6f79c0db2e357d3dfe1fa5f868f87131186fd710f85e",
+  "../maser_phase_control/A_W3.npz": "7a2f24b3f3a49254c23d290b42ea8d9888f6415f159658fe16e807beaf579b32",
+  "../maser_phase_control/B_HIP9480.npz": "68dc76127d228152b3f47b6eccea8b0343f0ac535e965c5d4ce51cf603b61cb1",
+  "../maser_phase_control/B_W3.npz": "757893a83140ded4c9b762856ac9c27a6e082317aa02d3f8e562fb70e4d36f20",
+  "../maser_phase_control/C_HIP9480.npz": "6315d9141cc2d6962b5bad02d62d9a4bda061b2a6903f4c133e10ebc091e1f99",
+  "../maser_phase_control/C_W3.npz": "f888f0177766bfcb6946444bfb4e0b13aa5003ef73312cb84a277e80796bac1e",
+  "../maser_phase_control/geometry.csv": "2f067e485f08aeb40544dbba4f5b45495a3469be9413b57e8396a5a93b188146",
+  "../polarization_angle/A_HIP9480_ranges.csv": "ba453ccd5ad2ae1aec3c32654f083633d98ca9563008784e44ce67484b943c98",
+  "../polarization_angle/A_W3_ranges.csv": "74a23b553df23d5813d84ab54833854011156e11425bfa86f2fd98f0c4b6ea2d",
+  "../polarization_angle/B_HIP9480_ranges.csv": "edeadbcd076afbd3e0c941bf99ee7429857f157b20fa0b8670a58ca04e6524c4",
+  "../polarization_angle/B_W3_ranges.csv": "0f57358bc931672c50dbc65ce52f5ec991530c23805f48cdeb6b3ce2bd57ee32",
+  "../polarization_angle/C_HIP9480_ranges.csv": "217994114fb268190622c0af96da4508a83fe3d27c7157c3880228dd24fffbd2",
+  "../polarization_angle/C_W3_ranges.csv": "874b1fc7e501ef185d7b1258b50175070c8f9c2f1a63bca8d27a53f1e9bc314f",
+  "../repeat_sky/W3_controls.csv": "b251b4b75b3107da9d2387329f0f062c398e0de5fda7863827fe8eb80a41537f",
+  "plan.json": "680e59d0c95b8881f5f02a271045d29729fc6b9fce17a6c5db7761707e6db271",
+  "run.py": "a789b809ec414f4c95baf84e403ee1d04c68411eee40ae3a9cb1838c11dca6c3",
+  "test_lag.py": "8a2d98b64011b8845e7744fe99ba0a41407fc76b23754843b87aabc96f3e61e0",
+  "windows.py": "7d1d75204c1d9605723ac2234b14ec0b1d0acec4a9037da150b73ad585011751"
+}

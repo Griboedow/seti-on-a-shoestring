@@ -1,0 +1,12 @@
+{
+  "analysis.json": "2b13ec2a10ea75486320d182619cad1daabee1f3675bd17ed712cfbe25d1a3b9",
+  "channels.npz": "a8457915b5736678af9eb5d71346fc67be307d8c4b2ba51e3c758eeca57443eb",
+  "coincidence.csv": "1fd4d2334670970302f0db7921584306f9989ef966155cf6cac2fbb29f05d426",
+  "heldout.csv": "770b4a3639ee11cd85b6f60ab1c8c9da42d267a4dab1d78319df3c82f7c7f3c8",
+  "old_scores.csv": "fa2f6ce9ca137189f1d22dac76cc11a7b45335550a64b3f7fc8f9b1d1880643f",
+  "quality.csv": "f15648286ae459817545e91080bd4254e594aeafca0ec7278b50439f54c70ce1",
+  "ranges.csv": "c5c424c80a4315fa7212e6aa6d4e04dab16f705f1c770a85e43c41f34c953f0b",
+  "sensitivity.csv": "a57fc1d903c9710aecaf03661bb9240c85c2bf9ef2e3bdde2a4ff26afdd8f531",
+  "trials.csv": "841e2a110ea75dbae5ec834dadbbf78fd4b7ee6ce5679fe10e93987df50364db",
+  "visits.csv": "81b1de5a8aedfe92d2d716500989b721706422a196b9e3c06f2cc6faa6416dce"
+}

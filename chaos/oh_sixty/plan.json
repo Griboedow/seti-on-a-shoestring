@@ -1,0 +1,11 @@
+{
+  "../maser_phase_control/capture.py": "3b0286005bddd9dbae9c3319e11b9855093fa311fbc0dd6157acd20cf1c96376",
+  "../maser_targets/source.py": "3ebac6c61e83c9cc556d4c4cfe30a3550aff36ad98701634afe682b5719aa8aa",
+  "../polarization_angle/files.csv": "c0a9f08aa74bfc2e4ad45e6a3ec02f596a27efbec78e7e6b815346abb541580a",
+  "../repeat_link/lag.py": "09286867e6cef10eca996bd46ff17db00f7630ea12931b69a94de5280e14c247",
+  "../repeat_sky/W3_sky.csv": "b74b8a69a78b6e44e3ec92c083f69cf44d27bbf69c3793bdf178a6920b08627d",
+  "../repeat_sky/phases.py": "be52ec90e47fdb4e535fc0ca5f2723b80f85020271872ffa9050ee6b2fa33db4",
+  "blocks.py": "de5d06cb2425cbf1a54eebd43998937818cc630f21c0704dfa0c8c6a299ffff6",
+  "files.csv": "d30dac760b75e1cb5af47f47509fd28e7c191d2293fa3b64feae3b194b8fea00",
+  "protocol.md": "0f17e6c9fb6c69cb35cb865397d2899e4e2f7716afe672c45b806f7652f2cb55"
+}

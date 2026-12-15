@@ -1,0 +1,16 @@
+{
+  "feasible": 11,
+  "minimum": 2,
+  "neighbors": 8,
+  "ties": 1,
+  "words": [
+    0,
+    1,
+    5,
+    4,
+    6,
+    7,
+    3,
+    2
+  ]
+}

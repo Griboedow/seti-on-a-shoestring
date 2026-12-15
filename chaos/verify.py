@@ -150,7 +150,8 @@ def main():
                    "permutation", "pump_memory", "parkes_count", "sample_gate", "gate_stars",
                    "mv_gate", "word_clock", "uv_gate", "qcl_light", "qcl_bits",
                    "repeat_link", "repeat_sky", "hand_reference", "phase_rounding",
-                   "resolved_gate", "arrival_gate", "longitude_clock"))
+                   "resolved_gate", "arrival_gate", "longitude_clock", "oh_sixty",
+                   "spatial_phase", "spatial_control"))
     suites.append(("gate_stars", ["pulsations.py"]))
     suites.append(("qcl_bits", ["check_fusion.py"]))
     for folder, args in suites:

@@ -4,7 +4,7 @@
 
 ## What physical conditions would make the design useful?
 
-[Compare eleven possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+[Compare twelve possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
 
 | Requirement | Observable check and limitation |
 |---|---|
@@ -13,6 +13,7 @@
 | A response that persists after a short command | An [excitable laser](controlled_response/README.md) fired 250 ps after 366/500 strong inputs and 0/500 weak ones. Reading two closer levels directly at the input worked better. |
 | Information after a digital input ends | A [pumped fiber laser](pump_memory/README.md) distinguished the two runs with 97.7% mean accuracy just after the pulse at 43 kHz. A linear readout gave 98.9%, and the pre-pulse reference already gave 93.7%. |
 | An irregular carrier and a locally driven reference | In a [published chaotic laser link](qcl_bits/README.md) subtracting analog signals gave 12 errors in 191 bits. Every fixed rule using both published local bits made at least 75. [Minimizing the residual](qcl_light/README.md) was a poor way to choose the reference gain. |
+| A receiver confined to one direction | A [switching radio reflector](spatial_phase/README.md) preserved 97–100% of bits on axis. [Ordinary switching schedules](spatial_control/README.md) reproduced the modeled angular contrast. |
 | A known starting state and a readout before uncertainty dominates | A [complex voltage recording](return_phase/README.md) in the Voyager 1 direction preserved short-term phase. All 64 synthetic signs were read correctly, with unchanged instantaneous power. The signal was an engineering control. |
 | Enough gain before the useful forecast expires | [A synthetic input of ±0.352°](phase_window/README.md) grew to ±90° in eight phase doublings. All 120 overlapping phase pairs supported both signs at that delay. At twelve steps uncertainty erased the guarantee. The same linear gain worked equally well. |
 | A persistent choice of paths discernible despite calibration changes | [76 balanced sets](return_optical/README.md#two-forecasts) of four-point orderings hide a restriction from every three-point projection. No set repeated under the test conditions. Ordinary periodic sources can have the same four-point statistics. |
@@ -31,6 +32,8 @@ The strongest evidence for different parts of a possible channel occurs in diffe
 | Accreting binaries | [18 X-ray systems](accretion/README.md) supplied intensity modulation phase in three bands. Vela X-1 retained its known 8.965-day orbital cycle and relative phase. | No phase-dependent brightness rule transferred across the three epochs. Electric-field phase is unavailable in these data. |
 
 A [repeat search on all four classes](repeat_sky/README.md) found a 336 µs delay in three bursts of FRB 20220912A. The first 44 cycles never predicted the next 44 across frequency sets. Smooth random rotations also triggered the original search. The classes have different sensitivity limits and cannot be combined into a population bound. The radio exposure totals below refer to the stellar intensity surveys.
+
+Two later W3(OH) stretches preferred the same 2.684 s delay. [Nine new stretches](oh_sixty/README.md) failed to reproduce either the delay or its phase pattern.
 
 ## Does a natural amplifier or polarization supply a second measurement?
 

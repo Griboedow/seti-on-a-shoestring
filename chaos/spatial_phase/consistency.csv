@@ -1,0 +1,12 @@
+setup,mode,deg,arcs,width_deg,symbol_disagreement,bit_disagreement,old,rank,symbol_pass,bit_pass
+1,fixed,20,1,37.9045928859,0,0,0,1,True,True
+1,fixed,40,1,40.79872819301,0,0,0,1,True,True
+1,mixed,0,1,18.30709926141,0,0,0,1,True,True
+1,mixed,20,1,0.106212560067,0,0,251,0.001666666666667,True,True
+1,mixed,40,1,0.1091907329207,0,0,144,0.001666666666667,True,True
+2,fixed,0,1,43.90024872748,0,0,0,1,True,True
+2,fixed,20,1,29.88202254769,0,0,0,1,True,True
+2,fixed,40,1,30.69405086017,0,0,0,1,True,True
+2,mixed,0,1,0.7765270705451,0,0,30,0.001666666666667,True,True
+2,mixed,20,1,0.4970038939915,1,1,617,0.001666666666667,True,True
+2,mixed,40,1,0.08668334699824,0,0,187,0.001666666666667,True,True
