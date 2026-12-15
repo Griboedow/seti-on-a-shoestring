@@ -1,0 +1,38 @@
+{
+  "B1": {
+    "archive": "d96879c26d2f017debe7b3da55aa44bde50bd5a3551bd6986d406bab6a8a6804",
+    "burst": "B1",
+    "dtype": "float32",
+    "member": "B1.0p6.rb.npy",
+    "sha256": "6bcaf8c3265a9f588daeb006191ef64421a61af717eda2949d859d2a9cf8e2db",
+    "shape": [
+      4,
+      128,
+      31250
+    ]
+  },
+  "B2": {
+    "archive": "d96879c26d2f017debe7b3da55aa44bde50bd5a3551bd6986d406bab6a8a6804",
+    "burst": "B2",
+    "dtype": "float32",
+    "member": "B2.0p6.rb.npy",
+    "sha256": "4a08c7bfdfa448b4d7baf4012bacf4980dd1f960d6a445451b0379e8867a147d",
+    "shape": [
+      4,
+      128,
+      31250
+    ]
+  },
+  "B3": {
+    "archive": "d96879c26d2f017debe7b3da55aa44bde50bd5a3551bd6986d406bab6a8a6804",
+    "burst": "B3",
+    "dtype": "float32",
+    "member": "B3.0p6.rb.npy",
+    "sha256": "7580aabde908fb2961ce8e73103667611c9015c882f8f96513e4a43387a05055",
+    "shape": [
+      4,
+      128,
+      31250
+    ]
+  }
+}

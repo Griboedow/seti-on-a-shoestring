@@ -144,7 +144,8 @@ def main():
                    "polarization_clock", "line_polarization", "xray_pulses", "scintillation",
                    "clock_phase", "polarization_angle", "parallel_reference", "laser_control",
                    "reference_age", "differential_tail", "pilot_budget", "path_geometry",
-                   "band_diversity", "phase_magnitude", "phase_repeats", "controlled_response"))
+                   "band_diversity", "phase_magnitude", "phase_repeats", "controlled_response",
+                   "source_phase"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()
