@@ -233,6 +233,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Does the infrared light rise during optical dips?](reprocess/README.md) | In 49 of 56 events both infrared bands faded. Two simultaneous rises above 2% occurred at different young stars. Neither repeated. |
 | [Does an eclipse dim one infrared band and brighten another?](reversal/findings.md) | None of 1,911 systems reached 2.5% in both bands against both shoulders. Sampling hid most injected signals. |
+| [Does the colour change on only one side of the orbit?](oneside/findings.md) | None of 12 binary forecasts repeated. Of 99 early threshold crossings, just four kept the sign and size. All missed the phase. |
 | [Do changes at 4.6 and 12 µm predict individual 22 µm scans?](difference/findings.md) | Of 10,772 stars, none of the 12 forecasts passed. The best ordering weakened after accounting for detector position. |
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
@@ -270,5 +271,5 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
-- [One side of an orbit](oneside/protocol.md) tests whether infrared colour changes at a predictable orbital phase while staying fixed on the opposite side.
+- [Ground exposures](groundbeam/protocol.md) test whether a sustained TESS flare can be missing at Palomar.
 - [Two spacecraft](parallax/protocol.md) tests how much light from a Gaia flare should reach TESS.
