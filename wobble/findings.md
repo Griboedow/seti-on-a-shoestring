@@ -23,6 +23,8 @@ The early coefficients were fixed for the later visits. The later data supplied 
 
 ## How heavy is the unseen companion?
 
+**Update.** A [second reduction with a model of the white dwarf spectrum](../photocentre/findings.md) allows a larger optical contribution than the three examples below. It gives about 7.3% of the G light and a mass of 0.804 solar masses under the hydrogen-atmosphere assumption. Both reductions use the same Gaia observations.
+
 Fitting all 114 visits with the four orbital coefficients free gives projected semiaxes of **0.374 and 0.325 mas**. The two phase vectors are 88.54° apart. Purely from the axis ratio this gives a folded inclination of 29.6° for a circular orbit. The ratio alone is sensitive to small errors in both axes.
 
 The radial velocities supply another constraint. The visible star's semimajor axis times sin(i) is 0.0035702 AU. If the companion contributes a light fraction β in Gaia G and a mass fraction B, the photocentre orbit is smaller than the visible star's by the factor 1 − β/B. We fit both senses of rotation and allow parallax and orbital scale to vary together. We use 0.27 ± 0.01 solar masses for the M dwarf from [O’Brien et al. (2026)](https://doi.org/10.1093/mnras/stag1195).
