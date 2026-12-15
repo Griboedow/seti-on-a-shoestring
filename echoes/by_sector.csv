@@ -1,0 +1,30 @@
+name,lag_min,half,sector,n,score
+Proxima Centauri,-92,early,11,13,1.88175324
+Proxima Centauri,-92,early,12,15,1.48022072
+Proxima Centauri,-92,late,38,6,0.913903321
+Proxima Centauri,-92,late,65,5,3.42320203
+Proxima Centauri,-92,new,99,1,0.612307656
+Proxima Centauri,-92,new,100,8,-1.00136937
+Proxima Centauri,-92,new,101,21,0.236638794
+Proxima Centauri,-92,new,102,10,2.16103499
+Proxima Centauri,92,early,11,13,0.462990651
+Proxima Centauri,92,early,12,15,2.39529322
+Proxima Centauri,92,late,38,6,-1.86448532
+Proxima Centauri,92,late,65,5,1.40875082
+Proxima Centauri,92,new,99,1,1.38358692
+Proxima Centauri,92,new,100,8,0.0502959362
+Proxima Centauri,92,new,101,21,0.406589667
+Proxima Centauri,92,new,102,10,0.204867855
+V* AP Col,42,early,6,13,1.69646907
+V* AP Col,42,late,32,15,2.18762078
+V* AP Col,42,late,33,23,2.43283235
+V* AP Col,42,new,87,18,1.19459545
+V* AP Col,42,new,98,24,-1.56047692
+V* AP Col,42,new,108,6,-0.865390193
+V* AP Col,42,new,109,11,0.788502063
+SCR J0740-4257,62,early,7,13,2.60329165
+SCR J0740-4257,62,early,8,9,1.07023009
+SCR J0740-4257,62,late,34,11,0.822566317
+SCR J0740-4257,62,late,35,7,-1.54827367
+SCR J0740-4257,62,late,62,3,0.41055972
+SCR J0740-4257,62,new,88,10,0.325177339

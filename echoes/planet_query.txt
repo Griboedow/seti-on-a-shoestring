@@ -1,0 +1,1 @@
+https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Ctic_id%2Cra%2Cdec%2Csy_dist%2Cpl_orbper%2Cpl_orbsmax%2Cpl_orbeccen%2Cpl_radj%2Ctran_flag+from+pscomppars+where+sy_dist%3C15&format=csv

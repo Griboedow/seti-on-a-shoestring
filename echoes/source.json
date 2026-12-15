@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "stars",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F698%2FA180%2Fstars&-out.max=unlimited&-out.all=",
+    "date": "Tue, 15 Dec 2026 00:34:50 GMT",
+    "sha256": "3233da286c842a8ef1700a6bf8316365516bd3ea68df0ee249c1e3d6429acfe5"
+  },
+  {
+    "dataset": "table3",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F698%2FA180%2Ftable3&-out.max=unlimited&-out.all=",
+    "date": "Tue, 15 Dec 2026 00:34:51 GMT",
+    "sha256": "7a762077e9adfa808d888fdfa46363ab60d195757d46e4b28c8ac29625224cf0"
+  }
+]

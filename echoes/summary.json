@@ -1,0 +1,14 @@
+{
+  "events": 522,
+  "fields_with_events": 20,
+  "fields_tested": 7,
+  "tested": {
+    "early": 128,
+    "late": 189
+  },
+  "random_draws": 19999,
+  "seed": 87249,
+  "best_name": "Wolf   47",
+  "best_validation_p": 0.45145,
+  "best_corrected_p": 1.0
+}

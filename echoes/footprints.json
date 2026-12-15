@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Proxima Centauri",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=217.392&dec=-62.676",
+    "response": {
+      "results": [
+        {
+          "sectorName": "tess-s0011-2-2",
+          "sector": "0011",
+          "camera": "2",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0012-2-1",
+          "sector": "0012",
+          "camera": "2",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0038-2-2",
+          "sector": "0038",
+          "camera": "2",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0065-2-2",
+          "sector": "0065",
+          "camera": "2",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0099-4-4",
+          "sector": "0099",
+          "camera": "4",
+          "ccd": "4"
+        },
+        {
+          "sectorName": "tess-s0100-3-4",
+          "sector": "0100",
+          "camera": "3",
+          "ccd": "4"
+        },
+        {
+          "sectorName": "tess-s0101-3-1",
+          "sector": "0101",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0102-2-4",
+          "sector": "0102",
+          "camera": "2",
+          "ccd": "4"
+        }
+      ]
+    }
+  },
+  {
+    "name": "V* AP Col",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=91.21725&dec=-34.5599",
+    "response": {
+      "results": [
+        {
+          "sectorName": "tess-s0006-3-2",
+          "sector": "0006",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0032-3-1",
+          "sector": "0032",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0033-3-2",
+          "sector": "0033",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0087-3-2",
+          "sector": "0087",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0098-3-1",
+          "sector": "0098",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0107-4-3",
+          "sector": "0107",
+          "camera": "4",
+          "ccd": "3"
+        },
+        {
+          "sectorName": "tess-s0108-3-3",
+          "sector": "0108",
+          "camera": "3",
+          "ccd": "3"
+        },
+        {
+          "sectorName": "tess-s0109-3-2",
+          "sector": "0109",
+          "camera": "3",
+          "ccd": "2"
+        }
+      ]
+    }
+  },
+  {
+    "name": "SCR J0740-4257",
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=115.049&dec=-42.96117",
+    "response": {
+      "results": [
+        {
+          "sectorName": "tess-s0007-3-1",
+          "sector": "0007",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0008-3-2",
+          "sector": "0008",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0034-3-1",
+          "sector": "0034",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0035-3-2",
+          "sector": "0035",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0062-3-2",
+          "sector": "0062",
+          "camera": "3",
+          "ccd": "2"
+        },
+        {
+          "sectorName": "tess-s0088-3-1",
+          "sector": "0088",
+          "camera": "3",
+          "ccd": "1"
+        },
+        {
+          "sectorName": "tess-s0089-3-2",
+          "sector": "0089",
+          "camera": "3",
+          "ccd": "2"
+        }
+      ]
+    }
+  }
+]

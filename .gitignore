@@ -20,4 +20,5 @@
 /transits/tess_samples.csv.gz
 /bursts/*.h5
 /network/xhip.tsv
+/multiplets/matches.csv
 
