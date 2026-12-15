@@ -1,0 +1,16 @@
+{
+  "symbols.py": "4784ac02f548885ad8e3f5e1272b7b47079237a50b742398298ffa9b01edb4c8",
+  "sensitivity.csv": "eb2a784b589164e9b6992cdcc7e3f8a09e4c43585ac4791321d7eecf303fec8b",
+  "G_ranges.csv": "0609bd0da97a08ac18cb1666ace4f5b2fa753cd6619dc9df226d7bb14d3708de",
+  "G_coeff.csv": "0dae230dc9995a240420ba8ab893842778d506251b6093d933711f3650ad356e",
+  "G_spin.csv": "808a76fe76daddd84299ebd4ce4e4afb6e958b6799e82138954d64e2d0a31d1b",
+  "G_score.csv": "d025dc65b63fd5d38e1ba713fd3c73616820da65623977ee8857625353e4b81a",
+  "H_ranges.csv": "ca84328a5f440af88720969f35277fe752782356cd33b5f67464a5c9546395ba",
+  "H_coeff.csv": "aca470eb7eef35e4b758875cbb72eeaa0e7d9a637bef3deee321649a9eb0ff28",
+  "H_spin.csv": "2c05132a0fd71f99a5afc87fe3ba1c27258f8bce6eeba9f461814c0f959aac14",
+  "H_score.csv": "e5500c68d497c5b9614ca3077749558cc72a439a361a0f901ddd98df90bbbe7b",
+  "I_ranges.csv": "931fae1de4fcbfee2cadb114ce9298daddff267d200fcd3b2b1f4d885c20c37c",
+  "I_coeff.csv": "0610cc67fa3dfc1cc547cb336d48be3eb6c1c224675bd1dbb4f20df4374ebec1",
+  "I_spin.csv": "194da07c0d3264a8f2b32813173671cf165b6aabfb9b74da2e8c678149d54c1f",
+  "I_score.csv": "d55cdb1af64ed51f2aa0d5bdba4ea895e1ab97ca9818564a4d5389688c9d7294"
+}

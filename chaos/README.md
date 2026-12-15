@@ -13,6 +13,19 @@
 
 These are separate checks. No target has demonstrated all these properties. The mathematical companion in `Griboedow/chaos-attractor-lab` derives the command and uncertainty bounds in `docs/frontier-control-channel.md` and constructs the balanced sets in `docs/frontier-order-words.md`.
 
+## Four classes of variable sources
+
+The strongest evidence for different parts of a possible channel occurs in different objects. A pulse clock can tell a receiver when to sample. A brief memory of field phase can give it a reference. A reproducible rule would still have to restrict the next state beyond what noise, a narrow spectrum or an ordinary orbit explains.
+
+| Source class | What the observations resolve | What failed to repeat |
+|---|---|---|
+| Pulsars | [1,257 rotations of B0329+54](pulsar_order/README.md) resolved the pulse in two frequency bands. [B1642−03 voltages](pulsar_field/README.md) showed excess power in 78 of 96 corrected gates. | No shared four-pulse rule in B0329+54. B2111+46 lacked contrast. Neither a fixed field increment nor an [expanding phase map](pulsar_map/README.md) predicted two fresh blocks in B1642−03. |
+| OH masers | [Four of twelve line windows](masers/README.md) in three fields had adequate contrast. At 1665 MHz, S269 showed stronger field correlation at 87 µs than the [offset pointing](masers/fields/README.md). | No phase-increment rule transferred. In W3(OH) ordinary noise with the same spectrum often matched the measured score. |
+| Repeating fast radio bursts | [FRB 121102](repeat_frb/README.md) supplied 1,280 eligible FAST events and five Green Bank bursts with complex voltages. | The early fluence rule and clock failed in 597 later events. A coherent copy at 163.84 µs failed in four further bursts. |
+| Accreting binaries | [18 X-ray systems](accretion/README.md) supplied intensity modulation phase in three bands. Vela X-1 retained its known 8.965-day orbital cycle and relative phase. | No phase-dependent brightness rule transferred across the three epochs. Electric-field phase is unavailable in these data. |
+
+These are different receivers and sensitivity limits. The counts cannot be combined into a population bound. Even a message-free expanding process passes some phase tests. Recovered bits in those studies come only from synthetic additions. The separate radio exposure totals below refer to the stellar intensity surveys.
+
 ## Survey results
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |

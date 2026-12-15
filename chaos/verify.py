@@ -111,6 +111,21 @@ def verify_shared_data():
     assert [tops[g] for g in groups] == [6, 16, 7, 13]
 
 
+def verify_pulsar_samples():
+    ranges = []
+    for folder, blocks in (("pulsar_field", ("pilot", "check", *"ABCDEF")),
+                           ("pulsar_map", "GHI")):
+        for block in blocks:
+            for row in read(HERE / folder / (block + "_ranges.csv")):
+                ranges.append((int(row["first"]), int(row["last"])))
+    ranges.sort()
+    assert len(ranges) == 656
+    assert all(0 <= lo < hi < 12_000_000_000 for lo, hi in ranges)
+    assert all(a[1] < b[0] for a, b in zip(ranges, ranges[1:]))
+    assert sum(hi - lo + 1 for lo, hi in ranges) == 3_170_446_732
+    print("B1642-03: 656 disjoint ranges across timing, coherence and phase-map tests.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run checks without Python optimization")
@@ -122,12 +137,14 @@ def main():
                    "skewness", "joint_radio", "joint_visits", "joint_optical",
                    "grammar_radio", "grammar_visits", "grammar_optical", "grammar_transits",
                    "return_visits", "return_epochs", "return_optical", "return_radio",
-                   "return_phase", "phase_window"))
+                   "return_phase", "phase_window", "pulsar_order", "pulsar_field", "pulsar_map",
+                   "masers", "repeat_frb", "accretion"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()
     verify_followup()
     verify_shared_data()
+    verify_pulsar_samples()
     for folder in {HERE / name for name, _ in suites}:
         for doc in folder.glob("*.md"):
             for dest in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):

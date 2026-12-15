@@ -1,0 +1,10 @@
+{
+  "protocol.md": "7eb7b3597b18d85eea5e4f6c1b4dab34bca2755fd4713af454838418675c592b",
+  "ranges.py": "1f08be27342ec0af0991190ff7d8c2d1e61cfac7d419db75610ea192b5ddb661",
+  "../pulsar_field/acquire.py": "c2225f753aff66da888bea11a5e34f31dd4a6eda3cdbc05495a09a6544463380",
+  "../pulsar_field/pilot.py": "72620a518e4ab0074ee571dcaadcc4824369585dd055baae4ded3d09c840a712",
+  "../pulsar_field/field.py": "7fc68c661fb442eb9a377d2c9a7a70097b4652380a611438274ba550df4488d0",
+  "../pulsar_field/second.py": "6f080a7d376366b72abd8957c0e4a1b6cb060be81cd1156978e0db4a5d676dd1",
+  "../pulsar_field/pilot.json": "36e9d39eb220b938c39e69c47f7d0a244e63f2e16d56fbb82d832b15ff0bd605",
+  "../pulsar_field/gate_check.csv": "d7cb84d2299ee09fe792389f8e9c9092b2dc851a643f99973436e1862b440f93"
+}

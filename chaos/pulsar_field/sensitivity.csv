@@ -1,0 +1,8 @@
+case,amplitude,trials,selected,recovered
+stable,0.5,64,1,0
+stable,1.0,64,25,1
+stable,2.0,64,64,60
+stable,4.0,64,64,60
+common,4.0,64,0,0
+changed,4.0,64,64,0
+random,4.0,64,0,0

@@ -1,0 +1,11 @@
+{
+  "protocol.md": "c73553267be3e35e350397fa39b0d874a3e33b65d80b27336dc0918057426cca",
+  "fetch.py": "2bb2f9b24e2a6055db14e32e10b305c5f13080ea0741214f9e1d2198a01cd7c7",
+  "order.py": "8c937e4f67b9502998ebab99f8854046c3f0520f23fcb3f7159a96cdac8d902d",
+  "../return_optical/signals.py": "4e0f0b7b43a2d0a12848bb241132b6d771328e79a6519eaeecaccebf1c3d2fef",
+  "A_files.csv": "11eba6aa999c177c7af15bbd9f202cd6ba801597b761ea57381cd4062c1521a2",
+  "A_pulses.csv": "bd58bd489d7363caf5c8b86799306ec85b96e36c69793ac2a06d91eac7502164",
+  "A_folds.csv": "3d52805e5f3f7940ff160a50608a63e6024d7dd2dbeb0f3bd7587bf60e707189",
+  "A_profiles.csv": "cc2f75213815168f4b0d8aead34ffd4fd8fddf9c744458ee5ff86eadc246e0d6",
+  "rules.csv": "17b34ce3f8de533cba3844b0247aa34068bc3bf0a32b779cae8ca05077ada912"
+}

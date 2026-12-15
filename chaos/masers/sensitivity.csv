@@ -1,0 +1,11 @@
+law,g,amplitude,n,gate,recovered
+binary,-2,1,32,1,1
+binary,-2,2,32,32,32
+binary,-2,4,32,32,32
+binary,2,1,32,0,0
+binary,2,2,32,32,32
+binary,2,4,32,32,32
+changed,-2,4,32,0,0
+iid,-2,4,32,0,0
+carrier,-2,4,32,0,0
+autonomous,-2,4,32,32,0

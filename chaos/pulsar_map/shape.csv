@@ -1,0 +1,13 @@
+case,amplitude,trials,original,with_shape
+binary,4,64,45,3
+binary,8,64,63,37
+binary,16,64,63,59
+narrow,4,64,60,0
+narrow,8,64,62,0
+narrow,16,64,62,0
+matched_rms,4,64,43,0
+matched_rms,8,64,54,0
+matched_rms,16,64,56,0
+timer,4,64,40,5
+timer,8,64,58,42
+timer,16,64,58,58

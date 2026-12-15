@@ -1,0 +1,10 @@
+case,amplitude,trials,selected,passed,exact,bits,errors
+binary,2,64,10,4,4,240,41
+binary,4,64,57,46,46,2760,281
+binary,8,64,63,62,62,3720,101
+binary,16,64,63,62,62,3720,1
+jitter,8,64,63,61,61,0,0
+changed,8,64,63,0,0,0,0
+carrier,8,64,0,0,0,0,0
+random,8,64,0,0,0,0,0
+common,8,64,0,0,0,0,0

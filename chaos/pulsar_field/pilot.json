@@ -1,0 +1,30 @@
+{
+  "channels": 735,
+  "longitude": 0.3236405734446566,
+  "frames": 7571,
+  "aligned": {
+    "peak": 2450,
+    "sn": 5.078,
+    "at_gate": 5.078
+  },
+  "reverse": {
+    "peak": 2890,
+    "sn": 6.208,
+    "at_gate": 0.835
+  },
+  "zero": {
+    "peak": 3310,
+    "sn": 3.881,
+    "at_gate": 0.2385
+  },
+  "low": {
+    "peak": 2467,
+    "sn": 8.4363,
+    "at_gate": 8.3605
+  },
+  "high": {
+    "peak": 2669,
+    "sn": 2.2536,
+    "at_gate": 1.4454
+  }
+}

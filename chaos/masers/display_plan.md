@@ -1,0 +1,3 @@
+# Fixed bandwidth check after the search
+
+The search already measured adjacent-step field coherence under five different integration widths. The 1665 MHz component had the strongest contrast. Changing the integration width changes the frequency response. To show how rapidly the correlation falls at a single instrumental resolution, also compute the magnitude of the normalized voltage correlation at separations of 1 through 16 **unchanged** 256-sample steps within blocks. Compare both side bands, both scans, both polarizations and all four lines. Plot polarization zero of the 1665 MHz transition alongside the existing line strengths and surrogate distribution. These displays are retrospective. Do not select or refit a phase rule from them.

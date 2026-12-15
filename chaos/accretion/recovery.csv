@@ -1,0 +1,8 @@
+model,strength,attempts,usable,clock,path,joint,recovered
+gated,1,72,72,61,16,16,7
+gated,3,72,72,71,65,65,62
+gated,6,72,72,72,71,71,70
+cycle,6,72,72,72,0,0,0
+iid,6,72,72,72,0,0,0
+unframed,6,72,72,72,0,0,0
+invert,6,72,72,72,0,0,0
