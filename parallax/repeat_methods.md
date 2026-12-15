@@ -7,3 +7,5 @@ Sum residuals within 2 pixels. Compare against both flank medians using the larg
 Inject a Gaussian of width 0.9 pixels into the central image at 1, 5 and 20 times the forecast total flux. Count only crossings from below threshold. No extra shot noise. Run `windows.py`, then `subtract.py` after the [initial reduction](methods.md).
 
 **Check before validation.** If the target dominates the reference wings, a scale fit can absorb a real brightening. A [synthetic example](test_subtract.py) demonstrates complete cancellation. Repeat with a tilted sky alone and report paired counts from both reductions. The sky-only test can be affected by pointing changes. A Gaussian injection cannot validate the response to real wings. Require injection of the local pixel response before interpreting a deficit.
+
+Six stars contribute two events each. Before scoring the extra windows, also specify a check retaining only the highest-ranked usable pair per star, or per integer day of spacecraft time, within each subset. These checks use the same data.
