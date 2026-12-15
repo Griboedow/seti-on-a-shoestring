@@ -1,0 +1,20 @@
+{
+  "planet": "GJ 1132 b",
+  "split": "late",
+  "scheduled": 75,
+  "n_wavelengths": 72242,
+  "input_hashes": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9"
+  },
+  "early_csv": "c436a37a64306094d0fc60aa659dc02283389c0e00100febca6d737432ab1235",
+  "fraction_positive": 0.5270895047202458,
+  "true_max": 4.556888261543873,
+  "reversed_max": 4.789901283623109,
+  "static_max": 6.8992625965884535,
+  "earth_max": 34.37526024377742,
+  "velocity_span": 209.48377782666665,
+  "median_smear": 5.168917624440759
+}
