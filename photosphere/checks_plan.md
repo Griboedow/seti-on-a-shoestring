@@ -1,0 +1,8 @@
+# Additional diagnostics
+
+These are secondary checks after looking at the near-infrared catalogues, Gaia DR4 parameters and part of the archive coverage. Some new D6 cutouts have already been fitted automatically. We have yet to calculate the D6 comparison. The [original pass criterion and sample](protocol.md) stand.
+
+* One new standard has a 2MASS neighbour 2.6″ away. Two have nonzero contamination flags. Repeat the direct RP and Ks comparisons after excluding any nonzero 2MASS contamination flag, blend count other than 111, quality other than AAA, or proximity below 12″. Keep the others and list any further concerns separately.
+* Compare Gaia DR4's revised RP photometry and the nearer half of the 20 standards by distance in the original selection. Where available, compare the ten closest DR3 spectral shapes. Bin the sampled Gaia spectra into 20 nm means from 600 to 1000 nm, divide by the summed flux over this interval and use RMS differences in log flux. Inspect which low-resolution features contribute and compare B with the dispersion among the new stars.
+* Check the temperature and composition assumptions with Gaia DR4's XP and RVS estimates and a PHOENIX grid. Show the absolute scale errors as well as a differential test centred on the standards. Hold W3 and D6 out of the stellar fit. Treat the empirical predictions as primary because optical molecular opacity and passband modelling can dominate a small residual.
+* Gaia DR4 reports rotation-like variability in B. Estimate plausible inter-epoch offsets from a simple two-temperature surface and compare with the relative changes within the WISE visit. This extrapolates an amplitude. No spot phase is propagated between missions.
