@@ -1,0 +1,137 @@
+{
+  "B1": {
+    "cut": 676,
+    "reverse_cut": 850,
+    "off_sigma": [
+      7.04491243,
+      7.18381057
+    ],
+    "active_sha256": "4b10ff97b0de000e5cc3da6e9b7df1a0b7ad1ff5931362cc318611d9b8993376",
+    "exposure": [
+      {
+        "start": 0,
+        "stop": 676,
+        "active": [
+          675,
+          673,
+          671
+        ],
+        "effective": [
+          638.68412,
+          634.22495,
+          631.5763
+        ],
+        "runs": 2,
+        "longest": 672,
+        "coverage": true
+      },
+      {
+        "start": 676,
+        "stop": 1875,
+        "active": [
+          1195,
+          1191,
+          1188
+        ],
+        "effective": [
+          1036.84458,
+          1020.17076,
+          1010.98694
+        ],
+        "runs": 4,
+        "longest": 665,
+        "coverage": true
+      }
+    ]
+  },
+  "B2": {
+    "cut": 783,
+    "reverse_cut": 902,
+    "off_sigma": [
+      6.98390955,
+      6.63799339
+    ],
+    "active_sha256": "e2c0ee6f3af8719d92c67892f33cbbbe948d53b3c7237ee335a41665808e76af",
+    "exposure": [
+      {
+        "start": 0,
+        "stop": 783,
+        "active": [
+          434,
+          429,
+          426
+        ],
+        "effective": [
+          418.34025,
+          410.4727,
+          405.60324
+        ],
+        "runs": 5,
+        "longest": 387,
+        "coverage": true
+      },
+      {
+        "start": 783,
+        "stop": 1875,
+        "active": [
+          633,
+          623,
+          620
+        ],
+        "effective": [
+          595.75645,
+          591.27412,
+          588.91769
+        ],
+        "runs": 10,
+        "longest": 622,
+        "coverage": true
+      }
+    ]
+  },
+  "B3": {
+    "cut": 690,
+    "reverse_cut": 1033,
+    "off_sigma": [
+      7.11258921,
+      6.97232462
+    ],
+    "active_sha256": "a709f49d3e22aee1db9346341a54fde209dd011bcb99e138c1590fe7a6b6fb60",
+    "exposure": [
+      {
+        "start": 0,
+        "stop": 690,
+        "active": [
+          253,
+          251,
+          250
+        ],
+        "effective": [
+          225.11822,
+          222.62019,
+          220.99272
+        ],
+        "runs": 2,
+        "longest": 252,
+        "coverage": true
+      },
+      {
+        "start": 690,
+        "stop": 1875,
+        "active": [
+          453,
+          451,
+          449
+        ],
+        "effective": [
+          369.75396,
+          361.75792,
+          356.89502
+        ],
+        "runs": 2,
+        "longest": 450,
+        "coverage": true
+      }
+    ]
+  }
+}

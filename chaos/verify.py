@@ -152,7 +152,8 @@ def main():
                    "repeat_link", "repeat_sky", "hand_reference", "phase_rounding",
                    "resolved_gate", "arrival_gate", "longitude_clock", "oh_sixty",
                    "spatial_phase", "spatial_control", "site_geometry",
-                   "sector_reference", "sector_pulsar", "sector_sky"))
+                   "sector_reference", "sector_pulsar", "sector_sky", "bright_grid",
+                   "duplex", "duplex_balance", "circuit_memory"))
     suites.append(("gate_stars", ["pulsations.py"]))
     suites.append(("qcl_bits", ["check_fusion.py"]))
     for folder, args in suites:

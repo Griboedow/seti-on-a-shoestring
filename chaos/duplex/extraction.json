@@ -1,0 +1,224 @@
+{
+  "axes": {
+    "bottom": {
+      "labels": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0
+      ],
+      "max_abs_residual": 0.000168603698,
+      "offset": -8.936257150848013,
+      "slope": 0.0022489884834672345,
+      "ticks": [
+        3973.41,
+        4062.46,
+        4151.32,
+        4240.17,
+        4329.23,
+        4418.08
+      ]
+    },
+    "middle": {
+      "labels": [
+        0.0,
+        0.05,
+        0.1,
+        0.15
+      ],
+      "max_abs_residual": 2.3808647e-05,
+      "offset": -1.5912931306096962,
+      "slope": 0.0003553180119146419,
+      "ticks": [
+        4478.48,
+        4619.29,
+        4759.88,
+        4900.68
+      ]
+    },
+    "time": {
+      "labels": [
+        2.5,
+        2.6,
+        2.7,
+        2.8,
+        2.9,
+        3.0,
+        3.1
+      ],
+      "max_abs_residual": 3.0251908e-05,
+      "offset": 1.2537171534820775,
+      "slope": 0.0003415537989450266,
+      "ticks": [
+        3648.88,
+        3941.61,
+        4234.35,
+        4527.29,
+        4820.02,
+        5112.76,
+        5405.5
+      ]
+    },
+    "top": {
+      "labels": [
+        0.0,
+        0.05,
+        0.1,
+        0.15
+      ],
+      "max_abs_residual": 2.8807124e-05,
+      "offset": -1.7031102695470801,
+      "slope": 0.00034290491093020306,
+      "ticks": [
+        4966.65,
+        5112.61,
+        5258.36,
+        5404.11
+      ]
+    }
+  },
+  "duplicates": {
+    "ma": {
+      "edges": [
+        31,
+        31
+      ],
+      "max_absolute_us": 141.74483,
+      "mean_absolute_us": 97.72846,
+      "mean_signed_us": 97.72846,
+      "min_spacing_ms": [
+        9.1877972,
+        9.1877972
+      ],
+      "same_directions": true,
+      "same_ends": true,
+      "unequal_ms": 3.0295822
+    },
+    "mb": {
+      "edges": [
+        28,
+        28
+      ],
+      "max_absolute_us": 107.58945,
+      "mean_absolute_us": 98.13573,
+      "mean_signed_us": 98.13573,
+      "min_spacing_ms": [
+        9.1877972,
+        9.1877972
+      ],
+      "same_directions": true,
+      "same_ends": true,
+      "unequal_ms": 2.7478003
+    }
+  },
+  "pdf_sha256": "8aaa542afeb52f2797fe19c063a7f9403c23ce924d8134fc453e26b3765bd558",
+  "traces": {
+    "blue": {
+      "color": "blue",
+      "max_gap_ms": 0.4235267,
+      "panel": "top",
+      "range": [
+        -0.000234195,
+        0.131533875
+      ],
+      "sha256": "eca78c1ec210b3916cfa8b79f0fbf5b4876dfe873c059c1f17c3e77460daada0",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1752
+    },
+    "blue_copy": {
+      "color": "blue",
+      "max_gap_ms": 21.0499606,
+      "panel": "bottom",
+      "range": [
+        0.699983804,
+        0.949891405
+      ],
+      "sha256": "a3600151c39d252f43bcc78402d17a1efc1a220f75030bb611dc760637311194",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1679
+    },
+    "difference": {
+      "color": "black",
+      "max_gap_ms": 0.4235267,
+      "panel": "bottom",
+      "range": [
+        0.009162012,
+        0.393064346
+      ],
+      "sha256": "5b4758ead6bce85e1107f90db3fb0c7bba8dce5d4ca00ee2c31bab965a610a4b",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1753
+    },
+    "ma": {
+      "color": "black",
+      "max_gap_ms": 20.9816499,
+      "panel": "top",
+      "range": [
+        -2.1594e-05,
+        0.124960388
+      ],
+      "sha256": "1c8f283de7f34f0a7ee4123e2f5bc491b477962e5866cf549afcd31abcb9d636",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1679
+    },
+    "mb": {
+      "color": "black",
+      "max_gap_ms": 77.3824287,
+      "panel": "middle",
+      "range": [
+        -8.521e-06,
+        0.124956824
+      ],
+      "sha256": "f74fc04dc07a29935864cd36d399029a629fc943b22439f38b2ec7aabadbb552",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1537
+    },
+    "red": {
+      "color": "red",
+      "max_gap_ms": 0.4235267,
+      "panel": "middle",
+      "range": [
+        -0.018246994,
+        0.136895509
+      ],
+      "sha256": "98924218a34a4dc43d219c7568e0005b06a2822de9cf6b8ef753505b6e0aa1e6",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1752
+    },
+    "red_copy": {
+      "color": "red",
+      "max_gap_ms": 77.4507394,
+      "panel": "bottom",
+      "range": [
+        0.40001372,
+        0.649898831
+      ],
+      "sha256": "2cd58b7117185e4168c97f8aab612611f704695ead8ad33b2f39ca35b4a8b300",
+      "support_s": [
+        2.439943744,
+        3.140050474
+      ],
+      "vertices": 1537
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "axes": {
+    "a": {
+      "level": {
+        "count": 4,
+        "gain": 0.0028952946,
+        "max_tick_error": 8.6859e-06,
+        "zero": -20.8502003515
+      },
+      "time_ms": {
+        "count": 3,
+        "gain": 0.2533409335,
+        "max_tick_error": 0.0008444698,
+        "zero": -588.7685518926
+      }
+    },
+    "b": {
+      "level": {
+        "count": 4,
+        "gain": 0.0029805016,
+        "max_tick_error": 1.1922e-05,
+        "zero": -19.404963723
+      },
+      "time_ms": {
+        "count": 3,
+        "gain": 0.2533409335,
+        "max_tick_error": 0.0008444698,
+        "zero": -588.7685518926
+      }
+    },
+    "c": {
+      "level": {
+        "count": 6,
+        "gain": 0.0023164845,
+        "max_tick_error": 0.0001546215,
+        "zero": -16.8821431589
+      },
+      "time_ms": {
+        "count": 3,
+        "gain": 0.2621884819,
+        "max_tick_error": 0.0166052705,
+        "zero": -882.8427958423
+      }
+    },
+    "d": {
+      "level": {
+        "count": 6,
+        "gain": 0.0023843748,
+        "max_tick_error": 1.79393e-05,
+        "zero": -15.7237951359
+      },
+      "time_ms": {
+        "count": 3,
+        "gain": 0.2621884819,
+        "max_tick_error": 0.0166052705,
+        "zero": -882.8427958423
+      }
+    }
+  },
+  "manuscript": "8aaa542afeb52f2797fe19c063a7f9403c23ce924d8134fc453e26b3765bd558",
+  "traces": {
+    "A": {
+      "max_step_ms": 0.2097507855,
+      "mean_step_ms": 0.1999129539,
+      "min_step_ms": 0.1520693195,
+      "panel": "d",
+      "range_units": [
+        0.7237656316,
+        1.0371678617
+      ],
+      "support_ms": [
+        274.9474556434,
+        525.0385609709
+      ],
+      "vertices": 1252,
+      "xy_digest": "2ae120ac929d90b772010d5953d98c0c21648960e1713a47e4ab9d3f1be96346"
+    },
+    "B": {
+      "max_step_ms": 0.2097507855,
+      "mean_step_ms": 0.1999129539,
+      "min_step_ms": 0.1520693195,
+      "panel": "c",
+      "range_units": [
+        0.7233245515,
+        1.0374166882
+      ],
+      "support_ms": [
+        274.9474556434,
+        525.0385609709
+      ],
+      "vertices": 1252,
+      "xy_digest": "f3e2c16f8ebf22df42e2e5539c41e22ef9f34bc0a71f8531ee6600d50eb13150"
+    },
+    "Ra": {
+      "max_step_ms": 0.2026727468,
+      "mean_step_ms": 0.1997609449,
+      "min_step_ms": 0.0481347774,
+      "panel": "b",
+      "range_units": [
+        0.0823601997,
+        1.6523692005
+      ],
+      "support_ms": [
+        274.9492262613,
+        525.049929269
+      ],
+      "vertices": 1253,
+      "xy_digest": "32aaf2508ad837bdce3bf0cdf73bf254d6dc0fde61e336d3baf76bd2f1da1d81"
+    },
+    "Rb": {
+      "max_step_ms": 0.2026727468,
+      "mean_step_ms": 0.1997609449,
+      "min_step_ms": 0.0481347774,
+      "panel": "a",
+      "range_units": [
+        0.0805789432,
+        1.5668494562
+      ],
+      "support_ms": [
+        274.9492262613,
+        525.049929269
+      ],
+      "vertices": 1253,
+      "xy_digest": "ed103dc545e9a02a377c38e17b67987dca1257faa65c8f5a7697933621789cb0"
+    },
+    "U": {
+      "max_step_ms": 0.2026727468,
+      "mean_step_ms": 0.1997609449,
+      "min_step_ms": 0.0481347774,
+      "panel": "a",
+      "range_units": [
+        0.018851263,
+        1.4279911287
+      ],
+      "support_ms": [
+        274.9492262613,
+        525.049929269
+      ],
+      "vertices": 1253,
+      "xy_digest": "30b6f581d8313466fca188f6840f9b8874d08bb76c57ec99e24388af0ec4722f"
+    },
+    "V": {
+      "max_step_ms": 0.2026727468,
+      "mean_step_ms": 0.1997609449,
+      "min_step_ms": 0.0481347774,
+      "panel": "b",
+      "range_units": [
+        0.0123482181,
+        1.4623622262
+      ],
+      "support_ms": [
+        274.9492262613,
+        525.049929269
+      ],
+      "vertices": 1253,
+      "xy_digest": "473973a189ee3d0e7c3499021bfc2b461555c1550900dbd3b2f12475db135783"
+    },
+    "X": {
+      "max_step_ms": 0.2097507855,
+      "mean_step_ms": 0.199753279,
+      "min_step_ms": 0.0498158116,
+      "panel": "d",
+      "range_units": [
+        -0.0969361912,
+        0.5835405468
+      ],
+      "support_ms": [
+        274.9474556434,
+        525.0385609709
+      ],
+      "vertices": 1253,
+      "xy_digest": "9b421372c5be9bcd185c085b8201d54b811c016fb003ca19e57c7779445d0aa3"
+    },
+    "Y": {
+      "max_step_ms": 0.2097507855,
+      "mean_step_ms": 0.199753279,
+      "min_step_ms": 0.0498158116,
+      "panel": "c",
+      "range_units": [
+        -0.0662260341,
+        0.524454355
+      ],
+      "support_ms": [
+        274.9474556434,
+        525.0385609709
+      ],
+      "vertices": 1253,
+      "xy_digest": "4c752732293ca17c8ac20581a60bee81450d36a2d1608f2925172796110ca461"
+    }
+  }
+}

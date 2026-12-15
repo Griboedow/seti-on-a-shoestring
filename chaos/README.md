@@ -4,7 +4,7 @@
 
 ## What physical conditions would make the design useful?
 
-[Compare twelve possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+[Compare possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
 
 | Requirement | Observable check and limitation |
 |---|---|
@@ -13,6 +13,8 @@
 | A response that persists after a short command | An [excitable laser](controlled_response/README.md) fired 250 ps after 366/500 strong inputs and 0/500 weak ones. Reading two closer levels directly at the input worked better. |
 | Information after a digital input ends | A [pumped fiber laser](pump_memory/README.md) distinguished the two runs with 97.7% mean accuracy just after the pulse at 43 kHz. A linear readout gave 98.9%, and the pre-pulse reference already gave 93.7%. |
 | An irregular carrier and a locally driven reference | In a [published chaotic laser link](qcl_bits/README.md) subtracting analog signals gave 12 errors in 191 bits. Every fixed rule using both published local bits made at least 75. [Minimizing the residual](qcl_light/README.md) was a poor way to choose the reference gain. |
+| A local reference at each end of a shared line | In a [two-way circuit experiment](duplex/README.md) 41 later transitions followed a clock fitted to the analog readouts. [Opposite errors](duplex_balance/README.md) canceled less than expected. |
+| A short change of coupling followed by a return to the same setting | In [six coupled circuits](circuit_memory/README.md) phase alignment revealed sweep history on a later pass. One sinusoid per channel retained most of the effect. |
 | A receiver confined to one direction | A [switching radio reflector](spatial_phase/README.md) preserved 97–100% of bits on axis. [Ordinary switching schedules](spatial_control/README.md) reproduced the modeled angular contrast. [Two Earth sites](site_geometry/README.md) subtend very small angles at our radio sources. |
 | Discrete phase steps on a free-running oscillator | A [doubling rule](sector_reference/README.md) exposed sector boundaries in uniformly scattered phases. A clocked table did the same. Neither a [pulsar voltage](sector_pulsar/README.md) nor [three other source classes](sector_sky/README.md) supplied a repeatable grid. |
 | A known starting state and a readout before uncertainty dominates | A [complex voltage recording](return_phase/README.md) in the Voyager 1 direction preserved short-term phase. All 64 synthetic signs were read correctly, with unchanged instantaneous power. The signal was an engineering control. |
@@ -35,6 +37,8 @@ The strongest evidence for different parts of a possible channel occurs in diffe
 A [repeat search on all four classes](repeat_sky/README.md) found a 336 µs delay in three bursts of FRB 20220912A. The first 44 cycles never predicted the next 44 across frequency sets. Smooth random rotations also triggered the original search. The classes have different sensitivity limits and cannot be combined into a population bound. The radio exposure totals below refer to the stellar intensity surveys.
 
 Two later W3(OH) stretches preferred the same 2.684 s delay. [Nine new stretches](oh_sixty/README.md) failed to reproduce either the delay or its phase pattern.
+
+[Bright polarized samples](bright_grid/README.md) made an injected four-sector reference detectable across all three Nançay bursts. No order passed on the actual sky. The smallest measured margin was 0.014 above threshold, shared across all 24 replays.
 
 ## Does a natural amplifier or polarization supply a second measurement?
 
