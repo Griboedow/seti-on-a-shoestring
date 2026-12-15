@@ -26,6 +26,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
 | [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
+| [What if the orbit is uncertain?](hydroxyl/findings.md) | Across 59,411 possible trajectories of HD 219134 b, one line had positive contrast in 16 of 16 pairs. It repeated in only two of eight reserved pairs. No line passed either check. |
 | [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
 | [Did a transmitter near Fomalhaut compensate for our orbit?](southern/findings.md) | None of 16 emission predictions passed. An unexpected [dip at the exact harmonics](southern/deficit.md) also missed its follow-up threshold. Ordinary starlight is far too faint to explain it by absorption. |
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
@@ -53,7 +54,9 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
-- [Can we follow a radio line when a planet’s velocity is uncertain?](hydroxyl/protocol.md) In noise-free simulations of HD 219134 b, [59,411 orbits](bank/findings.md) retained a median 88% of the available signal-to-noise ratio on reserved scans. One nominal orbit retained 18%. We are testing both on real observations and [injected signals](hydroxyl/recovery_plan.md).
+- [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
+- [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) The planets’ orbits predict both the departure and the arrival time without fitting either to a light curve.
+- [A single optical line at GJ 1214 b](repeat/protocol.md) ranked in the top 0.76% in the second set of 33 nights. That was insufficient after 80 tests. We are checking the same wavelength on 73 different nights.
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
 - [Do warm sources switch back to two fixed levels?](switching/protocol.md) We compare 53 infrared outliers with dusty stars and nearby field sources. Earlier infrared colours and power levels must predict later visits.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
