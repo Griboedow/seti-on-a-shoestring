@@ -25,6 +25,10 @@ We [fixed their ratio](https://github.com/Griboedow/seti-on-a-shoestring/blob/e5
 
 These are [fitted differences](anchor_test.csv) between two trajectories sampled with 2.836 Hz channels, with extra digits for reproduction. They do not measure absolute frequency to millihertz precision. Positive means above the robust row background when weighted along the prediction. All three comparison scans together give the highest score among 3,968 common channel shifts. Omitting any one of the three [preserves this rank](anchor_stack.csv). The shifts share pixels. These ranks cannot be multiplied together or interpreted as the chance of extraterrestrial origin.
 
+## An independent reduction
+
+A [separately written analysis](../offcheck/findings.md) used a quadratic forecast and a rank-based filter with symmetric side bands. The predicted track ranked first in the two combined comparison scans for MLc3 through MLc8. MLc1 and MLc2 were sensitive to choices of width and trajectory. The analyst also compared **every one of the 196,608 power values** in MLc6's three comparison strips with the original telescope files and found exact agreement. Both analyses use the same observations.
+
 ## How we found the clock
 
 First we measured a line separately on each target visit, allowing for smearing over each 18-second sample. We interpolated the two intervening comparison tracks between neighbouring target centres, including the pointing gaps. We used the original timing from the archive and matched all 48 header rows with the [2017 observation log](crosscheck.csv). The signed windows in the [first attempt](first_pass.csv) often put the strongest signal at a search boundary. We [documented this](sign.md) before measuring power along any comparison track and repeated the fits with all drift signs reversed. The latter describe the target lines consistently. The first-pass [comparison results](validation_first.csv) remain available.
