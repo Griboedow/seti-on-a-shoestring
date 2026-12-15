@@ -1,0 +1,12 @@
+{
+  "transmitters": 1619,
+  "receivers": 30711,
+  "scans": 3446,
+  "aligned_pairs": 190,
+  "aligned_stars": 158,
+  "primary_stars": 28,
+  "predictions": 285,
+  "static_misses": 8,
+  "min_arcmin": 0.2089655649825946,
+  "median_lead_years": 314.3106455115753
+}
