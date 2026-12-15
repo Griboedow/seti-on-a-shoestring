@@ -1,0 +1,73 @@
+{
+  "url": "https://zenodo.org/records/15847167/files/time_series_recorded_from_plugboard_realization.zip",
+  "bytes": 403471190,
+  "tail_sha256": "7917aff0a52263a628e3d0d4c654e045aea5ef144d6dd6605897c96077670fa9",
+  "records": {
+    "10_chaos2": {
+      "index": 9,
+      "member": "Plugboard/Coupled/Different chaotic states/10hz/RigolD10chaos20.csv",
+      "offset": 15182807,
+      "crc32": 1532926489,
+      "sha256": "485af4906b0ea96ee4701f4b3cca2cae752a0d7d0b51c8fc336ce5c113d001cd"
+    },
+    "10_periodic": {
+      "index": 10,
+      "member": "Plugboard/Coupled/Different chaotic states/10hz/RigolD10period0.csv",
+      "offset": 19249206,
+      "crc32": 3225659402,
+      "sha256": "d27ca7016f7895f8bee2d6aa673fb23734ed13a144dfdd18ad47a8da1acc2564"
+    },
+    "10_reference": {
+      "index": 11,
+      "member": "Plugboard/Coupled/Different chaotic states/10hz/RigolDS10r0p50.csv",
+      "offset": 23499424,
+      "crc32": 710275399,
+      "sha256": "d90b404b2155b6bf779c9bfcfc0d441a9760187ad53cbea23962628ef30ca8c7",
+      "same_crc_as": "Plugboard/Coupled/PLV0.5squence/EEG_Uc1/10Hz_EEG_Uc1_plv0p5.csv"
+    },
+    "15_reference": {
+      "index": 13,
+      "member": "Plugboard/Coupled/Different chaotic states/15hz/RigolDS15chaos1_R7780.csv",
+      "offset": 27625573,
+      "crc32": 3286365727,
+      "sha256": "a11b4d00832bb67ad7be8325974f91796097b057b7af985759d9cbd9a1e96088",
+      "same_crc_as": "Plugboard/Coupled/PLV0.5squence/EEG_Uc1/15Hz_EEG_Uc1_plv0p5.csv"
+    },
+    "15_chaos2": {
+      "index": 14,
+      "member": "Plugboard/Coupled/Different chaotic states/15hz/RigolDS15chaos20.csv",
+      "offset": 32135017,
+      "crc32": 2714848293,
+      "sha256": "ae73a95662080200f7339171af1cf2b3189e7c311897908ec5826bae2e5044e1"
+    },
+    "15_periodic": {
+      "index": 15,
+      "member": "Plugboard/Coupled/Different chaotic states/15hz/RigolDS15period0.csv",
+      "offset": 36813663,
+      "crc32": 3101821361,
+      "sha256": "5e98763fbb376c3afc0434ab38f90362929953bba838389f5844d8c42ee96fc7"
+    },
+    "05_reference": {
+      "index": 17,
+      "member": "Plugboard/Coupled/Different chaotic states/5hz/RigolDS05chaos1_R560.csv",
+      "offset": 41461659,
+      "crc32": 105302261,
+      "sha256": "fe3d3ef732edda5759dd0c919069aada29ed90fe705c1ed265460cc7131f0599",
+      "same_crc_as": "Plugboard/Coupled/PLV0.5squence/EEG_Uc1/5Hz_EEG_Uc1_plv0p5.csv"
+    },
+    "05_chaos2": {
+      "index": 18,
+      "member": "Plugboard/Coupled/Different chaotic states/5hz/RigolDS05chaos2_R630.csv",
+      "offset": 46071212,
+      "crc32": 676317625,
+      "sha256": "614131761c64923126aab6bfc8fddeb906a2ea096e9434bf92bee6e3d302b893"
+    },
+    "05_periodic": {
+      "index": 19,
+      "member": "Plugboard/Coupled/Different chaotic states/5hz/RigolDS05perio_R1230.csv",
+      "offset": 50708778,
+      "crc32": 2030053585,
+      "sha256": "7737574ae19a3677a55cd7bcd3eb05d4d28a8668fbf893f11fe717de032808bd"
+    }
+  }
+}
