@@ -27,6 +27,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
 | [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
+| [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
@@ -38,6 +39,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
+| [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/findings.md) | AM Herculis shows similar timing but a redder variable component. The 4.6 μm variation at LHS 1817 declined sevenfold, more than in 84 usable controls. Only one magnetic comparison had high sensitivity in both bands. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
 | [Did optical light change with the infrared in 2010?](redlight/findings.md) | At the predicted phase, 456 red optical measurements give less than 0.3% modulation in both seasons. WISE saw about 5.7%. The closest observations were eight days apart. |
@@ -49,10 +51,8 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 ## Ongoing tests
 
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
-- [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/protocol.md) We use the changing flux to isolate its colour and timing from steady starlight.
 
 - [What if the sender corrects for Earth's orbit?](southern/protocol.md) Two frequency windows at Parkes test whether the signal stays fixed at Earth's centre or moves with Fomalhaut.
-- [A wider search for copies of MLc1](trace/design.md) tests predicted frequencies in 17 separate bands of the original observations.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.

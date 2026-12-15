@@ -1,0 +1,4 @@
+options,models,chord_threshold,n_positions,as_high,tail
+three_paths,3,3.114479121,1047449,4511,0.004306654
+pooled,15,3.114479121,1047365,42575,0.040649630
+each_or_pooled,45,3.114479121,1047365,59799,0.057094709
