@@ -1,0 +1,38 @@
+{
+  "archive": {
+    "service": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "query": "select pl_name,pl_refname,pl_orbper,pl_tranmid,pl_imppar,pl_ratdor,pl_orbincl,pl_orbeccen,pl_orblper,pl_ratror,pl_orbsmax,st_rad,st_mass,pl_orbeccenlim,pl_orbpererr1,pl_orbpererr2,pl_tranmiderr1,pl_tranmiderr2,pl_impparerr1,pl_impparerr2,pl_ratdorerr1,pl_ratdorerr2,pl_orbinclerr1,pl_orbinclerr2,pl_orbeccenerr1,pl_orbeccenerr2,pl_orblpererr1,pl_orblpererr2,pl_ratrorerr1,pl_ratrorerr2,pl_orbsmaxerr1,pl_orbsmaxerr2,st_raderr1,st_raderr2,st_masserr1,st_masserr2 from ps where pl_name in ('Kepler-11 c','Kepler-11 d','Kepler-1464 b','Kepler-1464 c','Kepler-191 b','Kepler-191 c','Kepler-20 b','Kepler-20 c','Kepler-27 c','Kepler-27 d','Kepler-305 d','Kepler-305 e','Kepler-306 b','Kepler-306 d','Kepler-334 b','Kepler-334 c','Kepler-370 b','Kepler-370 c','Kepler-82 d','Kepler-82 e')",
+    "format": "csv"
+  },
+  "times": {
+    "source": "../timing/table3.tsv.gz",
+    "article": "https://doi.org/10.3847/0067-0049/225/1/9",
+    "catalog": "https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/225/9/table3",
+    "time_cut_BKJD": [
+      120.54,
+      802.34
+    ]
+  },
+  "dynamics": [
+    {
+      "table": 1,
+      "source": "https://content.cld.iop.org/journals/1538-3881/167/3/103/revision1/ajad16e2t1_mrt.txt",
+      "sha256": "f808a1a840709fbb4bce7ac0c89d0b54781eac666774b436baaed2bb7e16e814"
+    },
+    {
+      "table": 2,
+      "source": "https://content.cld.iop.org/journals/1538-3881/167/3/103/revision1/ajad16e2t2_mrt.txt",
+      "sha256": "7a9e731221a1864ff0c7842799e7441afc67366c2d01560779fe8b9870bada74"
+    },
+    {
+      "table": 3,
+      "source": "https://content.cld.iop.org/journals/1538-3881/167/3/103/revision1/ajad16e2t3_mrt.txt",
+      "sha256": "cbd496daea7fe457232c0dfb8482454f970f02deccc06ce559cd04b126e64b5a"
+    },
+    {
+      "table": 6,
+      "source": "https://content.cld.iop.org/journals/1538-3881/167/3/103/revision1/ajad16e2t6_mrt.txt",
+      "sha256": "bf59fc88b5aa546a584892edc8394d1156b1e056c6fc74633db013082936767f"
+    }
+  ]
+}
