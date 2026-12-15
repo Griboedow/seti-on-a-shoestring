@@ -1,6 +1,10 @@
 # SETI on a Shoestring
 
-What would we see if a technology never sent a message to Earth? We look for side effects in public observations, from a clock shared by two transmitters to an object tracking the Sun’s gravitational focus. This is an exploratory, AI-assisted search. The observations are real and the hypotheses are speculative.
+We take an optimistic view of the Fermi paradox. Life may be common, and technological civilizations may leave traces we can already observe. If so, why have decades of searching turned up no confirmed signal? Our working hypothesis is that we may have overlooked something in **where we look, how we look, or what we count as a signal**.
+
+We try to search in places others may have missed and in ways they may not have tried. Sometimes that means asking a new question of familiar data. What would we see if a civilization never sent us a message? Could two faint radio lines reveal a shared clock? Could a source beyond the planets be following the Sun’s gravitational focus as a nearby star moves across the sky?
+
+We use public observations and let AI suggest unusual connections. Each idea has to predict something we can check in other observations. We publish the code, the strongest leads and the tests that ruled them out. We welcome pointers to earlier work on any of these ideas.
 
 **No candidate has established an extraterrestrial technology or an independent detection of life.** The 24-hour study runs from 2026-12-15 00:30:58 UTC through 2026-12-16 00:30:58 UTC. The first exploratory checks started around 00:16 UTC. The initial local commits were prepared for public sharing with a GitHub email alias and two source catalogs excluded. Their order and timestamps were preserved. Design notes are internal records, not independent preregistrations.
 
