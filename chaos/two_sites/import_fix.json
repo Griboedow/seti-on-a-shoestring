@@ -1,0 +1,7 @@
+{
+  "../source_phase/intensity.py": "35bf703b053713a47dcb84c1fd40e37122d8c0b2df5ed3397b91e656a8ddfb6e",
+  "compare.py": "64c815ce5cbcb2466b4c54551daebe3a7e4e04005b8f968b8df167e3309f0a4b",
+  "implementation.md": "97ed96a9b0971bba2ebe8ef0544c55e12610994ac7781d0d5b6ad10a7a243c52",
+  "protocol.md": "1384adea8a4d8227cc6e8d1bd2a84a26c487a51c73b101b2f19b65d53226f76e",
+  "reduction.py": "a89916b878e34f747ad8264d3980a3e4b0a2abe2a196d3e41af14ea94a872fa0"
+}

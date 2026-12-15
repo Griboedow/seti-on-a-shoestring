@@ -6,6 +6,8 @@
 
 ## What is actually measured?
 
+**Frequency-order correction.** The original selection note describes the raw filterbank order. A [receiver-noise comparison](../two_sites/README.md) shows that the calibrated B2 array runs in the opposite direction. This analysis uses channel indices, interleaved sets and each channel's own reference throughout. No value or group depends on which end has the highest frequency. The original locked note is retained for provenance.
+
 [Hewitt et al.](https://arxiv.org/abs/2308.12118) observed nearly complete linear polarization and position-angle swings in FRB 20220912A. We measured the angle difference between a three-bin peak and its surroundings within 512 µs using their calibrated Nançay data. Each difference uses the phase of Q+iU relative to its local reference, divided by two. A fixed per-channel angle cancels. A common shift of electric-field phase is invisible in Stokes data. A change of **relative phase of the two circular modes** can rotate the measured direction without changing intensity.
 
 The [intensity selection](intensity.md) accepted 85 and 54 narrow maxima in B1 and B2. These include fine structure in broader components. They differ from the 27 and 18 microshots identified manually by the authors. B3 contributed 13 comparison peaks, too few for the specified test.

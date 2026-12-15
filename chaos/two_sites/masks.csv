@@ -1,0 +1,11 @@
+band,statistic,shift_us,available,nrt,wb,both,same,nrt_only,wb_only,union,retained,jaccard,same_per_union,independent,nrt_mask_bits,wb_mask_bits,filler_to_nrt_ber,filler_to_wb_ber
+low,curvature,0,233,3,1,0,0,3,1,4,0,0,0,False,20.988953680477,7.8641861446543,0.5,0.5
+low,curvature,-16,233,3,0,0,0,3,0,3,0,0,0,False,20.988953680477,0,0.5,
+low,curvature,16,233,3,0,0,0,3,0,3,0,0,0,False,20.988953680477,0,0.5,
+low,curvature,-40000,233,3,0,0,0,3,0,3,0,0,0,False,20.988953680477,0,0.5,
+low,endpoints,0,233,7,0,0,0,7,0,7,0,0,0,False,42.618840503308,0,0.5,
+high,curvature,0,233,69,1,0,0,69,1,70,0,0,0,False,200.10000274236,7.8641861446543,0.5,0.5
+high,curvature,-16,233,69,0,0,0,69,0,69,0,0,0,False,200.10000274236,0,0.5,
+high,curvature,16,233,69,0,0,0,69,0,69,0,0,0,False,200.10000274236,0,0.5,
+high,curvature,-40000,233,69,0,0,0,69,0,69,0,0,0,False,200.10000274236,0,0.5,
+high,endpoints,0,233,103,0,0,0,103,0,103,0,0,0,False,226.48833650538,0,0.5,

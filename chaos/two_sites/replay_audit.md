@@ -1,0 +1,9 @@
+# The perfect-copy control failed a design requirement
+
+In the first replay, the final assertion required a perfect copy to pass the entire joint test. It failed. At unit slope in curvature units, the signs agree **67/67**, the two masks are identical and the Nançay-only sign test passes, but only **four** displaced mask pairs have even half the original number of coincidences. This violates our own requirement of 100 controls. The original observation and simulation rules remain unchanged. A joint non-pass alone has no evidential value in this regime.
+
+The first run computed replay rows before this assertion failed. It wrote no trial table. We retain [the original code digest](replay_initial.json), replace the assertion with the observed diagnostic and save the trial rows. Also tabulate whether the two masks have 80% overlap and at least 24 jointly accepted slots with 80% sign agreement, without any rank condition. These counts describe the practical information loss.
+
+## Secondary diagnosis fixed after the failed control
+
+Avoid comparing only the **conditional** sign match where both receivers accepted. Instead, compare equal signed selections minus opposite ones divided by the size of the union. One-sided selection now contributes zero to the numerator and one to the denominator. At each shift exclude both anchor guards as before, and use every nonzero shift. A comparison with no selected entries gets zero. Compute the upper rank with exact integer cross-products. This statistic is sensitive both to the common burst envelope and to signed structure. It cannot establish independence or exclude a natural signal. Keep the 24-entry, minority, sign and mask thresholds. Use the same observed and simulated pairs, including the perfect control. Treat this as a post hoc sensitivity check.
