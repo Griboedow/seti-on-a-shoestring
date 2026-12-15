@@ -1,0 +1,8 @@
+{
+  "time_utc": "2026-12-15T05:06:56+00:00",
+  "sample": "dr1",
+  "count": 93,
+  "fit_sha256": "356cbf89622fc9c943987de68c7864d3bb3f7f961e6b40dcf11e65ac6ad71dc9",
+  "plan_sha256": "9ab3157f92bccc2c241e9107d918e27d2a45b7b9bc0d50db7497a847cae7e5b0",
+  "script_sha256": "23be5a69e4da6cd1c823b85c227ef81e98b5c510d72f4644fef1392d770b2798"
+}

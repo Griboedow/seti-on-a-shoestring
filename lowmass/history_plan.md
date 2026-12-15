@@ -1,0 +1,7 @@
+# Short-band time check
+
+The AllWISE color mismatch and partial SPHEREx data motivated a check between 2010 and 2025. This is supplementary. The paper mentions NEOWISE and its inability to measure W3 motion. The different question here is whether the *combined* 4.6 µm light was persistently red in 2014–24. No single-exposure NEOWISE fluxes from this field were examined before this note.
+
+Use the [NEOWISE single-exposure database](https://irsa.ipac.caltech.edu/data/WISE/docs/release/NEOWISE/expsup/sec2_1a.html). Match the nearest detection within 3 arcsec of the target and comparison star on each frame. Take their uncorrected 13.75 arcsec radius W2 aperture magnitudes, covering the whole close pair. Allow the aperture flag for source confusion, since this is intentional. Reject other aperture flags and upper limits, contamination flags, lunar masking, solar-system flags and frame quality below 5. Group visits by gaps over 30 days. Require at least four good paired frames per visit.
+
+Report the fractional light above the summed Ks transfer from the same comparison star, the same quantity in W1 and the result for 11 arcsec radius. Check same-season stability, a fainter comparison and coverage around the optical dip reported for 2021-02-25. Include small-sample and flag limitations. This uses approximate stellar colors. The apertures need not capture precisely equal fractions of a single and a double image. An unmodeled neighbor or scan-angle effect can bias a visit. These data cannot locate the W3 emitter.

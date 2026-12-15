@@ -1,0 +1,2 @@
+designation,ra,dec,dist,w1mpro,w1rchi2,w2mpro,w2rchi2,w3mpro,w3sigmpro,w3snr,w3rchi2,w3m,w3nm,cc_flags,nb,na,ext_flg,nominal_mJy,approx_error_mJy,above_photospheres,difference_from_AllWISE
+J051533.62-175436.1,78.8900855,-17.9100378,0.731197,10.841,20.4,10.7,6.425,9.459,0.441,2.5,0.9509,13,0,0000,1,0,1,5.213182304,2.085272922,1.505967623,-1.143678153

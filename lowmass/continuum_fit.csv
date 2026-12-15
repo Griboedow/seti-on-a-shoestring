@@ -1,0 +1,3 @@
+model,coefficient,rmse_mJy,Ks_thermal_fraction,n_D4,n_D5,n_D6
+scale,0.08736657525,0.09132748549,6.799527113e-06,3,25,28
+two_temperatures,0.1337633581,0.2199610046,0.01414413048,3,25,28

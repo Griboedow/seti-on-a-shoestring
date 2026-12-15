@@ -1,0 +1,3 @@
+file,url,bytes,sha256
+wdb.tbl,https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?catalog=allsky_3band_p3as_psd&spatial=cone&objstr=78.89026696+-17.91013761&radius=25&radunits=arcsec&outfmt=1,9419,3ca163e30e1a69d2018a747940073007433b37d1aee85da5ae9951905f2659b7
+phase3_unc.fits,https://irsa.ipac.caltech.edu/ibe/data/wise/cryo_3band/3band_p3am_cdd/07/0792/0792m182_ab31/0792m182_ab31-w3-unc-3.fits.gz?center=78.89026696%2C-17.91013761&size=1360pix,7416000,3fac741083268c7c0925cd928ae8e643d0f6a7675e93e9908918c953eca3a021

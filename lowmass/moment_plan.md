@@ -1,0 +1,7 @@
+# Direct photocenter check
+
+After the registered fits showed a fall in the neighbor's light fraction at D6, make a supplementary check without any PSF fit for the photocenter. The same 19 simultaneous integrations remain eligible. The [blend comparison](blend_plan.md) used the same pixels. This check is retrospective.
+
+Compute each image's sky-subtracted first moment in a 2.5-pixel circular aperture at the 2MASS Ks weighted position of the pair, or the predicted Gaia position of each of the 11 registration stars. Use the same masks and background as for the aperture flux. Keep apertures with at least 98% geometric coverage and positive summed light. Use 12 by 12 subpixels for the aperture and first moment. Take the difference of the D6 and D3 centroid offsets in sky coordinates and project it along the separation from target to neighbor. Subtract the median difference of at least five common reference stars. Measure each reference against the rest as a control with the same minimum. Require at least three paired exposures per release for star-level control medians. Negative motion is toward the target.
+
+A point spread function, source color difference, uncorrected pixel artifacts, crowding and finite aperture can all affect this statistic. Repeat at 2.0 and 3.0 pixels to show dependence on that choice. Compare directions and scale, without inferring an exact flux from the center shift. The main question is whether the evidence that the extra light is on the target side depends entirely on the deblending algorithm.

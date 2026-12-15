@@ -1,0 +1,20 @@
+[
+  {
+    "name": "target",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?QUERY=SELECT+ra%2Cdec%2Cscan_id%2Cframe_num%2Cmjd%2Cqual_frame%2Ccc_flags%2Cmoon_masked%2Csso_flg%2Cw1mag_3%2Cw1mag_4%2Cw1sigm_3%2Cw1sigm_4%2Cw1flg_3%2Cw1flg_4%2Cw2mag_3%2Cw2mag_4%2Cw2sigm_3%2Cw2sigm_4%2Cw2flg_3%2Cw2flg_4+FROM+neowiser_p1bs_psd+WHERE+CONTAINS%28POINT%28ra%2Cdec%29%2CCIRCLE%2878.890266956%2C-17.910137614%2C0.0011%29%29%3D1&LANG=ADQL&FORMAT=csv&REQUEST=doQuery&MAXREC=10000",
+    "bytes": 39723,
+    "sha256": "5802391dd4995dc76a3fad3fac97b1d0c1cfeb8b4fc8b1c864b070149602f8e5"
+  },
+  {
+    "name": "twin",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?QUERY=SELECT+ra%2Cdec%2Cscan_id%2Cframe_num%2Cmjd%2Cqual_frame%2Ccc_flags%2Cmoon_masked%2Csso_flg%2Cw1mag_3%2Cw1mag_4%2Cw1sigm_3%2Cw1sigm_4%2Cw1flg_3%2Cw1flg_4%2Cw2mag_3%2Cw2mag_4%2Cw2sigm_3%2Cw2sigm_4%2Cw2flg_3%2Cw2flg_4+FROM+neowiser_p1bs_psd+WHERE+CONTAINS%28POINT%28ra%2Cdec%29%2CCIRCLE%2878.968239174%2C-17.926046871%2C0.0011%29%29%3D1&LANG=ADQL&FORMAT=csv&REQUEST=doQuery&MAXREC=10000",
+    "bytes": 40253,
+    "sha256": "9f96e4bf92e98553dc5a85433deb440c5c33b8e7428b288673960756d1d25e22"
+  },
+  {
+    "name": "check",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync?QUERY=SELECT+ra%2Cdec%2Cscan_id%2Cframe_num%2Cmjd%2Cqual_frame%2Ccc_flags%2Cmoon_masked%2Csso_flg%2Cw1mag_3%2Cw1mag_4%2Cw1sigm_3%2Cw1sigm_4%2Cw1flg_3%2Cw1flg_4%2Cw2mag_3%2Cw2mag_4%2Cw2sigm_3%2Cw2sigm_4%2Cw2flg_3%2Cw2flg_4+FROM+neowiser_p1bs_psd+WHERE+CONTAINS%28POINT%28ra%2Cdec%29%2CCIRCLE%2878.822578600%2C-17.858997505%2C0.0011%29%29%3D1&LANG=ADQL&FORMAT=csv&REQUEST=doQuery&MAXREC=10000",
+    "bytes": 40673,
+    "sha256": "0e64d49191b77b1eef5173774e21bece8b4062bc0c17427c4fc5d68309bd0233"
+  }
+]
