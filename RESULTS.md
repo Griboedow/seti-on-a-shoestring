@@ -103,6 +103,7 @@ Each entry links to the data, methods and limits of a test.
 | [Which star produces the hydrogen emission at LHS 1817?](chromosphere/README.md) | The line moves with the red dwarf. The later calcium spectra showed no convincing enhancement at the phase of the 2010 infrared signal. |
 | [Can we measure the orbit of LHS 1817 across the sky?](wobble/findings.md) | The first 50 Gaia visits predicted the next 64. The position error fell from 0.265 to 0.092 milliarcsecond. The companion mass depends on its share of the light. |
 | [How much light does the white dwarf contribute?](photocentre/findings.md) | A hydrogen atmosphere model gives 7.3% of the Gaia G light. Accounting for that light raises the estimated mass from 0.68 to 0.80 solar masses. The same Gaia data allow a range of light ratios. |
+| [Can the blue spectrum distinguish magnetism?](zeeman/findings.md) | Only 54% of test mixtures were classified correctly. The spectrum supports a white dwarf contributing 7.8% of the G light. |
 | [Can different thermal zones fit the infrared variation?](radiance/findings.md) | Two temperatures fit 4.6 and 12 µm. Dust emissivity changes the temperature inferred. The cause of the repeating variation is open. |
 
 ## Work in progress
@@ -111,4 +112,3 @@ Each entry links to the data, methods and limits of a test.
 - [Stellar encounters](encounters/protocol.md) compare infrared excess at both stars before and after a close passage.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
-- [Can a field on the white dwarf be detected in blended spectra?](zeeman/protocol.md) The test must distinguish known magnetic white dwarfs first.
