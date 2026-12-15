@@ -5,6 +5,8 @@ Run python reproducibility/verify.py at the root of a full checkout.
 
 import hashlib
 import json
+import os
+from pathlib import Path
 
 if __package__:
     from .frozen_inputs import REVISIONS, ROOT, locked_sha256, manifest_digest
@@ -58,20 +60,29 @@ def inputs():
                     base / filename,
                 )
 
-    for study in (
+    studies = {
         "glint", "teeth", "seismic", "pilots", "chaos", "chaos/blind_radio", "chaos/extension",
         "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
         "chaos/grammar_optical", "chaos/grammar_radio", "chaos/grammar_visits",
         "chaos/joint_optical", "chaos/joint_radio", "chaos/joint_visits",
         "chaos/phase_window", "chaos/return_epochs", "chaos/return_optical",
         "chaos/return_phase", "chaos/return_radio", "chaos/return_visits",
-    ):
+    }
+    # Include new timing studies without having to edit this list on every run.
+    # Keep the original set mandatory so that missing directories still fail.
+    for folder, children, files in os.walk(ROOT / "chaos"):
+        children[:] = [name for name in children if name not in ("scratch", "__pycache__")]
+        if any(name.endswith("lock.json") for name in files):
+            studies.add(Path(folder).relative_to(ROOT).as_posix())
+    for study in sorted(studies):
         base = ROOT / study
         manifests = sorted(base.glob("*lock.json"))
         expect(bool(manifests), study)
         for path in manifests:
             state = json.loads(path.read_bytes())
-            for name, digest in state.get("hashes", state).items():
+            hashes = state.get("hashes", state.get("sha256", state))
+            expect(isinstance(hashes, dict) and hashes, path)
+            for name, digest in hashes.items():
                 yield base / name, digest, False
 
     base = ROOT / "facets"
@@ -121,7 +132,7 @@ def main():
     count = 0
     for path, expected, crlf in inputs():
         key = path.resolve().relative_to(ROOT).as_posix()
-        if path.suffix == ".gz":
+        if path.suffix in (".gz", ".npz"):
             actual = hashlib.sha256(path.read_bytes()).hexdigest()
         else:
             actual = locked_sha256(path, csv_crlf=crlf)
