@@ -1,0 +1,3 @@
+test,eligible,observed,reversed,shuffled_mean,q025,q975,rank,adjusted,passes
+pairs,3020,11,6,10.8971794359,5,18,0.5264,1,False
+other_faces,3020,1,1,1.11342268454,1,2,1,1,False

@@ -25,6 +25,8 @@ Each entry links to the data, methods and limits of a test.
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
 | [Did MLc1 repeat three days later?](revisit/findings.md) | All three sky-frame forecasts gave negative responses on HIP 13402. The strongest positive response came from a pointing 8.11° away. The same test recovered 445 of 456 full-strength replays. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
+| [Could a changing radio envelope arrive in pairs?](chaos/README.md) | Of 20 stellar fields, eight met the validation coverage rule. No forecast passed. Copied noise and a copied chaotic reference were equally detectable in the pilot at one local rms. |
+| [Did the 11.185 ms match toward GJ 180 persist?](chaos/README.md#a-check-on-gj-180) | Only two of 12 new groups showed a positive match above the comparison. Adding a signal at half the local rms raised this to 11 of 12. |
 
 ## Optical spectra and reflections
 
@@ -40,6 +42,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
 | [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
+| [Do distant stars share an eclipse clock?](restclocks/findings.md) | 3,678 of 2.39 million models met all cuts. Eleven pairs matched after a velocity correction, versus 10.9 expected. No network. |
 | [Can four pulsations predict relative stellar velocities?](modes/findings.md) | Only 115 of 59,225 sources met the precision requirements. The minimum was 500, so the velocity test stayed closed. |
 | [Do orbit-locked flashes recur?](facets/findings.md) | One of twelve predictions from 283 planets passed. [A misplaced transit mask](clockwork/findings.md) explains it. Adding only dimmings made 8/12 control stars pass. |
 | [Did Kepler see the same peaks?](precedent/findings.md) | Four tests failed. An eclipse mask blocked the fifth. All four testable simulated signals passed at the original brightness. |
@@ -49,6 +52,7 @@ Each entry links to the data, methods and limits of a test.
 | Question | Strongest check so far |
 |---|---|
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
+| [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
 | [Could one flash predict a second at the same star?](sync/findings.md) | Six strong peaks in 625 light curves matched the timing of a possible response to a gamma-ray burst. Random assignments produced 6.66 on average. No second response was confirmed. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
@@ -104,7 +108,6 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Stellar encounters](encounters/protocol.md) compare infrared excess at both stars before and after a close passage.
-- [Shared optical clocks](restclocks/protocol.md) compare repeated pairs of eclipses after correcting for stellar velocities.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
 - [Can a field on the white dwarf be detected in blended spectra?](zeeman/protocol.md) The test must distinguish known magnetic white dwarfs first.

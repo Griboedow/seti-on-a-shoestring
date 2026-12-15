@@ -1,0 +1,4 @@
+size,trials,possible,matched,median_neighbours,pair_threshold,network_threshold
+4,100,600,270,2,0,34
+8,100,2800,1306,5,92,98
+12,100,6600,3052,9,100,100
