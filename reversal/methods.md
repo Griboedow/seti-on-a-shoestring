@@ -6,3 +6,7 @@
 - Before 2019, choose up to 12 in descending score, ties by source ID. Follow up even weak examples to measure performance. Draw 512 comparison targets independently by hash for injections. Retrieve later data only after freezing both lists.
 
 [W2 calibration](https://irsa.ipac.caltech.edu/data/WISE/docs/release/NEOWISE/expsup/sec4_2d.html) changes by amounts comparable to the test threshold across seasons. Visit normalization cancels a constant multiplicative offset in each visit. It also suppresses pulses occupying most of a visit. Overlapping frames share a conservative mean error. Use `python ../restclocks/archive.py` for the [Gaia input](../restclocks/light.json), then `python targets.py` with PyArrow and `python retrieve.py`.
+
+Use `score.py` before `retrieve.py --late`, `score.py --late` and `power.py`. For each comparison star separately, add opposite flat offsets of 2.5%, 5%, 10% or 20% of the original visit medians in the central window. Renormalize and compete against all other stars. Existing eclipses remain in the data. Recovery includes nomination and late validation conditional on the original measurements and flags.
+
+[Earlier work on a polar](https://arxiv.org/pdf/1907.05318#page=9) used both infrared bands and found two drops. [Colour-dependent position shifts](https://arxiv.org/abs/2312.01495) could mimic an inversion when multiple sources share the profile.

@@ -1,6 +1,15 @@
 """Paired early or held-out NEOWISE frames, requested in disjoint date ranges."""
 from targets import np,pd,ROOT,SCR,SESSION,save,io,json,hashlib,time,sys
-import gzip
+import gzip,requests
+from concurrent.futures import ThreadPoolExecutor
+from threading import local
+CLIENT=local()
+
+def client():
+    if not hasattr(CLIENT,'session'):
+        CLIENT.session=requests.Session()
+        CLIENT.session.headers.update(SESSION.headers)
+    return CLIENT.session
 IRSA='https://irsa.ipac.caltech.edu/TAP/sync'
 SPLIT=58484
 COLS=['ra','dec','mjd','scan_id','frame_num','cc_flags','moon_masked','qual_frame','qi_fact','sso_flg','nb']
@@ -50,9 +59,9 @@ def batch(side,d,idx):
         for attempt in range(5):
             try:
                 time.sleep(2+12*attempt)
-                r=SESSION.post(IRSA,data=dict(QUERY=q,FORMAT='csv',LANG='ADQL',REQUEST='doQuery',
+                r=client().post(IRSA,data=dict(QUERY=q,FORMAT='csv',LANG='ADQL',REQUEST='doQuery',
                    UPLOAD='pos,param:table',MAXREC='100000'),files={'table':('positions.csv',data,'text/csv')},
-                   timeout=(25,180))
+                   timeout=(25,240))
                 if r.status_code==400:raise ValueError(r.text[:350])
                 r.raise_for_status()
                 if not r.content.startswith(b'ra,'):raise ValueError(r.content[:220])
@@ -71,6 +80,7 @@ def batch(side,d,idx):
                 return [record]
             except requests.RequestException as e:
                 print(idx,attempt,type(e).__name__,flush=True)
+                if len(d)>=16 and isinstance(e,requests.Timeout):break
     if len(d)<10:raise RuntimeError('Small batch failed '+idx)
     split.touch()
     m=len(d)//2
@@ -80,9 +90,15 @@ def fetch(late=False):
     d=positions(late)
     records=[]
     side='late' if late else 'early'
-    for i in range(0,len(d),50):
-        records.extend(batch(side,d.iloc[i:i+50],f'{i//50:03d}'))
-        if '--one' in sys.argv:return
+    size=20
+    def task(i):
+        return batch(side,d.iloc[i:i+size],f'{i//size:03d}')
+    if '--one' in sys.argv:
+        task(0)
+        return
+    with ThreadPoolExecutor(max_workers=2) as workers:
+        for chunk in workers.map(task,range(0,len(d),size)):
+            records.extend(chunk)
     q=ROOT/(side+'_files.csv')
     save(pd.DataFrame(records),q.with_suffix('.tmp'))
     q.with_suffix('.tmp').replace(q)

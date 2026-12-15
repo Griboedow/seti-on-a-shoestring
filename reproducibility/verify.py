@@ -59,7 +59,7 @@ def inputs():
                 )
 
     for study in (
-        "glint", "teeth", "seismic", "chaos", "chaos/blind_radio", "chaos/extension",
+        "glint", "teeth", "seismic", "pilots", "chaos", "chaos/blind_radio", "chaos/extension",
         "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
     ):
         base = ROOT / study
