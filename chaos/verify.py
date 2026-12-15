@@ -142,7 +142,8 @@ def main():
                    "drifting_echo", "burst_timing", "stellar_timing", "echo_edges",
                    "reference_prediction", "state_slots", "paired_slots", "stimulated_oh",
                    "polarization_clock", "line_polarization", "xray_pulses", "scintillation",
-                   "clock_phase", "polarization_angle", "parallel_reference", "laser_control"))
+                   "clock_phase", "polarization_angle", "parallel_reference", "laser_control",
+                   "reference_age"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

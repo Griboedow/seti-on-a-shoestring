@@ -1,0 +1,7 @@
+# Does sign agreement exceed the consequence of preferred polarity?
+
+This diagnostic was added after the main code freeze and decoding the first date's input arrays, before measuring any new sign statistics. It will not change the original screen. Conditioning on each band's counts can distinguish two different questions. Do the bands often return the same sign? Do they do so more often than one might expect from their separate sign counts?
+
+Independent signs that are positive 78% of the time would agree in 0.78² + 0.22² = 65.68% of pulses. Such a proportion alone is a poor indication of coordination. In each section keep both sign counts and uniformly permute the second band among the test events. If m and k are counts of positive signs in n pulses, the overlap J then has hypergeometric probability C(m,j) C(n−m,k−j) / C(n,k). The number of agreements is n−m−k+2J. Convolve the exact discrete probability vectors across sections, separately by date and window. Report unadjusted upper tails, expected counts and excesses. The construction assumes conditional exchangeability within a section. Shared fading, common pulse quality and temporal correlations can break it.
+
+The ideal common sign reversal in the simulation changes both signs together. Its presence does not alter whether they agree on each event. This test of timing association cannot by itself determine when a common sign reversal has taken place.

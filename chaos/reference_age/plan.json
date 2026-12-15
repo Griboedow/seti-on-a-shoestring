@@ -1,0 +1,12 @@
+{
+  "protocol.md": "ce788c07bf737fde98eb26048326ffa5d567ae425d0029da77ba803b9a6f171a",
+  "scoring.md": "cf718fcb44ae0aa47b6da2aeb004d79ee74c2753a65dbe5629512434e58db145",
+  "cache.py": "d5e1cd2f1e2b41e0b5e0f82c4f4ffa2aa273990218abe8e88f5bd287a241b0e9",
+  "filters.py": "7b067988df0a7f847c6286ebc304fe4f0222ae731171b19eb8f8038ef0a939d5",
+  "replay.py": "6829a195ec67ca28c6628e7ddfb3f296d0d68e8a47317a62021d22d20f538d95",
+  "measure.py": "3bab3ae51a3e558103e82b562d3b6d705cf27e429f311de719f659efb084c1c9",
+  "../parallel_reference/protocol.md": "b9cb182c2af55f66e498cd44a0e83cb55c8a79bfa60659a97ed00800cf5d6b19",
+  "../parallel_reference/read.py": "49f4eb91e733bfe42667a84c36f5ede0745df1a4a426b0203a601e05d526d99e",
+  "../parallel_reference/reduction.py": "ad903d7885bd66d46ba129e66f2d8a74801dbea1ea8b4b6d73b70e1729060d3e",
+  "../parallel_reference/ranges.csv": "685c5f8a4fc62d79657465f2407037fe4816020e2f44560830fd57877a6d2aa0"
+}
