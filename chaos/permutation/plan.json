@@ -1,0 +1,8 @@
+{
+  "../paired_pulses/audit.json": "c2add05c0988eeb5bf0ee781836c565494f94c0f900f154338af15a837d98879",
+  "../paired_pulses/words_lock.json": "fd703407401aa730f114671e343e1bba7f3485a2e8d29f4c129f7a609731b945",
+  "channel.py": "fb5c78009335d6510a0b968eb962ffc2fa2e34607483ecf363f6778922c59931",
+  "ordering.py": "c70b7a84dacf81b66c23cba028da2437509b06504190aee5c9d2eb5b2f3b3ba8",
+  "protocol.md": "7bc5cd0464c1a3df20c962800e540b26b9567363e73cf720956e82bb5ee65738",
+  "reader.py": "943b1e4b9ee2fe643d8a7b8e0e9bfb7217cfeae242a5c8e4bbe003d540b8f6da"
+}

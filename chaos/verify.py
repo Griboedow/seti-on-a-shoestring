@@ -146,7 +146,8 @@ def main():
                    "reference_age", "differential_tail", "pilot_budget", "path_geometry",
                    "band_diversity", "phase_magnitude", "phase_repeats", "controlled_response",
                    "source_phase", "word_channel", "isolated_peaks", "word_bank",
-                   "maser_phase_control", "spin_harmonics", "two_sites", "paired_pulses"))
+                   "maser_phase_control", "spin_harmonics", "two_sites", "paired_pulses",
+                   "permutation"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

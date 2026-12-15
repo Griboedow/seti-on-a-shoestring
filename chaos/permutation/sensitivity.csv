@@ -1,0 +1,9 @@
+family,rule,trials,exact,threshold,both,recovered
+map,map,32,32,32,32,32
+map,digital,32,13,0,0,0
+digital,map,32,2,0,0,0
+digital,digital,32,32,32,32,32
+random,map,32,4,0,0,0
+random,digital,32,2,0,0,0
+pivot,map,32,4,0,0,0
+pivot,digital,32,6,0,0,0

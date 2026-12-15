@@ -4,7 +4,7 @@
 
 ## What physical conditions would make the design useful?
 
-[Compare six possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+[Compare eight possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
 
 | Requirement | Observable check and limitation |
 |---|---|
@@ -39,6 +39,7 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | [Giant pulses of B1937+21](parallel_reference/README.md) | Complex voltages matched 72/94 pulse pairs. On [4,608 additional events](reference_age/README.md), updating the calibration raised expected signs from 44.9% to 83.1% after 30 s. | Three quarters of the events were assigned to calibration. The two-band sign rule failed. Natural scattering explains the phase relation. |
 | [One flash at two observatories](two_sites/README.md) | A bright FRB peak provided a timing reference. Receiver noise verified the frequency order in two Nançay products. | Only 125/233 curvature signs agreed away from the peak. With 67 versus two accepted slots, independent selection was the larger obstacle. |
 | [Parkes and FAST pulse counts](paired_pulses/README.md) | A stored 128-pulse reference located all 20 intact frames. Peak positions found 1,273/1,280 starts when one pulse was removed in the middle half. | Losses in the first or last eight positions gave 16/320. Ordinary median bits matched intact frames equally well. The original data were already paired. |
+| [Changing only pulse order](permutation/README.md) | Seven simulated bits fit in eight pulses without changing any brightness value. Both rules and their clocks were recognized in 32/32 placements each. | Neither rule repeated on the sky. Digital ordering recovered 95–96% of words, the tent map 90–91%. |
 | [Fewer clean pilots](pilot_budget/README.md) | With 12 rather than 24 pilots per 32 events, the number of usable sign decisions rose from 278 to 734 on the later records. | Accuracy fell from 75.2% to 67.7%. A [pilot-free comparison](differential_tail/README.md) reached only 57.0% on 1,094 transitions. |
 | [Eight bands on the same pulses](band_diversity/README.md) | At twelve pilots, sign recovery rose from 480/740 to 608/740. | Both dates failed the sign rule. A common shift of prompt and tail cancels. [Path separation](path_geometry/README.md) could span several AU. |
 | [Magnitude of the phase](phase_magnitude/README.md) | A map can have perfectly random signs and still predict the next sign from the current angle. | Even [six pulses per state](phase_repeats/README.md) failed to recover the injected two-step relation in measured data. |
