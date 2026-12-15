@@ -35,7 +35,8 @@ def get(k,product='EPOCH_PHOTOMETRY',fmt='fits'):
 
 if __name__=='__main__':
     for k in IDS:
-        p=get(k,'EPOCH_PHOTOMETRY_CCD' if '--ccd' in sys.argv else 'EPOCH_PHOTOMETRY')
+        product='EPOCH_ASTROMETRY' if '--ast' in sys.argv else 'EPOCH_PHOTOMETRY_CCD' if '--ccd' in sys.argv else 'EPOCH_PHOTOMETRY'
+        p=get(k,product)
         print(k,p.stat().st_size,hashlib.sha256(p.read_bytes()).hexdigest())
         from astropy.io import fits
         with fits.open(p) as data:
