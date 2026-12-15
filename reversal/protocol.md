@@ -1,0 +1,9 @@
+# Can an eclipse remove light at 3.4 μm and add it at 4.6 μm?
+
+A screen could redirect power or expose a warmer surface. A simple occultation of constant sources cannot add light. [WISE binary surveys](https://academic.oup.com/mnras/article/493/2/2271/5734513) measure periodicity. Our [young stars](../reprocess/README.md) test sought infrared rises during irregular dips. Here **an optical eclipse must predict simultaneous, opposite changes in two infrared bands on separate dates**. We found no published survey of this prediction. Spots, multiple sources and calibration are alternatives.
+
+1. Screen all [Gaia DR4 eclipse models](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_eclipsing_binary.html). Use G = 10–14, ≥40 visits, ranking ≥0.50, periods 0.20–5 days, primary depth ≥0.08 mag and width D = 0.07–0.25 cycles. Require positive frequency error and combined phase error after 2,800 days ≤0.18D. Keep at most 12,000 by increasing hash of source ID. Require reliable Gaia positions and unique matches.
+2. Use paired, unsaturated [NEOWISE scans](https://irsa.ipac.caltech.edu/data/WISE/docs/release/NEOWISE/expsup/sec2_1.html). Compare the central ±0.19D with **each** shoulder at 0.55–1.05D, omitting secondary eclipse. Require ≥6 central scans and ≥8 per shoulder across ≥3 visits per region. A visit ends at a gap >3 days.
+3. Rank by the weakest of four signed centre–shoulder contrasts in local noise units. Freeze at most 12 targets from observations before 2019. Require W1 down and W2 up by ≥2.5% against both shoulders in each half. Later data must also beat 4,095 within-visit phase shifts at p × 12 ≤0.05. Check neighbours and scan orientation for any survivor. Measure recovery by injecting pulses before scoring.
+
+The Gaia catalogue and earlier binary studies are public. The timing windows and two-band rule precede retrieval of NEOWISE for this study.

@@ -117,6 +117,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
 - [Synchronized arrivals](arrivals/protocol.md) compare 499 stars using two space cameras and a ground survey.
 - [Two-colour X-ray timing](pilots/protocol.md) tests fixed delays across separate detectors at 36 stars.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
