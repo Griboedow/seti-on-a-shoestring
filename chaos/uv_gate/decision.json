@@ -1,0 +1,18 @@
+{
+  "groups": {
+    "B": {
+      "constant_margin": 0.287356819,
+      "coverage": true,
+      "endpoint_margin": 0.077578632,
+      "passed": true
+    },
+    "C": {
+      "constant_margin": 0.25931677,
+      "coverage": true,
+      "endpoint_margin": -0.075826427,
+      "passed": false
+    }
+  },
+  "passed": false,
+  "tick_s": 80
+}
