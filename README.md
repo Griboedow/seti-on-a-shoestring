@@ -37,6 +37,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
+- [A search below the original radio catalogue threshold](eight/protocol.md) follows HD 219134 and its planets through 48 spectra over six months.
 - [Four more predictions from the 1,375 MHz band](ridges/extension.md) test whether the same method works on other stars.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
