@@ -1,0 +1,12 @@
+{
+  "protocol.md": "500bed6ceccd9d666f8186fecd65f5de62c6579d53dada80a97cef1054a4a05f",
+  "evaluate.py": "dd302b617b1a3200c854754e622ca393690a56fe25106ca56460859ae582d7ae",
+  "../half_sample/receiver.py": "f11167cf992043c105621f4cfb69befb584c9159e2a96e78a36d05b86d12ed79",
+  "../half_sample/challenge.py": "cea23e104d72205d349931b3515375e1ba2eee234423cf0420c4f976f6c7ab73",
+  "../pairs.py": "bfeeec8d41d1198fc34dfb059913959361e99fa3f64147ffb7fb0b42ad9f39fa",
+  "../inject.py": "397645fe4f8edf605272d71495c474fc26051fc0e6196dd130ef1fca222774a9",
+  "../extension/validation.csv": "b8dce7f31aedc32257183f38f6b736ce3d6e5f3c4daf510c4ff6e0a8e59260f1",
+  "../extension/archive.csv": "c0559e4cd29fa972a9880d279acc2700ffee104937a2da87661d2d472c879e28",
+  "../intervals/discovery.csv": "59d1ce86a99c290adddf0fd8b0fa01816fe57aca74df60120099c2bb0e3ad7e6",
+  "../intervals/later.csv": "1be50c5221cd630549c472da074f32832065088d597cab4ebf32aee5f2c336b3"
+}

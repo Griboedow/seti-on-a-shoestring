@@ -1,0 +1,12 @@
+model,rms,trials,pair,baseline_shape,baseline_both,challenge_shape,challenge_both
+tent,1.0,192,137,180,131,184,131
+copied_noise,1.0,192,143,0,0,0,0
+scrambled,1.0,192,142,0,0,0,0
+inverted,1.0,192,146,0,0,0,0
+exponential,1.0,192,142,177,134,0,0
+shots,1.0,192,100,190,99,2,1
+tent,0.5,192,13,0,0,0,0
+tent,2.0,192,160,192,160,3,1
+reverse,1.0,192,143,14,13,0,0
+gamma,1.0,192,144,47,40,5,4
+long_shots,1.0,192,39,178,38,182,38

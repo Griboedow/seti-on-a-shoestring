@@ -3,6 +3,7 @@ import math
 import re
 import subprocess
 import sys
+from collections import Counter
 
 from archive import HERE, read
 
@@ -71,15 +72,57 @@ def verify_followup():
                        for v in r if int(v["scan"]) == scan) == n
 
 
+def verify_shared_data():
+    """Reconcile the observing time and shared-clock ranks across all reports."""
+    from collect import WINDOWS
+
+    scans = {}
+    seen = set()
+    seconds = [0., 0.]
+
+    def account(row, windows):
+        digest = row["md5"]
+        direction, dt = scans[digest]
+        assert dt == float(row["dt"])
+        for w in windows:
+            assert (digest, w) not in seen
+            seen.add((digest, w))
+            seconds[direction] += 2048*dt
+
+    for folder in (HERE, HERE / "extension"):
+        for i, row in enumerate(read(folder / "manifest.csv")):
+            assert row["md5"] not in scans
+            scans[row["md5"]] = i % 2, float(row["dt"])
+            account(row, WINDOWS)
+    for path, key in [("gj180_manifest.csv", "windows"), ("blind_radio/new_manifest.csv", "blocks")]:
+        for row in read(HERE / path):
+            account(row, map(int, row[key].split()))
+    assert len(scans) == 168 and len(seen) == 960
+    assert [round(t, 2) for t in seconds] == [343.60, 343.60]
+    print(f"{len(seen)} disjoint time blocks, {seconds[0]:.2f} s per direction class.")
+    shared = read(HERE / "blind_radio/shared_clock.csv")
+    assert len({(r["star"], r["scan"], r["tile"]) for r in shared}) == 96
+    groups = [(str(i), d) for i in (1, 2) for d in ("target", "comparison")]
+    assert Counter((r["tile"], r["direction"]) for r in shared) == dict.fromkeys(groups, 24)
+    tops = Counter((r["tile"], r["direction"]) for r in shared if r["top_percent"] == "1")
+    assert [tops[g] for g in groups] == [6, 16, 7, 13]
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run checks without Python optimization")
-    for folder, args in [(".", ["-m", "unittest", "test_pairs"]), ("optical", ["-m", "unittest", "test_fold"]),
-                         ("extension", ["verify.py"]), ("geometry", ["limits.py"])]:
+    suites = [(".", ["-m", "unittest", "test_pairs"]), ("optical", ["-m", "unittest", "test_fold"]),
+              ("geometry", ["limits.py"]), ("optical_blind", ["-m", "unittest", "test_blind"]),
+              ("blind_radio", ["test_bank.py"])]
+    suites.extend((d, ["verify.py"]) for d in
+                  ("extension", "blind_radio", "intervals", "half_sample", "moments", "moment_match",
+                   "skewness"))
+    for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()
     verify_followup()
-    for folder in (HERE, HERE / "geometry", HERE / "extension", HERE / "optical"):
+    verify_shared_data()
+    for folder in {HERE / name for name, _ in suites}:
         for doc in folder.glob("*.md"):
             for dest in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
                 if not dest.startswith(("https://", "http://", "#")):

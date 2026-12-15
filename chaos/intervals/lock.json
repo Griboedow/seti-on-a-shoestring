@@ -1,0 +1,12 @@
+{
+  "protocol.md": "b5fb5ad59e5d91c58a58c02d18a87301a209441834e47b6d51810b342f08d80e",
+  "screen.py": "2fbe3aab031152a1ab19481db79d6ae3d9db64fa90bcfab20b500c2219b4307e",
+  "recovery.py": "0d8d5280a8324fba4f71d7cac0b597a587d1bda4d8713cd27c1dd870d6b7dc34",
+  "../pairs.py": "bfeeec8d41d1198fc34dfb059913959361e99fa3f64147ffb7fb0b42ad9f39fa",
+  "../archive.csv": "a50af8024305094c6f6a1c2f48f7c852746e95d08ebba1202c4e25249d441bbb",
+  "../extension/archive.csv": "c0559e4cd29fa972a9880d279acc2700ffee104937a2da87661d2d472c879e28",
+  "../manifest.csv": "9408c06d9f4e8231dec2e18bd51bc438a905960800166e3f59403be53aedbcf0",
+  "../extension/manifest.csv": "0690be61a5c44ee666646f27ffb51f17ce32400a1ff5686a067841ad59b9ff69",
+  "discovery.csv": "59d1ce86a99c290adddf0fd8b0fa01816fe57aca74df60120099c2bb0e3ad7e6",
+  "forecasts.csv": "73777e29e4aa2218783e2650b03a1888762f841cf5843fdcf9f7300c6f5a2280"
+}

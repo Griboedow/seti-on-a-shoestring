@@ -1,0 +1,12 @@
+{
+  "protocol.md": "5f6cd355150217bce9fb91d76af567867d8eb6e6594a1138dd18cdc56d8b26db",
+  "search.py": "9de3ef2a16e162020bf088a1421b9d562639ae4763abad7844d46170aba34e06",
+  "clock_bank.py": "d3dc1f7f59f184c059b7ef8fc5321d9beff395cfa9a8aef9372745221bd489e6",
+  "schedule.csv": "43bf257bada7f30e07f399dfda02264f2d907a6b3064b5ebf341e3c88c716baf",
+  "forecast.csv": "296cd7f4a48a2bf330f1803494acc004707acdb022eb2e60b478f0a449058cbf",
+  "old_coverage.csv": "58c2eb2c494c94220f24f595906f75a8352efa2b3be3701c7f3d20afe6ee4580",
+  "../pairs.py": "bfeeec8d41d1198fc34dfb059913959361e99fa3f64147ffb7fb0b42ad9f39fa",
+  "../collect.py": "7489a6441fa7bd8dc15a3e04ec5a089aa37c0d06a141b8863c191f14aa8afc96",
+  "../archive.py": "4d64ff141cf2ed158af92e29a4391f414d43ef2ba99eed7bbc220985c670b260",
+  "../../offcheck/remote_h5.py": "113767948c7fbaad40425e3255f94358e62635dd4aaa4fb2016bc15dcb469bc0"
+}

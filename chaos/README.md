@@ -1,14 +1,27 @@
 # When would a chaotic transmission leave a visible trace?
 
-**No signal passed the repeat tests.** We found real observations in which the receiver could recover simulated signals and others in which even a strong injection failed. The most useful distinction was between detecting a repeat and recognizing the dynamics inside it.
+**No candidate survived validation.** A repeat at 9.09 ms appeared in several radio fields. It ranked more highly in comparison directions. Optical data let us test whether an unknown clock and a brightness rule would recur together. Neither recurred as required. Simulated signals added to those observations show which kinds of link we could have seen.
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |
 |---|---:|---:|---:|
 | [Changing pairs of radio envelopes](findings.md) | 6 stars | 2 | 0 |
 | [Same radio test on a new sample](extension/README.md) | 14 multiplanet systems | 6 | 0 |
+| [Radio pairs with unknown duration](blind_radio/README.md) | 8 of those 20 stars | 8 | 0 |
+| [Pulse intervals](intervals/README.md) | The same 20 stars | 18 with a long enough target sequence | No forecast qualified |
 | [Two possible updates of optical brightness](optical/findings.md) | 248 stars | 178 | 0 |
+| [Learn the optical period and the update rule](optical_blind/findings.md) | 93 of those stars | 70 | 0 |
 
-The radio sample contains 168 distinct Green Bank scans, with 2.863 seconds sampled per scan, about four minutes on target plus equal control time. Additional [GJ 180 windows](#a-check-on-gj-180) cover 34.36 seconds on target. TESS provides repeated sectors of two-minute photometry. These archives store intensity. Neither can recover the sign of a radio waveform or the optical field phase. Coverage here means enough measurements to run the specified check. It does not imply a detectable link.
+The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180) and 68.72 seconds for the eight-star search, bringing the total to **343.60 seconds on target** plus equal comparison time before masking. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
+
+## What can a receiver learn without a template?
+
+The useful distinction is between finding a clock, predicting a signal and recognizing a code. We tested the first two in the archive. The coding experiment in the companion mathematical study uses synthetic data only.
+
+- **A clock can be common to several directions.** With 799 durations and 63 frequency tiles per field, [the radio search](blind_radio/README.md) selected one prediction per star. At 1,545.59 MHz, the 9.09 ms feature ranked in the top percentile in 16 of 24 comparison visits and 6 of 24 target visits on fresh samples. Shared interference is plausible. At unit rms the same search recovered 55 of 64 simulated chaotic pairs and 54 of 64 pairs made from copied noise.
+- **A learned rule has to transfer.** The [optical search](optical_blind/findings.md) measured the period separately in each sector between 5 and 24 minutes. We fixed a nonlinear predictor on the first sector. Even the closest observed period estimates differed by 1.43%, outside the 0.5% tolerance. With added signals from two unfamiliar maps, recovery was 16/48 at 0.3% peak brightness and 31/48 at 1%. Periodic and shuffled controls passed the clock test 67/72 times and the combined test zero times.
+- **A timing rule needs resolved peaks.** In [the pulse search](intervals/README.md), 266 target and 331 comparison window–tile combinations had enough peaks to test consecutive intervals. None fit the two predicted branches. At six times the background rms the receiver recovered 198 of 236 covered simulations, or 198 of all 280 attempted. At 4.5 times the rms it recovered none. HIP 62207 and HIP 78459 each recovered all ten six-rms trials.
+
+The mathematical companion in `Griboedow/chaos-attractor-lab` gives the assumptions for learning a period through fixed propagation delays, identifying a blurred skew tent, and testing parity separately from predictability (`docs/blind-clock/manuscript.md`). It also shows how two receivers can synchronize with each other while tracking the wrong trajectory (`docs/frontier-clock-sync.md`). For unknown propagation speed or clock scaling only the received period is directly observable. The radio tests above require the chosen delay to persist. The optical test allows a small change between visits.
 
 ## What might an engineer choose?
 
@@ -18,7 +31,7 @@ These are conditional engineering scenarios. There is no evidence for a particul
 |---|---|---|
 | The receiver lacks a replica of the waveform. The path changes slowly over one symbol. | In [differential chaos shift keying](https://arxiv.org/abs/1303.3177), send a new reference followed by a signed copy. This spends time and energy on the reference. The receiver needs timing and a channel stable enough for the copy to match. | Seek changing pairs AA BB CC. In detected power, the sign is lost. A varying envelope must survive integration. We tried four delays from 2.80 to 22.37 ms. |
 | A receiver knows a nonlinear update rule and can measure relative brightness accurately. | Let each bit choose between two maps with the same steady amplitude distribution. A stable clock and a bright enough variable component are essential. Natural variability competes with the modulation. | Look for a common relation between successive absolute brightness levels across visits. The [TESS experiment](optical/findings.md) tested a slow version at 2, 8 and 16 minutes per symbol. |
-| Amplitude fades, but individual optical pulses are still detectable and accurately timed. | [Chaotic pulse-position modulation](https://doi.org/10.1103/PhysRevLett.89.277905) encodes bits as small changes in pulse timing. Losing a pulse merges two intervals. Timing jitter must be much smaller than the shift. | Test whether successive intervals follow two displaced branches. This requires pulse timestamps. These TESS exposures cannot resolve the demonstrated microsecond intervals. |
+| Amplitude fades, but individual pulses are still detectable and accurately timed. | [Chaotic pulse-position modulation](https://doi.org/10.1103/PhysRevLett.89.277905) encodes bits as small changes in pulse timing. Losing a pulse merges two intervals. Timing jitter must be much smaller than the shift. | TESS cannot resolve microsecond intervals. We tested a [slower radio analogue](intervals/README.md) with spacings of 5.59–44.74 ms. |
 | A dedicated, relatively bright link supports a matched receiver. | [Synchronized chaotic oscillators](https://doi.org/10.1103/PhysRevLett.64.821) can track a transmitted drive. Parameter mismatch, propagation distortion and low signal level make acquisition difficult. [Fibre experiments](https://doi.org/10.1038/nature04275) establish feasibility in a controlled medium. | Retain a waveform with the relevant bandwidth and test synchronization on unseen samples against ordinary signals. We have no such measurement here. |
 
 The repeating reference is a plausible acquisition aid for an unfamiliar waveform. A [delayed copy](https://arxiv.org/abs/1211.6470) works with ordinary noise as well. If the limiting resource is energy per delivered bit, we have no reason from this experiment to favor a chaotic generator. A [known spreading sequence](https://arxiv.org/abs/1111.0547) also gives the receiver a way to reject interference. For in-system traffic the intended receiver may lie near a second planet and the beam may never reach us. Multiple planets by themselves say nothing about transmitters or geometry.
@@ -32,6 +45,16 @@ The repeating reference is a plausible acquisition aid for an unfamiliar wavefor
 ![Recovery of pairs and the tent law after varying signal strength, generator and sample alignment](recovery.png)
 
 The [calibration above](findings.md#can-we-tell-copied-chaos-from-copied-noise) uses **simulations on recorded backgrounds** from two pilot fields. At unit rms the repeat detector recovered 59 of 64 tent-map signals and 59 of 64 copied-noise controls. Adding a check for the specific forward map retained 59 and zero respectively. Integrating across a boundary only 175 µs away left 47 detectable repeats and no successful map identifications. A receiver could therefore recognize the framing of a link while missing the very feature used to generate it.
+
+## Can we recover the shape after averaging?
+
+For the same 64 half-sample injections where the original shape test failed, [a receiver using third moments](half_sample/README.md) retained **46 of 47** correctly located pairs. On six other stars it recovered 136 of 192 placements. Asymmetric random pulses also fooled that receiver. Its replacement learned to reject short pulses and lost sensitivity when the amplitude doubled.
+
+[Normalizing by the power shared by both copies](moments/README.md) retained all 160 correctly located pairs in 192 double-strength trials. At unit rms a stochastic process with one step of memory passed both tests in 62 of 192 placements. These are calibrations on measured backgrounds. The test can detect a direction of time shared by different processes.
+
+An [exact stochastic counterexample](moment_match/README.md) matches all four population measurements. In a separate experiment the receiver made the same decision for the tent and the stochastic signal in 173 of 192 paired trials at unit rms and in all 192 at double strength. Both were given the same repeated framing. Even perfect estimation of these four numbers cannot tell the generators apart.
+
+A [fifth measurement](skewness/README.md) estimates the skewness shared by the two copies. Its threshold came from the two ideal distributions. In fresh unit-rms simulations it kept all 128 tent passes and reduced the matching random process from 127 passes to eight. All 54 passes from a different random process survived. A detector can reject a specific explanation while remaining sensitive to others.
 
 ## A check on GJ 180
 

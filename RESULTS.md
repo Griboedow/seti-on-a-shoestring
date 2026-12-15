@@ -27,6 +27,12 @@ Each entry links to the data, methods and limits of a test.
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
 | [Could a changing radio envelope arrive in pairs?](chaos/README.md) | Of 20 stellar fields, eight met the validation coverage rule. No forecast passed. Copied noise and a copied chaotic reference were equally detectable in the pilot at one local rms. |
 | [Did the 11.185 ms match toward GJ 180 persist?](chaos/README.md#a-check-on-gj-180) | Only two of 12 new groups showed a positive match above the comparison. Adding a signal at half the local rms raised this to 11 of 12. |
+| [Can we find radio pairs without the clock?](chaos/blind_radio/README.md) | No forecast held up on eight stars. A 9.09 ms delay near 1,546 MHz ranked in the top percentile on 16 of 24 comparison visits and 6 of 24 target visits. |
+| [Can one pulse interval predict the next?](chaos/intervals/README.md) | No two-branch match appeared in 266 target and 331 comparison windows counted per frequency tile. At six times the background rms, 198 of 236 covered simulations passed. |
+| [What survives averaging neighbouring samples?](chaos/half_sample/README.md) | Third moments rescued 46 of 64 simulated radio pairs missed by the original shape test. Asymmetric random pulses also passed. |
+| [Does normalization help with changing strength?](chaos/moments/README.md) | At double strength the new shape test kept all 160 correctly located pairs. At unit strength a random process with memory passed both checks 62 times in 192 trials. |
+| [Can random data match all four measurements?](chaos/moment_match/README.md) | A stochastic control matched the four population values exactly. At double strength the receiver gave it the same verdict as a chaotic signal in all 192 paired simulations. |
+| [Can a fifth measurement separate them?](chaos/skewness/README.md) | At unit rms the shared skewness check kept all 128 tent passes and reduced the matched random control from 127 passes to eight. A different random control retained all 54 passes. |
 
 ## Optical spectra and reflections
 
@@ -53,6 +59,7 @@ Each entry links to the data, methods and limits of a test.
 |---|---|
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
+| [Can we learn the optical period and the brightness rule together?](chaos/optical_blind/findings.md) | None of 70 usable TESS pairs showed matching clocks. At 0.3% peak brightness the receiver recovered 16 of 48 simulations with unfamiliar update rules. |
 | [Could one flash predict a second at the same star?](sync/findings.md) | Six strong peaks in 625 light curves matched the timing of a possible response to a gamma-ray burst. Random assignments produced 6.66 on average. No second response was confirmed. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
