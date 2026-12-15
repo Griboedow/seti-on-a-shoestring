@@ -55,8 +55,23 @@ To test sensitivity we added Gaussian lines separately at 128 translated positio
 The [multiple-line analysis](clock_plan.md) excludes the central ±10 MHz and the 1.20–1.35 GHz attenuation band. It uses drifting hits with S/N ≥20, within 50 parts per million of integer multiples of 12.5 MHz. We group rows within 0.009 parts per million in fractional offset and 0.026 parts per billion per second in fractional drift around a seed, using only one row for each of at least three harmonic numbers. Medians give the frequency scale and drift. We retain the [different families](families.csv) and [both selection rules](remote.csv).
 
 * In all target visits for MLc4, 5, 7 and 8 the largest family of 11–18 distant harmonics predicts the observed line within 4.7 Hz. In comparison directions that family is sometimes secondary or the translated score is weak.
-* MLc6 requires choosing the closest family, with 3–4 harmonics on target. It is not the largest in any target visit. This multiple-harmonic estimate fails in all three other pointings, missing the frequency by about 8 kHz. A single stronger reference is visible in all six and gives the much more accurate prediction above. A [further test](extension.md) specifies how we will transfer this reference to four other candidates.
+* MLc6 requires choosing the closest family, with 3–4 harmonics on target. It is not the largest in any target visit. This multiple-harmonic estimate fails in all three other pointings, missing the frequency by about 8 kHz. A single stronger reference is visible in all six and gives the much more accurate prediction above.
 * The nominal frequencies and family structure were discovered by trying several spacings. The ratio test uses a newly extracted part of the same observations. It tests a physical explanation of an existing pattern. It cannot identify a device or distinguish all possible routes through the receiver and its sidelobes.
+
+## Can the same recipe predict four other candidates?
+
+We [fixed the four frequency ratios](https://github.com/Griboedow/seti-on-a-shoestring/blob/13cd2ce/ridges/extension.md) before extracting 18 more [reference spectra](extension_inputs.csv). MLc4 and MLc5 share one sequence of reference observations. The first estimator capped the normalized reference intensity at 20, as in the MLc6 fit.
+
+| Candidate | Ratio to reference | Three midpoint errors on target (Hz) | Ranks in the three other directions |
+|---|---:|---|---|
+| MLc4 | 1373 / 1375 | −2.53, −0.03, +0.18 | 2, 2, 46 |
+| MLc5 | 1377 / 1375 | −2.27, −0.71, −0.08 | 1, 1, 1 |
+| MLc7 | 119 / 110 | −16.42, +17.04, −6.06 | 2, 18, 3 |
+| MLc8 | 138 / 110 | −0.97, −0.68, +1.44 | 2, 47, 2 |
+
+The [fixed estimator](extension_test.csv) got nine of twelve target frequencies within a 2.836 Hz channel. All three MLc7 forecasts missed this tolerance. Its reference is exceptionally bright. In the three target scans the cap flattened about 24–25 neighbouring channels per integration, and the fitted slope hit its search boundary. The predicted track still ranked in the top 1% in ten of twelve comparison scans across the four candidates. Each comparison window offers about 4,070 translated tracks.
+
+**Exploratory follow-up.** We removed the cap from the reference measurement. In a ±60 Hz neighbourhood of the catalogue track, each integration contributes an intensity centroid above three robust noise scales if one exists. A straight line through those centroids sets the reference. The [new estimator](bright.py) leaves the frequency ratios unchanged. With this choice the [largest midpoint error](bright.csv) is 0.84 Hz over all 15 target visits to MLc4–8. The prediction is the strongest response in 11 of the 15 other pointings and all 15 target visits. This is a useful diagnostic of shared clocks. The change was prompted by the failed MLc7 forecast and does not erase it.
 
 ## Reproduce
 
@@ -73,6 +88,8 @@ python remote_clock.py
 python anchor_data.py
 python anchor_test.py
 python figure.py
+python extension.py
+python bright.py
 python verify.py
 ```
 
