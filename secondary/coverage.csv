@@ -1,0 +1,8 @@
+name,table,year,ra,dec,radius_arcsec,n_rows,nearest_arcsec
+JWST_images,observations.mv_v_v_esasky_jwst_images_miri_fdw_fdw,2025,319.11316701,-28.498964172,600,0,
+JWST_spectra,observations.mv_v_v_esasky_jwst_spectra_miri_fdw_fdw,2025,319.11316701,-28.498964172,600,0,
+Herschel_images,observations.mv_v_v_hsa_esasky_photo_fdw_fdw,2011.5,319.11292534,-28.498834925,1800,0,
+Herschel_spectra,observations.mv_v_v_hsa_esasky_spectra_fdw_fdw,2011.5,319.11292534,-28.498834925,1200,0,
+ISO_images,observations.mv_ida_data_fdw,1997,319.11266577,-28.498696103,720,0,
+ISO_spectra,observations.mv_iso_spectra_fdw,1997,319.11266577,-28.498696103,720,0,
+AKARI_pointings,observations.mv_akari_irc_fdw,2007,319.11284478,-28.498791842,1260,0,
