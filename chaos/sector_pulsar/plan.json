@@ -1,0 +1,20 @@
+{
+  "../pulsar_field/acquire.py": "c2225f753aff66da888bea11a5e34f31dd4a6eda3cdbc05495a09a6544463380",
+  "../pulsar_field/field.py": "7fc68c661fb442eb9a377d2c9a7a70097b4652380a611438274ba550df4488d0",
+  "../pulsar_field/gate_check.csv": "d7cb84d2299ee09fe792389f8e9c9092b2dc851a643f99973436e1862b440f93",
+  "../pulsar_field/pilot.json": "36e9d39eb220b938c39e69c47f7d0a244e63f2e16d56fbb82d832b15ff0bd605",
+  "../pulsar_field/pilot.py": "72620a518e4ab0074ee571dcaadcc4824369585dd055baae4ded3d09c840a712",
+  "../pulsar_field/second.py": "6f080a7d376366b72abd8957c0e4a1b6cb060be81cd1156978e0db4a5d676dd1",
+  "../pulsar_map/G_noise.npy": "75740ac22b4d6566aa38dd8bb97d34da0ff72f1f3dcd3fd8508f5fd1479f9125",
+  "../pulsar_map/G_ranges.csv": "0609bd0da97a08ac18cb1666ace4f5b2fa753cd6619dc9df226d7bb14d3708de",
+  "../pulsar_map/H_noise.npy": "43589ca3b56c1c4be7b5a65e2db4d59d25f49d9db6a2e47fdced40e725773c6d",
+  "../pulsar_map/H_ranges.csv": "ca84328a5f440af88720969f35277fe752782356cd33b5f67464a5c9546395ba",
+  "../pulsar_map/I_noise.npy": "51395fbd561c385787d493de21faf368979fbc1d596b3c152c2c8cc5911228de",
+  "../pulsar_map/I_ranges.csv": "931fae1de4fcbfee2cadb114ce9298daddff267d200fcd3b2b1f4d885c20c37c",
+  "../pulsar_map/forecast.json": "7b4c206aa5952fc04bd5846f03b3569a40a2f38b3e4bac5c3fc544b32a9a2260",
+  "../pulsar_map/ranges.py": "1f08be27342ec0af0991190ff7d8c2d1e61cfac7d419db75610ea192b5ddb661",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "protocol.md": "35b593dad117ff0919ff46e22ae1c39d293189db7e7427d83ef9425606325816",
+  "receiver.py": "56f3e990ef1b3196bcef2af0ffd1e46de465e5645c5517a89e6a399320c986b7",
+  "reduce.py": "9b8bf3a36d9c19564e82c55d530d10e616e5362056a966c9c8342e5f147da736"
+}

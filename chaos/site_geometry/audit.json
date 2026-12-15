@@ -1,0 +1,397 @@
+{
+  "parkes_fast": {
+    "mjd_center": 58751.09196,
+    "chord_m": 7347849.094,
+    "chord_limit_m": 7348349.094,
+    "projected_m": 6992876.172,
+    "sampled_m": [
+      6943913.518,
+      7039145.016
+    ],
+    "envelope_m": [
+      6941540.227,
+      7041518.307
+    ],
+    "plane_wave_abs_delay_ms": 7.525969737,
+    "max_chord_delay_ms": 24.51145417
+  },
+  "nrt_wb": {
+    "mjd_center": 59884.83394,
+    "chord_m": 692533.8583,
+    "chord_limit_m": 696033.8583,
+    "projected_m": 692495.2684,
+    "sampled_m": [
+      692494.9318,
+      692495.6036
+    ],
+    "envelope_m": [
+      688818.3744,
+      696033.8583
+    ],
+    "plane_wave_abs_delay_ms": 0.02438628266,
+    "max_chord_delay_ms": 2.321719042
+  },
+  "pulsar_steering_au": {
+    "departure_rad": 8.649758882e-13,
+    "chord_max_rad": 9.266294768e-13,
+    "scale_m": 253170589800.0,
+    "first_null_in_unit": 2.064097198,
+    "first_null_range_in_unit": [
+      1.838794302,
+      2.337608481
+    ],
+    "loss": {
+      "km": 3.849579095e-17,
+      "earth": 6.250121322e-09,
+      "au": 0.6070744679
+    },
+    "max_earth_loss_in_grid": 7.875578003e-09
+  },
+  "burst_steering_pc": {
+    "departure_rad": 6.670126984e-20,
+    "chord_max_rad": 7.057063944e-20,
+    "scale_m": 3.283106905e+18,
+    "first_null_in_unit": 129.7707403,
+    "first_null_range_in_unit": [
+      117.0383411,
+      140.4112914
+    ],
+    "loss": {
+      "km": 2.289126037e-31,
+      "earth": 3.716592161e-23,
+      "au": 5.12295486e-15
+    },
+    "max_earth_loss_in_grid": 4.569220917e-23
+  },
+  "burst_screen_pc": {
+    "300": {
+      "ray_phase_rms_rad": 0.07646195822,
+      "field_coherence": 0.9970810529,
+      "intensity_corr_grid": [
+        0.9934588943,
+        0.994755156
+      ],
+      "intensity_corr_axial_ratio_3": [
+        0.9895316032,
+        0.9988313971
+      ],
+      "baseline_for_exp_minus_one_km": 9056.729444,
+      "band_mhz": {
+        "0": {
+          "intensity_corr": 0.9941706261,
+          "fractional_site_rms": 1.0,
+          "fractional_difference_rms": 0.1079756818
+        },
+        "4": {
+          "intensity_corr": 0.9966474366,
+          "fractional_site_rms": 0.4418352796,
+          "fractional_difference_rms": 0.03617961042
+        },
+        "92": {
+          "intensity_corr": 0.9970480263,
+          "fractional_site_rms": 0.1005051748,
+          "fractional_difference_rms": 0.007722531012
+        }
+      }
+    },
+    "1300": {
+      "ray_phase_rms_rad": 0.03673113662,
+      "field_coherence": 0.9993256393,
+      "intensity_corr_grid": [
+        0.9984867018,
+        0.9987872022
+      ],
+      "intensity_corr_axial_ratio_3": [
+        0.9975744289,
+        0.9997302011
+      ],
+      "baseline_for_exp_minus_one_km": 18853.08575,
+      "band_mhz": {
+        "0": {
+          "intensity_corr": 0.9986517333,
+          "fractional_site_rms": 1.0,
+          "fractional_difference_rms": 0.05192815552
+        },
+        "4": {
+          "intensity_corr": 0.9992250048,
+          "fractional_site_rms": 0.4418352796,
+          "fractional_difference_rms": 0.01739501859
+        },
+        "92": {
+          "intensity_corr": 0.9993176254,
+          "fractional_site_rms": 0.1005051748,
+          "fractional_difference_rms": 0.003712913578
+        }
+      }
+    },
+    "2900": {
+      "ray_phase_rms_rad": 0.02459274715,
+      "field_coherence": 0.9996976441,
+      "intensity_corr_grid": [
+        0.9993213415,
+        0.99945615
+      ],
+      "intensity_corr_axial_ratio_3": [
+        0.9989119466,
+        0.9998790467
+      ],
+      "baseline_for_exp_minus_one_km": 28158.51617,
+      "band_mhz": {
+        "0": {
+          "intensity_corr": 0.9993953796,
+          "fractional_site_rms": 1.0,
+          "fractional_difference_rms": 0.03477413855
+        },
+        "4": {
+          "intensity_corr": 0.9996524898,
+          "fractional_site_rms": 0.4418352796,
+          "fractional_difference_rms": 0.01164820984
+        },
+        "92": {
+          "intensity_corr": 0.9996940225,
+          "fractional_site_rms": 0.1005051748,
+          "fractional_difference_rms": 0.002486269279
+        }
+      }
+    },
+    "10": {
+      "ray_phase_rms_rad": 0.4187993931,
+      "field_coherence": 0.9160388836,
+      "intensity_corr_grid": [
+        0.8212910106,
+        0.8540552484
+      ],
+      "intensity_corr_axial_ratio_3": [
+        0.7292728939,
+        0.9655295359
+      ],
+      "baseline_for_exp_minus_one_km": 1653.525005,
+      "band_mhz": {
+        "0": {
+          "intensity_corr": 0.8391272363,
+          "fractional_site_rms": 1.0,
+          "fractional_difference_rms": 0.5672261695
+        },
+        "4": {
+          "intensity_corr": 0.9056207043,
+          "fractional_site_rms": 0.4418352796,
+          "fractional_difference_rms": 0.1919613317
+        },
+        "92": {
+          "intensity_corr": 0.9168138738,
+          "fractional_site_rms": 0.1005051748,
+          "fractional_difference_rms": 0.04099480936
+        }
+      }
+    }
+  },
+  "pulsar_screen_pc": {
+    "4.4": {
+      "fresnel_km_1369": 69374.20517,
+      "scenarios": [
+        {
+          "alpha": 1.0,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.005240899858,
+          "first_order_difference_ceiling": 0.01048179972
+        },
+        {
+          "alpha": 1.0,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.01572269957,
+          "first_order_difference_ceiling": 0.03144539915
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.001918294997,
+          "first_order_difference_ceiling": 0.003836589995
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.005754884992,
+          "first_order_difference_ceiling": 0.01150976998
+        }
+      ]
+    },
+    "16.4": {
+      "fresnel_km_1369": 137167.8572,
+      "scenarios": [
+        {
+          "alpha": 1.0,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.003727165645,
+          "first_order_difference_ceiling": 0.007454331291
+        },
+        {
+          "alpha": 1.0,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.01118149694,
+          "first_order_difference_ceiling": 0.02236299387
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.001086934689,
+          "first_order_difference_ceiling": 0.002173869378
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.003260804067,
+          "first_order_difference_ceiling": 0.006521608135
+        }
+      ]
+    },
+    "26.0": {
+      "fresnel_km_1369": 176187.5774,
+      "scenarios": [
+        {
+          "alpha": 1.0,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.003288646775,
+          "first_order_difference_ceiling": 0.00657729355
+        },
+        {
+          "alpha": 1.0,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.009865940325,
+          "first_order_difference_ceiling": 0.01973188065
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.0008822689757,
+          "first_order_difference_ceiling": 0.001764537951
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.002646806927,
+          "first_order_difference_ceiling": 0.005293613854
+        }
+      ]
+    },
+    "170.0": {
+      "fresnel_km_1369": 721564.5002,
+      "scenarios": [
+        {
+          "alpha": 1.0,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.001625052111,
+          "first_order_difference_ceiling": 0.003250104223
+        },
+        {
+          "alpha": 1.0,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.004875156334,
+          "first_order_difference_ceiling": 0.009750312669
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.1,
+          "phase_rms_rad": 0.000272490341,
+          "first_order_difference_ceiling": 0.0005449806821
+        },
+        {
+          "alpha": 1.666666667,
+          "q_rad": 0.3,
+          "phase_rms_rad": 0.0008174710231,
+          "first_order_difference_ceiling": 0.001634942046
+        }
+      ]
+    }
+  },
+  "intensity_diagnostics": {
+    "parkes_fast": {
+      "B": {
+        "median": [
+          1288,
+          1300
+        ],
+        "brightest": [
+          154,
+          162
+        ]
+      },
+      "C": {
+        "median": [
+          1286,
+          1300
+        ],
+        "brightest": [
+          155,
+          162
+        ]
+      }
+    },
+    "nrt_wb": {
+      "0": {
+        "same": [
+          125,
+          233
+        ],
+        "nrt_strong": [
+          35,
+          67
+        ],
+        "slope": 0.04761686297,
+        "relative_residual": 0.8772237396
+      },
+      "-16": {
+        "same": [
+          118,
+          233
+        ],
+        "nrt_strong": [
+          30,
+          67
+        ],
+        "slope": 6.211670339e-06,
+        "relative_residual": 0.9999999981
+      },
+      "16": {
+        "same": [
+          120,
+          233
+        ],
+        "nrt_strong": [
+          42,
+          67
+        ],
+        "slope": 0.01527449988,
+        "relative_residual": 0.9854568778
+      },
+      "-40000": {
+        "same": [
+          111,
+          233
+        ],
+        "nrt_strong": [
+          33,
+          67
+        ],
+        "slope": 0.0,
+        "relative_residual": 1.0
+      }
+    },
+    "fitted_peak_rho": 0.9853410661,
+    "copy_residuals": [
+      0.762983792,
+      0.7545081162,
+      0.7837954951,
+      0.7732731837,
+      0.8438119408,
+      0.7679187921,
+      0.7534155141,
+      0.7446690351,
+      0.7359267089,
+      0.6813685216
+    ],
+    "gain_replay": [
+      495,
+      670
+    ]
+  }
+}

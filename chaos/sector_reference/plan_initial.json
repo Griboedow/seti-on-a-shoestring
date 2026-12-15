@@ -1,0 +1,9 @@
+{
+  "../spatial_phase/pair_lock.json": "f07e77ac3c37f060ff5e2d659873999a3c69ff06f7016960cd31f8a4e611a08e",
+  "../spatial_phase/reference.py": "8d48ea6e9ae781714884e96954e51c6d54b54fbffecc03ade3bcced1325b4213",
+  "../spatial_phase/source.py": "59c1c121177dad2ed576a647d2fe8cde9395cc957fa3d5b66f9e06234d7d77d3",
+  "angles.py": "5960d05879e8bfffc431296530d28c2d7823e5f2582a89e5be475d332caa8722",
+  "limits.md": "d039fb028163b996c923ff7f0ad55e927d03a21043ca9a0bca1b0a0d9ab25155",
+  "protocol.md": "4b1f3a9628b458c4a6103b7bdd57823ba921fd736e35199ad2eb58308d1a746e",
+  "study.py": "4b340e414af7dd49eecba9187e960104ded7c2e3fe9565367fcc7f15b194091f"
+}

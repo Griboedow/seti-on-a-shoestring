@@ -1,0 +1,10 @@
+{
+  "../repeat_sky/linear.npz": "78aad3be994e485202400f518d2d3ba3a1bd198a32efa8525a5965b5de3c84d6",
+  "../repeat_sky/phases.py": "be52ec90e47fdb4e535fc0ca5f2723b80f85020271872ffa9050ee6b2fa33db4",
+  "../repeat_sky/plan.json": "02339a6ca263a1dc4111cb1b9b30457222e40e11341547cb19fd64c4bcca4d0d",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "../sector_reference/limits.md": "d039fb028163b996c923ff7f0ad55e927d03a21043ca9a0bca1b0a0d9ab25155",
+  "experiment.py": "77743e5feb48d90f7b65c8ff866904af3b5a7fcc79369679a08d1137bc2fd71d",
+  "protocol.md": "eb0c2d8e10701b7d2d40f89adfdd8b83cc12659608493bf0f187af17bfeb6c22",
+  "screen.py": "ced7944ccc1ff3d03a22b54efe7bd2d3e05caaf3a13688770261cf0dee0e09b2"
+}
