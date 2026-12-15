@@ -1,0 +1,32 @@
+[
+  {
+    "name": "k2sc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/k2/public/lightcurves/c12/200100000/64000/ktwo200164267-c12_slc.fits",
+    "bytes": 11615040,
+    "sha256": "294b7f79d1aa2cdf9542163a479fdae621b92782d67a29e85f0950f3986ca043"
+  },
+  {
+    "name": "target.fits.gz",
+    "url": "https://stpubdata.s3.amazonaws.com/k2/public/target_pixel_files/c12/200100000/64000/ktwo200164267-c12_spd-targ.fits.gz",
+    "bytes": 194818002,
+    "sha256": "365f1e484cd269f4b5795a076733f985c7064d104810cba6e1936d3526933a18"
+  },
+  {
+    "name": "elements_noprior_students.txt",
+    "url": "https://raw.githubusercontent.com/ericagol/TRAPPIST1_Spitzer/0a417ab77425a016eed2b492efa8a556631ac152/data/elements_noprior_students.txt",
+    "bytes": 993,
+    "sha256": "bd8a366a474d00341f3702f92cf1eab96b09c03e273e41fc5e0dccfd2c063ab1"
+  },
+  {
+    "name": "times_obs_and_posterior.txt",
+    "url": "https://raw.githubusercontent.com/ericagol/TRAPPIST1_Spitzer/0a417ab77425a016eed2b492efa8a556631ac152/data/times_obs_and_posterior.txt",
+    "bytes": 30712,
+    "sha256": "4a977ac1a78943e29ad5f21ee6926dcd329461abeb04a4fa9f9078fe60408a43"
+  },
+  {
+    "name": "data_T1_photdyn_chain_noprior_short.txt",
+    "url": "https://raw.githubusercontent.com/ericagol/TRAPPIST1_Spitzer/0a417ab77425a016eed2b492efa8a556631ac152/data/T1_photdyn_chain_noprior_short.txt",
+    "bytes": 3742999,
+    "sha256": "db550411b7cf420014b64229dd870a56b6843f4af0f0befb97b813f0a7c6ae58"
+  }
+]

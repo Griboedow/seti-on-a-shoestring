@@ -1,0 +1,25 @@
+{
+  "quality_and_star_masked": 88408,
+  "scatter_ppm": 15284.510716277493,
+  "early_days": 48,
+  "late_days": 26,
+  "eligible": 7,
+  "selected": "d>c",
+  "selected_early_z": 2.42454219320497,
+  "held_z": 0.0590626666535148,
+  "held_p": 0.40945,
+  "joint_best": "d>c",
+  "joint_p": 0.7966,
+  "early": {
+    "start": 7738.367041408026,
+    "stop": 7786.115325466155,
+    "clean": 57684,
+    "visible_minutes": 5330.864926215278
+  },
+  "late": {
+    "start": 7791.366896784515,
+    "stop": 7817.273554318221,
+    "clean": 30724,
+    "visible_minutes": 2867.1648480902772
+  }
+}

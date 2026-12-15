@@ -1,0 +1,5 @@
+search,segment,direction,z,p_max
+eligible,early,d>c,2.36358066,0.1182
+all_directions,early,d>b,2.58963231,0.3614
+eligible,late,b>c,2.39071602,0.1142
+all_directions,late,d>e,4.41395254,0.083
