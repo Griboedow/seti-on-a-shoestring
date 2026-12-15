@@ -1,0 +1,14 @@
+# A coordinate check before measuring K2-18's spectral clock
+
+In the [public CARMENES release](https://carmenes.cab.inta-csic.es/gto/jsp/dr1Public.jsp) for J11302+076, **five FITS primary headers have RA and Dec equal to zero**. Two are the best exposures of their respective nights. For these two observations the header velocity corrections differ from an independent calculation by **26.10 and 58.06 km/s**. The first exceeds twice the spacing of the predicted lines in the bluer band. This refers specifically to the raw header fields we inspected. The published radial-velocity table contains appropriate corrections.
+
+We [recomputed](carmenes_times.py) the light time and velocity using the measured exposure-weighted time, observatory coordinates in the header, and the [catalogued position and proper motion of K2-18](../doppler/orbits.csv). Astropy's built-in solar-system ephemeris gives the barycentric correction for this line of sight. All 64 entries in the public velocity table match to within **0.77 seconds and 0.057 m/s**. The [69 spectra](carmenes_timing.csv) include five more short exposures. We sorted each night by the median pipeline signal-to-noise estimate over orders 0–28, breaking ties by time. All [63 chosen spectra](carmenes_selection.csv) have velocity-table matches and pass the coverage cuts. The earlier reference to 59 epochs describes a published analysis with its own selection.
+
+For each valid order we use the vacuum wavelength multiplied by 1 + v/c, then transform to air with the same dispersion relation used in the HARPS study. We divide by the median of the order and retain the more central pixel in overlaps, interpolating only between valid samples. We require finite values and positive uncertainties. We make no per-order fit to a predicted comb. Native gaps remain missing. The instrumental drift column is recorded for diagnosis. We apply no extra empirical velocity offset.
+
+We required two [independent checks](carmenes_grid.py) before computing the new spectral clock.
+
+- In a scan from −1.2 to +1.6 times the observatory velocity, the [similarity between nights](carmenes_frames.csv) peaks at **zero** for a stellar band and **one** for atmospheric oxygen, the expected signs and amplitudes.
+- In [four independent intervals](carmenes_match.csv) the time-median CARMENES and HARPS stellar spectra correlate at 0.967–0.988. In every interval the peak lies at zero on our 1 km/s grid. A parabolic estimate puts the residual difference between 0.023 and 0.034 km/s. We report it without correcting the forecast. At an offset of ±83 km/s, similar to the difference between optical air and vacuum scales, the correlations are below 0.061.
+
+All four comparisons target ordinary stellar or terrestrial features. They establish the wavelength convention without using a putative planetary signal. The [prospective test](carmenes.md) uses the original phase, frequency spacing and planet speed.
