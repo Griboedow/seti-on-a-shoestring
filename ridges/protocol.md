@@ -1,0 +1,18 @@
+# Where should the eight lines be when the telescope looks away?
+
+[Ma et al.](https://seti.berkeley.edu/ml_gbt/MLSETI_NatAstron_arxiv3.pdf) reported eight radio candidates near five stars. The team measured the drift of each line separately in three target scans. Later observations did not recover the signals. We will ask whether a **particular narrow trajectory** continues at lower intensity in between the visible detections.
+
+The [released spectrograms](https://github.com/PetchMa/ML_GBT_SETI/tree/5f9c006a2960683969d9face28119af4d5b410b5/data_archive) contain three target scans alternating with three different directions. Each scan has 16 time samples and 4,096 frequency channels. We have read the file structure, [scan metadata](headers.csv), the published drift rates and the authors' description. We have yet to measure pixel intensities. This is a retrospective test of candidates chosen after looking at both kinds of scans. The original selection strongly favours target-only appearances.
+
+## First check the timing
+
+Use the timestamps of the individual data headers. They differ from some of the times in the published table. In particular, the headers place MLc4 and MLc5 in **the same six scans**. MLc3 and MLc8 are also simultaneous. Before interpreting a precise trajectory, cross-check the header times with the earlier Green Bank data where available. Frequency bounds span 4,096 channel spacings. The convention for the first channel can affect absolute frequencies by one bin.
+
+## Forecasts
+
+1. Normalize the power of each spectrum by its median and robust scale. Clip outliers, then integrate the power along a line allowing for smearing over each approximately 18 s integration. Use the full frequency strip and search within three quoted drift deviations of the published mean, with a minimum half-width of 0.05 Hz/s. Resolve the drift to at least 0.01 Hz/s. Save the strongest separate track in each target scan. Display the tracks in the original coordinates and flag mismatches to the reported events.
+2. Predict the central target scan by linear interpolation of the fitted frequencies in the first and third target scans, then compare the slopes too. This tests a stable chirp. A miss can also reflect curvature, interference or a different peak. The target scans are already selected.
+3. For each of the two intervening comparison scans predict the instantaneous frequency by interpolating between the two adjacent target centres. The primary statistic is the sum of power following those two predictions, with no frequency or time adjustment using the comparison data. Measure the same statistic at every possible common integer channel displacement, excluding paths running off a band edge. Report the upper rank fraction and a factor of eight for the eight candidates. These are translation diagnostics conditional on this selection and spectral environment. They cannot establish a sky location.
+4. Check for curvature using cubic Hermite interpolation with the measured slopes. Inspect the final comparison scan separately using linear extrapolation from the last two target centres. Repeat with synthetic, fainter tracks placed in the comparison data to measure sensitivity. Explore simultaneous candidates for shared frequency steps or intensity changes, using the other simultaneous pair and translated tracks as controls. Treat these as follow-ups.
+
+A signal outside the target direction can have several origins, including sidelobes and unrelated interference. A weak or absent line outside the target direction is also common for intermittent or direction-dependent interference. No result from this test alone can show extraterrestrial technology.
