@@ -1,0 +1,36 @@
+{
+  "unique_motion_names": 57023,
+  "local": {
+    "rows": 440,
+    "selected": 246,
+    "W3": 46,
+    "J": 233,
+    "W3_J": 45,
+    "W3_compatible": 25,
+    "W3_J_compatible": 0,
+    "third_band": 234,
+    "third_band_compatible": 0
+  },
+  "motion": {
+    "rows": 264,
+    "selected": 120,
+    "W3": 29,
+    "J": 113,
+    "W3_J": 28,
+    "W3_compatible": 22,
+    "W3_J_compatible": 0,
+    "third_band": 114,
+    "third_band_compatible": 1
+  },
+  "untimely": {
+    "rows": 258,
+    "selected": 65,
+    "W3": 0,
+    "J": 44,
+    "W3_J": 0,
+    "W3_compatible": 0,
+    "W3_J_compatible": 0,
+    "third_band": 44,
+    "third_band_compatible": 0
+  }
+}
