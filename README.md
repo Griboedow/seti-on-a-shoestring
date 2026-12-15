@@ -2,7 +2,7 @@
 
 We take an optimistic view of the Fermi paradox. Life may be common, and technological civilizations may leave traces we can already observe. If so, why have decades of searching turned up no confirmed signal? Our working hypothesis is that we may have overlooked something in **where we look, how we look, or what we count as a signal**.
 
-We try to search in places others may have missed and in ways they may not have tried. Sometimes that means asking a new question of familiar data. What would we see if a civilization never sent us a message? Could two faint radio lines reveal a shared clock? Could a source beyond the planets be following the Sun’s gravitational focus as a nearby star moves across the sky?
+We try to search in places others may have missed and in ways they may not have tried. Our search focuses on **other stars and their planetary systems**. What would we see if a civilization never sent us a message? Could two faint radio lines reveal a shared clock? Could light leak past a receiver when two planets line up with Earth?
 
 We use public observations and let AI suggest unusual connections. Each idea has to predict something we can check in other observations. We publish the code, the strongest leads and the tests that ruled them out. We welcome pointers to earlier work on any of these ideas.
 
@@ -10,9 +10,9 @@ We use public observations and let AI suggest unusual connections. Each idea has
 
 ## Start with a prediction
 
-Two fast radio bursts had very similar timing and frequency patterns. A fourth gap made a natural test. One burst waited 12.59 milliseconds, the other 7.77. [See the measured data, controls and failed prediction](bursts/findings.md).
+An unpredictable stellar flare makes a useful test signal. If a reflector or repeater returns a faint copy, the shape of the flare tells us what to look for. We estimated a delay on early TESS observations, then searched for that same delay in later flares from the same star. No delay repeated convincingly. The experiment also showed how easily weak copies could slip through. [Inspect the stellar light curves, controls and simulated signals](echoes/findings.md).
 
-![Measured CHIME data and the intervals that cease to agree](bursts/comparison.png)
+![Early and late TESS flare tests and recovery of simulated optical echoes](echoes/echo_check.png)
 
 ## What we have tested
 
@@ -20,21 +20,20 @@ Two fast radio bursts had very similar timing and frequency patterns. A fourth g
 |---|---|
 | [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
-| [Does a radio line follow 3I/ATLAS?](radio/findings.md) | The drift prediction failed. Related harmonics also appear across all 64 beams of comparison scans. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
-| [Can a nearby moving infrared source mimic a radiator?](infrared/findings.md) | An excellent WISE match was 128 times brighter than predicted at J. Another 21 objects needed better short-wave data. |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
-| [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. |
-| [Did 2013 XY20 change course?](xy20/README.md) | Four archival images and a smooth acceleration model show how the apparent discrepancy depends on the orbit fit. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
 
-- [Solar focal lines](lens/protocol.md) tests predicted WISE tracks in 36 nearby directions over 552 observing epochs.
-- [Short-wave spectra](spherex/protocol.md) uses SPHEREx DR1 to check the 21 unresolved infrared candidates and 12 comparison objects.
-- [Weak burst companions](postcursors/protocol.md) tests for small delayed copies of apparently single pulses, separating discovery and validation by source.
+- Do predicted alignments of planets in the TRAPPIST-1 system coincide with short optical signals?
+- Can an apparent return to a transit schedule be distinguished from natural orbital interactions or errors in timing?
+
+## Earlier work
+
+The study narrowed its scope to other stellar systems on 15 December 2026. [The archive](ARCHIVE.md) preserves earlier analyses and identifies the unfinished searches. They are excluded from the current candidate list.
 
 ## Reproduction
 
