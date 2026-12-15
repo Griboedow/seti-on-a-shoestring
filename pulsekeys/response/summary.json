@@ -1,0 +1,133 @@
+{
+  "eligible": 191,
+  "available": 203395,
+  "used": 198144,
+  "scored_at_chosen_offset": 179808,
+  "validation_rotations": 86848,
+  "validation_blocks": 2714,
+  "sign_matches": 1350,
+  "population": {
+    "statistic": 1.4446611846486919,
+    "shift_p": 0.07416
+  },
+  "earlier_control": {
+    "statistic": -0.6366912557250788,
+    "shift_p": 0.73546
+  },
+  "population_draws": 49999,
+  "min_source_p": 0.002060546875,
+  "min_adjusted_p": 0.393564453125,
+  "leads": [],
+  "injections": [
+    {
+      "amplitude": 0.5,
+      "key": "linked",
+      "trials": 1528,
+      "nominal": 577,
+      "study_pass": 7
+    },
+    {
+      "amplitude": 0.5,
+      "key": "unrelated",
+      "trials": 1528,
+      "nominal": 104,
+      "study_pass": 0
+    },
+    {
+      "amplitude": 1.0,
+      "key": "linked",
+      "trials": 1528,
+      "nominal": 1442,
+      "study_pass": 357
+    },
+    {
+      "amplitude": 1.0,
+      "key": "unrelated",
+      "trials": 1528,
+      "nominal": 88,
+      "study_pass": 0
+    }
+  ],
+  "population_injections": [
+    {
+      "fraction": 0.05,
+      "treated": 10,
+      "amplitude": 0.5,
+      "key": "linked",
+      "draws": 2000,
+      "detections": 149,
+      "recovery": 0.0745,
+      "median_stat": 0.7695454776599328
+    },
+    {
+      "fraction": 0.05,
+      "treated": 10,
+      "amplitude": 0.5,
+      "key": "unrelated",
+      "draws": 2000,
+      "detections": 23,
+      "recovery": 0.0115,
+      "median_stat": 0.03511458283418172
+    },
+    {
+      "fraction": 0.05,
+      "treated": 10,
+      "amplitude": 1.0,
+      "key": "linked",
+      "draws": 2000,
+      "detections": 802,
+      "recovery": 0.401,
+      "median_stat": 1.9502837621368665
+    },
+    {
+      "fraction": 0.05,
+      "treated": 10,
+      "amplitude": 1.0,
+      "key": "unrelated",
+      "draws": 2000,
+      "detections": 23,
+      "recovery": 0.0115,
+      "median_stat": 0.014669426865387991
+    },
+    {
+      "fraction": 0.2,
+      "treated": 38,
+      "amplitude": 0.5,
+      "key": "linked",
+      "draws": 2000,
+      "detections": 1543,
+      "recovery": 0.7715,
+      "median_stat": 3.0143747160413974
+    },
+    {
+      "fraction": 0.2,
+      "treated": 38,
+      "amplitude": 0.5,
+      "key": "unrelated",
+      "draws": 2000,
+      "detections": 40,
+      "recovery": 0.02,
+      "median_stat": 0.16630254394756636
+    },
+    {
+      "fraction": 0.2,
+      "treated": 38,
+      "amplitude": 1.0,
+      "key": "linked",
+      "draws": 2000,
+      "detections": 2000,
+      "recovery": 1.0,
+      "median_stat": 7.479692724216421
+    },
+    {
+      "fraction": 0.2,
+      "treated": 38,
+      "amplitude": 1.0,
+      "key": "unrelated",
+      "draws": 2000,
+      "detections": 33,
+      "recovery": 0.0165,
+      "median_stat": 0.06609230339696544
+    }
+  ]
+}

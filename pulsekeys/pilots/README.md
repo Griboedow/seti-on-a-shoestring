@@ -1,0 +1,8 @@
+# Exploratory baselines
+
+These two small tests motivated the [expanded study](../README.md). Their outcomes were already known before the protocols for the new sample. They contribute no new targets to the confirmation counts.
+
+* [ATA](ata/result.txt) used the first 16.384 ms in a 96 MHz band from the first of six [2022 observations](https://seti.berkeley.edu/wow/overview.html) of the field of 2MASS 19281982-2640123. Both simultaneous beams were examined. With a fixed 128 microsecond slot length and coded power 25% of the recorded power, all 48 synthetic trials selected the correct one of six possible packet alignments. Mean agreement in the remaining channels was 56.78% against 49.89% for a matched uncoded signal. Those 48 trials reuse one background. Run `python ata/polarization_test.py --repeat` for the exploratory voltage experiment. It downloads two checksummed 12.61 MB ranges. The subsequent selection across all six ATA visits chose the same slot width and gave 50.245% average agreement on visits 4–6. See the [transfer protocol](../voltages/protocol.md) for what was fixed at Green Bank.
+* [Two pulsars](response/README.md) provided 4,160 rotations in the original split. [J0835−4510 and J0953+0755](response/result.txt) showed no clear response. These names are excluded from the new MeerKAT sample. Run `python response/pulsar_test.py` offline to reproduce the original test. The new study has its own [timing and significance rules](../response/protocol.md).
+
+The archive releases retain their original conditions. The [MeerKAT source](https://doi.org/10.5281/zenodo.18980772) is credited in the [data documentation](../data/README.md).
