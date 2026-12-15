@@ -5,8 +5,10 @@ import time
 import numpy as np
 import pandas as pd
 import requests
+from astropy.coordinates import SkyCoord
+from astropy.time import Time
 
-from geometry import CACHE, ROOT
+from geometry import CACHE, PALOMAR, ROOT
 
 
 URL = "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves"
@@ -41,6 +43,22 @@ def query(row, radius):
                     raise
     data = pd.read_csv(BytesIO(path.read_bytes()), comment="#", low_memory=False)
     data.columns = data.columns.str.lower()
+    # IRSA CSV writes detector identifiers in hexadecimal. Its MJD in these
+    # files is the shutter opening. Check HJD independently before converting.
+    for key in ("ccdid", "qid"):
+        data[key] = data[key].map(lambda v: int(str(v), 0))
+    sample = data[data.expid == row.expid]
+    if not sample.empty:
+        when = Time(mjd(row), format="mjd", scale="utc", location=PALOMAR)
+        p = SkyCoord(sample.ra.to_numpy(), sample.dec.to_numpy(), unit="deg")
+        helio = when.light_travel_time(p, kind="heliocentric").to_value("day")
+        dh = (sample.hjd.to_numpy() - when.jd - helio) * 86400
+        if np.max(np.abs(dh)) >= 1:
+            raise ValueError(f"HJD inconsistent with the frozen exposure for node {row.name}")
+        if (np.abs(sample.mjd - (row.obsjd - 2400000.5)) * 86400 < 1).all():
+            data["mjd"] += data.exptime / (2 * 86400)
+        if not (np.abs(data.loc[sample.index, "mjd"] - mjd(row)) * 86400 < 1).all():
+            raise ValueError(f"MJD inconsistent with the frozen exposure for node {row.name}")
     return data
 
 
@@ -69,7 +87,7 @@ def measure(data, row):
     dat = data[(data.field == row.field) & (data.ccdid == row.ccdid) & (data.qid == row.qid)
                & (data.filtercode == row.filtercode) & (data.catflags == 0)
                & (data.magerr > 0) & np.isfinite(data.magerr) & np.isfinite(data.mag)]
-    event = dat[np.abs(dat.mjd - center) * 86400 < 1].copy()
+    event = dat[(dat.expid == row.expid) & (np.abs(dat.mjd - center) * 86400 < 1)].copy()
     if event.empty:
         return dict(status="no valid detection in cone"), []
     dra = ((event.ra - row.RA + 180) % 360 - 180) * np.cos(np.radians(row.Dec))
@@ -90,6 +108,10 @@ def measure(data, row):
             controls.append(v)
         if len(controls) == 8:
             break
+    return combine(primary, controls)
+
+
+def combine(primary, controls):
     primary["nc"] = len(controls)
     if len(controls) < 3:
         return dict(**primary, status="few controls"), controls
@@ -105,23 +127,25 @@ def measure(data, row):
 def check(row):
     for radius in (45, 90, 180):
         result, controls = measure(query(row, radius), row)
-        if len(controls) >= 8 or result["status"] in {"ambiguous match", "short baseline"}:
+        if len(controls) >= 8 or result["status"] not in {"covered", "few controls"}:
             break
     return dict(**result, radius=radius), controls
 
 
-def main():
+def main(evaluate=check):
     selection = pd.read_csv(ROOT / "nominations.csv")
     nodes = pd.read_csv(ROOT / "positions.csv").set_index("node")
     rows, comparisons = [], []
     for p in selection.itertuples():
         row = nodes.loc[p.node]
         assert row.TICID == p.TICID and row.expid == p.expid
-        result, controls = check(row)
+        result, controls = evaluate(row)
         rows.append(dict(pair=p.pair, node=p.node, **result))
         comparisons.extend(dict(node=p.node, **r) for r in controls)
         print(p.rank, p.node, result["status"], len(controls), flush=True)
     g = pd.DataFrame(rows)
+    if "oid" in g:
+        g["oid"] = g.oid.astype("Int64")
     g.to_csv(ROOT / "ground.csv", index=False, float_format="%.8g", lineterminator="\n")
     pd.DataFrame(comparisons).to_csv(ROOT / "controls.csv", index=False,
                                      float_format="%.8g", lineterminator="\n")

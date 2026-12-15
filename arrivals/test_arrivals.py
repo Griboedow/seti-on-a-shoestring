@@ -1,10 +1,15 @@
 """Numerical checks using synthetic signals and the frozen position list."""
+from types import SimpleNamespace
 from unittest import TestCase
 
 import numpy as np
 import pandas as pd
+from astropy.coordinates import SkyCoord
+from astropy.time import Time
 
+from geometry import PALOMAR
 from ground import SCALE, measure, mjd
+from mirror import extract
 from tess import ZERO, Series, components, design, fit, nominate, overlap, randomization, score
 
 
@@ -63,7 +68,8 @@ class Checks(TestCase):
                 records.append(dict(oid=100+i, dec=row.Dec + i*10/3600, ra=row.RA,
                                     mag=15+i/10-np.log1p(excess)/SCALE, magerr=.01,
                                     field=row.field, ccdid=row.ccdid, qid=row.qid,
-                                    filtercode=row.filtercode, catflags=0, mjd=center+dt))
+                                    filtercode=row.filtercode, expid=row.expid + dt,
+                                    catflags=0, mjd=center+dt))
         data = pd.DataFrame(records)
         result, controls = measure(data, row)
         self.assertAlmostEqual(result["corrected"], .05)
@@ -72,3 +78,24 @@ class Checks(TestCase):
         self.assertEqual([r["oid"] for r in controls], list(range(101,109)))
         data.loc[0, "catflags"] = 1
         self.assertEqual(measure(data, row)[0]["status"], "no match")
+
+    def test_exact_epoch_and_time_standard(self):
+        row = design()[0].iloc[0]
+        center = mjd(row)
+        coord = SkyCoord(row.RA, row.Dec, unit="deg")
+        # Two visits just outside one day count, two just inside do not.
+        dates = np.array([0, -1.001, 1.001, -.999, .999, *range(2, 20)]) + center
+        when = Time(dates, format="mjd", scale="utc", location=PALOMAR)
+        helio = when.light_travel_time(coord, kind="heliocentric").to_value("day")
+        series = [dict(mjd=round(t, 5), mag=14., magerr=.01) for t in dates+helio]
+        source = SimpleNamespace(ra=row.RA, dec=row.Dec, oid=1234567890123456,
+                                 sep=.2, nearest=.8, second=5., mag=14.)
+        meta = dict(fieldid=row.field, rcid=(row.ccdid-1)*4 + row.qid-1,
+                    filter=row.filtercode, ngoodobs=len(dates))
+        item = dict(meta=meta, lc=series)
+        result = extract(item, source, row)
+        self.assertEqual(result["oid"], source.oid)
+        self.assertEqual(result["n"], 20)
+        self.assertAlmostEqual(result["excess"], 0.)
+        series[0]["mjd"] += 15/86400
+        self.assertIsNone(extract(item, source, row))
