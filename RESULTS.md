@@ -117,11 +117,11 @@ Each entry links to the data, methods and limits of a test.
 | [Can we measure the orbit of LHS 1817 across the sky?](wobble/findings.md) | The first 50 Gaia visits predicted the next 64. The position error fell from 0.265 to 0.092 milliarcsecond. The companion mass depends on its share of the light. |
 | [How much light does the white dwarf contribute?](photocentre/findings.md) | A hydrogen atmosphere model gives 7.3% of the Gaia G light. Accounting for that light raises the estimated mass from 0.68 to 0.80 solar masses. The same Gaia data allow a range of light ratios. |
 | [Can the blue spectrum distinguish magnetism?](zeeman/findings.md) | Only 54% of test mixtures were classified correctly. The spectrum supports a white dwarf contributing 7.8% of the G light. |
+| [Can Hubble resolve magnetic absorption?](balmer/findings.md) | The wing test ranked known magnetic stars correctly in 44% of comparisons. We left the target unopened. |
 | [Can different thermal zones fit the infrared variation?](radiance/findings.md) | Two temperatures fit 4.6 and 12 µm. Dust emissivity changes the temperature inferred. The cause of the repeating variation is open. |
 
 ## Work in progress
 
-- [Balmer absorption](balmer/protocol.md) tests whether the field suggested by the infrared bands would be visible at Hubble resolution.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
 - [Two-colour X-ray timing](pilots/protocol.md) tests fixed delays across separate detectors at 36 stars.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
