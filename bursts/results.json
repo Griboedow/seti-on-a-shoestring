@@ -1,0 +1,44 @@
+[
+  {
+    "k": 3,
+    "windows": 138,
+    "events": 91,
+    "sources": 46,
+    "pairs": 8719,
+    "best": {
+      "first": "FRB20190519A",
+      "second": "FRB20230605C",
+      "a": 0,
+      "b": 1,
+      "worst_factor": 1.023655638865255,
+      "timing_factor": 1.023655638865255,
+      "spectral_factor": 1.0049913758631748
+    },
+    "n": 9999,
+    "permutation_p": 0.3032,
+    "permutation_median_factor": 1.028319501324518,
+    "jitter_p": 0.3954,
+    "jitter_median_factor": 1.0261181542998699
+  },
+  {
+    "k": 4,
+    "windows": 47,
+    "events": 25,
+    "sources": 15,
+    "pairs": 966,
+    "best": {
+      "first": "FRB20210523C",
+      "second": "FRB20221210C",
+      "a": 0,
+      "b": 1,
+      "worst_factor": 1.0606920007910714,
+      "timing_factor": 1.0606920007910714,
+      "spectral_factor": 1.0444270174757428
+    },
+    "n": 9999,
+    "permutation_p": 0.0446,
+    "permutation_median_factor": 1.1357503682706396,
+    "jitter_p": 0.1698,
+    "jitter_median_factor": 1.1097497284060556
+  }
+]
