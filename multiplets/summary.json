@@ -1,0 +1,43 @@
+{
+  "triplets": 752,
+  "complete": 752,
+  "distinct": 661,
+  "tests": [
+    {
+      "primary": true,
+      "reverse": false,
+      "scans": 2256,
+      "lines": 123844,
+      "pairs": 4799109,
+      "matches": 46134,
+      "fields": 93
+    },
+    {
+      "primary": true,
+      "reverse": true,
+      "scans": 2256,
+      "lines": 123844,
+      "pairs": 4799109,
+      "matches": 244,
+      "fields": 14
+    },
+    {
+      "primary": false,
+      "reverse": false,
+      "scans": 2256,
+      "lines": 111857,
+      "pairs": 5026299,
+      "matches": 815124,
+      "fields": 90
+    },
+    {
+      "primary": false,
+      "reverse": true,
+      "scans": 2256,
+      "lines": 111857,
+      "pairs": 5026299,
+      "matches": 290,
+      "fields": 11
+    }
+  ]
+}
