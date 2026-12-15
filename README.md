@@ -24,7 +24,8 @@ Two fast radio bursts had very similar timing and frequency patterns. A fourth g
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Can a nearby moving infrared source mimic a radiator?](infrared/findings.md) | An excellent WISE match was 128 times brighter than predicted at J. Another 21 objects needed better short-wave data. |
-| [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. A single excess near HD 202410 needs follow-up. |
+| [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
+| [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. |
 | [Did 2013 XY20 change course?](xy20/README.md) | Four archival images and a smooth acceleration model show how the apparent discrepancy depends on the orbit fit. |
 
