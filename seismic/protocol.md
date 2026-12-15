@@ -1,0 +1,10 @@
+# Does the power missing from a giant reappear as heat?
+
+[Zackrisson et al.](https://arxiv.org/abs/1804.08351) compared spectroscopic and parallax distances. [Kennedy & Wyatt](https://academic.oup.com/mnras/article/426/1/91/1012043) searched Kepler stars for infrared excess. We found no published test using **oscillation radii to predict lower bounds in two hidden bands for any mixture of warm emitters**.
+
+1. Select [APOKASC-3](https://arxiv.org/abs/2410.00102) Gold giants with reliable [Gaia DR4](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html) astrometry. Compare apparent G and Ks at the known angular radius with 96 peers matched on temperature, metallicity, BP−RP, oscillation frequency and evolutionary state. Repeat with two disjoint groups of [seismic pipelines](https://academic.oup.com/mnras/article/527/3/8535/7458653). These share Kepler data. The published radius scale uses Gaia ensemble calibration.
+2. Require ≥0.20 mag dimming across radius estimates and both bands, ≥2.5 local scatter scales, and agreement of G and Ks to 0.12 mag. Freeze individual predictions before obtaining AllWISE data. Compare unusually bright outliers as a diagnostic.
+3. Suppose grey attenuation is isotropic and all missing power returns as 150–450 K blackbody emission. Reduce the loss by two scatter scales and allow a further 30% flux margin. For each of W3, W4 and their sum in mJy, every temperature mixture must exceed the minimum over this range.
+4. Compare with [AllWISE](https://irsa.ipac.caltech.edu/data/WISE/docs/release/AllWISE/expsup/sec2_1a.html) measurements plus three errors or reported upper limits, including starlight. Flag sources meeting all bounds with both bands detected at ≥5σ and ≥1.5 times the Ks-scaled photosphere. Check blends and dust. Measure recovery in artificial examples.
+
+The bounds apply to individual predictions under these assumptions. Extinction, stellar modelling, astrometry and aperture confusion can all mimic lost light.
