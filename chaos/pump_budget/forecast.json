@@ -1,0 +1,7 @@
+{
+  "../pump_window/dynamics.cl": "bf1134e229cb2ad18f36ae1113f28f1fb1e2e9eabfc34154b742e09c044ffbe3",
+  "../pump_window/grid.json": "ebfd90484f2190f01cbed494e2f7db97d7a8efc1733d01d2c661e5ea23de0a2d",
+  "../pump_window/physics.py": "ff8b78cc675a8f0552caf7f844f0f105265328b7625280e210501c286434bc6c",
+  "../pump_window/validation.json": "a121ae53aeaeca5eb957dd4836edb420b42debd94b76eb906e5ea358f159aeb9",
+  "protocol.md": "9f8b2014edc117a6f237e68999476cf9e9dedf09f3ab626f1ee34883b7337b7c"
+}

@@ -1,0 +1,7 @@
+record,half,scheduled,packets,lag1,lag2,lag31,four,four_pairs,core,long,optional
+stations,early,132,63,61,59,1,63,61,True,False,True
+stations,late,74,63,61,59,21,63,61,True,False,True
+matched,early,132,32,31,30,1,0,0,True,False,False
+matched,late,74,32,31,30,1,0,0,True,False,False
+proxy,early,132,32,31,30,1,0,0,True,False,False
+proxy,late,74,32,31,30,1,0,0,True,False,False

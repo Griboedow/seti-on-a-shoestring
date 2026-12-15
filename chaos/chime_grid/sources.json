@@ -1,0 +1,20 @@
+{
+  "FRB20190624B_42295086_beamformed.h5": {
+    "url": "https://ws-cadc.canfar.net/vault/files/AstroDataCitationDOI/CISTI.CANFAR/23.0029/data/beamformed_files/FRB20190624B_42295086_beamformed.h5",
+    "size": 2496284608,
+    "md5": "93869495ffcd036715f9b175d979bdc0",
+    "sha256": "f25dee5ec84ef190ded72dc181af773dc7c1859c79874ce90de804887e6fcd47"
+  },
+  "FRB20190423A_37637444_beamformed.h5": {
+    "url": "https://ws-cadc.canfar.net/vault/files/AstroDataCitationDOI/CISTI.CANFAR/23.0029/data/beamformed_files/FRB20190423A_37637444_beamformed.h5",
+    "size": 1598752426,
+    "md5": "6eee0781186b1c6f5d1d35ec66ce7532",
+    "sha256": "e66cfca65dad53c00d10eac6d6b41297569439a4c2f0ab1d4fb40315f23a36f1"
+  },
+  "FRB20190617A_41643446_beamformed.h5": {
+    "url": "https://ws-cadc.canfar.net/vault/files/AstroDataCitationDOI/CISTI.CANFAR/23.0029/data/beamformed_files/FRB20190617A_41643446_beamformed.h5",
+    "size": 2350118516,
+    "md5": "f707af1dcbdfb537b28d64d753c89771",
+    "sha256": "fc4fc8baf6f01b97e623b6004351fec9b07b235898871b412058ae618fa46b6a"
+  }
+}

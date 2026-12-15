@@ -1,0 +1,11 @@
+record,half,cut,scheduled,packets,lag1,lag2,lag31,four,four_pairs,core,long,optional
+ideal,early,1024,256,256,255,254,225,256,255,True,True,True
+ideal,late,1024,256,256,255,254,225,256,255,True,True,True
+loop,early,2080,520,520,519,518,489,520,519,True,True,True
+loop,late,2080,520,520,519,518,489,520,519,True,True,True
+B1,early,676,169,168,167,166,137,168,167,True,True,True
+B1,late,676,299,296,293,291,262,296,293,True,True,True
+B2,early,783,195,105,103,101,74,105,103,True,True,True
+B2,late,783,272,155,154,153,124,155,154,True,True,True
+B3,early,690,172,62,61,60,31,62,61,True,True,True
+B3,late,690,295,112,111,110,81,112,111,True,True,True

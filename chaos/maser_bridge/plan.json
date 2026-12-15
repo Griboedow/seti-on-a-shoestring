@@ -1,0 +1,15 @@
+{
+  "protocol.md": "9becb7b279d664b1f6a1c99581c0d44b3a03611b229c0e6f50ee6c44f47677c2",
+  "study.py": "f52afad6c7e69a3b7ae4bad788defb95e7f97d1aa018bc5a49d89e9d638f47b4",
+  "../gap_bridge/protocol.md": "42d34d8f4d707e16eb6bb1cf389ed658b0ad8abfcbb790d27d712607ebacf8da",
+  "../gap_bridge/receiver.py": "68ed5549dfe4f8f0ae36f60658643157ae0b77ce9f83d182972e9519676b928e",
+  "../gap_bridge/experiment.py": "331ca2a0183287e577ec40bcd0c6874dd3b504860e5d2ea464549baf416ea52f",
+  "../gap_clock/signals.py": "e0fb29c61bbe95c176685e8750fbd15710fb929f19a124af40dca34578d980ea",
+  "../gap_clock/pump.npz": "cfa89b3f54240781be8d4fd6f0389169bf0ed5e20d92c6f247ba5e0752df312c",
+  "../maser_gap/baseline.npz": "49dcebfaa3670d70dd59bdb582c8160c443b5b082ae08d19ace02088d5615912",
+  "../maser_gap/repeat_baseline.npz": "2983a80c8950ca57e36c074e6fb6fc38902cb5f2deeb0279e190192c8581e05b",
+  "../maser_gap/C.npz": "ee3304a0cc52af2ed79f3de27d5182f52c89e395dab5b2af1888b1a126b8fdb2",
+  "../maser_gap/D.npz": "ce2b4b6883ba46fe44b56ba2d894c5bef0e04e0912b65df04777ff048e8c3717",
+  "../maser_gap/E.npz": "8b0c09c0f0857a4e20f8bcf13e36a46de20314e7917448d90edb01e021b9d23e",
+  "../maser_gap/F.npz": "fca3cba607637676373699e6e435fe0f9da263aa6ab9998a21b381619a531957"
+}

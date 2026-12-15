@@ -1,0 +1,9 @@
+{
+  "../bright_grid/selection.json": "d4ae090000d6916859d06f81bbe805377ca360f58e52440838a66b154f0328c2",
+  "../gap_clock/pump.npz": "cfa89b3f54240781be8d4fd6f0389169bf0ed5e20d92c6f247ba5e0752df312c",
+  "../gap_clock/signals.py": "e0fb29c61bbe95c176685e8750fbd15710fb929f19a124af40dca34578d980ea",
+  "../repeat_sky/linear.npz": "78aad3be994e485202400f518d2d3ba3a1bd198a32efa8525a5965b5de3c84d6",
+  "experiment.py": "331ca2a0183287e577ec40bcd0c6874dd3b504860e5d2ea464549baf416ea52f",
+  "protocol.md": "42d34d8f4d707e16eb6bb1cf389ed658b0ad8abfcbb790d27d712607ebacf8da",
+  "receiver.py": "68ed5549dfe4f8f0ae36f60658643157ae0b77ce9f83d182972e9519676b928e"
+}

@@ -1,0 +1,11 @@
+{
+  "../pump_window/adaptive.py": "0a30d63492d0087edad828fb40b16d0e610b0ec8b535973374d4bb6c9f347188",
+  "../pump_window/choice.json": "5dce5386a27192ac5a8db8fec64f62dfdffc06533e04dc16f66e8982d76b2904",
+  "../pump_window/dynamics.cl": "bf1134e229cb2ad18f36ae1113f28f1fb1e2e9eabfc34154b742e09c044ffbe3",
+  "../pump_window/physics.py": "ff8b78cc675a8f0552caf7f844f0f105265328b7625280e210501c286434bc6c",
+  "protocol.md": "d1ead6d32f0c2cc9c490d6fa0a0bf1240721ad6f072d8f4ff8af4f8052562481",
+  "pump.py": "0cc067ad0e60e4e9c4da9fe6953d24bc8fb31a3f603f8a4f053913a9ca5c03ba",
+  "receiver.py": "f3b18e11c791f03d1eb090235b621af314ee91c04bae30bd09dfdcf714266534",
+  "signals.py": "e0fb29c61bbe95c176685e8750fbd15710fb929f19a124af40dca34578d980ea",
+  "study.py": "383cd587acd33db1cbdeab8edbe7117418f6c5f5f5848472d6db0a068b68f472"
+}

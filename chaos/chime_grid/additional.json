@@ -1,0 +1,13 @@
+{
+  "../gap_bridge/experiment.py": "331ca2a0183287e577ec40bcd0c6874dd3b504860e5d2ea464549baf416ea52f",
+  "../gap_bridge/plan.json": "6d4b4ec6c4abe8a764b019553ef160f416363f1fa5a0616a05d380c3627963e9",
+  "../gap_bridge/receiver.py": "68ed5549dfe4f8f0ae36f60658643157ae0b77ce9f83d182972e9519676b928e",
+  "../gap_clock/pump.npz": "cfa89b3f54240781be8d4fd6f0389169bf0ed5e20d92c6f247ba5e0752df312c",
+  "../gap_clock/signals.py": "e0fb29c61bbe95c176685e8750fbd15710fb929f19a124af40dca34578d980ea",
+  "../kick_sky/evaluate.py": "3c32c21bb1b5a243a67b52f3c14c3299f5a47a3c6972de27eb321839727de0f6",
+  "../kick_sky/packet.py": "a0d909cfc238468f84fa3f7f421267edea89394ba148627979d0462b1e75f434",
+  "../kick_sky/protocol.md": "e18f666c83e2de484df1061d278a1852bb3dcd348b2b086b985e30bcd81a0213",
+  "../missing_phase/protocol.md": "cb0fe7b63a979c29e7b43278d5f46dae9763231cfd68db487384aaab80964009",
+  "../missing_phase/replay.py": "11a4bdea9ce1c3c299577742fa46a2051ec32c4fcd46d284dc8d41e430c43680",
+  "transfer.md": "80034704893b903f0f682205510d54a3b9b441a677921c834d9c30572ec3e32c"
+}

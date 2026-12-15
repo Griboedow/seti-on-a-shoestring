@@ -33,9 +33,15 @@ The [original nonlinear equations](pump_kick/README.md) produce too much phase v
 
 The receiver also needs a coherent integration interval. On [two Cassini recordings](spacecraft_gap/README.md) both stations recovered 68.2% of simulated inputs at 10 ms and 95.5% at 125 ms. Long samples were more sensitive to an inaccurate frequency reference. Correcting drift between measurements cannot undo phase cancellation within one measurement.
 
+The [minimum supply](pump_bound/README.md) of the selected oscillator is already large without a message. Over complete packets the [stiffness changes](pump_budget/README.md) used under 0.01% of positive work in both strengthened settings. Fast operation delivered more information per time, slow operation used less power and recovered more signs. The equations omit radiation and controller losses.
+
+An [extra unmarked loss](gap_clock/README.md) can reverse most sign decisions. When positions are known, [two cross-packet relations](gap_bridge/README.md) challenge a scheduled rotation that passes the local test. On [W75N](maser_gap/README.md), two receivers could read weak simulated signs that a blind search failed to recognize. [Adjacent packet tests](maser_bridge/README.md) have no authority over phase changes during gaps between scans.
+
 ## When a phase step is easier than a reset
 
 Suppose the transmitter can switch among M equal phase offsets but cannot reset a fluctuating oscillator. If the oscillator doubles its fractional phase each tick, the [receiver can find the sector boundaries](sector_reference/README.md) even though a histogram of the transmitted angles is uniform. With unknown linear drift, two adjacent known symbols fix the remaining choice of labels. A clocked table can reproduce the rule. The practical bottlenecks were [short pulsar records](sector_pulsar/README.md) and [phase fluctuations](sector_sky/README.md) that hid even deliberately added structure. [Weighting bright samples](bright_grid/README.md) recovered that simulated structure at four sectors on three bursts at a cost of discarding over one third of the later samples.
+
+On a new [CHIME sightline](chime_grid/README.md) both frequency groups followed a changing polarization angle. A two-sector insertion was found early in 24/24 replays and lost later in all 24. Brightness alone cannot guarantee that the orientation will remain stable.
 
 ## Three limits on interpretation
 
