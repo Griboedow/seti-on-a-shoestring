@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "protocol.md": "ea8777f6c848bb83f4a7decbf35973b11b58661268c37c52c75c53b2e78b2ac2",
+    "population_plan.md": "b2195650d27d35612a27c938f269295eebf2ff2b2777f61ecb33acee4e4f21d0",
+    "model.py": "88102e54b3e7649bd21bab80cbb98e9d0b60d7e94c8e81cb7719552b44d09c69",
+    "survey.py": "3b8e148f6c27300330cbed904a0fbb8f0ab868f0a54fa1d1b07334098ca5e47a",
+    "retrieve.py": "ee3e69db8339ab2161ceb2b71dbaf6229f4bde6f3a06b90470ea655d467bb0a7",
+    "seasons.csv": "530b88990dcec6a6f9e1e1da86876c91eb36af0a174ba0b54783c9d598058198",
+    "mask.csv": "4f9ce4cda1323c39b181ed7f0cda1fae261ba9b3a9d8ed6a400699ce1ab86376",
+    "planets.csv": "d8d3c4acce04a24a3d2ccfb5cfb3cba9b6ebd6686e4b5cfc01b0124f08177778",
+    "../sync/archive.py": "b6b05946d598d2e8539d9ac1ed4af2f0625777e874c9f52e17078787b963676c",
+    "../sync/metadata.py": "a931ec48fe6367584b35957ddb11de91f8334d960b0d7838ddde5692377ce978"
+  },
+  "outputs": {
+    "early_files.csv": "524312cd7f88b0ac01103d54563d3b8ba6d02a34bb33b02a7b575d04530de2c8",
+    "group.csv": "c28cbe360d22edc6752bb27812cbff58ae843023295765d4779c7c2ef84e9cb3",
+    "predictions.csv": "3dfea688430087028899305bce2cad984c949dc695cb778271fec94d9176d13f",
+    "early_sectors.csv": "cb7b07bb14886145822ac468b3072efdb393cae254972487d4c85011d608d085"
+  }
+}
