@@ -1,0 +1,19 @@
+{
+  "0.75": {
+    "brackets": 458014,
+    "stars": 38978,
+    "crossings": 7815,
+    "distinct": 4736
+  },
+  "0.375": {
+    "brackets": 458014,
+    "stars": 38978,
+    "crossings": 7815,
+    "distinct": 4736
+  },
+  "chosen": 1024,
+  "same_stars": 1024,
+  "same_to_one_second": 1024,
+  "worst_divergence_min": 1.45181682275505,
+  "median_abs_offset_hours": 11.07826261659555
+}
