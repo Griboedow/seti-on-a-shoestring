@@ -1,0 +1,27 @@
+# Green Bank timing, data layout and limits
+
+## Sources
+
+The [Breakthrough Listen index](https://seti.berkeley.edu/opendata/api/query-files?target=J0332%2B5434) lists PSR_J0332+5434 for 26 August 2017, GBT project AGBT17B_999_14, observer Vishal Gajjar. [Gajjar et al., §2](https://arxiv.org/pdf/1804.04101) identify the five-minute B0329+54 diagnostic in the calibration hour of this session. The FRB observations began at scan 11. [Lebofsky et al.](https://arxiv.org/pdf/1906.07391) describe the formats and an integrated profile of B0329+54 at 4–8 GHz. [MacMahon et al., §4.3](https://arxiv.org/pdf/1707.06024) describe the shared sampling reference, synchronization and inherent delay ambiguity. [Demorest](https://arxiv.org/abs/1106.3345) explains why periodic pulse energy can coexist with unpredictable complex voltages.
+
+* [High-time-resolution filterbank](http://blpd5.ssl.berkeley.edu/FRB121102_2/BLP25/blc25_guppi_57991_49387_DIAG_PSR_J0332+5434_0009.gpuspec.0001.fil). Its 404-byte SIGPROC header names the matching first raw file, with 512 channels, one intensity value per channel, 32 bits, signed frequency step −0.3662109375 MHz from 5751.46484375 MHz, start MJD 57991.571608796294. Only the first 32,705 integrations enter the fold, ending before the first field gate. No electric-field phase can be recovered from this product.
+* [GUPPI first file](http://blpd5.ssl.berkeley.edu/FRB121102_2/BLP25/blc25_guppi_57991_49387_DIAG_PSR_J0332+5434_0009.0000.raw). Replace the final file number by 0000 through 0012, catalog IDs 36025–36037. Each is 17,180,721,152 bytes. These public archive links use HTTP. Byte checksums authenticate our local copies against the recorded receipts. Partial reads cannot verify a whole-file archive checksum or authenticate the remote server.
+* Node 25, scan 9 starts at MJD 57991 + 49387 UTC s. The receiver reports a band center of 5657.71484375 MHz with negative bandwidth 187.5 MHz. A nominal channel reference of 5656.25 MHz places the power gate using the prior GUPPI channel convention. The phase experiment reports **signed digital frequencies** relative to the selected channel oscillator. Reversing the spectral sign can reverse the inferred angular motion. No emitted frequency, handedness or absolute field direction is assigned.
+
+## Addresses
+
+There are 128 blocks per full file. Each is a padded 6,656-byte header followed by 64 coarse channels of 524,288 time samples. A sample is four signed bytes, X real, X imaginary, Y real, Y imaginary. The header's POL_TYPE keyword alone can mislead. The raw layout in [§2.2](https://arxiv.org/pdf/1906.07391) and OBS_MODE=RAW identify voltage pairs. Consecutive block packet indices differ by 16,384, with packets of 8,192 bytes and no overlap. We verified every header from block 0 through 1,603, including those between gates, covering all file changes. None reported a missing packet or an incomplete count.
+
+For absolute time index s, write s = 524288 b + j and b = 128 f + q. The byte in file f is
+
+`134224384 q + 6656 + 4 (32 × 524288 + j)`.
+
+Split windows at block boundaries. An offset e = rounded start − nominal start in samples adds 2πfe to the FFT phase at signed digital frequency f in cycles per sample. We remove that term. A spin's unknown constant advance per sample of the **spin-indexed** sequence includes any uniform slip between the channel oscillator and an injected component. The product scan cannot measure which integer number of turns went by during a rotation.
+
+The on, half-turn and quarter-turn gates use separate windows in the same channel at every spin. The 1,152 windows need 1,189 disjoint payload ranges, each at most 65,536 bytes. The field data total 75,497,472 bytes. The filterbank and all headers bring the total useful reads to 153,153,940 bytes. The [filterbank ledger](filter.csv), [packet ledger](headers.csv), and [A](A_ranges.csv), [B](B_ranges.csv), [C](C_ranges.csv) receipts give zero-based byte starts and lengths. File number −1 denotes the filterbank. The downloader limits each process to three workers and one start per 225 ms with bounded backoff, range and file-length checks. No voltage file is downloaded in full.
+
+## Scope of the frequency correction
+
+A frame index n is a scheduled spin, including any vetoed samples. The FFT of Dₙ returns the powered rate ω modulo one turn per spin. We center rate reports at zero. The spacing is 1/8192 powered turns per spin. Over a 288-spin extrapolation from the middle of A, a half-bin rate error alone can shift the predicted E angle by about 0.33 rad. A shifted or incorrectly timed oscillator can still fail.
+
+A constant angular rate and a constant time derivative of frequency are different hypotheses. A preliminary geometric estimate using the header direction, Green Bank site and Earth motion at scan start gives a projected acceleration of order 0.01 m/s², i.e. about 0.2 Hz/s in this band. [A coherent astronomical search](https://doi.org/10.3847/1538-3881/ade5a7) may require correction for such changing Doppler shift. This test assumes uniform motion **in the receiver frame**. It has no barycentric phase correction, dispersion inversion, separate channel calibration, or extrapolation to a second sky visit. A matched blank is an offset time in the same beam, not a simultaneous independent telescope. The second raw observing band and the earlier scan remain outside the experiment.

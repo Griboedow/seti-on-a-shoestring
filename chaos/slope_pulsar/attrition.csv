@@ -1,0 +1,10 @@
+method,through,positions,power,both_projections,also_power,also_comparisons,all_orders,chosen_orders,pulse_good
+moving,A,227,227,0,0,0,0,0,1
+moving,B,227,12,0,0,0,0,0,1
+moving,C,227,0,0,0,0,0,0,1
+stationary,A,227,227,0,0,0,0,0,1
+stationary,B,227,12,0,0,0,0,0,1
+stationary,C,227,0,0,0,0,0,0,1
+reverse,A,227,227,0,0,0,0,0,1
+reverse,B,227,12,0,0,0,0,0,1
+reverse,C,227,0,0,0,0,0,0,1

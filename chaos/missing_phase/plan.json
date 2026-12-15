@@ -1,0 +1,9 @@
+{
+  "../bright_grid/selection.json": "d4ae090000d6916859d06f81bbe805377ca360f58e52440838a66b154f0328c2",
+  "../chime_grid/protocol.md": "ead170181439dd0adcfcc0889677a36097ddfe4ed14b1eff372f43bb8e3340e9",
+  "../kick_reference/followup.md": "48beb6e16fd2884c802fb889526ec70539cf1390a954efa0a0c2218360744cd8",
+  "../kick_sky/packet.py": "a0d909cfc238468f84fa3f7f421267edea89394ba148627979d0462b1e75f434",
+  "../kick_sky/rates.csv": "999cbb520a089884aafc141df18346fe7db0d68d8e10e7221fa15827b8f4279c",
+  "../repeat_sky/linear.npz": "78aad3be994e485202400f518d2d3ba3a1bd198a32efa8525a5965b5de3c84d6",
+  "protocol.md": "cb0fe7b63a979c29e7b43278d5f46dae9763231cfd68db487384aaab80964009"
+}

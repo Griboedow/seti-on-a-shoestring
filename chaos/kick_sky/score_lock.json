@@ -1,0 +1,7 @@
+{
+  "implementation.json": "ffbd1e836c7afca90aac74b871399ddf69c230ce31d2695cc834623b03d7b6da",
+  "injections.csv": "cb950cd65a9d04b02bd6b65c5c3d7a3bcd74a764cd44482d282aadf3f14dcbbe",
+  "rates.csv": "999cbb520a089884aafc141df18346fe7db0d68d8e10e7221fa15827b8f4279c",
+  "sky.csv": "9412f97fdc47a3f78de90544d716d5829ce0ecf3b039a01f722903170ac45157",
+  "verify.py": "3d354ebe8344d7e89d8bea6d2dea376586212403745295b1d2441e50f09d6016"
+}

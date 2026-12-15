@@ -1,0 +1,12 @@
+{
+  "acquisition.json": "a36c3af5671e1acb5559edfc876c1e3c762e652cb3f57b432ea2d8949dec04f5",
+  "bins.csv": "9ddff1c710f1b4c01986577090568f329069297b9dbadcd951344c1c1c98ecbf",
+  "daily_bins.csv": "b31d9f0fbea51db1fb6c14ca84dd6d3d114b3bdf810e7f5015623a195b5f71d4",
+  "daily_coverage.csv": "798ebcbfbd2faa68fb80a40ac8ee6150357994b4e59d5fc6f78356a5aa76d6c3",
+  "daily_lock.json": "b9c3416dc4aba22eb33bd1ec538476ad3f195a5bc3320c78e08c7eac7a896bd5",
+  "daily_pairs.csv": "98f92e13a5f6dcae251410a3419dad4f2803000f6b653ad7bfe0b5a88cc5961d",
+  "models.json": "fa8e9d26242205ed0db3a357d8f06c0e356249eb6ed91e51cf792eb6b3c45690",
+  "pairs.csv": "73dd07d4c907bb411ea7565989b11fc775b551007fe83463f83949cd54cd4ef9",
+  "reader.py": "cc5fc13e38e9c111b893d78dd4ac68989fc112ac9bffaf11b8ef4f59e51e336d",
+  "sources.json": "0e3077e44678fc2328c30c0c73261e7b6f904533bf4f160daad229b172840e22"
+}

@@ -1,0 +1,9 @@
+{
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42",
+  "../bright_grid/receiver.py": "6a9cd05b996786d693dc1f4e4ba1c6e72b47a23f8c8d461cde8580ea58603a49",
+  "../bright_grid/study.py": "daf67039f7b839cba8757520db4008a594c39ee2bbb7429bf27dade7b46faaba",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "protocol.md": "ead170181439dd0adcfcc0889677a36097ddfe4ed14b1eff372f43bb8e3340e9",
+  "retrieve.py": "bfc8b9001f61f4a126ba0a37e33fc6cb78470a26573fb0902ac58d055a36e6a5",
+  "selection.md": "bbded215d3e49105d3a03bf5ce1ca1f411b8067cb2f7556041bb550945999440"
+}

@@ -1,0 +1,32 @@
+{
+  "moving": {
+    "eligible": [],
+    "diagnostic": {
+      "position": 31421,
+      "order": 16,
+      "peak": 3275,
+      "phi": 2.3460905155800784,
+      "a": 0.2745679025482429
+    }
+  },
+  "stationary": {
+    "eligible": [],
+    "diagnostic": {
+      "position": 10058,
+      "order": 9,
+      "peak": 0,
+      "phi": 3.0327261299512376,
+      "a": 0.21646617017215453
+    }
+  },
+  "reverse": {
+    "eligible": [],
+    "diagnostic": {
+      "position": 4199,
+      "order": 4,
+      "peak": 4830,
+      "phi": -1.958310120434405,
+      "a": 0.26909685452657095
+    }
+  }
+}

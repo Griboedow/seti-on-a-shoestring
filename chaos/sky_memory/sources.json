@@ -1,0 +1,13 @@
+{
+  "asm_rows": 175440,
+  "asm_sha256": "960735ac7985bcf7a5faf262bb15dc3c8dbe83e2837001c11d3b077be32c2b5d",
+  "asm_url": "https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/colors/xa_gx339-4_d1.col",
+  "bat_history": {
+    "first": 53700,
+    "last": 55709,
+    "rows": 1774,
+    "sha256": "0ab72dd146a68157fbd9622aca78805487d150b7ef7cf3dd9baf6ecf32d8d631",
+    "valid": 1730
+  },
+  "bat_url": "https://swift.gsfc.nasa.gov/results/transients/weak/GX339-4.lc.txt"
+}

@@ -15,6 +15,7 @@
 | An irregular carrier and a locally driven reference | In a [published chaotic laser link](qcl_bits/README.md) subtracting analog signals gave 12 errors in 191 bits. Every fixed rule using both published local bits made at least 75. [Minimizing the residual](qcl_light/README.md) was a poor way to choose the reference gain. |
 | A local reference at each end of a shared line | In a [two-way circuit experiment](duplex/README.md) 41 later transitions followed a clock fitted to the analog readouts. [Opposite errors](duplex_balance/README.md) canceled less than expected. |
 | A short change of coupling followed by a return to the same setting | In [six coupled circuits](circuit_memory/README.md) phase alignment revealed sweep history on a later pass. One sinusoid per channel retained most of the effect. |
+| A weak phase kick and a missing measurement | A [negative multiplier](kick_reference/README.md) removes one reading from the phase decision. On [three burst backgrounds](missing_phase/README.md), it gave 85–96% joint accuracy for simulated signs. A twice-stronger passive kick tied it. |
 | A receiver confined to one direction | A [switching radio reflector](spatial_phase/README.md) preserved 97–100% of bits on axis. [Ordinary switching schedules](spatial_control/README.md) reproduced the modeled angular contrast. [Two Earth sites](site_geometry/README.md) subtend very small angles at our radio sources. |
 | Discrete phase steps on a free-running oscillator | A [doubling rule](sector_reference/README.md) exposed sector boundaries in uniformly scattered phases. A clocked table did the same. Neither a [pulsar voltage](sector_pulsar/README.md) nor [three other source classes](sector_sky/README.md) supplied a repeatable grid. |
 | A known starting state and a readout before uncertainty dominates | A [complex voltage recording](return_phase/README.md) in the Voyager 1 direction preserved short-term phase. All 64 synthetic signs were read correctly, with unchanged instantaneous power. The signal was an engineering control. |
@@ -39,6 +40,8 @@ A [repeat search on all four classes](repeat_sky/README.md) found a 336 µs dela
 Two later W3(OH) stretches preferred the same 2.684 s delay. [Nine new stretches](oh_sixty/README.md) failed to reproduce either the delay or its phase pattern.
 
 [Bright polarized samples](bright_grid/README.md) made an injected four-sector reference detectable across all three Nançay bursts. No order passed on the actual sky. The smallest measured margin was 0.014 above threshold, shared across all 24 replays.
+
+[B0329+54 voltages](slope_pulsar/README.md) supplied a pulse clock for all 384 subsequent rotations. Fitting a constant phase rate recovered many moving simulated references. No sky frequency qualified. In [GX 339−4](sky_memory/README.md) the earlier side of an outburst had a harder spectrum at similar brightness. A linear model of recent brightness identified the branch at least as well as a spectral threshold.
 
 ## Does a natural amplifier or polarization supply a second measurement?
 
