@@ -13,7 +13,7 @@ def aligned(a,j,k):
     shifted[invalid]=True if k=='mask' else np.nan
     return shifted
 
-def fit(a,r,shift=0):
+def fit(a,r,shift=0,sky_only=False):
     t=r.tdb+shift
     if not (a['start'][6]+2/86400.<=t+r.lo_sec/86400. and a['end'][6]-2/86400.>=t+r.hi_sec/86400.):
         return dict(reason='timing')
@@ -40,6 +40,8 @@ def fit(a,r,shift=0):
     ref=np.median([data[j][0] for j in flanks],axis=0)
     gy,gx=np.gradient(ref)
     design=np.stack([np.ones_like(x),x,y,ref-np.nanmedian(ref),gx,gy],axis=-1)
+    if sky_only:
+        design=design[:,:,:3]
     good=np.isfinite(design).all(-1)&~np.logical_or.reduce([f[2] for f in data.values()])
     if not good[rad<=2.4].all():
         return dict(reason='template')
@@ -86,10 +88,11 @@ def fit(a,r,shift=0):
                 bright=bool(low>=5),testable=bool(pred>=5),
                 missing=bool(pred>=5 and pred-high>=5 and tests['recovered1']),**tests)
 
-def run():
+def run(sky_only=False):
     verify()
     files=pd.concat([pd.read_csv(ROOT/'images.csv',keep_default_na=False).assign(shift=0),
                      pd.read_csv(ROOT/'windows_files.csv',keep_default_na=False)])
+    suffix="_sky" if sky_only else ""
     rows=[]
     for r in pd.read_csv(ROOT/'windows.csv').itertuples():
         for shift in (0,r.shift):
@@ -97,9 +100,9 @@ def run():
             recorded=files[(files.source_id==r.source_id)&(files.event==r.event)&(files['shift']==shift)]
             assert a['sha256'].tolist()==recorded.sha256.tolist()
             rows.append(dict(source_id=r.source_id,event=r.event,held=r.held,shift=shift,
-                             **fit(a,r,shift)))
+                             **fit(a,r,shift,sky_only)))
     d=pd.DataFrame(rows)
-    save(d,'differences.csv')
+    save(d,f'differences{suffix}.csv')
     summaries=[]
     for held,g in d.groupby('held'):
         keys=['source_id','event']
@@ -118,7 +121,9 @@ def run():
                  new20=int(on.recovered20.eq(True).sum())))
     z=pd.DataFrame(summaries)
     print(z.to_string(index=False))
-    save(z,'comparison.csv')
+    save(z,f'comparison{suffix}.csv')
     verify()
 
-if __name__=='__main__': run()
+if __name__=='__main__':
+    run()
+    run(True)

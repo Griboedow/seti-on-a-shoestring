@@ -32,6 +32,16 @@ class Subtraction(unittest.TestCase):
         a['flux'][7:,10,10]+=20
         self.assertFalse(fit(a,r)['bright'])
 
+    def test_star_dominated(self):
+        # If only the star sets the image scale, a real flare can vanish.
+        a,r=self.a,self.r
+        y,x=np.indices((21,21))
+        shape=np.exp(-((x-10.)**2+(y-10.)**2)/2.5)
+        a['flux']+=100*shape
+        a['flux'][6]+=5*shape
+        self.assertAlmostEqual(fit(a,r)['low'],0.,places=7)
+        self.assertTrue(fit(a,r,sky_only=True)['bright'])
+
     def test_invalid(self):
         a,r=self.a,self.r
         self.assertEqual(fit(a,r,1)['reason'],'timing')
