@@ -1,6 +1,7 @@
 """One artificial host per trial, with the other real stars competing for nomination."""
 import dataclasses
-from score import np,pd,ROOT,save,verify,all_data,masks,summary,randomized,time,sys
+from score import np,pd,ROOT,save,verify,masks,summary,time,sys
+from paired import paired,shifts,selected as curves
 LEVELS=(.025,.05,.10,.20)
 
 def add(s,amp):
@@ -24,29 +25,34 @@ def run():
     setids=set(ids)
     ranks=pd.read_csv(ROOT/'ranking.csv')
     ranks=ranks[ranks.eligible].sort_values(['score','source_id'],ascending=[False,True])
-    a={s.sid:s for s in all_data('early') if s.sid in setids}
-    b={s.sid:s for s in all_data('late') if s.sid in setids}
+    a,b=[curves(side,setids) for side in ('early','late')]
     rows=[]
     for j,sid in enumerate(ids):
         other=ranks[ranks.source_id!=sid].head(12)
         for amp in LEVELS:
-            early=summary(add(a[sid],amp)) if sid in a else {}
-            late=summary(add(b[sid],amp)) if sid in b else {}
+            left=add(a[sid][0],amp) if sid in a else None
+            right=add(b[sid][0],amp) if sid in b else None
+            early=summary(left) if left else {}
+            late=summary(right) if right else {}
             score=early.get('score',-np.inf)
             stronger=(other.score>score)|((other.score==score)&(other.source_id<sid))
             selected=early.get('eligible',False) and stronger.sum()<12
             reliable=early.get('eligible',False) and late.get('eligible',False)
             both=early.get('gate',False) and late.get('gate',False)
-            count=k=0
-            p=np.nan
-            if selected and both:count,k,p=randomized(add(b[sid],amp),late['score'])
+            test=dict(valid=0,ties_or_stronger=0,p=np.nan,separate=False)
+            simultaneous=False
+            if selected and both:
+                test=shifts(right)
+                simultaneous=paired(left)['same_scan'] and paired(right)['same_scan']
+            passed=test['valid']>=1024 and test['p']*12<=.05
+            strict=passed and simultaneous and test['separate'] and b[sid][1]-a[sid][1]>3.
             rows.append(dict(source_id=sid,amplitude=amp,coverage=reliable,nominated=selected,
-                       both=both,valid=count,ties_or_stronger=k,p=p,passed=count>=1024 and p*12<=.05))
+                       both=both,**test,passed=passed,simultaneous=simultaneous,strict=strict))
         if j%25==0:print(j,'of',len(ids),flush=True)
     d=pd.DataFrame(rows)
     save(d,'injections.csv')
     q=d.groupby('amplitude').agg(trials=('source_id','size'),**{
-            k:(k,'sum') for k in ['coverage','nominated','both','passed']}).reset_index()
+            k:(k,'sum') for k in ['coverage','nominated','both','passed','strict']}).reset_index()
     save(q,'power.csv')
     print(q.to_string(index=False))
     verify()
