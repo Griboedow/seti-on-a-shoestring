@@ -26,6 +26,16 @@ The strongest evidence for different parts of a possible channel occurs in diffe
 
 These are different receivers and sensitivity limits. The counts cannot be combined into a population bound. Even a message-free expanding process passes some phase tests. Recovered bits in those studies come only from synthetic additions. The separate radio exposure totals below refer to the stellar intensity surveys.
 
+## Does a natural amplifier or polarization supply a second measurement?
+
+| Observable | What the receiver can use | Outcome |
+|---|---|---|
+| [B1641−45 and a foreground OH cloud](stimulated_oh/README.md) | The published 1720 MHz profile has about 5% extra pulsed power. Seven later Parkes date estimates were positive. | Neither confirmation pool cleared its threshold. An aligned ±10% change in the illuminating pulse was too small to recognize from the added line alone. |
+| [Interstellar scattering in two pulsars](scintillation/README.md) | A 119 µs interference fringe in B0834+06 predicted the next window's mean phase to within 0.5°. | It weakened in the last interval. None of six phase forecasts transferred twice. |
+| [Polarization of two W3 lines](line_polarization/README.md) | An unknown common field phase cancels between receptors. Both lines were polarized. | The 22.37 ms alignment failed twice. A half-symbol ambiguity erased 82 of 128 strong simulated changes. |
+| [FRB 121102 polarization](polarization_clock/README.md) | Four strong windows retained 88–99.5% integrated linear polarization after correcting for Faraday rotation. | No shared switching pattern. The selected long interval gave too few symbols. A simulated receiver rotation reproduced source switching. |
+| [Spin phase of Her X-1 and Cen X-3](xray_pulses/README.md) | At equal expected photon loss the known pulse peak improved simulated bit recovery in both accreting systems. | No four-spin rule repeated across 6,101 held-out spins. Refitting the gate recovered no 10% injections in 40 event-level trials. |
+
 ## What did a second path or an irregular clock buy?
 
 | Situation | Measured opportunity | Main limitation |
@@ -40,6 +50,7 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 |---|---|---|
 | Learn the next intensity from clean pilots | On a [recorded chaotic laser](reference_prediction/README.md) a simulated shutter needed 7.3–7.7% attenuation for 10% bit error, versus 27% with linear prediction. | A known waveform needed only 2.5%. The nonlinear advantage did not repeat on five Kepler stars. |
 | Wait until the next sample looks predictable | [241 TESS stars](state_slots/README.md) supported three comparisons. The local predictor gained a median 1.14% over using all times in later visits. | A linear predictor usually beat it on the same slots. Extra receiver noise of 5% of the calibration scatter halved slot agreement in simulations. |
+| [Limit each timing choice to one frame](paired_slots/README.md) | Checking both possible positions gave 1.90% bit error at 3% simulated attenuation. | Fixed timing gave 1.39% error. No adaptive method repeated a 20% gain near threshold on 32 stars or the laser. |
 | Require changes at learned boundaries in a moving echo | A [boundary check](echo_edges/README.md) rejected all four smooth imitations and kept 76/96 chaotic trials at 40% amplitude. | Random references worked as well. A deterministic counter passed 16/96 times without an external message. |
 
 ## Survey results

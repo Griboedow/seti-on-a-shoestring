@@ -1,0 +1,60 @@
+[
+  {
+    "pulsar": "J0837+0610",
+    "alias": "B0834+06",
+    "mjd": 53009,
+    "nfreq": 1024,
+    "nrows": 270,
+    "step_s": 10,
+    "bandwidth_hz": 1562624,
+    "center_mhz": 320.999688,
+    "dtype": ">f4",
+    "blocks": {
+      "A": [
+        0,
+        134
+      ],
+      "B": [
+        134,
+        202
+      ],
+      "C": [
+        202,
+        270
+      ]
+    },
+    "url": "https://zenodo.org/api/records/7007226/files/J0837+0610.fits/content",
+    "bytes": 1108800,
+    "md5": "506b3468a5da95a3eeea950951e99ea4",
+    "header_sha256": "d28488f1a962d61c5be96380ff04ae3f61d466567ea2acebf6d3f471d26287fd"
+  },
+  {
+    "pulsar": "J1939+2134",
+    "alias": "B1937+21",
+    "mjd": 53873,
+    "nfreq": 4096,
+    "nrows": 487,
+    "step_s": 15,
+    "bandwidth_hz": 3555000,
+    "center_mhz": 428,
+    "dtype": ">f8",
+    "blocks": {
+      "A": [
+        0,
+        210
+      ],
+      "B": [
+        263,
+        375
+      ],
+      "C": [
+        375,
+        487
+      ]
+    },
+    "url": "https://zenodo.org/api/records/7007226/files/J1939+2134.fits/content",
+    "bytes": 15960960,
+    "md5": "1745c536643a251e840919b2b5eda312",
+    "header_sha256": "720e3ebdc1fe559bf5c63395e94752f7b2c843be608a54e928d80bd6d4f82647"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "sha256": {
+    "acquisition.md": "59f97b505ac2490a212026ac9ecfbfa51bcbca0e5d12b8252982ec20e6c42ca7",
+    "protocol.md": "4f33c9f4ec1ef03f89e5669075405641ecad699de2483344995073d82f5f0e19",
+    "voltage.py": "5e21b8deaaf0fd478c5a060d5f133406c47aa0396aac2867d6c8bcf8a9a2d927",
+    "reduction.py": "7049ed08d1d61707ce9a649f28cfd342ebc2fc703ece96c40849b43cc6f9431d",
+    "receiver.py": "4dc9161ef03a73f1f915aa5bba7b924b6427fd74ddd764e336112723037fab55",
+    "study.py": "1cec4207c078301f4d5531d4a05d032003f2935ba8fed84138abc393d51547da",
+    "files.csv": "a1ad4ebf8d5ee77b89f7a1d81ff74d93eee9475814af60c0a9c0be8ee5004257",
+    "ranges.csv": "0adfbaff8094f8e6d71a6e2592bde94434f71f3d6c6a2cc0f5d8a0f494002cc6",
+    "11A.npz": "1fe12bc7095f36e700e9ec0442b3d20f07353b9a1aa5e97840bab7e03157b67a"
+  },
+  "meta": {
+    "pulse": "11A",
+    "center_frame": 4119,
+    "offset_ms": 0.12561066666666665,
+    "peak_z": 35.391032032424526,
+    "condition": 1.7362598305205201,
+    "clip_fraction": 0.0,
+    "first": 0,
+    "second": 1,
+    "freq_A": 7040.52734375,
+    "freq_B": 6993.65234375,
+    "z_A": 57.06613952288174,
+    "z_B": 17.951178933260724
+  },
+  "forecast": {
+    "pulse": "11A",
+    "width": 8,
+    "free_A": 8,
+    "free_B": 8,
+    "offset": 2,
+    "A_merit": 0.27770985172443474,
+    "min_weight": 0.002717336086379802,
+    "effective": 6.054022500835093,
+    "changes": 0,
+    "min_power": 0.5244085219618543,
+    "Z_A": 13.766257596706694,
+    "Z_B": -6.321845652122463,
+    "max_off": 2.496639016652373,
+    "tail": 0.145,
+    "covered": true,
+    "clock": true,
+    "exposure": false,
+    "passes": false
+  }
+}

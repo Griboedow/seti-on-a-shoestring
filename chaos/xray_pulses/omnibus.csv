@@ -1,0 +1,5 @@
+name,method,visits,eligible_stars,min_odd,calibrated_p,all_pass,candidate
+Her_X-1,phase,2,2,0.346729202978092,0.8,0,0
+Cen_X-3,phase,3,2,0.363563315061611,0.4825,0,0
+Her_X-1,shuffle,2,2,0.346729202978092,0.805,0,0
+Cen_X-3,shuffle,3,2,0.363563315061611,0.4675,0,0

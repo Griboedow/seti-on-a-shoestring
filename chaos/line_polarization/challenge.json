@@ -1,0 +1,11 @@
+{
+  "challenge.md": "8b6de869dd8e3b15fcc6397b913041b4c007ee35dc6f4a2fad7237a390cad44d",
+  "simulate.py": "e83629c629a09a4bf2efd133400ba814e47687da07ccd40ada2b4c5a419cda95",
+  "lock.json": "b9096e7c9ff54363507aa54073beb0ba7152b798b848391be4f657d14063755e",
+  "../drifting_echo/A_W3.npz": "331b385b3c20b65fe95486cae3d1fd00267e9a58d476656e19528318502157c2",
+  "../drifting_echo/A_HIP9480.npz": "1a36d740186f70d84179441b56e4f3d887f094bd5f73d5dc65ea76529a7ed71c",
+  "../drifting_echo/B_W3.npz": "0f546a44004f7035d4b2b9088c1a5509da37d5d03369f86d5f5a99e69fa34a55",
+  "../drifting_echo/B_HIP9480.npz": "0e34ff3fabffcdfd327d6098af8ec2563c12dc4a4f3decc8e6893556adc60c93",
+  "../drifting_echo/C_W3.npz": "c37897e268857f5d301a5431770f28e5b38a579c8f4a85e86fcd5723d50e243c",
+  "../drifting_echo/C_HIP9480.npz": "413141acb478091b0f3f712feba008aaa445b96856a07678afce57f0f893f950"
+}

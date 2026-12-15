@@ -1,0 +1,8 @@
+name,obsid,mjd,seconds,bytes,url,xml_sha256,stage
+Her_X-1,3602020501,59664.2153009259,3335,37508607,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2022_03/3602020501/xti/event_cl/ni3602020501_0mpu7_cl.evt.gz,bcacec91a56db44e755bfb04ddd05e05ad95f1c3b7bf4c3106a670f716fb1839,A
+Her_X-1,3602020601,59665.4407986111,3653,22447698,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2022_03/3602020601/xti/event_cl/ni3602020601_0mpu7_cl.evt.gz,0a1b65fcab304f7c52562517a80aa68c5a9dc62df2dbb0e995fab5fb9874e0bf,B
+Her_X-1,3602020801,59666.9902893519,4444,38881795,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2022_03/3602020801/xti/event_cl/ni3602020801_0mpu7_cl.evt.gz,85ecd60f9bfc0186221d12716a8832c5ff36b3577ea6e84b25c92d40b4a38817,C
+Cen_X-3,7614010101,60351.052650463,5951,54116602,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2024_02/7614010101/xti/event_cl/ni7614010101_0mpu7_cl.evt.gz,f511e5c9ce3b5686a487c8d33c4219d364fef4d79abbeea1dacb893bc0e0c7aa,A
+Cen_X-3,7614010102,60352.0203703704,4648,50871258,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2024_02/7614010102/xti/event_cl/ni7614010102_0mpu7_cl.evt.gz,7ca43c476a0683851f034b16d5ba2424940563aed3b56e8620a79919f60572a7,B
+Cen_X-3,7614010103,60353.0006944444,6443.53826540709,34110142,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2024_02/7614010103/xti/event_cl/ni7614010103_0mpu7_cl.evt.gz,72bbee6c0136a57317477d045346a46dad7ac336cc7e34f5be58df6f99e4c763,C
+Cen_X-3,7614010106,60356.0354166667,7369,56744298,https://nasa-heasarc.s3.us-east-1.amazonaws.com/nicer/data/obs/2024_02/7614010106/xti/event_cl/ni7614010106_0mpu7_cl.evt.gz,422fe17c492190b91ff86f989e642f7fae1569093a3d001f37a9dfc710fcd9be,D

@@ -1,0 +1,9 @@
+{
+  "protocol.md": "cdac0825e3a789e5af7bb1eae02a7f771cd61406725abe5b656a15aef1b31d5b",
+  "receiver.py": "86d89f8228a9a95e2ed88bafb985704b26a724a6e3e834690c0cce905b4262b6",
+  "survey.py": "11381a530be82b37ac71a98e0ab119d699bb842defeed721c59833e7436943c0",
+  "../drifting_echo/capture.py": "b6e68a476eedc4d8ea644f17d6f46d3a17a3828c21e24ac9bf6032fe3b5d4e82",
+  "../maser_targets/source.py": "3ebac6c61e83c9cc556d4c4cfe30a3550aff36ad98701634afe682b5719aa8aa",
+  "../maser_targets/files.csv": "074da260e98cf05363aa950dd064337034fea97ff22b68562d07bb697df0ab3e",
+  "../maser_targets/forecast.json": "e1983c074e5e818afdec95c771ada207fed227f43ed380c0c5f6142165904d3a"
+}

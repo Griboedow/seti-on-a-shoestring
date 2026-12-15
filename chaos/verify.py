@@ -140,7 +140,8 @@ def main():
                    "return_phase", "phase_window", "pulsar_order", "pulsar_field", "pulsar_map",
                    "masers", "repeat_frb", "accretion", "signed_echo", "maser_targets",
                    "drifting_echo", "burst_timing", "stellar_timing", "echo_edges",
-                   "reference_prediction", "state_slots"))
+                   "reference_prediction", "state_slots", "paired_slots", "stimulated_oh",
+                   "polarization_clock", "line_polarization", "xray_pulses", "scintillation"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

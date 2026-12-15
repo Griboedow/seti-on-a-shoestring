@@ -1,0 +1,12 @@
+{
+  "protocol.md": "b9965863e366abab11010b34f5d309bb1093486450327faabfd32248f832c5fc",
+  "replay.py": "3dae06f08cb6ea790969916f561b21a20551f941dc9393cdccd35bfdbd7cd9a5",
+  "../state_slots/slots.py": "1ca76f122c05ce8efe83aed84e85466a7cecc113c0a70e1bacf5c61266a4bc9e",
+  "../state_slots/survey.py": "c759c86fcada4517770a27e38117535ba1459d54e2e13eb04b6c6fdf8f3a7e72",
+  "../state_slots/challenge.py": "3f8c21a4bdeadb6d9bbfe7b03c35fca78e4c3ca236de04aa68c9aed27f8aa3fc",
+  "../state_slots/lock.json": "31a6df8fe88a4e85d01b8ebb2e42d2fc910955e4df0b62ff13d498b0dd6b3451",
+  "../state_slots/models.json": "85a054e5a0890471f717fdfc960b93ab489c63cb966326b9a64998bd709d5e54",
+  "../state_slots/B.csv": "80fda647f7997a45c6546000bb0a9b528cd8e3c090f835aded1f3bcbe1d7f4c0",
+  "../state_slots/C.csv": "f9aa80465612fb2c10dc6c48bcb53e016b3e1088a78ed1a51a2a9feaa8002a7b",
+  "../reference_prediction/laser.py": "ff29419b27afefc7b2d32b9446be27051265ad7de0c5af43b56869054a72749f"
+}
