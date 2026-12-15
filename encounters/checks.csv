@@ -1,0 +1,10 @@
+test,past_n,future_n,past_hits,future_hits,p_upper,expected_post
+red-red (primary),7434,7842,11,13,0.670605,11.577401
+at least one red,7434,7842,518,605,0.95199346,544.02881
+blue-blue,7434,7842,17,25,0.88643197,20.365254
+both pass WISE quality,12555,13268,7434,7842,0.57305909,7440.5184
+both LSR speeds >20 km/s,5437,5719,9,11,0.71299243,9.7528736
+both |b| >25 deg,5804,6200,5,10,0.93822931,7.4385724
+twofold RV errors,6301,6778,10,11,0.54174786,9.7481146
+also valid without parallax correction,7431,7841,11,13,0.66555003,11.544068
+sky replacements,7013,7325,15,11,0.22218127,12.571429

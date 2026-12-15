@@ -1,0 +1,15 @@
+{
+  "optical_stars": 131043,
+  "all_clean_wise": 100020,
+  "paired_candidates": 25823,
+  "field_controls": 60605,
+  "blocks": 256,
+  "n_past_red_stars": 529,
+  "n_future_red_stars": 618,
+  "repaired": {
+    "observed_difference": -2,
+    "expected_post": 9.41439495130139,
+    "expected_pre": 13.114272852557207,
+    "p_upper": 0.3956911978812566
+  }
+}
