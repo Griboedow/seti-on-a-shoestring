@@ -3,28 +3,29 @@
 import gzip
 import json
 import re
-from select_files import select
+
 import numpy as np
-from receiver import (
-    HERE,
-    L,
-    W,
-    SLOTS,
-    EDGES,
-    BLOCKS,
-    JONES,
-    CHANNEL,
-    HEAD,
-    FS,
-    read,
-    analyze,
-    stokes,
-    half_sums,
-    products,
-    grid_p,
-)
 from fetch import BLOCK
 from inject import choices, components
+from receiver import (
+    BLOCKS,
+    CHANNEL,
+    EDGES,
+    FS,
+    HEAD,
+    HERE,
+    JONES,
+    SLOTS,
+    L,
+    W,
+    analyze,
+    grid_p,
+    half_sums,
+    products,
+    read,
+    stokes,
+)
+from select_files import select
 
 
 def compare_csv(name, computed):

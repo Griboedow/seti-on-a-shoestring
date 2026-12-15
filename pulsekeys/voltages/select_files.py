@@ -1,13 +1,13 @@
 """Freeze the original baseband-index sample or reproduce its selection from a saved JSON response."""
 
-from pathlib import Path
-from urllib.parse import urlencode
-from urllib.request import urlopen
 import csv
+import hashlib
 import json
 import re
 import sys
-import hashlib
+from pathlib import Path
+from urllib.parse import urlencode
+from urllib.request import urlopen
 
 HERE = Path(__file__).resolve().parent
 QUERY = "https://seti.berkeley.edu/opendata/api/query-files?" + urlencode(
@@ -33,7 +33,7 @@ def select(content):
         and r["telescope"] == "GBT"
         and re.fullmatch(r"HIP[0-9]+(?:_OFF)?", r["target"].strip())
     ]
-    candidates = sorted(set(r["target"].strip().split("_")[0] for r in rows))
+    candidates = sorted({r["target"].strip().split("_")[0] for r in rows})
     chosen = []
     rejected = {}
     for star in candidates:
@@ -68,14 +68,14 @@ def select(content):
                         },
                     )
                 )
-    info = dict(
-        query=QUERY,
-        entries=len(data),
-        snapshot_sha256=hashlib.sha256(content).hexdigest(),
-        eligible_stars=len(chosen) // 4,
-        scans=len(chosen),
-        insufficient_on_off_counts=rejected,
-    )
+    info = {
+        "query": QUERY,
+        "entries": len(data),
+        "snapshot_sha256": hashlib.sha256(content).hexdigest(),
+        "eligible_stars": len(chosen) // 4,
+        "scans": len(chosen),
+        "insufficient_on_off_counts": rejected,
+    }
     return chosen, info
 
 

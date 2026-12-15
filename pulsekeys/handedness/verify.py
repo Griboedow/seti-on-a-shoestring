@@ -1,9 +1,10 @@
 """Independent geometry and indexing checks. No network or raw archive is needed."""
 
 import json
+
 import numpy as np
 from evaluate import frozen, individual_p, population, replay
-from measure import determinant, reduce_gate, GRIDS, HERE, select_gates
+from measure import GRIDS, HERE, determinant, reduce_gate, select_gates
 
 
 def reference(x, w, offset):
@@ -50,6 +51,18 @@ def self_test():
 
 if __name__ == "__main__":
     self_test()
+    if (HERE / "sensitivity.json").is_file():
+        from inject import replay as replay_injections
+
+        saved_trials = json.loads((HERE / "sensitivity.json").read_text())
+        rebuilt = replay_injections()
+        assert len(saved_trials) == len(rebuilt)
+        for actual, expected in zip(rebuilt, saved_trials):
+            np.testing.assert_allclose(
+                actual.pop("mean_rate"), expected.pop("mean_rate")
+            )
+            assert actual == expected
+        print("Reproduced the paired sensitivity summaries.")
     if (HERE / "summary.json").is_file():
         rows, fresh = replay()
         stored = json.loads((HERE / "summary.json").read_text())

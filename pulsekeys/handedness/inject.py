@@ -1,11 +1,11 @@
 """Conditional sensitivity of the 42-grid search on real folded polarimetry."""
 
-from pathlib import Path
 import argparse
-import numpy as np
+from pathlib import Path
 
-from evaluate import save, frozen, individual_p, screen
-from measure import HERE, W, windows, determinant, reduce_gate
+import numpy as np
+from evaluate import frozen, individual_p, save, screen
+from measure import HERE, W, determinant, reduce_gate, windows
 
 
 def make_paired(rng, n):
@@ -26,6 +26,7 @@ def make_paired(rng, n):
 
 def synthesize(cache):
     import json
+
     from data.census import read_stack
 
     sources = json.loads((HERE / "exposure.json").read_text())["sources"]
@@ -43,15 +44,15 @@ def synthesize(cache):
                 for kind, field in zip(("independent", "linked"), signals):
                     study, _ = reduce_gate(on + field * (multiple * scale))
                     records.append(
-                        dict(
-                            name=name,
-                            n=n,
-                            multiple=multiple,
-                            trial=trial,
-                            phase=phase,
-                            kind=kind,
-                            scale=float(scale),
-                        )
+                        {
+                            "name": name,
+                            "n": n,
+                            "multiple": multiple,
+                            "trial": trial,
+                            "phase": phase,
+                            "kind": kind,
+                            "scale": float(scale),
+                        }
                     )
                     grids.append(np.stack((study, comparison)))
     obs = frozen(np.stack(grids), [s["n"] for s in records])
@@ -86,15 +87,15 @@ def replay():
             ]
             sync = sum(int(records[j]["phase"] == run["chosen"][j]) for j in idx)
             results.append(
-                dict(
-                    multiple=multiple,
-                    kind=kind,
-                    trials=len(idx),
-                    passes=int(found[idx].sum()),
-                    nominal=int((p[idx, 0] <= 0.05).sum()),
-                    alignment=sync,
-                    mean_rate=float(np.mean(run["rates"][idx, 0])),
-                )
+                {
+                    "multiple": multiple,
+                    "kind": kind,
+                    "trials": len(idx),
+                    "passes": int(found[idx].sum()),
+                    "nominal": int((p[idx, 0] <= 0.05).sum()),
+                    "alignment": sync,
+                    "mean_rate": float(np.mean(run["rates"][idx, 0])),
+                }
             )
     return results
 

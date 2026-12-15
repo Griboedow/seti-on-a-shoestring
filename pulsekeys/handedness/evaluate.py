@@ -7,8 +7,7 @@ import os
 os.environ["OPENBLAS_NUM_THREADS"] = "1"
 os.environ["MKL_NUM_THREADS"] = "1"
 import numpy as np
-
-from measure import HERE, FRAMES, GRIDS, WIDTHS
+from measure import FRAMES, GRIDS, HERE, WIDTHS
 
 DRAWS = 65535
 ALPHA = 0.00625
@@ -58,14 +57,14 @@ def frozen(counts, n):
     raw = counts[ids, :, 32:, chosen, 0].astype(float)
     frames = FRAMES[chosen] * np.array(n) // 2
     rates = 0.5 + raw.sum(-1) / (2 * frames[:, None])
-    return dict(
-        chosen=chosen,
-        train_z=train[ids, chosen],
-        hold=hold,
-        rates=rates,
-        frames=frames,
-        scores=unit(hold).sum(-1),
-    )
+    return {
+        "chosen": chosen,
+        "train_z": train[ids, chosen],
+        "hold": hold,
+        "rates": rates,
+        "frames": frames,
+        "scores": unit(hold).sum(-1),
+    }
 
 
 def sign_draws(rng, shape):
@@ -96,12 +95,12 @@ def population(hold):
         trial = flips.reshape(len(flips), -1) @ v.transpose(0, 2, 1).reshape(-1, 2)
         hits += (trial >= sums - 1e-12).sum(0)
     loo = (sums[None, :] - v.sum(-1)) / np.sqrt(m - 1)
-    return dict(
-        z=sums / np.sqrt(m),
-        p=(hits + 1) / (DRAWS + 1),
-        leave_one_min=loo.min(0),
-        leave_one_max=loo.max(0),
-    )
+    return {
+        "z": sums / np.sqrt(m),
+        "p": (hits + 1) / (DRAWS + 1),
+        "leave_one_min": loo.min(0),
+        "leave_one_max": loo.max(0),
+    }
 
 
 def screen(run, p, denominator):
@@ -130,43 +129,43 @@ def replay():
         w, o = GRIDS[run["chosen"][i]]
         q = run["hold"][i, 0].reshape(2, 16).mean(1)
         rows.append(
-            dict(
-                name=s["name"],
-                rotations=n[i],
-                slot_bins=w,
-                offset_bins=o,
-                slot_us=1e6 * w * s["period_s"] / 1024,
-                test_frames=run["frames"][i],
-                training_score=run["train_z"][i],
-                match_on=run["rates"][i, 0],
-                match_off=run["rates"][i, 1],
-                first_contrast=q[0],
-                second_contrast=q[1],
-                score_on=run["scores"][i, 0],
-                score_off=run["scores"][i, 1],
-                p_on=p[i, 0],
-                p_off=p[i, 1],
-                adjusted=min(1.0, p[i, 0] * len(src)),
-                passed=int(passed[i]),
-            )
+            {
+                "name": s["name"],
+                "rotations": n[i],
+                "slot_bins": w,
+                "offset_bins": o,
+                "slot_us": 1e6 * w * s["period_s"] / 1024,
+                "test_frames": run["frames"][i],
+                "training_score": run["train_z"][i],
+                "match_on": run["rates"][i, 0],
+                "match_off": run["rates"][i, 1],
+                "first_contrast": q[0],
+                "second_contrast": q[1],
+                "score_on": run["scores"][i, 0],
+                "score_off": run["scores"][i, 1],
+                "p_on": p[i, 0],
+                "p_off": p[i, 1],
+                "adjusted": min(1.0, p[i, 0] * len(src)),
+                "passed": int(passed[i]),
+            }
         )
     rows.sort(key=lambda r: (r["p_on"], r["name"]))
-    totals = dict(
-        sources=len(src),
-        excluded=len(doc["excluded"]),
-        rotations=n.sum(),
-        rotation_span_s=sum(r["used"] * r["period_s"] for r in src),
-        validation_frames_per_gate=run["frames"].sum(),
-        mean_match_on_off=run["rates"].mean(0),
-        median_match_on_off=np.median(run["rates"], 0),
-        slots={str(w): sum(r["slot_bins"] == w for r in rows) for w in WIDTHS},
-        positive_scores_on_off=(run["scores"] > 0).sum(0),
-        raw_p_below_005_on_off=(p < 0.05).sum(0),
-        passes=passed.sum(),
-        strongest=rows[0],
-        population_on_off=pop,
-        population_flag=pop["p"][0] <= ALPHA,
-    )
+    totals = {
+        "sources": len(src),
+        "excluded": len(doc["excluded"]),
+        "rotations": n.sum(),
+        "rotation_span_s": sum(r["used"] * r["period_s"] for r in src),
+        "validation_frames_per_gate": run["frames"].sum(),
+        "mean_match_on_off": run["rates"].mean(0),
+        "median_match_on_off": np.median(run["rates"], 0),
+        "slots": {str(w): sum(r["slot_bins"] == w for r in rows) for w in WIDTHS},
+        "positive_scores_on_off": (run["scores"] > 0).sum(0),
+        "raw_p_below_005_on_off": (p < 0.05).sum(0),
+        "passes": passed.sum(),
+        "strongest": rows[0],
+        "population_on_off": pop,
+        "population_flag": pop["p"][0] <= ALPHA,
+    }
     return rows, totals
 
 

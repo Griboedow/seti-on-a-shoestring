@@ -3,8 +3,9 @@
 import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
+
 import numpy as np
-from fetch import HEAD, CHANNEL, BLOCKS, HERE, FS, location, read, write, header
+from fetch import BLOCKS, CHANNEL, FS, HEAD, HERE, header, location, read, write
 
 LEVELS = np.array([3.335875, 1.0, -1.0, -3.335875])
 FEEDS = LEVELS[(np.arange(256)[:, None] >> np.array([0, 2, 4, 6])) & 3]
@@ -119,21 +120,21 @@ def grid_p(a):
 
 
 def summary(counts):
-    a, checked, sub, phase = rate_grid(counts)
+    a, checked, _sub, _phase = rate_grid(counts)
     excess = a[:, 0] - a[:, 1:].mean(1)
     h = checked.sum(0)
-    return dict(
-        p=grid_p(a),
-        agreement=a[:, 0].mean(),
-        other=a[:, 1:].mean(),
-        excess=excess.mean(),
-        visit1=excess[:4].mean(),
-        visit2=excess[4:].mean(),
-        words=int(h[1]),
-        matches=int(h[0]),
-        positive_a=h[2] / h[1],
-        positive_b=h[3] / h[1],
-    )
+    return {
+        "p": grid_p(a),
+        "agreement": a[:, 0].mean(),
+        "other": a[:, 1:].mean(),
+        "excess": excess.mean(),
+        "visit1": excess[:4].mean(),
+        "visit2": excess[4:].mean(),
+        "words": int(h[1]),
+        "matches": int(h[0]),
+        "positive_a": h[2] / h[1],
+        "positive_b": h[3] / h[1],
+    }
 
 
 def test_star(on, off, n):
@@ -159,19 +160,19 @@ def analyze():
     a, checked, sub, phase = rate_grid(data)
     for i, (r, k) in enumerate((r, k) for r in scans for k in BLOCKS):
         blocks.append(
-            dict(
-                star=r["star"],
-                direction=r["direction"],
-                visit=r["visit"],
-                id=r["id"],
-                block=k,
-                subslot=int(sub[i]),
-                phase=int(phase[i]),
-                matches=int(checked[i, 0]),
-                valid=int(checked[i, 1]),
-                agreement=a[i, 0],
-                reference_other=a[i, 1:].mean(),
-            )
+            {
+                "star": r["star"],
+                "direction": r["direction"],
+                "visit": r["visit"],
+                "id": r["id"],
+                "block": k,
+                "subslot": int(sub[i]),
+                "phase": int(phase[i]),
+                "matches": int(checked[i, 0]),
+                "valid": int(checked[i, 1]),
+                "agreement": a[i, 0],
+                "reference_other": a[i, 1:].mean(),
+            }
         )
     group = []
     for i, star in enumerate(stars):
@@ -197,21 +198,21 @@ def analyze():
     tail = (
         1 + np.count_nonzero((signs * delta).sum(1) >= delta.sum() - 1.0e-12)
     ) / 100000.0
-    out = dict(
-        stars=len(stars),
-        on_scans=len(scans) // 2,
-        off_scans=len(scans) // 2,
-        bytes=len(data) * (HEAD + 6 * CHANNEL),
-        seconds_per_star_per_direction=8 * CHANNEL / FS,
-        on_seconds=len(data) * CHANNEL / FS / 2,
-        ws_per_block_per_channel=W,
-        on_valid_words=sum(r["on_words"] for r in group),
-        off_valid_words=sum(r["off_words"] for r in group),
-        individuals_passing=sum(r["pass_individual"] for r in group),
-        individual_threshold=0.00625 / len(stars),
-        paired_excess=delta.mean(),
-        paired_p=tail,
-    )
+    out = {
+        "stars": len(stars),
+        "on_scans": len(scans) // 2,
+        "off_scans": len(scans) // 2,
+        "bytes": len(data) * (HEAD + 6 * CHANNEL),
+        "seconds_per_star_per_direction": 8 * CHANNEL / FS,
+        "on_seconds": len(data) * CHANNEL / FS / 2,
+        "ws_per_block_per_channel": W,
+        "on_valid_words": sum(r["on_words"] for r in group),
+        "off_valid_words": sum(r["off_words"] for r in group),
+        "individuals_passing": sum(r["pass_individual"] for r in group),
+        "individual_threshold": 0.00625 / len(stars),
+        "paired_excess": delta.mean(),
+        "paired_p": tail,
+    }
     for k in (
         "on_agreement",
         "on_excess",

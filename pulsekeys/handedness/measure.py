@@ -25,11 +25,11 @@ def select_gates(meta):
     def edges(k):
         return np.ceil(1024 * np.asarray(meta["windows"][k])).astype(int)
 
-    valid = [(l, r) for l, r in edges("on") if 0 <= l < r <= 1024]
+    valid = [(left, right) for left, right in edges("on") if 0 <= left < right <= 1024]
     if not valid:
         raise Ineligible("no non-wrapping on gate")
-    l, r = max(valid, key=lambda lr: lr[1] - lr[0])
-    on = int(np.clip((l + r - W) // 2, 0, 1024 - W))
+    left, right = max(valid, key=lambda lr: lr[1] - lr[0])
+    on = int(np.clip((left + right - W) // 2, 0, 1024 - W))
     mask = np.zeros(1024, bool)
     for left, right in edges("off"):
         mask[np.arange(left, right + (1024 if right < left else 0)) % 1024] = True
@@ -60,7 +60,7 @@ def handed(x, w):
 
 
 def reduce_gate(x):
-    """Return [64 blocks, 42 grids, 2 counts] and number of tied triples."""
+    """Return [64 blocks, 42 grids, 2 counts] and number of frames with at least one tied triple."""
     assert x.shape == (len(x), W, 3) and len(x) % 128 == 0
     x = x.astype(np.float64, copy=False)
     if not np.isfinite(x).all() or (np.ptp(x, axis=(0, 1)) == 0).any():
@@ -91,7 +91,11 @@ def windows(a, meta):
     if a.shape[1:] != (4, 1024):
         raise Ineligible("incomplete IQUV")
     on, off = select_gates(meta)
-    return n, (on, off), [np.moveaxis(a[:n, 1:, l : l + W], 1, -1) for l in (on, off)]
+    return (
+        n,
+        (on, off),
+        [np.moveaxis(a[:n, 1:, start : start + W], 1, -1) for start in (on, off)],
+    )
 
 
 def reduce_source(name, cache):
@@ -100,20 +104,20 @@ def reduce_source(name, cache):
     a, meta = read_stack(name, cache)
     n, gates, series = windows(a, meta)
     c, t = zip(*(reduce_gate(x) for x in series))
-    return dict(
-        name=name,
-        rotations=len(a),
-        used=n,
-        on=gates[0],
-        off=gates[1],
-        period_s=float(meta["period_s"]),
-        ties_on=t[0],
-        ties_off=t[1],
-    ), np.stack(c)
+    return {
+        "name": name,
+        "rotations": len(a),
+        "used": n,
+        "on": gates[0],
+        "off": gates[1],
+        "period_s": float(meta["period_s"]),
+        "ties_on": t[0],
+        "ties_off": t[1],
+    }, np.stack(c)
 
 
 def extract(cache):
-    from data.census import available, CATALOG
+    from data.census import CATALOG, available
 
     present = set(available(cache))
     expected = {k for k, row in CATALOG.items() if row["status"] == "ok"}
@@ -124,13 +128,13 @@ def extract(cache):
         name = row["name"]
         if name not in present:
             skipped.append(
-                dict(name=name, reason="unavailable or rejected in shared census")
+                {"name": name, "reason": "unavailable or rejected in shared census"}
             )
             continue
         try:
             info, counts = reduce_source(name, cache)
         except Ineligible as exc:
-            skipped.append(dict(name=name, reason=str(exc)))
+            skipped.append({"name": name, "reason": str(exc)})
             continue
         meta.append(info)
         arrays.append(counts)
@@ -143,7 +147,7 @@ def extract(cache):
         names=np.array([r["name"] for r in meta]),
     )
     (HERE / "exposure.json").write_text(
-        json.dumps(dict(sources=meta, excluded=skipped), indent=2) + "\n",
+        json.dumps({"sources": meta, "excluded": skipped}, indent=2) + "\n",
         encoding="utf-8",
     )
 

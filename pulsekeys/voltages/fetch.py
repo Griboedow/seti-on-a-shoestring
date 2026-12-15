@@ -1,13 +1,14 @@
 """Read the pinned public GUPPI ranges, with checks on each block and repeat download."""
 
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from pathlib import Path
 import csv
 import hashlib
 import os
+import re
 import threading
 import time
-import re
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
 import requests
 
 HERE = Path(__file__).resolve().parent
@@ -43,20 +44,20 @@ def header(r, k, b):
     )
     assert h["PKTFMT"] == "1SFA" and h["FD_POLN"] == "LIN"
     day, sec = map(int, re.search(r"_guppi_(\d{5})_(\d{5})_", r["url"]).groups())
-    for key, v in dict(
-        OBSFREQ=1406.25,
-        BLOCSIZE=BLOCK,
-        DIRECTIO=0,
-        NBITS=2,
-        NPOL=4,
-        OBSNCHAN=64,
-        CHAN_BW=FS / 1.0e6,
-        STT_IMJD=day,
-        STT_SMJD=sec,
-        NDROP=0,
-        OVERLAP=0,
-        PKTIDX=k * 16144,
-    ).items():
+    for key, v in {
+        "OBSFREQ": 1406.25,
+        "BLOCSIZE": BLOCK,
+        "DIRECTIO": 0,
+        "NBITS": 2,
+        "NPOL": 4,
+        "OBSNCHAN": 64,
+        "CHAN_BW": FS / 1.0e6,
+        "STT_IMJD": day,
+        "STT_SMJD": sec,
+        "NDROP": 0,
+        "OVERLAP": 0,
+        "PKTIDX": k * 16144,
+    }.items():
         if float(h[key]) != v:
             raise ValueError(f"{key}={h[key]} expected {v}")
     assert abs(float(h["TBIN"]) - 1 / FS) < 1e-14
@@ -84,10 +85,10 @@ def one(r, k, known):
                         or resp.headers.get("Content-Range")
                         != f"bytes {lo}-{hi}/{r['size']}"
                     ):
-                        raise IOError("Incorrect content range")
+                        raise OSError("Incorrect content range")
                     b = resp.content
                     if len(b) != hi - lo + 1:
-                        raise IOError("Truncated block")
+                        raise OSError("Truncated block")
                 part = f.with_suffix(".part")
                 part.write_bytes(b)
                 part.replace(f)
@@ -103,17 +104,17 @@ def one(r, k, known):
     if known and known.get((uid, k)) != digest:
         raise ValueError("Block digest differs from the pinned input")
     day, sec = map(int, re.search(r"_guppi_(\d{5})_(\d{5})_", r["url"]).groups())
-    return dict(
-        id=uid,
-        block=k,
-        first=lo,
-        last=hi,
-        packet=packet,
-        sha256=digest,
-        header_day=day,
-        header_second=sec,
-        catalog_minus_header_s=round((float(r["mjd"]) - day) * 86400 - sec, 3),
-    )
+    return {
+        "id": uid,
+        "block": k,
+        "first": lo,
+        "last": hi,
+        "packet": packet,
+        "sha256": digest,
+        "header_day": day,
+        "header_second": sec,
+        "catalog_minus_header_s": round((float(r["mjd"]) - day) * 86400 - sec, 3),
+    }
 
 
 def main():
@@ -134,9 +135,13 @@ def main():
             r, k = queue[t]
             try:
                 results.append(t.result())
-            except Exception as e:
+            except (OSError, ValueError, AssertionError, KeyError) as e:
                 failures.append(
-                    dict(id=r["id"], block=k, error=type(e).__name__ + ": " + str(e))
+                    {
+                        "id": r["id"],
+                        "block": k,
+                        "error": type(e).__name__ + ": " + str(e),
+                    }
                 )
                 print(failures[-1], flush=True)
             if n % 20 == 0:

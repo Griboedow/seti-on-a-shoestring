@@ -1,23 +1,23 @@
 """Receiver-domain paired injections into all eight target blocks of the first star."""
 
+import numpy as np
 from receiver import (
-    HERE,
     BLOCKS,
+    EDGES,
+    HERE,
     JONES,
     SLOTS,
     W,
-    EDGES,
+    codes,
     half_sums,
-    stokes,
     products,
     raw_manifest,
-    codes,
     read,
-    write,
+    stokes,
     summary,
     test_star,
+    write,
 )
-import numpy as np
 
 
 def background(r, k, manifest, rng):
@@ -101,14 +101,14 @@ def main():
         for label in ("control", "code"):
             a = [r for r in trials if r["label"] == label and r["power_ratio"] == ratio]
             out.append(
-                dict(
-                    star=a[0]["star"],
-                    ratio=ratio,
-                    label=label,
-                    runs=len(a),
-                    recovered=sum(r["detected"] for r in a),
-                    mean_agreement=np.mean([r["agreement"] for r in a]),
-                )
+                {
+                    "star": a[0]["star"],
+                    "ratio": ratio,
+                    "label": label,
+                    "runs": len(a),
+                    "recovered": sum(r["detected"] for r in a),
+                    "mean_agreement": np.mean([r["agreement"] for r in a]),
+                }
             )
     print(out)
     write("injections.csv", trials)

@@ -8,6 +8,8 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Can two triples of polarization vectors share a hidden sign?](pulsekeys/README.md) | No source passed among [26 Green Bank stars](pulsekeys/voltages/README.md) or [191 MeerKAT pulsars](pulsekeys/handedness/README.md). Combined p values were 0.891 and 0.732. |
+| [Do four successive pulses predict a later response?](pulsekeys/response/README.md) | None of 191 pulsars passed. The combined p was 0.0742 against a threshold of 0.0125. Weak responses in ten pulsars were recovered in 7.45% of simulated populations. |
 | [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
 | [Does a different extraction give the same answer?](offcheck/findings.md) | Six predicted paths rank first in the combined comparison scans. All 196,608 MLc6 comparison pixels match the original telescope archive. |
 | [What about the two fast drifts, MLc1 and MLc2?](fastdrift/README.md) | A radio frequency grid inferred from distant bands predicts MLc2 and a second sideband. MLc1 is about 100 Hz wide. Its origin remains unclear, with no independent link to the star. |
