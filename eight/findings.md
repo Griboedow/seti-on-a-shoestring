@@ -35,10 +35,27 @@ The hit sample missed a longer [observation on 2016 June 1](ninth_archive.csv), 
 
 ## What this search could miss
 
-One 18.25-second integration can spread a narrow line through 251 Hz for b and 116 Hz for c. More importantly, errors in the orbit can move the line by thousands of Hz between sessions. In the [independent template calculation](../velocities/findings.md), a single assumed trajectory retained a median 24% and 5% of the ideal smeared-line signal-to-noise ratio for b and c across all eight sessions. Those estimates use rectangular profiles and white noise. The real-spectrum [injections](inject.py) are a separate calibration in progress. Planet rotation, changing transmission power, clock instability and unmodelled orbital motion further limit the interpretation.
+One 18.25-second integration can spread a narrow line through 251 Hz for b and 116 Hz for c. More importantly, errors in the orbit can move the line by thousands of Hz between sessions. In the [independent template calculation](../velocities/findings.md), a single assumed trajectory retained a median 24% and 5% of the ideal smeared-line signal-to-noise ratio for b and c across all eight sessions. Those estimates use rectangular profiles and white noise.
+
+We tested this loss directly by [inserting artificial lines](inject.py) into the original 18-second spectra, then repeating both selection and validation. Each cell below gives recoveries out of 32 trials. Power is the line's integrated area in units of local single-channel noise, before spreading it over the integration.
+
+| Injected motion | Power 1 | Power 2 | Power 4 | Power 8 | Power 16 | Power 32 |
+|---|---:|---:|---:|---:|---:|---:|
+| System, exact | 32 | 32 | 31 | 32 | 32 | 32 |
+| System, three times wider | 4 | 31 | 32 | 32 | 32 | 32 |
+| Star, exact | 31 | 32 | 32 | 32 | 32 | 32 |
+| Star, uncertain | 26 | 32 | 31 | 31 | 31 | 32 |
+| Planet b, exact | 0 | 1 | 27 | 32 | 32 | 31 |
+| Planet b, uncertain | 0 | 0 | 0 | 0 | 1 | 0 |
+| Planet c, exact | 0 | 17 | 31 | 32 | 32 | 32 |
+| Planet c, uncertain | 0 | 0 | 0 | 0 | 0 | 0 |
+
+**The negative result carries very little weight for either planet.** With orbital uncertainty, only one of 512 nonzero planet injections passed. The stellar trajectory was much easier to recover. The [full table](sensitivity.csv) includes weaker signals and zero-power controls. No zero-power control passed. All [2,304 trials](injections.csv) use the same underlying spectra.
+
+The uncertain case uses 288 draws of the [orbital solution](../velocities/model.py), keeping each draw coherent across dates. Even here b is assumed circular. We gave the filter a favorable frequency offset calculated from the injected early trajectory. We omitted injected power that moved over 3,400 Hz from its assigned position so it could not be counted as another line in the same batch. This tests local recovery with the original single trajectory. We counted a detection only if an early peak in the association window beat the third unmodified discovery peak and also met the later cuts against the original grid. These are conditional recovery rates. A broader orbital search could recover lines that this test missed.
 
 ## Reproduction
 
-From this directory run `python collect.py`, `python download.py`, `python stack.py`, `python experiment.py`, then `python experiment.py --late`. Run `python checks.py`, `python ninth.py` and `python figure.py` for the diagnostic plots and earlier epoch. The [archive manifest](manifest.csv) includes SHA-256 hashes of the extracted power arrays. The additional epoch uses the same reduction with its actual 17.986 s time samples and 2.836 Hz channel width. Rebuilding the observations requires several GB of data. No telescope raw files are stored in Git.
+From this directory run `python collect.py`, `python download.py`, `python stack.py`, `python experiment.py`, then `python experiment.py --late`. Run `python checks.py`, `python ninth.py` and `python figure.py` for the diagnostic plots and earlier epoch, then `python inject.py` for sensitivity. The [archive manifest](manifest.csv) includes SHA-256 hashes of the extracted power arrays. The additional epoch uses the same reduction with its actual 17.986 s time samples and 2.836 Hz channel width. Rebuilding the observations requires several GB of data. No telescope raw files are stored in Git.
 
 The [Breakthrough Listen open data archive](https://seti.berkeley.edu/opendata/) provides the Green Bank spectra. We used the [original survey](https://arxiv.org/abs/1709.03491) to identify observing sequences and the [orbital sources and code](../velocities/findings.md) to predict motion. No part of this test requires a prior detection in the public hit catalogue.
