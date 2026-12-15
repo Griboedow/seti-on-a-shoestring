@@ -1,0 +1,5 @@
+{
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "select pl_name,tic_id,pl_tranmid,pl_orbper,pl_trandur from pscomppars where tran_flag=1 and tic_id is not null",
+  "sha256": "af26ea81048956da67c216a1400931724c8fd931755b2a72b99d01af047ec707"
+}
