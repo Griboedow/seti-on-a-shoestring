@@ -3,7 +3,7 @@ from ccd import ROOT,SCR,np,pd,sys,time,hashlib,save
 from ffi import cutout
 import json
 
-FILES = ['protocol.md','methods.md','aperture.md','overlap.csv','ccd_files.csv',
+FILES = ['protocol.md','methods.md','aperture.md','flags.md','overlap.csv','ccd_files.csv',
          'predictions.csv','sequence.csv','ccd.py','ffi.py','images.py','measure.py','colours.csv',
          'short.md','short.csv','two_minutes.py','fast_plan.csv']
 
