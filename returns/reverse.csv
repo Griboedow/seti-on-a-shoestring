@@ -1,0 +1,2 @@
+star,early,late,first,second,first_hz,second_hz,reverse_offset,expected_offset,first_rate,second_rate,first_snr,second_snr,first_other_names_5khz,second_other_names_5khz
+HIP30568,3889,3309,24166205,19868048,1527474151,1527451531,1.216232776642,-45241.55124807,-0.009565999731421,-0.009565999731421,27.07348060608,25.88594055176,1902,1798
