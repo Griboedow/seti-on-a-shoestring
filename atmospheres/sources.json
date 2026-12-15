@@ -1,0 +1,178 @@
+[
+  {
+    "name": "w8qtb.txt",
+    "url": "https://osf.io/download/w8qtb/",
+    "suffix_bytes": null,
+    "bytes": 2987,
+    "sha256": "fcace11f382706fd474cd27f45b881bfbcf0e4d3042459d1225f846a873b1df1"
+  },
+  {
+    "name": "6pev4.txt",
+    "url": "https://osf.io/download/6pev4/",
+    "suffix_bytes": null,
+    "bytes": 2987,
+    "sha256": "42db622a0d742e783c632190b0f01baba62be9da1237bb74f453768073d66a87"
+  },
+  {
+    "name": "fig4.txt",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/170/257/fig4&-out.all=&-out.max=unlimited",
+    "suffix_bytes": null,
+    "bytes": 7941,
+    "sha256": "334185c20accb57fed669d5d028a932b0b37a739be53ed5747c8c703b0881612"
+  },
+  {
+    "name": "fig5.txt",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/170/257/fig5&-out.all=&-out.max=unlimited",
+    "suffix_bytes": null,
+    "bytes": 11004,
+    "sha256": "93d39c660ad0aafe71e1079314933d1d029ecd55889f3d7dfeeb8d601dda5381"
+  },
+  {
+    "name": "spectra.zip",
+    "url": "https://zenodo.org/api/records/15685551/files/Zenodo_transmission-spectrum-and-retrievals_Luque2025.zip/content",
+    "suffix_bytes": 380000,
+    "bytes": 380000,
+    "sha256": "7336f9fa3b62c6de6680deb98d1b09103657bce675898c855e7e2e32e2c3b8a3"
+  },
+  {
+    "name": "ZENODO/retrievals/SCARLET/scarlet_model_exoTEDRF_baseline.csv",
+    "sha256": "28b869b6a1fe6cd36ea55b56ca3f78bef2a6798bc4f9ae1a57e25c62103a8a2a",
+    "bytes": 85020,
+    "range_start": 84590,
+    "range_end": 124342
+  },
+  {
+    "name": "ZENODO/retrievals/SCARLET/scarlet_model_SPARTA_baseline.csv",
+    "sha256": "f510d4d109598533699b5894c80cdd7efed42c39c5e67b9f7e5aebc4b33169f5",
+    "bytes": 85103,
+    "range_start": 17218238,
+    "range_end": 17258216
+  },
+  {
+    "name": "ZENODO/transmission_spectra/MIRI/Eureka_K2-18b_MIRI_LRS_R70.csv",
+    "sha256": "bb081551d389f98b3c202d624ebbc09a7a68b171fdddb5035c103b66c3bcea22",
+    "bytes": 1942
+  },
+  {
+    "name": "ZENODO/transmission_spectra/MIRI/SPARTA_K2-18b_MIRI_LRS_R70.csv",
+    "sha256": "fe2774eca949516e575ab07f421de9fb652d1ecc78425f626966be03ef872ce7",
+    "bytes": 1931
+  },
+  {
+    "name": "ZENODO/transmission_spectra/MIRI/exoTEDRF_K2-18b_MIRI_LRS_R70.csv",
+    "sha256": "34342ab8090a7c1c1ba8a38e8fb1d552d59343a81586924407b33d7dacd9f293",
+    "bytes": 1392
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRISS/exoTEDRF_K2-18b_NIRISS_SOSS_R100.csv",
+    "sha256": "6c515630ef872cfa4cebeed1318fecc03e7dc0c6740fe98cca9a618ce381a89f",
+    "bytes": 12244
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/Eureka_K2-18b_NIRSpec_G395H_NRS1_R200.csv",
+    "sha256": "c476ad94e84d5c26badb0cc275b079e1b7dfce2354b69a339c6c812588c5b93f",
+    "bytes": 5307
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/Eureka_K2-18b_NIRSpec_G395H_NRS2_R200.csv",
+    "sha256": "37c48c719dc66d71eff195c8f18bd54010af53c47e77447f9fc0627d7345e937",
+    "bytes": 5230
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/SPARTA_K2-18b_NIRSpec_G395H_NRS1_R200.csv",
+    "sha256": "e757ad30acf8e8b062b60e26348ea27bcdce9af730ce65a15f9e6ea552dc0ccf",
+    "bytes": 5807
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/SPARTA_K2-18b_NIRSpec_G395H_NRS2_R200.csv",
+    "sha256": "8debfd836d806325390f0c6c318887c8e4e308d6ef22e3cf9bfd8db0eba95ab5",
+    "bytes": 5740
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/exoTEDRF_K2-18b_NIRSpec_G395H_NRS1_R200.csv",
+    "sha256": "fa73e452d4b3b4d52d3706f2eccf6b64226116ea7d01574d4a5b152d341de83c",
+    "bytes": 4728
+  },
+  {
+    "name": "ZENODO/transmission_spectra/NIRSpec/exoTEDRF_K2-18b_NIRSpec_G395H_NRS2_R200.csv",
+    "sha256": "25b3235a5a0b911f3e37116bdff6d5fe6a9a8555d929c60cc9111606e065728d",
+    "bytes": 4709
+  },
+  {
+    "name": "dms33-36mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/dms33-36mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 10838,
+    "sha256": "1b05199a4ccc7f76472fef86d07ae01440fe6e32f023bb00fc1b1b1b9f2b82f4"
+  },
+  {
+    "name": "dms68-78mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/dms68-78mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 8989,
+    "sha256": "9090ebc5525d1fc68371cf7a6483638a4ed88d526beac244b531df3384e601aa"
+  },
+  {
+    "name": "dms90-150mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/dms90-150mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 9029,
+    "sha256": "1f85f927ae31d09aea052909ced461c376385831160eed669e8bd1b0e8be6715"
+  },
+  {
+    "name": "ch43_15-3_45microns.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/ch43_15-3_45microns.jpg",
+    "suffix_bytes": null,
+    "bytes": 11751,
+    "sha256": "c7a05e779e49fb8237386dd3d724da4cdc7cbf24e65ea5009d5aecc1ae9c945e"
+  },
+  {
+    "name": "ch47_2-8_2.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/ch47_2-8_2.jpg",
+    "suffix_bytes": null,
+    "bytes": 12943,
+    "sha256": "4e812214a752993e71b1ebe864cb5dfd467df6f074b0a274adec1e5d3f0b5832"
+  },
+  {
+    "name": "c2h632-35mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/c2h632-35mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 11555,
+    "sha256": "4f7904f264f6e1238c83a08c3a06722c684e3f11f2a5721a963c1e4ebc58c82c"
+  },
+  {
+    "name": "c2h662-76mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/c2h662-76mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 13381,
+    "sha256": "1c0d75a225d2caebee5dfc9e51fee758477cb40ed5294c780f1d2120485f21d1"
+  },
+  {
+    "name": "c2h431-34mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/c2h431-34mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 13819,
+    "sha256": "4c01f4a94061040501f9adfbdc0e77879c9c7bcd2e1783fb2fe7e297e5feb630"
+  },
+  {
+    "name": "c2h467-72mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/c2h467-72mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 14316,
+    "sha256": "f65a9886138117a395c296f835cf118be5b9737fdcdaf9f9a7b4f2780ed5a271"
+  },
+  {
+    "name": "c2h490-120mu.jpg",
+    "url": "https://vpl.astro.washington.edu/spectra/c2h490-120mu.jpg",
+    "suffix_bytes": null,
+    "bytes": 10048,
+    "sha256": "659c1bfdd79646c094ea5eab1c2cfc455651741c62946d9a154f889ede9c55ac"
+  },
+  {
+    "name": "hu.zip",
+    "url": "https://osf.io/download/j6p7r/",
+    "suffix_bytes": null,
+    "bytes": 275602,
+    "sha256": "4ee5cb6ad42015bd8fb10f64e54329d250137ab1fa129c89a14830946adc8f18"
+  }
+]

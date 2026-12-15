@@ -5,4 +5,5 @@ astropy==8.0.3
 requests==2.32.5
 matplotlib==3.11.2
 h5py==3.16.0
+Pillow==13.0.0
 

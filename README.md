@@ -28,6 +28,7 @@ Two fast radio bursts had very similar timing and frequency patterns. A fourth g
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Do small bodies correct their orbits?](dynamics/findings.md) | We saw no population preference for restoring acceleration. |
 | [Did 2013 XY20 change course?](xy20/README.md) | Four archival images and a smooth acceleration model show how the apparent discrepancy depends on the orbit fit. |
+| [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
 
