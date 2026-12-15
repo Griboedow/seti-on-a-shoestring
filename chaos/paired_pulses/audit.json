@@ -1,0 +1,22 @@
+{
+  "accepted": 3844,
+  "accepted_sign_matches": 3822,
+  "figure_sha256": {
+    "compareMethods.pdf": "487265bca83f136b6587cc8c007727eb33894809935e340ac296ba460e86a02e",
+    "compareParkesFAST.pdf": "6ea67b499ef490d2da879b7e7f93a666d6130a7316bb56aae9e63d5e7b0981f1"
+  },
+  "grid_error_pt": 0.0014,
+  "max_circle_index_error": 0.83835,
+  "max_reject_index_error": 0.22824,
+  "page_error_pt": 0.0023,
+  "parkes_from_fast_quadratic": [
+    -0.0735572,
+    2.9284172,
+    0.0989278
+  ],
+  "rejected": 56,
+  "rejected_sign_matches": 56,
+  "rows": 3900,
+  "source_sha256": "395fbbd05a7a8a0899e96a70861ce3ad99d407b41423a031a0613093f0c826fd",
+  "table_sha256": "984f60304f0d3d2cd7ec6a1592820dd703f3e6b649586bf51fd0c82a131ba53f"
+}

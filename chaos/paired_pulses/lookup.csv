@@ -1,0 +1,9 @@
+section,method,other_section,accepted,correct,wrong,abstain,passed
+B,maximum,False,19,19,0,1,True
+B,maximum,True,0,0,0,20,True
+B,median,False,19,19,0,1,True
+B,median,True,0,0,0,20,True
+C,maximum,False,19,19,0,1,True
+C,maximum,True,0,0,0,20,True
+C,median,False,19,19,0,1,True
+C,median,True,0,0,0,20,True

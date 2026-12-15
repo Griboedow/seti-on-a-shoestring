@@ -1,0 +1,5 @@
+section,method,n,same,bit_errors,parkes_min,fast_min,as_good,rank,passes,parkes_near,fast_near,any_near,any_tie,guaranteed
+B,maximum,162,154,15,13,13,0,0.0061728395061728,True,0,0,0,0,154
+B,median,162,160,2,9,9,0,0.0061728395061728,True,,,,,
+C,maximum,162,155,16,14,13,0,0.0061728395061728,True,2,0,2,0,154
+C,median,162,156,6,15,15,0,0.0061728395061728,True,,,,,

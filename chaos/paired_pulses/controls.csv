@@ -1,0 +1,15 @@
+section,method,control,n,same,bit_errors,parkes_min,fast_min
+B,maximum,clean,150,145,10,12,12
+B,maximum,earlier,162,7,234,13,14
+B,maximum,later,162,11,248,13,13
+B,maximum,missing,162,140,41,13,0
+B,median,clean,150,148,2,8,8
+B,median,earlier,162,32,197,9,11
+B,median,later,162,35,200,9,12
+C,maximum,clean,134,128,14,12,11
+C,maximum,earlier,162,5,260,14,13
+C,maximum,later,162,6,233,14,11
+C,maximum,missing,162,136,46,14,0
+C,median,clean,134,128,6,12,12
+C,median,earlier,162,42,177,15,12
+C,median,later,162,27,210,15,13

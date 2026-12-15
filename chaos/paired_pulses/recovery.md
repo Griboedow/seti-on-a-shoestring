@@ -1,0 +1,11 @@
+# Can a stored fingerprint repair a one-pulse offset?
+
+The [block comparison](protocol.md) gave 38/40 acceptable exact frame identifications for each method among **20 prealigned positions**. A one-rotation error destroyed most exact words. Searching a pulse train for a known string of positions is useful for timestamping a shared observation. It is not proof of a transmitted code. [Dawson et al.](https://arxiv.org/abs/2201.05763) manually checked pulse alignment. [Kaur et al.](https://arxiv.org/abs/2506.08056) discuss timing with that experiment. Here we test lost integer counts after pulse extraction. No individual amplitudes have been used to choose a target frame.
+
+## Follow-up prediction
+
+On the exact same 40 Parkes 64-pulse templates, search **every possible integer start** in a 1,300-pulse FAST section using both methods. This gives 1,237 overlapping possibilities. Retain the previous eight-word Hamming decision, including runner-up margin and ties. Test the other 1,300-pulse section as before. A single template that works at the original 20 positions may become ambiguous against the enlarged set. Count how often the best one is correct even when rejected for insufficient margin.
+
+Then test **two consecutive fingerprints** by pairing templates 0 and 1, 2 and 3, and so on. Search 1,173 starts as above. Sum word errors across both halves, allow up to two, still require three fewer than the next-best match. Predict ≥9/10 correct per section, zero accepted wrong or other-section frames. Treat the gain as conditional on doubling the stored reference and observation duration. Compare 8-pulse position words to the same three median bits. Compare the 24 or 48 fingerprint bits with the 11 bits required to send the absolute start directly if a common list origin were known.
+
+Finally remove the **33rd sample** of each true 128-pulse frame on the FAST side, shifting everything after it by one pulse, without an erasure marker. Rebuild the shortened FAST search for each affected frame. Require the exact original first pulse for success. Report the same counts with no gap repair or new thresholds. Natural or instrumental missing pulses in the original records remain unknown. Synthetic drops are controlled tests.

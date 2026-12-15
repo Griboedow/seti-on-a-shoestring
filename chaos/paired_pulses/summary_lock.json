@@ -1,0 +1,11 @@
+{
+  "controls.csv": "3cf78bdd585f2ed9cc4787f2d3c95586a12cf09765feb181afe8d416c241a8e1",
+  "counts.npz": "b092feb254d287504ae6dc4a3f25ccc17c4a4b2f7f8b4a028a8b622e6b2e51f7",
+  "deletion.csv": "60fc12655901fd82e0c3b47b2ef1030c80b699d5add517183ab2e9d3db2916ce",
+  "lookup.csv": "ffd3897ef009351d08ac90f997a085af5ed0dc16d2cac6d110f4998160c84a14",
+  "positions.csv": "f757a7cf34ecf4c3511b6b4b9490a65e51007dbc43ff647e35b6a3dad7115939",
+  "recovery.csv": "a0c8972a5d0654dd3b3796fd015f073ffb14e911c9b7e7c8b18bffbfa0721da5",
+  "scores.csv": "80e4a2c3cc4c095871fe7de2858716fc3a18c4952a7d3a30901677d7e727ee55",
+  "search.csv": "d6abef9d5ca95de846f23ab202d48385115c62be7a488adc1fb4ccdb0dd7bc76",
+  "single.csv": "f97a1b7fc871fceea34bd516baaa7d56aebaaef1d0fa889a154edbd0b80a99c9"
+}
