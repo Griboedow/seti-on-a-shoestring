@@ -1,0 +1,12 @@
+file,bytes,sha256,url
+swxpsf20010101v006.fits,20160,91ab41dc6a7b86b7ad685a2524bb95817714bd26d378d9e27abc7ad64ca71c09,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/psf/swxpsf20010101v006.fits
+swxvign20010101v001.fits,11520,ea1baad68c54f4912b407ac81faab26b6a6374348346c93eea59448a7389cbee,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/vign/swxvign20010101v001.fits
+swxeef20010101v001.fits,141120,64e45af1bf8c292af7db106e7026a9936d1715ee4dbe62d13026d979e6a963ca,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/eef/swxeef20010101v001.fits
+swxpc0to12s0_20010101v012.rmf,9889920,977c10b5afee6afff40de6752cea8135b8344de062d12d998db2e48bad41a0f7,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/rmf/swxpc0to12s0_20010101v012.rmf
+swxs0_20010101v001.arf,37440,4254fa5da688035a8572907d2aaed7e15525e580e73b8a443a3525a6265bf5fb,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/arf/swxs0_20010101v001.arf
+sw00036027001xpcw2po_cl.evt.gz,30452,3eac0a3d97c24ee24fda9a1be8cade2ee621ee2e53b94c318f0ce79e744ee199,https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2006_08/00036027001/xrt/event/sw00036027001xpcw2po_cl.evt.gz
+sw00036027001xpc_ex.img.gz,230011,85c22a2d330fe9d915dc834875088511ef559f79a72109bd6df4ef5f163be907,https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2006_08/00036027001/xrt/products/sw00036027001xpc_ex.img.gz
+swxpc0to12s6_20210101v016.rmf,6370560,d13a6b536aeeb34fb382ee83ff48caa6a8ffa20c4ee935d8d310e19784e4ed2a,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/rmf/swxpc0to12s6_20210101v016.rmf
+swxs6_20010101v001.arf,37440,efa6840873d7df499c7cd52435a25c5bd4bddb5137f4f0df7546ecdf9a7960f6,https://heasarc.gsfc.nasa.gov/FTP/caldb/data/swift/xrt/cpf/arf/swxs6_20010101v001.arf
+sw00036027002xpcw3po_cl.evt.gz,17079,458dd222ded8ee6bae30c4462916eaba9afbaa4190e10cd3ad71b96e4705ba51,https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2025_09/00036027002/xrt/event/sw00036027002xpcw3po_cl.evt.gz
+sw00036027002xpc_ex.img.gz,119279,95598c6bd8832fbcb81be51b92ed55c0359d79a939681e11997a238150e3308f,https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2025_09/00036027002/xrt/products/sw00036027002xpc_ex.img.gz

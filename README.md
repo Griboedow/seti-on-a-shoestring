@@ -41,6 +41,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
 | [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/findings.md) | AM Herculis shows similar timing but a redder variable component. The 4.6 μm variation at LHS 1817 declined sevenfold, more than in 84 usable controls. Only one magnetic comparison had high sensitivity in both bands. |
+| [Could gas captured by the white dwarf power the changing infrared light?](energy/findings.md) | Efficient capture could supply enough energy. Two Swift exposures recorded five hard photons against 35.2 expected from one steady hot shock. The observations miss the 2010 infrared episode. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
 | [Did optical light change with the infrared in 2010?](redlight/findings.md) | At the predicted phase, 456 red optical measurements give less than 0.3% modulation in both seasons. WISE saw about 5.7%. The closest observations were eight days apart. |
@@ -52,6 +53,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 ## Ongoing tests
 
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
+- [Do warm sources switch back to two fixed levels?](switching/protocol.md) We compare 53 infrared outliers with dusty stars and nearby field sources. Earlier infrared colours and power levels must predict later visits.
 
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
