@@ -1,0 +1,201 @@
+{
+  "eligible": 124,
+  "source_family_alpha": 0.025,
+  "decoder_amplitude": 1.5,
+  "cut_rotations": 128,
+  "rotations_per_sweep": 79616,
+  "results": [
+    {
+      "height": 0.5,
+      "kind": "linked",
+      "trials": 496,
+      "nominal": 7,
+      "passes": 2,
+      "known_time_sign": 0.6856016948222303,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 86803,
+        "time_hits": 31704,
+        "time_sign_hits": 22564,
+        "precision": 0.36524083269011437,
+        "recall": 0.34800935225738466,
+        "f1": 0.35641694396978146,
+        "time_and_sign": 0.24768114510268824
+      },
+      "orientation_correct": 318,
+      "cut_orientation_correct": 302,
+      "after_cut": {
+        "true_events": 72948,
+        "decoded_events": 69462,
+        "time_hits": 25186,
+        "time_sign_hits": 17924,
+        "precision": 0.36258673807261527,
+        "recall": 0.3452596370016998,
+        "f1": 0.3537111157924303,
+        "time_and_sign": 0.24570927235839227
+      }
+    },
+    {
+      "height": 0.5,
+      "kind": "permuted",
+      "trials": 496,
+      "nominal": 6,
+      "passes": 3,
+      "known_time_sign": 0.683098978057321,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 86310,
+        "time_hits": 27215,
+        "time_sign_hits": 19019,
+        "precision": 0.3153168810103117,
+        "recall": 0.2987343717412542,
+        "f1": 0.3068017202991923,
+        "time_and_sign": 0.20876829013951548
+      }
+    },
+    {
+      "height": 1.0,
+      "kind": "linked",
+      "trials": 496,
+      "nominal": 48,
+      "passes": 5,
+      "known_time_sign": 0.8283333882174729,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 87489,
+        "time_hits": 57130,
+        "time_sign_hits": 49918,
+        "precision": 0.652996376687355,
+        "recall": 0.627106178856434,
+        "f1": 0.6397894618959629,
+        "time_and_sign": 0.5479412959243037
+      },
+      "orientation_correct": 462,
+      "cut_orientation_correct": 444,
+      "after_cut": {
+        "true_events": 72948,
+        "decoded_events": 70036,
+        "time_hits": 44813,
+        "time_sign_hits": 39124,
+        "precision": 0.6398566451539208,
+        "recall": 0.614314306081044,
+        "f1": 0.6268253790633918,
+        "time_and_sign": 0.536327246805944
+      }
+    },
+    {
+      "height": 1.0,
+      "kind": "permuted",
+      "trials": 496,
+      "nominal": 8,
+      "passes": 1,
+      "known_time_sign": 0.8250513166705086,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 86597,
+        "time_hits": 33137,
+        "time_sign_hits": 27498,
+        "precision": 0.3826575978382623,
+        "recall": 0.3637391466613978,
+        "f1": 0.3729586151785614,
+        "time_and_sign": 0.30184081404155827
+      }
+    },
+    {
+      "height": 1.5,
+      "kind": "linked",
+      "trials": 496,
+      "nominal": 351,
+      "passes": 117,
+      "known_time_sign": 0.9160821505801253,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 89177,
+        "time_hits": 78779,
+        "time_sign_hits": 75221,
+        "precision": 0.8834004283615731,
+        "recall": 0.8647435264157364,
+        "f1": 0.8739724203729795,
+        "time_and_sign": 0.8256879726896521
+      },
+      "orientation_correct": 495,
+      "cut_orientation_correct": 496,
+      "after_cut": {
+        "true_events": 72948,
+        "decoded_events": 71350,
+        "time_hits": 63280,
+        "time_sign_hits": 60466,
+        "precision": 0.8868955851436581,
+        "recall": 0.8674672369358996,
+        "f1": 0.877073833317163,
+        "time_and_sign": 0.8288918133464934
+      }
+    },
+    {
+      "height": 1.5,
+      "kind": "permuted",
+      "trials": 496,
+      "nominal": 6,
+      "passes": 0,
+      "known_time_sign": 0.914841769025587,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 86872,
+        "time_hits": 39358,
+        "time_sign_hits": 35260,
+        "precision": 0.45305737176535593,
+        "recall": 0.4320259931285057,
+        "f1": 0.4422918083080018,
+        "time_and_sign": 0.38704295232763636
+      }
+    },
+    {
+      "height": 2.0,
+      "kind": "linked",
+      "trials": 496,
+      "nominal": 480,
+      "passes": 342,
+      "known_time_sign": 0.9615042644976455,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 90288,
+        "time_hits": 86853,
+        "time_sign_hits": 85468,
+        "precision": 0.9619550770866561,
+        "recall": 0.9533704350116903,
+        "f1": 0.9576435175231133,
+        "time_and_sign": 0.938167528347658
+      },
+      "orientation_correct": 496,
+      "cut_orientation_correct": 496,
+      "after_cut": {
+        "true_events": 72948,
+        "decoded_events": 72226,
+        "time_hits": 69571,
+        "time_sign_hits": 68506,
+        "precision": 0.9632403843491264,
+        "recall": 0.9537067500137084,
+        "f1": 0.9584498601677987,
+        "time_and_sign": 0.9391073093162252
+      }
+    },
+    {
+      "height": 2.0,
+      "kind": "permuted",
+      "trials": 496,
+      "nominal": 3,
+      "passes": 0,
+      "known_time_sign": 0.961240820627655,
+      "decoding": {
+        "true_events": 91101,
+        "decoded_events": 87757,
+        "time_hits": 44130,
+        "time_sign_hits": 40994,
+        "precision": 0.5028658682498263,
+        "recall": 0.48440741594494025,
+        "f1": 0.49346408883024523,
+        "time_and_sign": 0.4499840835995214
+      }
+    }
+  ]
+}

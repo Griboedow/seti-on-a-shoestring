@@ -1,0 +1,111 @@
+{
+  "new": {
+    "sources": 124,
+    "available": 81525,
+    "full_blocks": 2488,
+    "covered_rotations": 79616,
+    "scored_rotations": 69664,
+    "strongest": {
+      "name": "J1643-4505",
+      "sample": "new",
+      "available": 838,
+      "blocks": 26,
+      "groups": 26,
+      "z": -4.101773327271756,
+      "p": 3.2782554626464844e-06,
+      "positive": 4,
+      "negative": 22,
+      "nonzero": 26,
+      "first_z": -2.690597747586257,
+      "second_z": -2.9701403707121017,
+      "adjusted": 0.00040650367736816406,
+      "other_z": -0.31747471573310804,
+      "other_p": 0.7643943428993225,
+      "neighbor_z": -3.2890380549949993,
+      "neighbor_p": 0.0005246102809906006,
+      "pre_z": -3.8731915319439185,
+      "pre_p": 1.9073486328125e-05,
+      "passed": 1
+    },
+    "threshold": 0.025,
+    "individual_passes": [
+      "J1643-4505"
+    ],
+    "population": {
+      "count": 1,
+      "sources": 124,
+      "expected": 1.24,
+      "tail": 0.7124163906331356
+    },
+    "population_pass": false,
+    "delay_3_4": {
+      "count": 4,
+      "sources": 124,
+      "expected": 1.24,
+      "tail": 0.03652989622305812
+    },
+    "pre_pulse": {
+      "count": 1,
+      "sources": 124,
+      "expected": 1.24,
+      "tail": 0.7124163906331356
+    },
+    "neighbor_difference": {
+      "count": 2,
+      "sources": 124,
+      "expected": 1.24,
+      "tail": 0.35221065768878
+    }
+  },
+  "previous": {
+    "sources": 925,
+    "available": 1412288,
+    "full_blocks": 43727,
+    "covered_rotations": 1399264,
+    "scored_rotations": 1224356,
+    "strongest": {
+      "name": "J1334-5839",
+      "sample": "reference",
+      "available": 1865,
+      "blocks": 58,
+      "groups": 31,
+      "z": -3.2726230219706656,
+      "p": 0.0006440151482820511,
+      "positive": 7,
+      "negative": 24,
+      "nonzero": 31,
+      "first_z": -1.647089319316488,
+      "second_z": -2.8439822949726055,
+      "adjusted": 0.5957140121608973,
+      "other_z": -2.1164268645079756,
+      "other_p": 0.033809719607234,
+      "neighbor_z": -1.8812683240070893,
+      "neighbor_p": 0.060623603872954845,
+      "pre_z": null,
+      "pre_p": null,
+      "passed": null
+    },
+    "threshold": null,
+    "individual_passes": null,
+    "population": {
+      "count": 6,
+      "sources": 925,
+      "expected": 9.25,
+      "tail": 0.899824189793664
+    },
+    "population_pass": null,
+    "delay_3_4": {
+      "count": 8,
+      "sources": 925,
+      "expected": 9.25,
+      "tail": 0.7058084673964176
+    },
+    "pre_pulse": null,
+    "neighbor_difference": {
+      "count": 5,
+      "sources": 925,
+      "expected": 9.25,
+      "tail": 0.9536764257408046
+    }
+  }
+}

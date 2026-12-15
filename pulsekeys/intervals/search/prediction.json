@@ -1,0 +1,175 @@
+{
+  "name": "J1643-4505",
+  "period_s": 0.23739242553710938,
+  "window_delay_s": 0.09157227352261543,
+  "halves": [
+    {
+      "begin": 0,
+      "end": 416,
+      "frequency_Hz": 2.19767741594515,
+      "period_s": 0.45502583443072436,
+      "target": {
+        "correlation": 0.11988727658473484,
+        "variance_removed": -0.7003711504125718,
+        "r2": -0.7007808344034585,
+        "original": {
+          "z": -2.690597747586257,
+          "p": 0.004638671875,
+          "positive": 2,
+          "negative": 11,
+          "nonzero": 13
+        },
+        "predicted": {
+          "z": -1.0832276646126489,
+          "p": 0.305419921875,
+          "positive": 6,
+          "negative": 7,
+          "nonzero": 13
+        },
+        "residual": {
+          "z": 0.45425676257949793,
+          "p": 0.684814453125,
+          "positive": 8,
+          "negative": 5,
+          "nonzero": 13
+        }
+      },
+      "unshifted": {
+        "correlation": -0.049066468699109,
+        "variance_removed": -1.0203643310892523,
+        "r2": -1.0210968348596934,
+        "original": {
+          "z": -2.690597747586257,
+          "p": 0.004638671875,
+          "positive": 2,
+          "negative": 11,
+          "nonzero": 13
+        },
+        "predicted": {
+          "z": 0.803685041486804,
+          "p": 0.454833984375,
+          "positive": 8,
+          "negative": 5,
+          "nonzero": 13
+        },
+        "residual": {
+          "z": 1.9218555339901835,
+          "p": 0.057373046875,
+          "positive": 10,
+          "negative": 3,
+          "nonzero": 13
+        }
+      }
+    },
+    {
+      "begin": 416,
+      "end": 832,
+      "frequency_Hz": 2.19743241594515,
+      "period_s": 0.4550765669714053,
+      "target": {
+        "correlation": 0.7002442187437504,
+        "variance_removed": 0.4725059146058056,
+        "r2": 0.471396748821752,
+        "original": {
+          "z": -2.9701403707121017,
+          "p": 0.001220703125,
+          "positive": 2,
+          "negative": 11,
+          "nonzero": 13
+        },
+        "predicted": {
+          "z": -3.1797973380564852,
+          "p": 0.000244140625,
+          "positive": 0,
+          "negative": 13,
+          "nonzero": 13
+        },
+        "residual": {
+          "z": -1.5724272550828775,
+          "p": 0.127197265625,
+          "positive": 5,
+          "negative": 8,
+          "nonzero": 13
+        }
+      },
+      "unshifted": {
+        "correlation": -0.03719699305768914,
+        "variance_removed": -0.684271969157787,
+        "r2": -0.6854628954109196,
+        "original": {
+          "z": -2.9701403707121017,
+          "p": 0.001220703125,
+          "positive": 2,
+          "negative": 11,
+          "nonzero": 13
+        },
+        "predicted": {
+          "z": -3.1797973380564852,
+          "p": 0.000244140625,
+          "positive": 0,
+          "negative": 13,
+          "nonzero": 13
+        },
+        "residual": {
+          "z": 1.6423129108643386,
+          "p": 0.10986328125,
+          "positive": 9,
+          "negative": 4,
+          "nonzero": 13
+        }
+      }
+    }
+  ],
+  "joined": {
+    "correlation": 0.39061319291217467,
+    "variance_removed": -0.10838792752090676,
+    "r2": -0.10910621500045292,
+    "original": {
+      "z": -4.101773327271756,
+      "p": 3.2782554626464844e-06,
+      "positive": 4,
+      "negative": 22,
+      "nonzero": 26
+    },
+    "predicted": {
+      "z": -3.670007713874729,
+      "p": 7.024407386779785e-05,
+      "positive": 6,
+      "negative": 20,
+      "nonzero": 26
+    },
+    "residual": {
+      "z": -1.0286180789752701,
+      "p": 0.3152514398097992,
+      "positive": 13,
+      "negative": 13,
+      "nonzero": 26
+    }
+  },
+  "unshifted": {
+    "correlation": -0.04325665922553871,
+    "variance_removed": -0.8505477898779126,
+    "r2": -0.8514965802379304,
+    "original": {
+      "z": -4.101773327271756,
+      "p": 3.2782554626464844e-06,
+      "positive": 4,
+      "negative": 22,
+      "nonzero": 26
+    },
+    "predicted": {
+      "z": -2.8572724415979724,
+      "p": 0.0032291412353515625,
+      "positive": 8,
+      "negative": 18,
+      "nonzero": 26
+    },
+    "residual": {
+      "z": 2.552496714494189,
+      "p": 0.009382545948028564,
+      "positive": 19,
+      "negative": 7,
+      "nonzero": 26
+    }
+  }
+}

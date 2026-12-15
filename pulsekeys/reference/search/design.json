@@ -1,0 +1,122 @@
+[
+  {
+    "amplitude": 0.0,
+    "template": "repeat",
+    "trials": 320,
+    "p_under_005": 12,
+    "p_under_001": 4,
+    "alignment": 9
+  },
+  {
+    "amplitude": 0.0,
+    "template": "balanced",
+    "trials": 320,
+    "p_under_005": 14,
+    "p_under_001": 4,
+    "alignment": 7
+  },
+  {
+    "amplitude": 0.0,
+    "template": "parity",
+    "trials": 320,
+    "p_under_005": 15,
+    "p_under_001": 4,
+    "alignment": 11
+  },
+  {
+    "amplitude": 0.75,
+    "template": "repeat",
+    "trials": 320,
+    "p_under_005": 30,
+    "p_under_001": 15,
+    "alignment": 91
+  },
+  {
+    "amplitude": 0.75,
+    "template": "balanced",
+    "trials": 320,
+    "p_under_005": 37,
+    "p_under_001": 13,
+    "alignment": 139
+  },
+  {
+    "amplitude": 0.75,
+    "template": "parity",
+    "trials": 320,
+    "p_under_005": 61,
+    "p_under_001": 27,
+    "alignment": 158
+  },
+  {
+    "amplitude": 1.0,
+    "template": "repeat",
+    "trials": 320,
+    "p_under_005": 91,
+    "p_under_001": 43,
+    "alignment": 199
+  },
+  {
+    "amplitude": 1.0,
+    "template": "balanced",
+    "trials": 320,
+    "p_under_005": 186,
+    "p_under_001": 99,
+    "alignment": 259
+  },
+  {
+    "amplitude": 1.0,
+    "template": "parity",
+    "trials": 320,
+    "p_under_005": 207,
+    "p_under_001": 141,
+    "alignment": 283
+  },
+  {
+    "amplitude": 1.5,
+    "template": "repeat",
+    "trials": 320,
+    "p_under_005": 204,
+    "p_under_001": 134,
+    "alignment": 270
+  },
+  {
+    "amplitude": 1.5,
+    "template": "balanced",
+    "trials": 320,
+    "p_under_005": 295,
+    "p_under_001": 267,
+    "alignment": 313
+  },
+  {
+    "amplitude": 1.5,
+    "template": "parity",
+    "trials": 320,
+    "p_under_005": 312,
+    "p_under_001": 298,
+    "alignment": 318
+  },
+  {
+    "amplitude": 2.0,
+    "template": "repeat",
+    "trials": 320,
+    "p_under_005": 239,
+    "p_under_001": 178,
+    "alignment": 284
+  },
+  {
+    "amplitude": 2.0,
+    "template": "balanced",
+    "trials": 320,
+    "p_under_005": 308,
+    "p_under_001": 290,
+    "alignment": 317
+  },
+  {
+    "amplitude": 2.0,
+    "template": "parity",
+    "trials": 320,
+    "p_under_005": 318,
+    "p_under_001": 309,
+    "alignment": 319
+  }
+]
