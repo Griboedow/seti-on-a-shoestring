@@ -1,0 +1,241 @@
+{
+  "sample_flow": {
+    "catalogue_rows": 19176,
+    "bound_binary": 15655,
+    "geometry": 4384,
+    "unique": 4128,
+    "near": 4009,
+    "sky": 2939,
+    "astrometry": 1590,
+    "optical": 1321,
+    "nir": 563,
+    "mir": 469,
+    "dwarf": 390,
+    "distinct": 390,
+    "audit_pairs": 1066,
+    "train": 36380,
+    "validation": 9188
+  },
+  "held_out_field": {
+    "excess": 33,
+    "neg": 4,
+    "tail": 356,
+    "near_tail": 217,
+    "n": 9188
+  },
+  "primary": {
+    "pairs": 390,
+    "single_excess_components": 3,
+    "grey_pairs": 2,
+    "grey_and_IR": 0,
+    "shuffle": {
+      "excess": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "tail": {
+        "observed": 2,
+        "null_mean": 0.8097,
+        "null_95": [
+          0.0,
+          3.0
+        ],
+        "upper_p": 0.1880905954702265
+      },
+      "neg": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "near_tail": {
+        "observed": 0,
+        "null_mean": 0.16185,
+        "null_95": [
+          0.0,
+          1.0
+        ],
+        "upper_p": 1.0
+      },
+      "rank_correlation": {
+        "observed": 0.28870279978916685,
+        "null_mean": 0.042830518755368065,
+        "null_95": [
+          -0.05134955534473921,
+          0.13887673529647737
+        ],
+        "upper_p": 4.999750012499375e-05
+      }
+    },
+    "shuffle_larger_blocks": {
+      "excess": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "tail": {
+        "observed": 2,
+        "null_mean": 0.49315,
+        "null_95": [
+          0.0,
+          2.0
+        ],
+        "upper_p": 0.07989600519974001
+      },
+      "neg": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "near_tail": {
+        "observed": 0,
+        "null_mean": 0.0814,
+        "null_95": [
+          0.0,
+          1.0
+        ],
+        "upper_p": 1.0
+      },
+      "rank_correlation": {
+        "observed": 0.28870279978916685,
+        "null_mean": 0.021939826411433244,
+        "null_95": [
+          -0.07505510587600832,
+          0.12051147062997451
+        ],
+        "upper_p": 4.999750012499375e-05
+      }
+    },
+    "injected_recovery": {
+      "0.2": 0.2794871794871795,
+      "0.3": 0.9333333333333333,
+      "0.5": 0.9948717948717949
+    }
+  },
+  "twins": {
+    "pairs": 106,
+    "single_excess_components": 1,
+    "grey_pairs": 2,
+    "grey_and_IR": 0,
+    "shuffle": {
+      "excess": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "tail": {
+        "observed": 0,
+        "null_mean": 0.071,
+        "null_95": [
+          0.0,
+          1.0
+        ],
+        "upper_p": 1.0
+      },
+      "neg": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "near_tail": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "rank_correlation": {
+        "observed": 0.4062120563266745,
+        "null_mean": -0.0011924896087865582,
+        "null_95": [
+          -0.19854019195405193,
+          0.19843993248860098
+        ],
+        "upper_p": 4.999750012499375e-05
+      }
+    },
+    "shuffle_larger_blocks": {
+      "excess": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "tail": {
+        "observed": 0,
+        "null_mean": 0.07565,
+        "null_95": [
+          0.0,
+          1.0
+        ],
+        "upper_p": 1.0
+      },
+      "neg": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "near_tail": {
+        "observed": 0,
+        "null_mean": 0.0,
+        "null_95": [
+          0.0,
+          0.0
+        ],
+        "upper_p": 1.0
+      },
+      "rank_correlation": {
+        "observed": 0.4062120563266745,
+        "null_mean": 0.0020776758949038964,
+        "null_95": [
+          -0.19614101821296318,
+          0.19823714638385764
+        ],
+        "upper_p": 9.99950002499875e-05
+      }
+    },
+    "injected_recovery": {
+      "0.2": 0.2358490566037736,
+      "0.3": 0.9528301886792453,
+      "0.5": 1.0
+    }
+  },
+  "audit": {
+    "joint_pairs": 1,
+    "grey_excess_pairs": 0,
+    "excess_components": 12
+  }
+}
