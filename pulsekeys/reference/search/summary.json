@@ -1,0 +1,39 @@
+{
+  "sources": 657,
+  "available": 723067,
+  "used": 705664,
+  "segments": 5513,
+  "draws_per_source": 65535,
+  "threshold": 0.025,
+  "largest_passing_rank": 2,
+  "best": {
+    "name": "J1844-0433",
+    "available": 1034,
+    "used": 1024,
+    "phase": 29,
+    "score": 4.066412284432616,
+    "first": 2.601364338525614,
+    "second": 1.4650479459070016,
+    "rank": 73,
+    "p": 0.0011138916015625,
+    "adjusted": 0.7318267822265625,
+    "population_rank": 2,
+    "lag_two_phase": 9,
+    "lag_two_score": 1.9420749317068366,
+    "lag_two_rank": 2636,
+    "lag_two_p": 0.6435546875,
+    "passed": 0
+  },
+  "individual_passes": [],
+  "population": {
+    "count": 9,
+    "expected": 6.416015625,
+    "p": 0.19763878798966197
+  },
+  "population_pass": false,
+  "lag_two": {
+    "count": 4,
+    "expected": 6.416015625,
+    "p": 0.8834422156358445
+  }
+}

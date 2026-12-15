@@ -72,7 +72,7 @@ def plot():
             a.text(
                 i + delta,
                 v + 1.8,
-                f"{v:.0f}%",
+                f"{v:.1f}%",
                 ha="center",
                 va="bottom",
                 color=INK,
