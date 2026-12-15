@@ -1,0 +1,9 @@
+{
+  "protocol.md": "c262e139277b49ecfcffe8edd2ee0aa7ff7f2785494c87fb657fde0eedd74941",
+  "channel.py": "15ee4c8a2ebb211ee6ed63d49b58934cb6e9b5b62ef30cc674432c6cf06251c1",
+  "../source_phase/phase_lock.json": "ae08600569c56ca0d1bc403ffd4ed872f9c8d7b28cfd763313081d0146831180",
+  "../source_phase/blend_lock.json": "8281ae66fb419ef3b0b22d0367d2fccb7078ff99f331da96492cd0cc2c6441b4",
+  "../source_phase/fractions.csv": "f777e24815d53091331dba3cdd7aeefd4e080a01c07cac4f3078bf10bccbb932",
+  "../source_phase/sums.npz": "3f67da6a257e5a7851fb88eee1015ddec0b30d1d4fb6c70ed262b0bd5d6fcb37",
+  "../phase_magnitude/dynamics.py": "5423db7ccfc62d3b3c1954ec1e7d99ed68d0b2ced859e68cc002f7212a6dc4a1"
+}

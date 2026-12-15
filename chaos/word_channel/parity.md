@@ -1,0 +1,13 @@
+# A parity choice at initialization
+
+The [four-sign map](protocol.md) lost the first bit when its first reading disappeared. We have already examined all original decoder scores. This is a revised encoder on reused pulse backgrounds. [Chen & Wornell](https://dsp-group.mit.edu/wp-content/uploads/2024/11/Analogerrorcorrecting.pdf) connect symbolic dynamics with digital encoding. Our [earlier optical parity experiment](../joint_optical/challenge.md) enforced consistency between visits. Here a parity constraint selects the initial state of a single four-angle trajectory.
+
+For assigned signs a,b,c,d, use the inverse branches for **five signs** a,b,c,d,abcd. Set u to the center of that initial interval and emit only the first **four** states. There is no fifth observation. The size of the fourth angle encodes the fifth sign. The controller now targets an interval half as wide in u (1/32 in place of 1/16). No actuator noise will be assumed in the main comparison.
+
+If the first reading is erased, b,c,d and the implied fifth sign determine a in the ideal system. For every other single erasure, the first analog value alone distinguishes all sixteen words in exact arithmetic. Balanced suffixes imply that the mean square of each transmitted x remains 1/2, by x² = (1−x′)/2. This removes the exact erasure ambiguity without changing the mean-square angle. It does not guarantee large codeword separation or good performance through noise.
+
+## Decision before running the revision
+
+Use the [same four-slot test](plan.json), same input order, fractions, angles, ties, equal block weighting and single-erasure positions, changing only the map's initial state. Hold the parity convention fixed. Report minimum distances and recovery on the ideal words. In each measured burst require a five-point gain in complete word recovery over the original map on local fractions with one missing reading and a loss no larger than five points with every reading present. Separately compare the revised map to the periodic oscillator and digital cyclic encoder under those same requirements. Retain 1,999 paired block draws. A gain over the original does not establish a special advantage of chaos.
+
+As a precision check, offset every initial tent coordinate by ±1/128, ±1/64 or ±1/32, preserving the original template bank for each of the two maps. Reflect any coordinate crossing 0 or 1. In noiseless full-component observations evaluate all 16 words and both offset signs, separately with no loss and with every possible one-slot loss. This models deterministic initialization error in u only. The physical size of a control perturbation at the source remains unknown.
