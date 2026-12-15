@@ -1,0 +1,728 @@
+{
+  "directories": {
+    "6": "7c736e4a674b74bfe97be3b7463fd065680561cbd0b1bb36ff12ac2380238cd9",
+    "7": "99fa97b6784d29be64a6126640de7a1a6453a31e3ab4ea8972078f5a66387cce"
+  },
+  "members": [
+    {
+      "figure": 6,
+      "index": 867,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBinput.npy",
+      "sha256": "396c5a9291a094c0a54db4d61402703b358277150f3fb3fd28b95c92030cce84"
+    },
+    {
+      "figure": 6,
+      "index": 869,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBoutput.npy",
+      "sha256": "58d38a8475785ee1b9351d36365747189a803f18219079d963ca79bd4d6f0011"
+    },
+    {
+      "figure": 6,
+      "index": 735,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBinput.npy",
+      "sha256": "04fb2be9667fb6193255c1157ab63bf623260681f1dbc6f050653242ac197fb2"
+    },
+    {
+      "figure": 6,
+      "index": 737,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBoutput.npy",
+      "sha256": "1fe1fd4b4eec214bf09e74910f202cc2bd9c96cf8ff0b0aaca6e02305630cb27"
+    },
+    {
+      "figure": 6,
+      "index": 823,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBinput.npy",
+      "sha256": "a502d37d2a52c4ca7175cd950a63ae21a286218c86157be29f25c652f6030d56"
+    },
+    {
+      "figure": 6,
+      "index": 825,
+      "member": "Fig.6/ISOA 49.4 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBoutput.npy",
+      "sha256": "2cbc525f0940fcd823e937e6cbc25bc911dc7493dbd366534941a5d0eb40e2a7"
+    },
+    {
+      "figure": 6,
+      "index": 1377,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBinput.npy",
+      "sha256": "74a56630ea211d671c0d030e45f9b702ab79e847f68c0dd0878c8eee732304fc"
+    },
+    {
+      "figure": 6,
+      "index": 1379,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBoutput.npy",
+      "sha256": "3a885fcda79b9dc674aad5b960be8aaa50b0d08f50493df506a089bf1bde4dc3"
+    },
+    {
+      "figure": 6,
+      "index": 1245,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBinput.npy",
+      "sha256": "8955c078bf2043e6418e96d7875a7a38b476fa800ea9c609a606eb550319aece"
+    },
+    {
+      "figure": 6,
+      "index": 1247,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBoutput.npy",
+      "sha256": "6c559ce01c5867cf82cfbdd5462abfbf31f3c32693c63a558adf1207dc778f75"
+    },
+    {
+      "figure": 6,
+      "index": 1333,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBinput.npy",
+      "sha256": "d2596a7565363d0ca7a44c7d1159db819695afa922c97ae3f4bb57cb9be51d00"
+    },
+    {
+      "figure": 6,
+      "index": 1335,
+      "member": "Fig.6/ISOA 49.8 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBoutput.npy",
+      "sha256": "0d4ab87aabd73d3cd92896bfef4ebc9db80f6603f83692267ffa5e9babfe1572"
+    },
+    {
+      "figure": 6,
+      "index": 1887,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBinput.npy",
+      "sha256": "1b1ddcfa4ed4e50914632ac2ab193afc4ce23d6b7a4b72958acdfc9926859808"
+    },
+    {
+      "figure": 6,
+      "index": 1889,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBoutput.npy",
+      "sha256": "2bde3981b1bc31921d3e849f2d3db35608e4f9e7dc7ec589c630f840d697ebae"
+    },
+    {
+      "figure": 6,
+      "index": 1755,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBinput.npy",
+      "sha256": "b1c61cba2519a315b475788b4b47ddf25e984d74af20da0cd670845c3112d889"
+    },
+    {
+      "figure": 6,
+      "index": 1757,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBoutput.npy",
+      "sha256": "6b375e06f52643fdd9a7097c73fbeb5f2180c4480dc97931ccea0a4d54371e64"
+    },
+    {
+      "figure": 6,
+      "index": 1843,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBinput.npy",
+      "sha256": "319493bee85bc9dc139bc1a50ac3e6d8a429251033f9e2903864181466f262d8"
+    },
+    {
+      "figure": 6,
+      "index": 1845,
+      "member": "Fig.6/ISOA 50.2 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBoutput.npy",
+      "sha256": "077a992d4448131681e38e38ca06a94706c00bc7446183170413e1c9c96d2e2a"
+    },
+    {
+      "figure": 6,
+      "index": 2397,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBinput.npy",
+      "sha256": "92f32c975a570c5b594a0cccd1baed77ea29f2f164caa645369c53ecf57e2abc"
+    },
+    {
+      "figure": 6,
+      "index": 2399,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBoutput.npy",
+      "sha256": "75e7ef3850ed0add1b00a1a0116edd3cf2dfb52d48aab20217320e22b4dc5853"
+    },
+    {
+      "figure": 6,
+      "index": 2265,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBinput.npy",
+      "sha256": "4353d692dfae94f421e2aeb5b031bd72fc768b52cd876b1fbeb886c582476398"
+    },
+    {
+      "figure": 6,
+      "index": 2267,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBoutput.npy",
+      "sha256": "12b93fe9231a7a9e17826094ba72c9f710d5a5ac5804acdac7f76dc0db486f60"
+    },
+    {
+      "figure": 6,
+      "index": 2353,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBinput.npy",
+      "sha256": "5935303e347a1eaf5a456ddccef4046858d2d225900ee9c234bc8fe0f288e10f"
+    },
+    {
+      "figure": 6,
+      "index": 2355,
+      "member": "Fig.6/ISOA 50.6 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBoutput.npy",
+      "sha256": "58182f0eaf2a28afcb0decd5d97b63bb309649bd4c8022662369abccac6e116b"
+    },
+    {
+      "figure": 6,
+      "index": 2907,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBinput.npy",
+      "sha256": "72c455bfe69c7ad7befaf3fe9b9c9f04bcd321a46367985e605a79c86ef88f01"
+    },
+    {
+      "figure": 6,
+      "index": 2909,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 8.0000 dBoutput.npy",
+      "sha256": "e7748a71d4d147f548fcbe5051ae7c24fa7b5a59c389419b69f8b52ff982bf14"
+    },
+    {
+      "figure": 6,
+      "index": 2775,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBinput.npy",
+      "sha256": "5cf5b8f429d29ff3d78547dbed8dbe1e2d9d44337e76c80e58a97d3666b0e4ef"
+    },
+    {
+      "figure": 6,
+      "index": 2777,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 10.0000 dBoutput.npy",
+      "sha256": "a35dda6e4bd9e84dceab9407607dce4086c70482b8437b8893076f16f141e079"
+    },
+    {
+      "figure": 6,
+      "index": 2863,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBinput.npy",
+      "sha256": "172a73f16fff6d094a1b73beaa1193f255ed71eb07edeaef2cbcfa3c6c1eb3d8"
+    },
+    {
+      "figure": 6,
+      "index": 2865,
+      "member": "Fig.6/ISOA 51.0 VSA -1.2 2024-08-09_15_19_58/VOA 20.0000 dBoutput.npy",
+      "sha256": "00db010761ca1878e5931ac62efe5de42282df2ac40f1babd5140d511bfa43ba"
+    },
+    {
+      "figure": 7,
+      "index": 1625,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 0.npy",
+      "sha256": "126eef349b1a210e7f37e3c29b7116798ff1b05f0504c11aac772374607922e1"
+    },
+    {
+      "figure": 7,
+      "index": 1626,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 1.npy",
+      "sha256": "d52de9955cac0709d0ae686b55b97874ebfb778ff71c019f161255580942952a"
+    },
+    {
+      "figure": 7,
+      "index": 1627,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 2.npy",
+      "sha256": "bcda8fec403651e7e475dbed4dc493ed18aa234f178b3620bc33c3e4a0b4d4f8"
+    },
+    {
+      "figure": 7,
+      "index": 1629,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 0.npy",
+      "sha256": "a4bada4bc176d4783a586d0201b1cddabc2f3c37208f64c0a01d49843e5fff45"
+    },
+    {
+      "figure": 7,
+      "index": 1630,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 1.npy",
+      "sha256": "e0c167f5aa3ec53d3d5ca9c4d3c71b6e54a14fbf03c09bef1684cf846ef0d2e4"
+    },
+    {
+      "figure": 7,
+      "index": 1631,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 2.npy",
+      "sha256": "809e8e705b10b57958fe9d3e88446ee596e28bef209739b6e6f2f9ac2ca881ae"
+    },
+    {
+      "figure": 7,
+      "index": 1361,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 0.npy",
+      "sha256": "3c9fbbb1af0284a2a8f53ef02888f3af37d651a6d64a0c515e17d3c8cf15a6b9"
+    },
+    {
+      "figure": 7,
+      "index": 1362,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 1.npy",
+      "sha256": "519cdb6546c5782a524053b2004e37c727fa05c28ef76e1abfd20ae68676f294"
+    },
+    {
+      "figure": 7,
+      "index": 1363,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 2.npy",
+      "sha256": "5e6609d05e5f6f5562799a0a4567779ef53145d08a014b4391dfc2d29921c0ea"
+    },
+    {
+      "figure": 7,
+      "index": 1365,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 0.npy",
+      "sha256": "4cea8f4d25b4c20075ba65616156e67dd0996f5f2cbcfbeb86cc7877e2c26a15"
+    },
+    {
+      "figure": 7,
+      "index": 1366,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 1.npy",
+      "sha256": "30c7207a05b9198beb218fb285692fc5dfe66e4a73db1dce00328ab8e22d3174"
+    },
+    {
+      "figure": 7,
+      "index": 1367,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 2.npy",
+      "sha256": "9503843253e0dc6d1b370e838c4fa39909388e5be7d58706797297fc685d3e77"
+    },
+    {
+      "figure": 7,
+      "index": 1537,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 0.npy",
+      "sha256": "33b222b70eeb4117cb8672f87f1ab4eeb9ac8e382783b8d08273a8880c0d74c4"
+    },
+    {
+      "figure": 7,
+      "index": 1538,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 1.npy",
+      "sha256": "15a5fee3fec5ce07e038a63aeeddc69886dd07f2c88503217e04d01261b84cc4"
+    },
+    {
+      "figure": 7,
+      "index": 1539,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 2.npy",
+      "sha256": "3c177452de168ff2ff6566b716bceb2c49b48aeb19a4756a936df7c410281606"
+    },
+    {
+      "figure": 7,
+      "index": 1541,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 0.npy",
+      "sha256": "5bdb89bd83e10af5b47d89ca87ee9a89e5a9984056fc7c00b24e417d8a8c919b"
+    },
+    {
+      "figure": 7,
+      "index": 1542,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 1.npy",
+      "sha256": "7cc91a66d8b345c190c83f76b1f7eb8a7c82f153da7a9bf185d972bcfa2c3b1c"
+    },
+    {
+      "figure": 7,
+      "index": 1543,
+      "member": "Fig.7/ISOA 49.4 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 2.npy",
+      "sha256": "41fdf6dacb5c974aa9905400320faff1468960a60a33bd6d4a70da0d4c965dee"
+    },
+    {
+      "figure": 7,
+      "index": 2618,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 0.npy",
+      "sha256": "f113fd955413830d32fc6b97f340b2715dfe2d7898c1c10f4086e178003ade27"
+    },
+    {
+      "figure": 7,
+      "index": 2619,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 1.npy",
+      "sha256": "adfa91e601e68b443842f63bc24233e1158cd4ab3a206f9e3e7260b4ea9660e8"
+    },
+    {
+      "figure": 7,
+      "index": 2620,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 2.npy",
+      "sha256": "829f21c1c5843b4237e94d70cc27d13ab1e6374a408fc298ced36a8d7951cd40"
+    },
+    {
+      "figure": 7,
+      "index": 2622,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 0.npy",
+      "sha256": "b55c30785c56622ee1ad8e821833ca990f0320d337cf47ce70b5bc7b436ba469"
+    },
+    {
+      "figure": 7,
+      "index": 2623,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 1.npy",
+      "sha256": "b01612480154f68b04d1d18f2bc82556813d219fa07774961c6bf1f0bfc20665"
+    },
+    {
+      "figure": 7,
+      "index": 2624,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 2.npy",
+      "sha256": "2e22272b061695e4cb1459f99fd9f4160d2b0e2144656a7d2b2a738cb5b98ec6"
+    },
+    {
+      "figure": 7,
+      "index": 2354,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 0.npy",
+      "sha256": "6418a951448835f5cfc399937cd4623db24d95dd3a40c900116b4f4561102ed1"
+    },
+    {
+      "figure": 7,
+      "index": 2355,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 1.npy",
+      "sha256": "2e5995f5e09246dc3ba0f6dc339dd73896a31a5017b781af5e396e65e53185c9"
+    },
+    {
+      "figure": 7,
+      "index": 2356,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 2.npy",
+      "sha256": "19b1ffc93b7ea5e6fd73a90e271c366ef1e39cfd9af99819409f5e1edf2b2aa2"
+    },
+    {
+      "figure": 7,
+      "index": 2358,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 0.npy",
+      "sha256": "6b46b1ec4283c58425f67f0d2617657e181c8d6359f4edbad2de38de83a1dea0"
+    },
+    {
+      "figure": 7,
+      "index": 2359,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 1.npy",
+      "sha256": "7a53563dbcdc286c1bbe156ce10478b30194c8231aa0c46fe9caecc3558a60f1"
+    },
+    {
+      "figure": 7,
+      "index": 2360,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 2.npy",
+      "sha256": "54853b4830d5ac24d4fd9205c22c26c15ba506637e7d0f48a85e84bf60e4d836"
+    },
+    {
+      "figure": 7,
+      "index": 2530,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 0.npy",
+      "sha256": "bc3d33efb556f0c238f57b1d6273197ea403b2288ce994446940d40fb25062ef"
+    },
+    {
+      "figure": 7,
+      "index": 2531,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 1.npy",
+      "sha256": "cc0e9b3e60186fe1fc5a6500d046e823e38b01f5062bdc0698889c2e27dae804"
+    },
+    {
+      "figure": 7,
+      "index": 2532,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 2.npy",
+      "sha256": "62ee31e223ed34c84bfdfc82d133b5cedc41341bf4049d3c01fb576df1522ed5"
+    },
+    {
+      "figure": 7,
+      "index": 2534,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 0.npy",
+      "sha256": "fe2aeea44a6db037b160696f15658c6e36a78ca5ef533a6f6a68d8d0577f4a2f"
+    },
+    {
+      "figure": 7,
+      "index": 2535,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 1.npy",
+      "sha256": "bb626705bab42842bd93a82b86e9502c4bafd1e79c37429a021010898f45cbd8"
+    },
+    {
+      "figure": 7,
+      "index": 2536,
+      "member": "Fig.7/ISOA 49.8 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 2.npy",
+      "sha256": "d8257ef050662eade36944228192aee711e07021ffb4394788d748ebbf722509"
+    },
+    {
+      "figure": 7,
+      "index": 3611,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 0.npy",
+      "sha256": "9b35780621f9ccce9e47e6adb88805716b47cc55de5d93080e1dca2eaa09613a"
+    },
+    {
+      "figure": 7,
+      "index": 3612,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 1.npy",
+      "sha256": "0c0363258d790b62c1c1a6384cd175ab35ae6f1e06330d2e3581e16183916678"
+    },
+    {
+      "figure": 7,
+      "index": 3613,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 2.npy",
+      "sha256": "37f8d90aa7333d276ebce7c7b3a299c019b097d7bd93d0a74fece72615f93032"
+    },
+    {
+      "figure": 7,
+      "index": 3615,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 0.npy",
+      "sha256": "1c6c0fd0faece92508c115236ae75420e9d713661f1957d53ebad4b171384493"
+    },
+    {
+      "figure": 7,
+      "index": 3616,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 1.npy",
+      "sha256": "5fdb3a3b06288f63f29cfbb518d12669042a066217948e0304faf97ec1d2d7c3"
+    },
+    {
+      "figure": 7,
+      "index": 3617,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 2.npy",
+      "sha256": "8e26d6a5231bd6126f5da2d792b936468ec1217b0d953da0a8d159f8d492ec83"
+    },
+    {
+      "figure": 7,
+      "index": 3347,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 0.npy",
+      "sha256": "6334b4716f7d9d0701bb1ecfdd13d4c1de616da13be76051fc8e18dcc6450268"
+    },
+    {
+      "figure": 7,
+      "index": 3348,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 1.npy",
+      "sha256": "0a4cd50444c67979357350e7af0cc865e241a43fb413dd5c081c2efc157160a0"
+    },
+    {
+      "figure": 7,
+      "index": 3349,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 2.npy",
+      "sha256": "c9362870c3d48a70a108f690656e2e0ac2266c1510d300cb173f9c06a0fa5e60"
+    },
+    {
+      "figure": 7,
+      "index": 3351,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 0.npy",
+      "sha256": "c6ea93a44fbd97cfd40a2768fc368aa6f559dbe7bd3e21753ca6c04303fad1c3"
+    },
+    {
+      "figure": 7,
+      "index": 3352,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 1.npy",
+      "sha256": "ce42e9dd6427bcaf3c4414f59fd881ae3c2fb9166e88d94ab55fe91c06a5b8b9"
+    },
+    {
+      "figure": 7,
+      "index": 3353,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 2.npy",
+      "sha256": "c8bf4dca0232e65adf40d903304866346b8c9b69ff4d25c19846cfe0a080bd3c"
+    },
+    {
+      "figure": 7,
+      "index": 3523,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 0.npy",
+      "sha256": "6bc6afb60e097c6a618890c357c68b85d27213f78f74c097d27b9ba81cb013e2"
+    },
+    {
+      "figure": 7,
+      "index": 3524,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 1.npy",
+      "sha256": "d35309e5dc76cf05ced335e1c26b64e7ad85e76f621ea6eeb16cb0130107e931"
+    },
+    {
+      "figure": 7,
+      "index": 3525,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 2.npy",
+      "sha256": "9118e7a4834dd59417e368910d925e26c5e5f86c65993ed2eae63e1bac8cbe78"
+    },
+    {
+      "figure": 7,
+      "index": 3527,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 0.npy",
+      "sha256": "c36c2e44c6f60542bf9ba1840b9d166887d29e00286c2578315a32ec2618cab9"
+    },
+    {
+      "figure": 7,
+      "index": 3528,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 1.npy",
+      "sha256": "1b09ef2a78b1add87eb37ba48851de2cd2dc8a444a0c9cafe6407494d50c8150"
+    },
+    {
+      "figure": 7,
+      "index": 3529,
+      "member": "Fig.7/ISOA 50.2 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 2.npy",
+      "sha256": "5cdeb23709ebab09d45b2a74d807bc9ee7ce63ff62fbc0daa8ee74a3921b5813"
+    },
+    {
+      "figure": 7,
+      "index": 4604,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 0.npy",
+      "sha256": "0d55b8b10d66b0a2eca41416fd6c4e95f95381204d495e8155e86c431be5cf8e"
+    },
+    {
+      "figure": 7,
+      "index": 4605,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 1.npy",
+      "sha256": "64bd7d80be393167b0bc4b996e4c969ab706e4db6c98680158f2e13db8b08f28"
+    },
+    {
+      "figure": 7,
+      "index": 4606,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 2.npy",
+      "sha256": "6ec6448d974305b98691d8782d8b5d3582a8d007daec933eacf487ac2ca19883"
+    },
+    {
+      "figure": 7,
+      "index": 4608,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 0.npy",
+      "sha256": "02e5afcd8154aafdbd9858b227fe06fc7e61866c0a9dfabefa8a6c6960377035"
+    },
+    {
+      "figure": 7,
+      "index": 4609,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 1.npy",
+      "sha256": "ac820048b2d8e3a590c9ccba6fd5037498dc480baa3a79acece838ae27c26568"
+    },
+    {
+      "figure": 7,
+      "index": 4610,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 2.npy",
+      "sha256": "d9bb3152cd358fd623daba30b2716eb90e09d7f94392eb5d74aa233b723e53f8"
+    },
+    {
+      "figure": 7,
+      "index": 4340,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 0.npy",
+      "sha256": "e170052c70a50e86c79c0007568285850a2c775c613db28689ffefd5bd43b890"
+    },
+    {
+      "figure": 7,
+      "index": 4341,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 1.npy",
+      "sha256": "7776ecf24212d9713e2941f8b1d0437231447b683e52ccaea871f1e3a2020db7"
+    },
+    {
+      "figure": 7,
+      "index": 4342,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 2.npy",
+      "sha256": "ef91b020154ecc01442cd12d8dc8cd6c7b7a9e6778c74bb9dcd45454043b2c24"
+    },
+    {
+      "figure": 7,
+      "index": 4344,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 0.npy",
+      "sha256": "2bad42af2774653e499ee27401aebb2aa96f7f1c089e77e61e60ca0ae82e3e2f"
+    },
+    {
+      "figure": 7,
+      "index": 4345,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 1.npy",
+      "sha256": "b68d5df7c9bc44723da32e869f814fcb84569c0e1a4291cdb67626bdcd1daa23"
+    },
+    {
+      "figure": 7,
+      "index": 4346,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 2.npy",
+      "sha256": "d0049c061417d819319a366cc54b8cc351d1cc6332135eb38a90c43454a4b1a5"
+    },
+    {
+      "figure": 7,
+      "index": 4516,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 0.npy",
+      "sha256": "9d3f9d910fc7d7603adb57b2daaf736517466fddaed29d55983f6f979b45e9b3"
+    },
+    {
+      "figure": 7,
+      "index": 4517,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 1.npy",
+      "sha256": "d39067eaf9740c465b3c8539b3a42ef5015e29c0f29a4c2293d2e2bd49265391"
+    },
+    {
+      "figure": 7,
+      "index": 4518,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 2.npy",
+      "sha256": "acb4065daf465f50a28f3a7c4ab0abc12f56a5174a99038e2df4155f818cdb21"
+    },
+    {
+      "figure": 7,
+      "index": 4520,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 0.npy",
+      "sha256": "66b9a8130ad56a8ca217c67a90807b4ff7ddf1c6524e7d59e8d727e96411a391"
+    },
+    {
+      "figure": 7,
+      "index": 4521,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 1.npy",
+      "sha256": "106adfaf627f92afbab3fac39533e4636886998b4d53347c9041925bdfe58a24"
+    },
+    {
+      "figure": 7,
+      "index": 4522,
+      "member": "Fig.7/ISOA 50.6 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 2.npy",
+      "sha256": "48927e567a8ab344ab04c1b7eda8379598599ac6fa4a57dbaab8c8f122ec161a"
+    },
+    {
+      "figure": 7,
+      "index": 5597,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 0.npy",
+      "sha256": "f0095195891597d6853bce8d5489e79b06c288d2b91031daa2fd3395ee8138a7"
+    },
+    {
+      "figure": 7,
+      "index": 5598,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 1.npy",
+      "sha256": "d180962ead65de5a13eb5648e0036f06cb6cd474703d49333d75334377e3989a"
+    },
+    {
+      "figure": 7,
+      "index": 5599,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBinput, run 2.npy",
+      "sha256": "29c46541660605e0af7059165154ad0ef45547e9fa610fe9da12563d660b40f9"
+    },
+    {
+      "figure": 7,
+      "index": 5601,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 0.npy",
+      "sha256": "774315e48b10ac0f6fd7e36fd1cb8c546841bfefbdb0fb0a2291f8e7719d94c8"
+    },
+    {
+      "figure": 7,
+      "index": 5602,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 1.npy",
+      "sha256": "052e878ca1aec85c0c3a2bd238363d64c72da0345adc48c7f55b579e08138673"
+    },
+    {
+      "figure": 7,
+      "index": 5603,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 8.0000 dBoutput, run 2.npy",
+      "sha256": "f58431c2effb4c62fdbb34b73c6b39c908a4fc13f052103831d469c2c7fae869"
+    },
+    {
+      "figure": 7,
+      "index": 5333,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 0.npy",
+      "sha256": "97c95a30173231f50de3d62e81812f07c18740893d7edabc7a227c09c54a85bb"
+    },
+    {
+      "figure": 7,
+      "index": 5334,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 1.npy",
+      "sha256": "bc6341618a1f82fc5f69559cc746c7a94dabeadde38221f94f9452bf624d6d55"
+    },
+    {
+      "figure": 7,
+      "index": 5335,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBinput, run 2.npy",
+      "sha256": "2d87dc6259a7f2fb7e4e04e63844afefb1b04d75bf944cbe1f38e20e22bf64d6"
+    },
+    {
+      "figure": 7,
+      "index": 5337,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 0.npy",
+      "sha256": "3bc4292d518c7f78b1fa0b6abc5e7b8fcdd4ffdadef98248eb087638043f5675"
+    },
+    {
+      "figure": 7,
+      "index": 5338,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 1.npy",
+      "sha256": "1a8a22cb4f3cc5b842f4ce6fedc000f165faa6f38e2bb87b0369601f3c389333"
+    },
+    {
+      "figure": 7,
+      "index": 5339,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 10.0000 dBoutput, run 2.npy",
+      "sha256": "05525381c83183233ee32d1936cbbccca5fd73eed7d057ba500c1506dd0b1a31"
+    },
+    {
+      "figure": 7,
+      "index": 5509,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 0.npy",
+      "sha256": "e011c7f6c82505052c464b07dca8b6c1b15331d85a77ffd8cc3e1637b819186f"
+    },
+    {
+      "figure": 7,
+      "index": 5510,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 1.npy",
+      "sha256": "7ca88853a007f940219a6ffcc0267508a7e619878f08619a8d669ddb4594c217"
+    },
+    {
+      "figure": 7,
+      "index": 5511,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBinput, run 2.npy",
+      "sha256": "51b14a3efb702c28763ca8b1117da7683c00e5ff5b1a672721a7d6db703d9a07"
+    },
+    {
+      "figure": 7,
+      "index": 5513,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 0.npy",
+      "sha256": "fded426003437a4440f1607cf6686e91bccbe5ffa3370879dfe409e072428544"
+    },
+    {
+      "figure": 7,
+      "index": 5514,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 1.npy",
+      "sha256": "2136f9b6dbb7bda73a3a037f55502cdd2a421cd136da4393ec227d686ffb4f88"
+    },
+    {
+      "figure": 7,
+      "index": 5515,
+      "member": "Fig.7/ISOA 51.0 VSA -1.2 RIS mode 2024-08-12_11_36_51/VOA 20.0000 dBoutput, run 2.npy",
+      "sha256": "3e3b419cce1ba29b137ba2bb3b0fac2d7f1aa3fddb5b82f0de44da53c1d7b8e7"
+    }
+  ]
+}

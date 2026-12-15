@@ -143,7 +143,8 @@ def main():
                    "reference_prediction", "state_slots", "paired_slots", "stimulated_oh",
                    "polarization_clock", "line_polarization", "xray_pulses", "scintillation",
                    "clock_phase", "polarization_angle", "parallel_reference", "laser_control",
-                   "reference_age", "differential_tail", "pilot_budget"))
+                   "reference_age", "differential_tail", "pilot_budget", "path_geometry",
+                   "band_diversity", "phase_magnitude", "phase_repeats", "controlled_response"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

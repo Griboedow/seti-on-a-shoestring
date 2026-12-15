@@ -1,0 +1,40 @@
+{
+  "directory_sha256": "355a711426fb23f5ab40999f7ad8dc34a3fa376553137c577e9318cd21f955a5",
+  "records": [
+    {
+      "index": 2,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "f72361fc536cc567909b3cb23a4197e86da601ec110164c47c98de3524670df3"
+    },
+    {
+      "index": 16,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "1d823f7dbac13dbe2b39dc43b7d65ddb1dbcc89df1c58a8f5523e073298a8aa8"
+    },
+    {
+      "index": 32,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "17f5f847abf4959213c66356d61a8dea0a3736ac7475b31298aa843ffe318d53"
+    },
+    {
+      "index": 68,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "45a61f465cd665fd6ffb35612c121b0a5b33b1beb0284b3b3989996e4c8f6fae"
+    },
+    {
+      "index": 82,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "427c0d3013bf98c736c3c114e4c10f34c978df43538e5b2aa339dcd951f80241"
+    },
+    {
+      "index": 98,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "e9e303bb8000daa652c986e0cd5554aac6e6da506d2d3300ff1525438f1dac54"
+    },
+    {
+      "index": 100,
+      "member": "Fig.10/ISOA 49.0 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "3483d5eee6069df67028e73d4de2773357215e074f87af82404a54c9e976692a"
+    }
+  ]
+}

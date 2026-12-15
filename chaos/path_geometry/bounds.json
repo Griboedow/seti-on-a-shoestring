@@ -1,0 +1,286 @@
+{
+  "scenarios": [
+    {
+      "x": 0.055,
+      "screen_pc": 159.5,
+      "pure_geometric_us": {
+        "448": {
+          "q_au": 7.4715458,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1356.8061872,
+          "observer_mas": 46.8435475,
+          "observer_one_rad_km": 642.4930552,
+          "observer_split_at_1au_km": 33.9742639,
+          "observer_fresnel_crossing_au": 18.9111692,
+          "source_mas": 2.726344,
+          "source_one_rad_km": 11039.1988573,
+          "source_split_at_1au_km": 1.9773381,
+          "source_fresnel_crossing_au": 5582.8584846
+        },
+        "528": {
+          "q_au": 8.1112618,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1472.9763354,
+          "observer_mas": 50.854306,
+          "observer_one_rad_km": 591.8211525,
+          "observer_split_at_1au_km": 36.8831505,
+          "observer_fresnel_crossing_au": 16.0458406,
+          "source_mas": 2.9597744,
+          "source_one_rad_km": 10168.5634388,
+          "source_split_at_1au_km": 2.1466384,
+          "source_fresnel_crossing_au": 4736.9708354
+        },
+        "608": {
+          "q_au": 8.7040875,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1580.6313739,
+          "observer_mas": 54.5710814,
+          "observer_one_rad_km": 551.5128745,
+          "observer_split_at_1au_km": 39.5788197,
+          "observer_fresnel_crossing_au": 13.9345458,
+          "source_mas": 3.1760947,
+          "source_one_rad_km": 9475.9939341,
+          "source_split_at_1au_km": 2.3035292,
+          "source_fresnel_crossing_au": 4113.6851992
+        }
+      },
+      "two_gate_pair_extrema_au": [
+        3.0064432,
+        13.1691902
+      ]
+    },
+    {
+      "x": 0.5,
+      "screen_pc": 1450.0,
+      "pure_geometric_us": {
+        "448": {
+          "q_au": 16.3863875,
+          "fresnel_km": 1806719.8532329,
+          "q_over_fresnel": 1356.8061872,
+          "observer_mas": 11.3009569,
+          "observer_one_rad_km": 2663.1951864,
+          "observer_split_at_1au_km": 8.1962557,
+          "observer_fresnel_crossing_au": 324.9282716,
+          "source_mas": 11.3009569,
+          "source_one_rad_km": 2663.1951864,
+          "source_split_at_1au_km": 8.1962557,
+          "source_fresnel_crossing_au": 324.9282716
+        },
+        "528": {
+          "q_au": 17.7893948,
+          "fresnel_km": 1806719.8532329,
+          "q_over_fresnel": 1472.9763354,
+          "observer_mas": 12.2685482,
+          "observer_one_rad_km": 2453.1553016,
+          "observer_split_at_1au_km": 8.8980215,
+          "observer_fresnel_crossing_au": 275.6967153,
+          "source_mas": 12.2685482,
+          "source_one_rad_km": 2453.1553016,
+          "source_split_at_1au_km": 8.8980215,
+          "source_fresnel_crossing_au": 275.6967153
+        },
+        "608": {
+          "q_au": 19.0895637,
+          "fresnel_km": 1806719.8532329,
+          "q_over_fresnel": 1580.6313739,
+          "observer_mas": 13.1652164,
+          "observer_one_rad_km": 2286.0736325,
+          "observer_split_at_1au_km": 9.5483489,
+          "observer_fresnel_crossing_au": 239.4208317,
+          "source_mas": 13.1652164,
+          "source_one_rad_km": 2286.0736325,
+          "source_split_at_1au_km": 9.5483489,
+          "source_fresnel_crossing_au": 239.4208317
+        }
+      },
+      "two_gate_pair_extrema_au": [
+        6.5936479,
+        28.8823033
+      ]
+    },
+    {
+      "x": 0.945,
+      "screen_pc": 2740.5,
+      "pure_geometric_us": {
+        "448": {
+          "q_au": 7.4715458,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1356.8061872,
+          "observer_mas": 2.726344,
+          "observer_one_rad_km": 11039.1988573,
+          "observer_split_at_1au_km": 1.9773381,
+          "observer_fresnel_crossing_au": 5582.8584846,
+          "source_mas": 46.8435475,
+          "source_one_rad_km": 642.4930552,
+          "source_split_at_1au_km": 33.9742639,
+          "source_fresnel_crossing_au": 18.9111692
+        },
+        "528": {
+          "q_au": 8.1112618,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1472.9763354,
+          "observer_mas": 2.9597744,
+          "observer_one_rad_km": 10168.5634388,
+          "observer_split_at_1au_km": 2.1466384,
+          "observer_fresnel_crossing_au": 4736.9708354,
+          "source_mas": 50.854306,
+          "source_one_rad_km": 591.8211525,
+          "source_split_at_1au_km": 36.8831505,
+          "source_fresnel_crossing_au": 16.0458406
+        },
+        "608": {
+          "q_au": 8.7040875,
+          "fresnel_km": 823792.9320982,
+          "q_over_fresnel": 1580.6313739,
+          "observer_mas": 3.1760947,
+          "observer_one_rad_km": 9475.9939341,
+          "observer_split_at_1au_km": 2.3035292,
+          "observer_fresnel_crossing_au": 4113.6851992,
+          "source_mas": 54.5710814,
+          "source_one_rad_km": 551.5128745,
+          "source_split_at_1au_km": 39.5788197,
+          "source_fresnel_crossing_au": 13.9345458
+        }
+      },
+      "two_gate_pair_extrema_au": [
+        3.0064432,
+        13.1691902
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "distance_kpc": 2.6,
+      "geometric_fraction": 1.0,
+      "q_min_au": 7.0745389,
+      "q_max_au": 18.0752236,
+      "q_scale": 0.9468642,
+      "angle_scale": 1.0561177
+    },
+    {
+      "distance_kpc": 2.6,
+      "geometric_fraction": 0.5,
+      "q_min_au": 5.0024544,
+      "q_max_au": 12.7811132,
+      "q_scale": 0.6695341,
+      "angle_scale": 0.746788
+    },
+    {
+      "distance_kpc": 2.6,
+      "geometric_fraction": 0.1,
+      "q_min_au": 2.2371656,
+      "q_max_au": 5.7158876,
+      "q_scale": 0.2994247,
+      "angle_scale": 0.3339737
+    },
+    {
+      "distance_kpc": 2.9,
+      "geometric_fraction": 1.0,
+      "q_min_au": 7.4715458,
+      "q_max_au": 19.0895637,
+      "q_scale": 1.0,
+      "angle_scale": 1.0
+    },
+    {
+      "distance_kpc": 2.9,
+      "geometric_fraction": 0.5,
+      "q_min_au": 5.2831807,
+      "q_max_au": 13.49836,
+      "q_scale": 0.7071068,
+      "angle_scale": 0.7071068
+    },
+    {
+      "distance_kpc": 2.9,
+      "geometric_fraction": 0.1,
+      "q_min_au": 2.3627102,
+      "q_max_au": 6.0366501,
+      "q_scale": 0.3162278,
+      "angle_scale": 0.3162278
+    },
+    {
+      "distance_kpc": 3.2,
+      "geometric_fraction": 1.0,
+      "q_min_au": 7.8484962,
+      "q_max_au": 20.0526601,
+      "q_scale": 1.0504515,
+      "angle_scale": 0.9519716
+    },
+    {
+      "distance_kpc": 3.2,
+      "geometric_fraction": 0.5,
+      "q_min_au": 5.5497249,
+      "q_max_au": 14.179372,
+      "q_scale": 0.7427814,
+      "angle_scale": 0.6731456
+    },
+    {
+      "distance_kpc": 3.2,
+      "geometric_fraction": 0.1,
+      "q_min_au": 2.4819124,
+      "q_max_au": 6.3412079,
+      "q_scale": 0.3321819,
+      "angle_scale": 0.3010399
+    }
+  ],
+  "distinct_ms_feature": {
+    "earth_barycentric_kms": [
+      [
+        21.1096763,
+        -18.9105851,
+        -8.196438
+      ],
+      [
+        29.045457,
+        3.3281057,
+        1.444067
+      ]
+    ],
+    "sky_change_kms": 22.4508363,
+    "margin_kms": 1.0,
+    "x_max": 0.8289746,
+    "x_max_corner_ranges": {
+      "1": [
+        0.778312,
+        0.8742119
+      ],
+      "2": [
+        0.7414406,
+        0.9024359
+      ]
+    },
+    "comparisons": [
+      {
+        "x": 0.055,
+        "speed1_kms": 25.7699846,
+        "speed2_kms": 28.198357,
+        "change_required_kms": 2.4283724,
+        "ceiling_kms": 22.1610403
+      },
+      {
+        "x": 0.5,
+        "speed1_kms": 56.5180168,
+        "speed2_kms": 61.8438559,
+        "change_required_kms": 5.3258391,
+        "ceiling_kms": 11.7254181
+      },
+      {
+        "x": 0.945,
+        "speed1_kms": 25.7699846,
+        "speed2_kms": 28.198357,
+        "change_required_kms": 2.4283724,
+        "ceiling_kms": 1.289796
+      }
+    ],
+    "one_rad_time_s_327": [
+      10.1329996,
+      8.8530417
+    ]
+  },
+  "scales": {
+    "light_cylinder_km": 74.4329845,
+    "one_rad_path_m": 0.1459127,
+    "one_rad_hz_528us": 301.4298165,
+    "first_null_hz_528us": 1893.9393939,
+    "radioastron_phase_span_rad": 1.4573231
+  }
+}

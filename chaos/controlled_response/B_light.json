@@ -1,0 +1,180 @@
+{
+  "directory_sha256": "355a711426fb23f5ab40999f7ad8dc34a3fa376553137c577e9318cd21f955a5",
+  "records": [
+    {
+      "index": 102,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "23842d3ffbca5b9c0442b3a5c6fd8ce0a4744c2208dcbbfe93cd554830d4e0aa"
+    },
+    {
+      "index": 116,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "d4626fa8dd9c9987473b720404f1c9d2db4f99f31fba0c3d0f1a3b55fe458b05"
+    },
+    {
+      "index": 132,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "e8d1ab40393e3d71dbe96787f47b2e3bfc6401eb03f26c99a93a211f5c3ca106"
+    },
+    {
+      "index": 168,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "a0de803ef88774366aa8a64ada146e8f87b23f64871830ad2b710b2c1d27c2ae"
+    },
+    {
+      "index": 182,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "1798974d84d4e99a056e77190c81189195dee91c13852ca620a989b27215ed52"
+    },
+    {
+      "index": 198,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "4895d222ef347936f8d28d1a6e65325ca4cd06ee6558221f28f26fdd7272a043"
+    },
+    {
+      "index": 200,
+      "member": "Fig.10/ISOA 49.4 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "606ff39bf49b7ef69117629c9d667e7f73299393ec8f3d89e46bf961c7596bca"
+    },
+    {
+      "index": 202,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "ad9522fdd88d7735d747b9244b5016e9d3b54c1849e9eb3c635dd216b6e8fab3"
+    },
+    {
+      "index": 216,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "8ab4260a79579dbfdb6794589cfbe0471994061c0c557e7feff1580fd8ba8c17"
+    },
+    {
+      "index": 232,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "610308a1e2ae8b4448fff015a5e3f7733842074dbe266f149dccec152e2a36ce"
+    },
+    {
+      "index": 268,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "f360249265cbecc3f83c26b02a3ca823e7b7e69a34f23e2bbdea7acda74aba58"
+    },
+    {
+      "index": 282,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "477745d4dbab695806350175566678e4bea5247aef99769c9f9e0a67f257f87f"
+    },
+    {
+      "index": 298,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "d042f3aaa7564a9a1011b7c16162d90fad3942b24b6a2808d465244c7efc438e"
+    },
+    {
+      "index": 300,
+      "member": "Fig.10/ISOA 49.8 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "e4438ccd8a898ede0b3053067cca002ae4defab27b8b26f0c0f88ed7203614eb"
+    },
+    {
+      "index": 302,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "3cec574f1902d6364c2f93d858700bdcdc5026e154c671a6a84a6b2d9fd38b93"
+    },
+    {
+      "index": 316,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "1c4d80cc19bc0d0e5f2aa8948ed60aaae9efcd7bab82ee17df14721eb3930015"
+    },
+    {
+      "index": 332,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "c68ada059cef362c3ef4a6312904e5411d7b5784c7402e8df93f4f43b51ee942"
+    },
+    {
+      "index": 368,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "a46ab8be76a4c3b92cbb8faebd7c54913f5178b8596eb9e59e8ea993154f7253"
+    },
+    {
+      "index": 382,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "4cf28264e32cf7170f3f775996a265ae98ecfd9ca4cd43c3da540c4a13a1295d"
+    },
+    {
+      "index": 398,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "34ecfdbff9ed38b1675173495996c331f2c63f166a5dfb98028db1a4381bbb66"
+    },
+    {
+      "index": 400,
+      "member": "Fig.10/ISOA 50.2 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "c616575b00181242869af0ae10ad2a5490f35cb84f00187222a2193519ea6479"
+    },
+    {
+      "index": 402,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "0836930cad3dec62ef74e82d915a2ccbc40fb89a0e337b0e11d29838932b7a7d"
+    },
+    {
+      "index": 416,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "1093d7a6b0b81810b4a6a2c263bf99ab7f9d2e81e578651ccaf93dcfbebe3c33"
+    },
+    {
+      "index": 432,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "03e2b615e75e7114bacaf3bab9d9641d50f07fb4c186064c13728ed69a87625e"
+    },
+    {
+      "index": 468,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "c9ff5351c68884ba44a3bd76948beb2d2d4a2b017affa50d20b33331de2a0177"
+    },
+    {
+      "index": 482,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "635d565f3c59d2b25ee265d8d06378cf1e3f8a7b95ae93c6c7ce8022c4b5eccc"
+    },
+    {
+      "index": 498,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "d03e6a0bd8e6832216cff9f5b38388d3d47c93c3a5f2ffb7e7ba7d03fb302703"
+    },
+    {
+      "index": 500,
+      "member": "Fig.10/ISOA 50.6 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "40dc233a931c6c9a10ff9da3978f7fcbedbe26007c2388f5936e2f223c0797f9"
+    },
+    {
+      "index": 502,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 0.npy",
+      "sha256": "acdd40d53c5e47379b27282f733dd3dd19e5cb4b9f16af1b60e374d10ace4184"
+    },
+    {
+      "index": 516,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 15.npy",
+      "sha256": "a33e0da47980036d7915eff25f61f125a80683145735aa5b4916a3ad18c6e6e1"
+    },
+    {
+      "index": 532,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Injected light run 9.npy",
+      "sha256": "8dab4a6ba647b33584422108597414f3fe20bda527553ae05d21ad50fc42a8fc"
+    },
+    {
+      "index": 568,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Output light run 0.npy",
+      "sha256": "e78f510830c96031c314f00256769e9a80a9672bb7ce22cd42f3a695acc47fbc"
+    },
+    {
+      "index": 582,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Output light run 15.npy",
+      "sha256": "2d6e7fbe49955c0531a9da79dd0c4ee5d4e0cdf564337095075a1ad324506253"
+    },
+    {
+      "index": 598,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/Output light run 9.npy",
+      "sha256": "d6a988d7132797fa5abb45a761ab75069636d9b0389b63aca90c1d037ac4815b"
+    },
+    {
+      "index": 600,
+      "member": "Fig.10/ISOA 51.0 VSA -1.2 2024-08-13_17_03_22/peak wvlsrun 15.npy",
+      "sha256": "a02582414bae4c452770a66c70170c4d18872b7f250b74bfb0a63df7b8681b0f"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "6": {
+    "sha256_directory_region": "7c736e4a674b74bfe97be3b7463fd065680561cbd0b1bb36ff12ac2380238cd9",
+    "entries": 3094,
+    "numpy": 1509
+  },
+  "7": {
+    "sha256_directory_region": "99fa97b6784d29be64a6126640de7a1a6453a31e3ab4ea8972078f5a66387cce",
+    "entries": 5960,
+    "numpy": 4444
+  },
+  "8": {
+    "sha256_directory_region": "5f3fb0e1be87ad091d54e066242bfc12d8153cbf92b349646e65399405103a1d",
+    "entries": 365,
+    "numpy": 240
+  },
+  "11": {
+    "sha256_directory_region": "b7279cc63acbb8cab56ecb00a5ced96bcaff51b6b167b8c5f28b3e7794933fe0",
+    "entries": 4,
+    "numpy": 1,
+    "member": "Fig.11/VOA 0.0 Estimated pulsating frequency 2024-08-18_00_23_10.npy",
+    "sha256_member": "ddbf6688b76c5b90921ec9f8ca9e1317e67c8c16754a60f038e1be953a5dfb5f",
+    "MHz_49_50_51mA_at_1p2V": [
+      99.9949,
+      99.9949,
+      99.98985
+    ]
+  },
+  "12": {
+    "sha256_directory_region": "4007de7c0f4429bf93f2e9113cc62dfd45567d49338b5b41b9a1ee20052a23d9",
+    "entries": 9452,
+    "numpy": 0,
+    "url": "https://zenodo.org/records/6323110/files/Pulsed_Inv.zip",
+    "mat": 3150,
+    "gains": {
+      "100": 350,
+      "30": 400,
+      "40": 400,
+      "50": 400,
+      "60": 400,
+      "70": 400,
+      "80": 400,
+      "90": 400
+    },
+    "member": "Pulsed_Inv/idis_cur-25.5_f-1000000_Gain-100_th-1.5.mat",
+    "sha256_member": "a3438458da8a7eb008798d156eec3f5f69d3eb4060f3afc14d439e24a460e2d4",
+    "layout": [
+      [
+        "idi_out",
+        [
+          1,
+          10997
+        ],
+        "double"
+      ]
+    ]
+  },
+  "13": {
+    "sha256_directory_region": "a3dc987b990b32c3e3b78df315328a36194841cae9b480efc64a7f413c68c43f",
+    "entries": 1555,
+    "numpy": 0,
+    "url": "https://zenodo.org/records/5913506/files/Sinusoidal_full_TS.zip",
+    "mat": 1550,
+    "gains": {
+      "100": 350,
+      "40": 400,
+      "60": 400,
+      "80": 400
+    }
+  }
+}
