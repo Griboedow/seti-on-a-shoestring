@@ -206,6 +206,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the current spectrum of LHS 1817 match the 2010 dust model?](colour/findings.md) | The broad 4.45–4.98 μm flux was 0.35% above matched stars in SPHEREx DR1. The model predicted 4.27%. The red end of the spectrum rises in both releases. |
 | [How unusual is the rise beyond 4.8 µm?](edge/findings.md) | It exceeded all 85 new stars over DR1. Two individual seasons elsewhere rose more. Changing aperture affected the rank. CO did not predict the order. |
 | [Does the rise persist in similar M5 stars?](sodium/findings.md) | None of 31 matched both releases. Adding the measured rise to their fluxes recovered 17. |
+| [Can we locate the extra red light?](displacement/findings.md) | Ten of 31 comparison stars had an equally consistent sky displacement. The data cannot exclude a blend. |
 | [Can ordinary stellar chemistry account for the rise at LHS 1817?](absorption/findings.md) | Strong carbon monoxide absorption near 2.3 μm follows a relation with sodium tested on another 40 stars. A simple model explains only part of the change near 4.8 μm. |
 | [Does the 2010 oscillation extend to 3.4 μm?](wings/findings.md) | Removing saturated pixels did not reveal the predicted oscillation. The same procedure missed part of a known signal at 4.6 μm, so the shorter-wavelength test is inconclusive. |
 | [Which star produces the hydrogen emission at LHS 1817?](chromosphere/README.md) | The line moves with the red dwarf. The later calcium spectra showed no convincing enhancement at the phase of the 2010 infrared signal. |
@@ -218,4 +219,3 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Radio interception](beyond/protocol.md) tests whether the future motion of another possible receiver predicts a carrier here.
-- [Red light position](displacement/protocol.md) tests whether the centre of light shifts on the sky as the detector turns.
