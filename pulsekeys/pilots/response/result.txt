@@ -1,0 +1,10 @@
+J0835-4510: available 3433, used span 3392 rotations, training/validation 1696 each, robust sigma 0.030420286
+  fit offset 1, held-out sign matches 26/52, score 0.02599, shift p 0.43809, two-source adjusted p 0.87618
+  injected 0.25 sigma, detections at adjusted 0.05: linked 2/64, scrambled 0/64
+  injected 0.50 sigma, detections at adjusted 0.05: linked 62/64, scrambled 0/64
+  injected 1.00 sigma, detections at adjusted 0.05: linked 64/64, scrambled 0/64
+J0953+0755: available 803, used span 768 rotations, training/validation 384 each, robust sigma 0.016021587
+  fit offset 5, held-out sign matches 5/11, score 0.05989, shift p 0.39323, two-source adjusted p 0.78646
+  injected 0.25 sigma, detections at adjusted 0.05: linked 1/64, scrambled 0/64
+  injected 0.50 sigma, detections at adjusted 0.05: linked 17/64, scrambled 1/64
+  injected 1.00 sigma, detections at adjusted 0.05: linked 63/64, scrambled 0/64
