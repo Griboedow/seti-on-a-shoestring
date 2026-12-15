@@ -56,6 +56,8 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 | [Does a faint optical line follow a planet?](doppler/findings.md) | Across 1,190 spectra of ten hosts and 16 orbital models for 13 planets, none of 80 predictions passed. Recovery varied strongly with the star and the strength of the inserted line. |
 | [Can a clock predict a pattern in two colours?](teeth/findings.md) | A known laser left a matching imprint in the stellar channel. Three of seven usable follow-ups showed it strongly in both bands. None of the 48 planet predictions passed. |
+| [Could our search find a real comb?](teeth/recovery.md) | We recovered 38 of 64 unknown combs at 0.1% peak light per line. In other cases the search identified harmonics or extra peaks from the spectral window. |
+| [Do the three strongest patterns travel between telescopes?](prism/findings.md) | None repeated at the forecast spacing and phase in 230 nightly spectra at the VLT and Calar Alto. At 0.03% per line all three artificial patterns passed at their known settings. |
 | [Does the K2-18 b clock repeat in Spain?](prism/k218.md) | At the exact HARPS setting, the blue band failed to repeat on 63 CARMENES nights. We recovered a simulated comb with peaks of 0.03% per line at that setting. |
 | [Can ordinary stellar chemistry account for the rise at LHS 1817?](absorption/findings.md) | Strong carbon monoxide absorption near 2.3 μm follows a relation with sodium tested on another 40 stars. A simple model explains only part of the change near 4.8 μm. |
 | [Does the 2010 oscillation extend to 3.4 μm?](wings/findings.md) | Removing saturated pixels did not reveal the predicted oscillation. The same procedure missed part of a known signal at 4.6 μm, so the shorter-wavelength test is inconclusive. |
@@ -66,7 +68,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
-- [Can the best optical clocks travel between telescopes?](prism/protocol.md) Of the three most promising HARPS predictions, two can be tested at the VLT using 167 nights of ESPRESSO spectra.
 - [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) We fixed [eight flight schedules](passage/predictions.csv). We also measured [errors in the timing](passage_orbits/README.md) and [false pairs caused by one flash](passage/sensitivity.md).
 - [Can light require two planets in just the right positions?](relay/protocol.md) We fixed [ten directions](relay/predictions.csv) for later tests. [Injected signals](relay_tests/findings.md) reveal a blind spot near whole-number ratios of orbital periods.

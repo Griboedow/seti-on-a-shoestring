@@ -39,6 +39,10 @@ The two projections use the same phase and units of local spectral scatter. A va
 
 For an independent check we [selected the three predictions above](../prism/protocol.md) after seeing these rankings. Two have public ESPRESSO spectra. The physical stability and velocity accuracy needed for such a test are stringent. An error in orbital phase or actual emission confined to one colour could defeat it.
 
+## Follow-up results
+
+The [independent spectra](../prism/findings.md) did not confirm any of the three patterns. In [448 full artificial searches](recovery.md), a regular spectrum could also produce additional apparent clocks at harmonics and offsets characteristic of the two wavelength bands.
+
 ## Reproduction
 
 Run in this directory with the [repository environment](../requirements.txt). The laser and plot steps work without the large stellar survey. For the other steps first reproduce the [HARPS inputs](../doppler/findings.md). The artificial signals run separately under a [fixed plan](recovery_plan.md).
