@@ -1,0 +1,1812 @@
+{
+  "CY_SAP": {
+    "exposures": 11205,
+    "all": {
+      "cycles": 456,
+      "retained_cycles": 422,
+      "longest": 116,
+      "scheduled": 114,
+      "complete": 102,
+      "used": 102,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9999794351040194,
+        "third": 0.9978589453568087,
+        "shape": 0.9983075033093215
+      },
+      "median_error_deg": [
+        2.147555802184186,
+        10.10095328698708
+      ],
+      "third": {
+        "cos2": 0.9889788053718924,
+        "cos4": 0.9780300421074418,
+        "minority": 0.4019607843137255,
+        "sign_agreement": 0.37254901960784315,
+        "signs": false,
+        "matched": [
+          0.998616253865975,
+          0.9971409015903737
+        ],
+        "shifted": [
+          0.9988297070644957,
+          0.9971752558042357
+        ],
+        "timing_gain": [
+          -0.00021345319852072997,
+          -3.4354213861997884e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 3.7481740946648476
+      },
+      "clock": {
+        "cos2": 0.9942530785029584,
+        "cos4": 0.9883942796656185,
+        "minority": 0.49019607843137253,
+        "sign_agreement": 0.6372549019607843,
+        "signs": false,
+        "matched": [
+          0.9992707749736138,
+          0.9985138034380402
+        ],
+        "shifted": [
+          0.9994173117661134,
+          0.9986207167840859
+        ],
+        "timing_gain": [
+          -0.00014653679249954088,
+          -0.00010691334604573388
+        ],
+        "shifted_signs": false,
+        "rms_deg": 2.707260733299728
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "gain": 0.0,
+        "useful": false,
+        "interval": {
+          "blocks": 15,
+          "joint": [
+            0.984905303030303,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "gain": 0.0
+      }
+    },
+    "strong": {
+      "cycles": 456,
+      "retained_cycles": 421,
+      "longest": 116,
+      "scheduled": 114,
+      "complete": 101,
+      "used": 101,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9999795638609713,
+        "third": 0.997864786622876,
+        "shape": 0.9983037764306553
+      },
+      "median_error_deg": [
+        2.144651581462618,
+        10.10095328698708
+      ],
+      "third": {
+        "cos2": 0.9889316366982303,
+        "cos4": 0.9784025331421078,
+        "minority": 0.39603960396039606,
+        "sign_agreement": 0.37623762376237624,
+        "signs": false,
+        "matched": [
+          0.998639778204009,
+          0.997128093834494
+        ],
+        "shifted": [
+          0.9988411628021053,
+          0.9971380764351809
+        ],
+        "timing_gain": [
+          -0.00020138459809637688,
+          -9.982600686964105e-06
+        ],
+        "shifted_signs": false,
+        "rms_deg": 3.7436253083743605
+      },
+      "clock": {
+        "cos2": 0.9942340568283723,
+        "cos4": 0.9885427444932342,
+        "minority": 0.49504950495049505,
+        "sign_agreement": 0.6435643564356436,
+        "signs": false,
+        "matched": [
+          0.9992800846319915,
+          0.9985085627880314
+        ],
+        "shifted": [
+          0.9993958601331476,
+          0.9986155574925423
+        ],
+        "timing_gain": [
+          -0.00011577550115615676,
+          -0.00010699470451092097
+        ],
+        "shifted_signs": false,
+        "rms_deg": 2.7048922086666685
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "gain": 0.0,
+        "useful": false,
+        "interval": {
+          "blocks": 15,
+          "joint": [
+            0.9848484848484849,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "gain": 0.0
+      }
+    }
+  },
+  "CY_PDCSAP": {
+    "exposures": 11205,
+    "all": {
+      "cycles": 456,
+      "retained_cycles": 422,
+      "longest": 116,
+      "scheduled": 114,
+      "complete": 102,
+      "used": 102,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9999800498775547,
+        "third": 0.9978600406272813,
+        "shape": 0.9983031110709315
+      },
+      "median_error_deg": [
+        2.148742356539656,
+        10.142349450277605
+      ],
+      "third": {
+        "cos2": 0.9887322198995714,
+        "cos4": 0.9780728351215074,
+        "minority": 0.4019607843137255,
+        "sign_agreement": 0.39215686274509803,
+        "signs": false,
+        "matched": [
+          0.9986189683538365,
+          0.9970691275034036
+        ],
+        "shifted": [
+          0.9988281374829915,
+          0.9971053620806526
+        ],
+        "timing_gain": [
+          -0.00020916912915502905,
+          -3.6234577248994704e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 3.7798523878329493
+      },
+      "clock": {
+        "cos2": 0.9942767394053881,
+        "cos4": 0.9887298119052755,
+        "minority": 0.48039215686274506,
+        "sign_agreement": 0.6372549019607843,
+        "signs": false,
+        "matched": [
+          0.9992919056236337,
+          0.9985193044883041
+        ],
+        "shifted": [
+          0.9994447446826866,
+          0.9986156703823943
+        ],
+        "timing_gain": [
+          -0.00015283905905294493,
+          -9.636589409023344e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 2.6911469716681333
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "gain": 0.0,
+        "useful": false,
+        "interval": {
+          "blocks": 15,
+          "joint": [
+            0.984905303030303,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            0.9950980392156863
+          ],
+          "joint": 0.9950980392156863,
+          "scheduled": 0.8903508771929824,
+          "both_correct": 203
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8947368421052632,
+          "both_correct": 204
+        },
+        "gain": 0.0
+      }
+    },
+    "strong": {
+      "cycles": 456,
+      "retained_cycles": 421,
+      "longest": 116,
+      "scheduled": 114,
+      "complete": 101,
+      "used": 101,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9999802105722033,
+        "third": 0.9978648076495132,
+        "shape": 0.9982981105503507
+      },
+      "median_error_deg": [
+        2.1478464204343695,
+        10.142349450277605
+      ],
+      "third": {
+        "cos2": 0.9886787175048372,
+        "cos4": 0.978392804694759,
+        "minority": 0.39603960396039606,
+        "sign_agreement": 0.39603960396039606,
+        "signs": false,
+        "matched": [
+          0.9986391502850437,
+          0.997054634565104
+        ],
+        "shifted": [
+          0.9988352260814362,
+          0.9970671346561251
+        ],
+        "timing_gain": [
+          -0.00019607579639246975,
+          -1.250009102105043e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 3.7775443670639883
+      },
+      "clock": {
+        "cos2": 0.9942542835435318,
+        "cos4": 0.9888473696857301,
+        "minority": 0.48514851485148514,
+        "sign_agreement": 0.6435643564356436,
+        "signs": false,
+        "matched": [
+          0.9992992683817838,
+          0.9985132003549073
+        ],
+        "shifted": [
+          0.9994207123398178,
+          0.9986103217116881
+        ],
+        "timing_gain": [
+          -0.00012144395803392882,
+          -9.71213567807494e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 2.6904810141102145
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "gain": 0.0,
+        "useful": false,
+        "interval": {
+          "blocks": 15,
+          "joint": [
+            0.9848484848484849,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            0.995049504950495
+          ],
+          "joint": 0.995049504950495,
+          "scheduled": 0.881578947368421,
+          "both_correct": 201
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.8859649122807017,
+          "both_correct": 202
+        },
+        "gain": 0.0
+      }
+    }
+  },
+  "HW_SAP": {
+    "exposures": 28690,
+    "all": {
+      "cycles": 174,
+      "retained_cycles": 156,
+      "longest": 16,
+      "scheduled": 43,
+      "complete": 27,
+      "used": 24,
+      "supported": false,
+      "agreement": {
+        "fundamental": 0.9999998015918964,
+        "third": 0.9999936241142239,
+        "shape": 0.9999958496418634
+      },
+      "median_error_deg": [
+        0.16549081714429303,
+        0.5683660166850308
+      ],
+      "third": {
+        "cos2": 0.9997814042662272,
+        "cos4": 0.9992191907976524,
+        "minority": 0.375,
+        "sign_agreement": 0.7083333333333334,
+        "signs": false,
+        "matched": [
+          0.9999511793877347,
+          0.9999453442245699
+        ],
+        "shifted": [
+          0.9999262435590905,
+          0.9999170587955656
+        ],
+        "timing_gain": [
+          2.4935828644157e-05,
+          2.8285429004348828e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.5828420170611808
+      },
+      "clock": {
+        "cos2": 0.9991826439972593,
+        "cos4": 0.9969584936731218,
+        "minority": 0.4166666666666667,
+        "sign_agreement": 0.7916666666666666,
+        "signs": false,
+        "matched": [
+          0.9997955789304506,
+          0.9998095564207207
+        ],
+        "shifted": [
+          0.999836396994931,
+          0.9998540368180123
+        ],
+        "timing_gain": [
+          -4.0818064480419025e-05,
+          -4.4480397291657425e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 1.1386090416086325
+      },
+      "candidate": null,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "gain": 0.0,
+        "useful": null,
+        "interval": {
+          "blocks": 5,
+          "joint": [
+            1.0,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "gain": 0.0
+      }
+    },
+    "strong": {
+      "cycles": 174,
+      "retained_cycles": 156,
+      "longest": 16,
+      "scheduled": 43,
+      "complete": 27,
+      "used": 24,
+      "supported": false,
+      "agreement": {
+        "fundamental": 0.9999998015918964,
+        "third": 0.9999936241142239,
+        "shape": 0.9999958496418634
+      },
+      "median_error_deg": [
+        0.16549081714429303,
+        0.5683660166850308
+      ],
+      "third": {
+        "cos2": 0.9997814042662272,
+        "cos4": 0.9992191907976524,
+        "minority": 0.375,
+        "sign_agreement": 0.7083333333333334,
+        "signs": false,
+        "matched": [
+          0.9999511793877347,
+          0.9999453442245699
+        ],
+        "shifted": [
+          0.9999262435590905,
+          0.9999170587955656
+        ],
+        "timing_gain": [
+          2.4935828644157e-05,
+          2.8285429004348828e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.5828420170611808
+      },
+      "clock": {
+        "cos2": 0.9991826439972593,
+        "cos4": 0.9969584936731218,
+        "minority": 0.4166666666666667,
+        "sign_agreement": 0.7916666666666666,
+        "signs": false,
+        "matched": [
+          0.9997955789304506,
+          0.9998095564207207
+        ],
+        "shifted": [
+          0.999836396994931,
+          0.9998540368180123
+        ],
+        "timing_gain": [
+          -4.0818064480419025e-05,
+          -4.4480397291657425e-05
+        ],
+        "shifted_signs": false,
+        "rms_deg": 1.1386090416086325
+      },
+      "candidate": null,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "gain": 0.0,
+        "useful": null,
+        "interval": {
+          "blocks": 5,
+          "joint": [
+            1.0,
+            1.0
+          ],
+          "gain": [
+            0.0,
+            0.0
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.5581395348837209,
+          "both_correct": 48
+        },
+        "gain": 0.0
+      }
+    }
+  },
+  "HW_PDCSAP": {
+    "exposures": 28407,
+    "all": {
+      "cycles": 174,
+      "retained_cycles": 125,
+      "longest": 16,
+      "scheduled": 43,
+      "complete": 12,
+      "used": 6,
+      "supported": false,
+      "agreement": {
+        "fundamental": 0.999999842093719,
+        "third": 0.999993189344611,
+        "shape": 0.9999952976599931
+      },
+      "median_error_deg": [
+        0.16441660581890066,
+        0.5623239729926706
+      ],
+      "third": {
+        "cos2": 0.9998856357719298,
+        "cos4": 0.9997487770402169,
+        "minority": 0.16666666666666663,
+        "sign_agreement": 0.3333333333333333,
+        "signs": false,
+        "matched": [
+          0.9999714083188893,
+          0.9999842965921145
+        ],
+        "shifted": [
+          0.9999601366064558,
+          0.9999855627996421
+        ],
+        "timing_gain": [
+          1.1271712433535974e-05,
+          -1.266207527605978e-06
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.3813309771957699
+      },
+      "clock": {
+        "cos2": 0.9999103742171161,
+        "cos4": 0.9997100085177095,
+        "minority": 0.3333333333333333,
+        "sign_agreement": 0.8333333333333334,
+        "signs": false,
+        "matched": [
+          0.9999775931640028,
+          0.9999818729260345
+        ],
+        "shifted": [
+          0.9999872715220738,
+          0.999981226935203
+        ],
+        "timing_gain": [
+          -9.678358070974724e-06,
+          6.459908314937479e-07
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.36478209185262916
+      },
+      "candidate": null,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "gain": 0.0,
+        "useful": null,
+        "interval": null,
+        "waveform_third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "gain": 0.0
+      }
+    },
+    "strong": {
+      "cycles": 174,
+      "retained_cycles": 125,
+      "longest": 16,
+      "scheduled": 43,
+      "complete": 12,
+      "used": 6,
+      "supported": false,
+      "agreement": {
+        "fundamental": 0.999999842093719,
+        "third": 0.999993189344611,
+        "shape": 0.9999952976599931
+      },
+      "median_error_deg": [
+        0.16441660581890066,
+        0.5623239729926706
+      ],
+      "third": {
+        "cos2": 0.9998856357719298,
+        "cos4": 0.9997487770402169,
+        "minority": 0.16666666666666663,
+        "sign_agreement": 0.3333333333333333,
+        "signs": false,
+        "matched": [
+          0.9999714083188893,
+          0.9999842965921145
+        ],
+        "shifted": [
+          0.9999601366064558,
+          0.9999855627996421
+        ],
+        "timing_gain": [
+          1.1271712433535974e-05,
+          -1.266207527605978e-06
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.3813309771957699
+      },
+      "clock": {
+        "cos2": 0.9999103742171161,
+        "cos4": 0.9997100085177095,
+        "minority": 0.3333333333333333,
+        "sign_agreement": 0.8333333333333334,
+        "signs": false,
+        "matched": [
+          0.9999775931640028,
+          0.9999818729260345
+        ],
+        "shifted": [
+          0.9999872715220738,
+          0.999981226935203
+        ],
+        "timing_gain": [
+          -9.678358070974724e-06,
+          6.459908314937479e-07
+        ],
+        "shifted_signs": false,
+        "rms_deg": 0.36478209185262916
+      },
+      "candidate": null,
+      "weak": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "gain": 0.0,
+        "useful": null,
+        "interval": null,
+        "waveform_third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.13953488372093023,
+          "both_correct": 12
+        },
+        "gain": 0.0
+      }
+    }
+  },
+  "KIC_SAP": {
+    "exposures": 50413,
+    "all": {
+      "cycles": 357,
+      "retained_cycles": 338,
+      "longest": 30,
+      "scheduled": 89,
+      "complete": 72,
+      "used": 71,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9997626698104068,
+        "third": 0.9920631642393967,
+        "shape": 0.9901254837769576
+      },
+      "median_error_deg": [
+        0.9737014733113821,
+        5.034114406432758
+      ],
+      "third": {
+        "cos2": 0.9183783212006259,
+        "cos4": 0.7524030630247899,
+        "minority": 0.4647887323943662,
+        "sign_agreement": 0.5774647887323944,
+        "signs": false,
+        "matched": [
+          0.9786224643388056,
+          0.9820132047991151
+        ],
+        "shifted": [
+          0.9743608016556924,
+          0.9813766322860505
+        ],
+        "timing_gain": [
+          0.004261662683113232,
+          0.0006365725130645927
+        ],
+        "shifted_signs": false,
+        "rms_deg": 11.443622835816132
+      },
+      "clock": {
+        "cos2": 0.9557744978223348,
+        "cos4": 0.8706636477165723,
+        "minority": 0.4225352112676056,
+        "sign_agreement": 0.5211267605633803,
+        "signs": false,
+        "matched": [
+          0.9913976202734528,
+          0.9887808763923799
+        ],
+        "shifted": [
+          0.9919196267050215,
+          0.9887868593847271
+        ],
+        "timing_gain": [
+          -0.0005220064315687445,
+          -5.982992347219884e-06
+        ],
+        "shifted_signs": false,
+        "rms_deg": 8.085059680624399
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            0.9788732394366197,
+            0.9788732394366197
+          ],
+          "joint": 0.9577464788732394,
+          "scheduled": 0.7640449438202247,
+          "both_correct": 136
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.04225352112676062,
+        "useful": false,
+        "interval": {
+          "blocks": 11,
+          "joint": [
+            0.9253731343283582,
+            0.9859154929577465
+          ],
+          "gain": [
+            -0.07462686567164178,
+            -0.014084507042253502
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            0.9929577464788732,
+            1.0
+          ],
+          "joint": 0.9929577464788732,
+          "scheduled": 0.7921348314606742,
+          "both_correct": 141
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.007042253521126751
+      }
+    },
+    "strong": {
+      "cycles": 357,
+      "retained_cycles": 338,
+      "longest": 30,
+      "scheduled": 89,
+      "complete": 72,
+      "used": 71,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9997626698104068,
+        "third": 0.9920631642393967,
+        "shape": 0.9901254837769576
+      },
+      "median_error_deg": [
+        0.9737014733113821,
+        5.034114406432758
+      ],
+      "third": {
+        "cos2": 0.9183783212006259,
+        "cos4": 0.7524030630247899,
+        "minority": 0.4647887323943662,
+        "sign_agreement": 0.5774647887323944,
+        "signs": false,
+        "matched": [
+          0.9786224643388056,
+          0.9820132047991151
+        ],
+        "shifted": [
+          0.9743608016556924,
+          0.9813766322860505
+        ],
+        "timing_gain": [
+          0.004261662683113232,
+          0.0006365725130645927
+        ],
+        "shifted_signs": false,
+        "rms_deg": 11.443622835816132
+      },
+      "clock": {
+        "cos2": 0.9557744978223348,
+        "cos4": 0.8706636477165723,
+        "minority": 0.4225352112676056,
+        "sign_agreement": 0.5211267605633803,
+        "signs": false,
+        "matched": [
+          0.9913976202734528,
+          0.9887808763923799
+        ],
+        "shifted": [
+          0.9919196267050215,
+          0.9887868593847271
+        ],
+        "timing_gain": [
+          -0.0005220064315687445,
+          -5.982992347219884e-06
+        ],
+        "shifted_signs": false,
+        "rms_deg": 8.085059680624399
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            0.9788732394366197,
+            0.9788732394366197
+          ],
+          "joint": 0.9577464788732394,
+          "scheduled": 0.7640449438202247,
+          "both_correct": 136
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.04225352112676062,
+        "useful": false,
+        "interval": {
+          "blocks": 11,
+          "joint": [
+            0.9253731343283582,
+            0.9859154929577465
+          ],
+          "gain": [
+            -0.07462686567164178,
+            -0.014084507042253502
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            0.9929577464788732,
+            1.0
+          ],
+          "joint": 0.9929577464788732,
+          "scheduled": 0.7921348314606742,
+          "both_correct": 141
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.007042253521126751
+      }
+    }
+  },
+  "KIC_PDCSAP": {
+    "exposures": 50412,
+    "all": {
+      "cycles": 357,
+      "retained_cycles": 338,
+      "longest": 30,
+      "scheduled": 89,
+      "complete": 72,
+      "used": 71,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9997623070236442,
+        "third": 0.9920632957962948,
+        "shape": 0.9901265972221773
+      },
+      "median_error_deg": [
+        0.9831221252187775,
+        5.075909951229049
+      ],
+      "third": {
+        "cos2": 0.9183044707119434,
+        "cos4": 0.7524986440215558,
+        "minority": 0.4647887323943662,
+        "sign_agreement": 0.5774647887323944,
+        "signs": false,
+        "matched": [
+          0.9786012853600009,
+          0.9820073675117977
+        ],
+        "shifted": [
+          0.9743270639646872,
+          0.9813872064168373
+        ],
+        "timing_gain": [
+          0.004274221395313749,
+          0.0006201610949604364
+        ],
+        "shifted_signs": false,
+        "rms_deg": 11.447779124204242
+      },
+      "clock": {
+        "cos2": 0.9557936807252054,
+        "cos4": 0.8714843977183699,
+        "minority": 0.4225352112676056,
+        "sign_agreement": 0.5352112676056338,
+        "signs": false,
+        "matched": [
+          0.9914543980243957,
+          0.9887860699831212
+        ],
+        "shifted": [
+          0.9919334450291913,
+          0.9887862046171223
+        ],
+        "timing_gain": [
+          -0.00047904700479561857,
+          -1.3463400105884205e-07
+        ],
+        "shifted_signs": false,
+        "rms_deg": 8.072362948783098
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.04929577464788737,
+        "useful": false,
+        "interval": {
+          "blocks": 11,
+          "joint": [
+            0.9041095890410958,
+            0.9857142857142858
+          ],
+          "gain": [
+            -0.09589041095890416,
+            -0.014285714285714235
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            0.9929577464788732,
+            1.0
+          ],
+          "joint": 0.9929577464788732,
+          "scheduled": 0.7921348314606742,
+          "both_correct": 141
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.007042253521126751
+      }
+    },
+    "strong": {
+      "cycles": 357,
+      "retained_cycles": 338,
+      "longest": 30,
+      "scheduled": 89,
+      "complete": 72,
+      "used": 71,
+      "supported": true,
+      "agreement": {
+        "fundamental": 0.9997623070236442,
+        "third": 0.9920632957962948,
+        "shape": 0.9901265972221773
+      },
+      "median_error_deg": [
+        0.9831221252187775,
+        5.075909951229049
+      ],
+      "third": {
+        "cos2": 0.9183044707119434,
+        "cos4": 0.7524986440215558,
+        "minority": 0.4647887323943662,
+        "sign_agreement": 0.5774647887323944,
+        "signs": false,
+        "matched": [
+          0.9786012853600009,
+          0.9820073675117977
+        ],
+        "shifted": [
+          0.9743270639646872,
+          0.9813872064168373
+        ],
+        "timing_gain": [
+          0.004274221395313749,
+          0.0006201610949604364
+        ],
+        "shifted_signs": false,
+        "rms_deg": 11.447779124204242
+      },
+      "clock": {
+        "cos2": 0.9557936807252054,
+        "cos4": 0.8714843977183699,
+        "minority": 0.4225352112676056,
+        "sign_agreement": 0.5352112676056338,
+        "signs": false,
+        "matched": [
+          0.9914543980243957,
+          0.9887860699831212
+        ],
+        "shifted": [
+          0.9919334450291913,
+          0.9887862046171223
+        ],
+        "timing_gain": [
+          -0.00047904700479561857,
+          -1.3463400105884205e-07
+        ],
+        "shifted_signs": false,
+        "rms_deg": 8.072362948783098
+      },
+      "candidate": false,
+      "weak": {
+        "third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.04929577464788737,
+        "useful": false,
+        "interval": {
+          "blocks": 11,
+          "joint": [
+            0.9041095890410958,
+            0.9857142857142858
+          ],
+          "gain": [
+            -0.09589041095890416,
+            -0.014285714285714235
+          ]
+        },
+        "waveform_third": {
+          "arm": [
+            0.9788732394366197,
+            0.971830985915493
+          ],
+          "joint": 0.9507042253521126,
+          "scheduled": 0.7584269662921348,
+          "both_correct": 135
+        },
+        "waveform_clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        }
+      },
+      "large": {
+        "third": {
+          "arm": [
+            0.9929577464788732,
+            1.0
+          ],
+          "joint": 0.9929577464788732,
+          "scheduled": 0.7921348314606742,
+          "both_correct": 141
+        },
+        "clock": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "ideal": {
+          "arm": [
+            1.0,
+            1.0
+          ],
+          "joint": 1.0,
+          "scheduled": 0.797752808988764,
+          "both_correct": 142
+        },
+        "gain": -0.007042253521126751
+      }
+    }
+  }
+}

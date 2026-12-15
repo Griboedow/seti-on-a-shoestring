@@ -1,0 +1,187 @@
+{
+  "doubler_upper": 0.9891556587548678,
+  "doubler_local": 0.9837452776771403,
+  "first_certified": 48,
+  "higher_also_certified": true,
+  "preceding": {
+    "first": 0.9564704180974584,
+    "interior": 0.9899412075954953,
+    "last": 0.9832666022387033,
+    "mean": 0.9890870502581585,
+    "wrap_penalty": 6.8371371783147384e-18,
+    "guarantee": 0.9890870502581585
+  },
+  "threshold": {
+    "first": 0.9565104105867261,
+    "interior": 0.9900065798734479,
+    "last": 0.9833206301582867,
+    "mean": 0.989169452394242,
+    "wrap_penalty": 6.982608182108669e-18,
+    "guarantee": 0.989169452394242
+  },
+  "interior_limit": 0.9928470607822852,
+  "trains": [
+    {
+      "n": 1,
+      "independent_clocks": false,
+      "trains": 262144,
+      "bits": 262144,
+      "passive": 224713,
+      "pooled": 224713,
+      "doubler": 257867,
+      "prediction": {
+        "first": 0.8574752962986936,
+        "interior": null,
+        "last": 0.8574752962986936,
+        "mean": 0.8574752962986936,
+        "wrap_penalty": 1.454710037939306e-19,
+        "guarantee": 0.8574752962986936
+      }
+    },
+    {
+      "n": 2,
+      "independent_clocks": false,
+      "trains": 131072,
+      "bits": 262144,
+      "passive": 224959,
+      "pooled": 236078,
+      "doubler": 257935,
+      "prediction": {
+        "first": 0.9016471987705266,
+        "interior": null,
+        "last": 0.8970483946339658,
+        "mean": 0.8993477967022462,
+        "wrap_penalty": 2.909420075878612e-19,
+        "guarantee": 0.8993477967022462
+      }
+    },
+    {
+      "n": 4,
+      "independent_clocks": false,
+      "trains": 65536,
+      "bits": 262144,
+      "passive": 224785,
+      "pooled": 246720,
+      "doubler": 257965,
+      "prediction": {
+        "first": 0.9331927987311419,
+        "interior": 0.9393323748207589,
+        "last": 0.9471772853990617,
+        "mean": 0.9397587084429304,
+        "wrap_penalty": 5.818840151757224e-19,
+        "guarantee": 0.9397587084429304
+      }
+    },
+    {
+      "n": 8,
+      "independent_clocks": false,
+      "trains": 32768,
+      "bits": 262144,
+      "passive": 225022,
+      "pooled": 253371,
+      "doubler": 257929,
+      "prediction": {
+        "first": 0.9465681425033102,
+        "interior": 0.9701455972629696,
+        "last": 0.9686913128926065,
+        "mean": 0.9670166298717169,
+        "wrap_penalty": 1.1637680303514448e-18,
+        "guarantee": 0.9670166298717169
+      }
+    },
+    {
+      "n": 16,
+      "independent_clocks": false,
+      "trains": 16384,
+      "bits": 262144,
+      "passive": 224875,
+      "pooled": 257221,
+      "doubler": 258026,
+      "prediction": {
+        "first": 0.9526646400772456,
+        "interior": 0.9830525732376554,
+        "last": 0.9779143275457787,
+        "mean": 0.9808321870593875,
+        "wrap_penalty": 2.3275360607028897e-18,
+        "guarantee": 0.9808321870593875
+      }
+    },
+    {
+      "n": 32,
+      "independent_clocks": false,
+      "trains": 8192,
+      "bits": 262144,
+      "passive": 224788,
+      "pooled": 258774,
+      "doubler": 257910,
+      "prediction": {
+        "first": 0.9555653567636772,
+        "interior": 0.9884185713091256,
+        "last": 0.9820305347129887,
+        "mean": 0.987192282210951,
+        "wrap_penalty": 4.655072121405779e-18,
+        "guarantee": 0.987192282210951
+      }
+    },
+    {
+      "n": 64,
+      "independent_clocks": false,
+      "trains": 4096,
+      "bits": 262144,
+      "passive": 224701,
+      "pooled": 259547,
+      "doubler": 258018,
+      "prediction": {
+        "first": 0.9569788404165784,
+        "interior": 0.9907596565194966,
+        "last": 0.9839495800898073,
+        "mean": 0.9901254238236746,
+        "wrap_penalty": 9.310144242811559e-18,
+        "guarantee": 0.9901254238236746
+      }
+    },
+    {
+      "n": 128,
+      "independent_clocks": false,
+      "trains": 2048,
+      "bits": 262144,
+      "passive": 224977,
+      "pooled": 259867,
+      "doubler": 257858,
+      "prediction": {
+        "first": 0.9576763638340022,
+        "interior": 0.9918361772524642,
+        "last": 0.9848724341625504,
+        "mean": 0.9915148994672425,
+        "wrap_penalty": 1.8620288485623118e-17,
+        "guarantee": 0.9915148994672425
+      }
+    },
+    {
+      "n": 256,
+      "independent_clocks": false,
+      "trains": 1024,
+      "bits": 262144,
+      "passive": 224824,
+      "pooled": 260125,
+      "doubler": 257830,
+      "prediction": {
+        "first": 0.9580228209487454,
+        "interior": 0.9923499524390543,
+        "last": 0.9853244602911415,
+        "mean": 0.9921884187529675,
+        "wrap_penalty": 3.7240576971246235e-17,
+        "guarantee": 0.9921884187529675
+      }
+    }
+  ],
+  "broken": {
+    "n": 64,
+    "independent_clocks": true,
+    "trains": 4096,
+    "bits": 262144,
+    "passive": 224993,
+    "pooled": 130767,
+    "doubler": 257881
+  }
+}

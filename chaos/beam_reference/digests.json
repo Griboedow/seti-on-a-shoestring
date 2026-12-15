@@ -1,0 +1,20 @@
+{
+  "raw": {
+    "rec1_004.mat": "f6aff27f267c9265ee9df488a0769a9bca28e5fe2055b39b62dbe4dc210f658f",
+    "rec1_006.mat": "3eeb3d1df7d050aaf3283acf8f3c9ae9050f67971e5f78d8ed9f572e3ff1dec8",
+    "rec1_007.mat": "930d3e7ffc7a1bed1cf72d688b292b64a09ad281198c105a2f8aaf884840af38"
+  },
+  "files": {
+    "design.md": "3b74027d99f7a1dfc9f4bf3d6621cb343ea651a2b22281ceb66fc5aefa22e487",
+    "protocol.md": "7d0bc7a5058a6b850c50686f95a4913dd0bb5a12bd9203df1ae86d3928806b15",
+    "measure.py": "4f00b11f1e1884985a7c722871944d22df774dde5146fa6baa155acb45dc4ba1",
+    "score.py": "edb38b9075228d64bbd67db0166dca740168407cddc060d9d464991ae72fc3fa",
+    "retrieve.py": "67d80a89f09c615a70c367fba0ed986b266e667bb06a1f23d1b25daf4158608b",
+    "revisit.py": "c9ea9853207647c69fcb61f518580d74465c0af5c6ca5bf0c0606030503bcaa4",
+    "amplitude.csv": "35aecc85848912e9d9a217b101da22436d0cae35a12d0e8876c259e3d2c3ba89",
+    "support.csv": "063c3b09b321823aaaec93afe4f1167bf745f3e0251ea517f2eb11e5b138857a",
+    "phase.csv": "a98337c3d0961b2bf8ae3597e24a99713a7219ecc2aaefacd2161dcf2c7f2dee",
+    "revisit.csv": "65471d20478eab4ca1b87a10b85993388a638f51adc6e6d4cc5c6dd45a50e10d",
+    "contrasts.npz": "7ea43c37258266a5b2f86636404bc656f23725e5cb3184ef5b3d81cb30115f88"
+  }
+}

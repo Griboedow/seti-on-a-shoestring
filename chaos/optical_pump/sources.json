@@ -1,0 +1,61 @@
+{
+  "CY": {
+    "name": "CY Aqr",
+    "object": "TIC 422412568",
+    "frequency": 16.383116,
+    "h": 5,
+    "sizes": [
+      1863360,
+      1235520,
+      1131840
+    ],
+    "visits": [
+      "S42",
+      "S56",
+      "S70"
+    ],
+    "urls": [
+      "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0042/0000/0004/2241/2568/tess2021232031932-s0042-0000000422412568-0213-s_lc.fits",
+      "https://archive.stsci.edu/hlsps/tess-spoc/s0056/target/0000/0004/2241/2568/hlsp_tess-spoc_tess_phot_0000000422412568-s0056_tess_v1_lc.fits",
+      "https://archive.stsci.edu/hlsps/tess-spoc/s0070/target/0000/0004/2241/2568/hlsp_tess-spoc_tess_phot_0000000422412568-s0070_tess_v1_lc.fits"
+    ]
+  },
+  "HW": {
+    "name": "HW Vir",
+    "object": "EPIC 228755638",
+    "period": 0.1167194848,
+    "h": 16,
+    "sizes": [
+      10180800
+    ],
+    "visits": [
+      "C102 first",
+      "C102 middle",
+      "C102 last"
+    ],
+    "urls": [
+      "https://stpubdata.s3.amazonaws.com/k2/public/lightcurves/c102/228700000/55000/ktwo228755638-c102_slc.fits"
+    ]
+  },
+  "KIC": {
+    "name": "KIC 10975348",
+    "object": "KIC 10975348",
+    "frequency": 10.231899,
+    "h": 7,
+    "sizes": [
+      5045760,
+      5158080,
+      4705920
+    ],
+    "visits": [
+      "Q14.3",
+      "Q15.3",
+      "Q16.3"
+    ],
+    "urls": [
+      "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0109/010975348/kplr010975348-2012277125453_slc.fits",
+      "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0109/010975348/kplr010975348-2013011073258_slc.fits",
+      "https://stpubdata.s3.amazonaws.com/kepler/public/lightcurves/0109/010975348/kplr010975348-2013098041711_slc.fits"
+    ]
+  }
+}

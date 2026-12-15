@@ -1,0 +1,67 @@
+{
+  "file": "uwl_190408_055757_0.sf",
+  "url": "https://data.csiro.au/dap/ws/v2/collections/39725/downloadfile?fileName=raw/uwl_190408_055757_0.sf",
+  "bytes": 12221297280,
+  "pieces": [
+    {
+      "file": "obs",
+      "start": 0,
+      "length": 25920,
+      "sha256": "aaf9b1871d565aab165c61d20fc14e817de467b1132bd20f41508ca5bf227175"
+    },
+    {
+      "file": "obs",
+      "start": 25920,
+      "length": 266280,
+      "sha256": "0c2c70565eececcc4745a276e810d32e71e9fc9f264a1186b9edeefe6da2afee"
+    },
+    {
+      "file": "obs",
+      "start": 292200,
+      "length": 33554432,
+      "sha256": "a267a944f08ff3938f673ae13b2956cc9cd816fb8ce1f6de69956de8fc813f74"
+    },
+    {
+      "file": "obs",
+      "start": 33846632,
+      "length": 33554432,
+      "sha256": "e19473e50be3292559793890903ebd7a29037bca4d5658d9853bce5782e1620d"
+    },
+    {
+      "file": "obs",
+      "start": 67401064,
+      "length": 33554432,
+      "sha256": "c6d510ccede67a178edd0b3c60489c2f22abefe633007336f903570a55dc2332"
+    },
+    {
+      "file": "obs",
+      "start": 100955496,
+      "length": 33554432,
+      "sha256": "5dc63b3633780f6babe9551bcc9306e9cbdd61262e3cdc7458210c350ca4e645"
+    },
+    {
+      "file": "obs",
+      "start": 134509928,
+      "length": 33554432,
+      "sha256": "e2662b158595af2f85f3c157454644f2276360f97d76fe314851d12e1e4495ec"
+    },
+    {
+      "file": "obs",
+      "start": 168064360,
+      "length": 33554432,
+      "sha256": "a0055fca98c39329060f7b4b75fd37b4f98b22f5b458c75e1a8c5d5f0882afb0"
+    },
+    {
+      "file": "obs",
+      "start": 201618792,
+      "length": 33554432,
+      "sha256": "9f512084428ead2af1c91d7e9b49f6df88d1ea797d1da2a38f370299bbdb5cfe"
+    },
+    {
+      "file": "obs",
+      "start": 235173224,
+      "length": 4734976,
+      "sha256": "c5d8849369e6a3c7e944028aa3d18cf64377c95a197a501c0dfebf771c24b300"
+    }
+  ]
+}

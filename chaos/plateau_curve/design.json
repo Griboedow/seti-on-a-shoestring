@@ -1,0 +1,7 @@
+{
+  "../plateau_link/trains.py": "2d8ca1ede7480b17f8949283039ff7a5192c381ec552aaf1d1c015f290735e98",
+  "../plateau_radio/capture.py": "eef91d69281fec9e67292ecc05276f6a8732a376c20fb86b328742b6b0f2ed93",
+  "../plateau_radio/study.py": "b4078381f554e6d2de316fb63cb6e430872b1f80f9587a642f67525cdd2f65ed",
+  "../spacecraft_gap/archive.py": "6fc1036140dc46a24f9a1c6fcf2a02b16f1ff90a146ad69df0adea44e212b6c7",
+  "protocol.md": "5258d7c4e8bbb78f95203bea3038d9f6d1fcaff44b8f575379bbbd0eb3f2628d"
+}

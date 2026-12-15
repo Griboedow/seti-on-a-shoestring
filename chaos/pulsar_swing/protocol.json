@@ -1,0 +1,10 @@
+{
+  "protocol.md": "682b202da76f576cfe3eb9fb716b15ef07443f418c25946afa44db5a6475d9ae",
+  "reduce.py": "2dfeed66f2e3997b01581b68e12f719a9c5edc3a75d1d8a08675b38209a1e693",
+  "windows.json": "02dfccea74a6327c09a5f9d23068faa3c9c30e3db0a996217176d56941786484",
+  "reference_lock.json": "3f5149785e42599788acb7b6178f647c5c4d0c80e0b456ba3c77a942cdf5a8bc",
+  "../sector_track/tracker.py": "17fe5e159a07e20d8d4ce1a79a94ad3d13cc118f1728a604927fcbdb6e3248c6",
+  "../sector_track/protocol.md": "5fc9cf165d9b75ccaaeb01bf8c155f57b0a42e5660dee44f8385b266723e3bbb",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42"
+}

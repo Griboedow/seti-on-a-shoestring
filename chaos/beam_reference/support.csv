@@ -1,0 +1,4 @@
+record,samples,groups,unused,low_ticks,high_ticks,low_usable,high_usable,sensor_ticks,high_groups,command_groups,sensor_groups,strong,faint,other,high_start_s,high_end_s,early_groups,early_strong,early_median_Hz,late_groups,late_strong,late_median_Hz
+4,1399829,349,3829,36,633,36,633,633,158,158,158,158,0,0,76.4,139.6,32,32,67.441497318,32,32,68.183339866
+6,1806039,451,2039,185,915,161,915,915,228,228,228,76,148,4,89.2,180.4,46,46,67.590634048,46,0,59.879927579
+7,1801941,450,1941,198,902,198,902,902,225,225,225,73,147,5,90,180,45,45,67.72561704,45,0,72.621942936

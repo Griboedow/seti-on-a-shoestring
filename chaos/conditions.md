@@ -45,7 +45,17 @@ On a new [CHIME sightline](chime_grid/README.md) both frequency groups followed 
 
 For a changing direction, a [causal estimate](sector_track/README.md) recovered all 24 of those replays using only earlier angles. On a [larger swing](swing_track/README.md) a slope estimate helped at one time resolution. There is a [fundamental prediction error](sector_bound/README.md) even with noiseless history if curvature can vary. A [short phase table](sector_table/README.md) can also defeat a time-reversal check. Repeat tests on the original samples remain important.
 
+## How long is a clock useful?
+
+An expanding phase can help when each packet needs its own phase and frequency estimate. If the slope persists, a [passive step remains visible on several reads](plateau_link/README.md). Over 48 packets this ordinary readout beats even a decoder of the specified negative doubler with access to later observations under the stated uniform prior. A [fixed observation horizon](plateau_bound/README.md) reduces the sufficient length to 44 or 45 packets depending on allowed timing.
+
+On a [spacecraft carrier](plateau_radio/README.md), longer fits helped at 10 ms and failed at 250 ms. A [frequency derivative fitted only within levels](plateau_curve/README.md) made the ordinary input readable again in two independent time windows of the same pass. Smooth drift alone gives little reason to choose an expanding map.
+
+A [changing polarization angle](pulsar_swing/README.md) can also repeat at the same pulse longitude. Subtracting a [learned stationary contribution](pulsar_dilution/README.md) reduced the simulated change needed for detection on Vela. Even a strong signal in a short pulse leaves little exposure elsewhere.
+
 ## What hardware can change
+
+When a pump phase changes unpredictably, a [simultaneous reference](pump_reference/README.md) can be worth the cost of splitting the observation. It must remain visible through the missing signal read. [X-ray](harmonic_pump/README.md) and [optical](optical_pump/README.md) pulse harmonics can share a timing shift, and a [laboratory force sensor](beam_reference/README.md) can see a strong response harmonic missing from the applied command. Establish which signal actually drives the other before interpreting high phase agreement.
 
 The [pumped resonator](gated_pump/README.md) retained widely separated phases at the same instantaneous input, with gaps on fast sweeps. On a [graphene receiver](readout_tuning/README.md) retuning with input power reduced errors at one symbol rate and increased them at another. [Two continuum targets](continuum_bridge/README.md) showed why leakage and feed orientation matter even at adequate apparent brightness. None of these comparisons isolates chaos as the cause of the gain.
 

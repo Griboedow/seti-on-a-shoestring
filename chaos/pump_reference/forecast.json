@@ -1,0 +1,8 @@
+{
+  "../pump_budget/engine.py": "d2ad6f7a5aabf599688576d62ecccbdff2791815afcb233e1e873488fba0391e",
+  "../pump_budget/summary.json": "36ccd9a1f2d8e95bf028d7a06c1096e656e77a7a74dd7447364f164b6330af3f",
+  "../pump_window/adaptive.py": "0a30d63492d0087edad828fb40b16d0e610b0ec8b535973374d4bb6c9f347188",
+  "../pump_window/dynamics.cl": "bf1134e229cb2ad18f36ae1113f28f1fb1e2e9eabfc34154b742e09c044ffbe3",
+  "../pump_window/physics.py": "ff8b78cc675a8f0552caf7f844f0f105265328b7625280e210501c286434bc6c",
+  "protocol.md": "756c6b3b84d579da96ee709f640630e7f15463a99bac63dcf6c4ed50632f6dec"
+}

@@ -1,0 +1,41 @@
+{
+  "CY": {
+    "file": "hlsp_tess-spoc_tess_phot_0000000422412568-s0070_tess_v1_lc.fits",
+    "sha256": "ee7823774ebb0e0a3327fb31d5a3c61ab81074b41f85b7b9414c36e475677272",
+    "visit": "S70",
+    "bjd0": 2457000.0,
+    "start": 3208.359380135779,
+    "stop": 3233.823439710953,
+    "cycles": 417,
+    "period": 0.061038449584315944,
+    "dt": 0.0023148148148148,
+    "timestamped": 10723,
+    "unflagged": 8209
+  },
+  "HW": {
+    "file": "ktwo228755638-c102_slc.fits",
+    "sha256": "ac297e45088a5fd64b8e7e22a99e809202a9840ad30ec78969c6705adf716456",
+    "visit": "C102 last",
+    "bjd0": 2454833.0,
+    "start": 2798.3413914899998,
+    "stop": 2818.7217763,
+    "cycles": 174,
+    "period": 0.1167194848,
+    "dt": 0.000681119940564,
+    "timestamped": 29820,
+    "unflagged": 28763
+  },
+  "KIC": {
+    "file": "kplr010975348-2013098041711_slc.fits",
+    "sha256": "011f2432aefc94e33146c2d98b2804553da3feb35457aa5e8e6771142b72bc2e",
+    "visit": "Q16.3",
+    "bjd0": 2454833.0,
+    "start": 1526.11299013,
+    "stop": 1557.96945865,
+    "cycles": 325,
+    "period": 0.097733568323925,
+    "dt": 0.000681119940564,
+    "timestamped": 46633,
+    "unflagged": 45427
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "strict": {
+    "direct": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2035,
+          "pulses": 32,
+          "effective": 1313.2040184256732,
+          "max_share": 0.05608532342121138
+        },
+        "causal": {
+          "cells": 930,
+          "pulses": 31,
+          "effective": 614.2219315341559,
+          "max_share": 0.0904075694173575
+        },
+        "matched": {
+          "single": {
+            "cells": 929,
+            "pulses": 31,
+            "effective": 613.8213781895583,
+            "max_share": 0.09044081616025072
+          },
+          "pair": {
+            "cells": 724,
+            "pulses": 30,
+            "effective": 514.9009115678508,
+            "max_share": 0.09252001125256697
+          },
+          "triple": {
+            "cells": 598,
+            "pulses": 28,
+            "effective": 445.7272473926631,
+            "max_share": 0.09353794050009145
+          },
+          "change": {
+            "cells": 722,
+            "pulses": 30,
+            "effective": 513.2889168249283,
+            "max_share": 0.09279102869287224
+          }
+        },
+        "affine_ticks": 733
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1500,
+          "pulses": 32,
+          "effective": 1000.201599007166,
+          "max_share": 0.059321213208700055
+        },
+        "causal": {
+          "cells": 584,
+          "pulses": 25,
+          "effective": 413.4759609923599,
+          "max_share": 0.09496211023303387
+        },
+        "matched": {
+          "single": {
+            "cells": 583,
+            "pulses": 24,
+            "effective": 413.0066191878576,
+            "max_share": 0.09502452948551965
+          },
+          "pair": {
+            "cells": 431,
+            "pulses": 23,
+            "effective": 318.5204279181379,
+            "max_share": 0.10934774895947906
+          },
+          "triple": {
+            "cells": 334,
+            "pulses": 23,
+            "effective": 258.2206641659556,
+            "max_share": 0.12781715456394913
+          },
+          "change": {
+            "cells": 430,
+            "pulses": 23,
+            "effective": 317.9907377038438,
+            "max_share": 0.1094557595755354
+          }
+        },
+        "affine_ticks": 443
+      }
+    },
+    "reverse": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2035,
+          "pulses": 32,
+          "effective": 1313.2040184256732,
+          "max_share": 0.056085323421211364
+        },
+        "causal": {
+          "cells": 935,
+          "pulses": 31,
+          "effective": 642.6124349196367,
+          "max_share": 0.08668322302022365
+        },
+        "matched": {
+          "single": {
+            "cells": 935,
+            "pulses": 31,
+            "effective": 642.6124349196367,
+            "max_share": 0.08668322302022365
+          },
+          "pair": {
+            "cells": 729,
+            "pulses": 31,
+            "effective": 544.5261962090665,
+            "max_share": 0.09719633342346615
+          },
+          "triple": {
+            "cells": 600,
+            "pulses": 30,
+            "effective": 469.9120994877576,
+            "max_share": 0.10295828530849395
+          },
+          "change": {
+            "cells": 727,
+            "pulses": 31,
+            "effective": 543.4230258071098,
+            "max_share": 0.0976649813880132
+          }
+        },
+        "affine_ticks": 749
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1500,
+          "pulses": 32,
+          "effective": 1000.201599007166,
+          "max_share": 0.059321213208700055
+        },
+        "causal": {
+          "cells": 563,
+          "pulses": 25,
+          "effective": 400.6636640437268,
+          "max_share": 0.09332144965071743
+        },
+        "matched": {
+          "single": {
+            "cells": 563,
+            "pulses": 25,
+            "effective": 400.6636640437268,
+            "max_share": 0.09332144965071743
+          },
+          "pair": {
+            "cells": 426,
+            "pulses": 23,
+            "effective": 308.40204330028865,
+            "max_share": 0.10773178523700477
+          },
+          "triple": {
+            "cells": 346,
+            "pulses": 23,
+            "effective": 252.807278556975,
+            "max_share": 0.11412012961900365
+          },
+          "change": {
+            "cells": 426,
+            "pulses": 23,
+            "effective": 308.40204330028865,
+            "max_share": 0.10773178523700477
+          }
+        },
+        "affine_ticks": 440
+      }
+    }
+  },
+  "all": {
+    "direct": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2944,
+          "pulses": 32,
+          "effective": 1637.5190521533518,
+          "max_share": 0.0920889346006469
+        },
+        "causal": {
+          "cells": 2076,
+          "pulses": 32,
+          "effective": 1216.28884572077,
+          "max_share": 0.10316577627428199
+        },
+        "matched": {
+          "single": {
+            "cells": 2075,
+            "pulses": 32,
+            "effective": 1216.1009834819624,
+            "max_share": 0.10317415860516305
+          },
+          "pair": {
+            "cells": 1895,
+            "pulses": 32,
+            "effective": 1086.817918856423,
+            "max_share": 0.11177014667883267
+          },
+          "triple": {
+            "cells": 1780,
+            "pulses": 32,
+            "effective": 1005.5191102821055,
+            "max_share": 0.11796388628023373
+          },
+          "change": {
+            "cells": 1889,
+            "pulses": 32,
+            "effective": 1082.9576634553678,
+            "max_share": 0.11226170102748911
+          }
+        },
+        "affine_ticks": 1769
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1993,
+          "pulses": 32,
+          "effective": 1055.7199867037182,
+          "max_share": 0.10402475579430626
+        },
+        "causal": {
+          "cells": 1192,
+          "pulses": 27,
+          "effective": 680.7454571807597,
+          "max_share": 0.13122208733546853
+        },
+        "matched": {
+          "single": {
+            "cells": 1191,
+            "pulses": 27,
+            "effective": 680.5149548625141,
+            "max_share": 0.13124576273417302
+          },
+          "pair": {
+            "cells": 1064,
+            "pulses": 26,
+            "effective": 597.7429599447182,
+            "max_share": 0.14224422566668948
+          },
+          "triple": {
+            "cells": 987,
+            "pulses": 25,
+            "effective": 547.9017483195582,
+            "max_share": 0.1494917807564541
+          },
+          "change": {
+            "cells": 1061,
+            "pulses": 26,
+            "effective": 596.2820435942243,
+            "max_share": 0.14246480574548254
+          }
+        },
+        "affine_ticks": 933
+      }
+    },
+    "reverse": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2944,
+          "pulses": 32,
+          "effective": 1637.5190521533518,
+          "max_share": 0.0920889346006469
+        },
+        "causal": {
+          "cells": 2039,
+          "pulses": 32,
+          "effective": 1274.1952832548236,
+          "max_share": 0.09876630217231151
+        },
+        "matched": {
+          "single": {
+            "cells": 1989,
+            "pulses": 32,
+            "effective": 1246.6525084903192,
+            "max_share": 0.10075257260538666
+          },
+          "pair": {
+            "cells": 1863,
+            "pulses": 32,
+            "effective": 1135.5995004027243,
+            "max_share": 0.10813225267518319
+          },
+          "triple": {
+            "cells": 1782,
+            "pulses": 32,
+            "effective": 1064.9309468958977,
+            "max_share": 0.11272678996994141
+          },
+          "change": {
+            "cells": 1852,
+            "pulses": 32,
+            "effective": 1126.8618890328307,
+            "max_share": 0.10800893917707427
+          }
+        },
+        "affine_ticks": 1734
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1993,
+          "pulses": 32,
+          "effective": 1055.7199867037182,
+          "max_share": 0.10402475579430626
+        },
+        "causal": {
+          "cells": 1137,
+          "pulses": 27,
+          "effective": 688.3396186338846,
+          "max_share": 0.13943785236543343
+        },
+        "matched": {
+          "single": {
+            "cells": 1123,
+            "pulses": 27,
+            "effective": 679.8705196433685,
+            "max_share": 0.14106583540265655
+          },
+          "pair": {
+            "cells": 1045,
+            "pulses": 25,
+            "effective": 615.1645871494808,
+            "max_share": 0.15181097653206593
+          },
+          "triple": {
+            "cells": 996,
+            "pulses": 25,
+            "effective": 575.1441838205382,
+            "max_share": 0.15984219637350552
+          },
+          "change": {
+            "cells": 1041,
+            "pulses": 25,
+            "effective": 611.9099164562783,
+            "max_share": 0.15284740682432557
+          }
+        },
+        "affine_ticks": 934
+      }
+    }
+  },
+  "bare": {
+    "direct": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2352,
+          "pulses": 32,
+          "effective": 1429.3939095161802,
+          "max_share": 0.055931118619239405
+        },
+        "causal": {
+          "cells": 1258,
+          "pulses": 32,
+          "effective": 817.2139993227947,
+          "max_share": 0.06921202608620043
+        },
+        "matched": {
+          "single": {
+            "cells": 1257,
+            "pulses": 32,
+            "effective": 816.8708533356864,
+            "max_share": 0.06922808351673759
+          },
+          "pair": {
+            "cells": 1067,
+            "pulses": 31,
+            "effective": 737.6691347779346,
+            "max_share": 0.07448587511696357
+          },
+          "triple": {
+            "cells": 948,
+            "pulses": 31,
+            "effective": 675.5211848587898,
+            "max_share": 0.07906435795959953
+          },
+          "change": {
+            "cells": 1061,
+            "pulses": 31,
+            "effective": 733.7957362048949,
+            "max_share": 0.07496944084504586
+          }
+        },
+        "affine_ticks": 1029
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1710,
+          "pulses": 32,
+          "effective": 1078.2080618000177,
+          "max_share": 0.07151855690993333
+        },
+        "causal": {
+          "cells": 881,
+          "pulses": 26,
+          "effective": 571.405225774828,
+          "max_share": 0.10223628775342358
+        },
+        "matched": {
+          "single": {
+            "cells": 880,
+            "pulses": 25,
+            "effective": 571.0348313207982,
+            "max_share": 0.10227325770367056
+          },
+          "pair": {
+            "cells": 726,
+            "pulses": 25,
+            "effective": 497.1579154645394,
+            "max_share": 0.11123191673407219
+          },
+          "triple": {
+            "cells": 624,
+            "pulses": 24,
+            "effective": 439.5307548386581,
+            "max_share": 0.11618182288228107
+          },
+          "change": {
+            "cells": 723,
+            "pulses": 25,
+            "effective": 500.93813597451,
+            "max_share": 0.11234951402414306
+          }
+        },
+        "affine_ticks": 669
+      }
+    },
+    "reverse": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2352,
+          "pulses": 32,
+          "effective": 1429.39390951618,
+          "max_share": 0.055931118619239405
+        },
+        "causal": {
+          "cells": 1279,
+          "pulses": 32,
+          "effective": 846.2351244569103,
+          "max_share": 0.0689021402553593
+        },
+        "matched": {
+          "single": {
+            "cells": 1273,
+            "pulses": 32,
+            "effective": 843.8534957615739,
+            "max_share": 0.06901344875738041
+          },
+          "pair": {
+            "cells": 1075,
+            "pulses": 32,
+            "effective": 766.2709267577851,
+            "max_share": 0.07012678561377035
+          },
+          "triple": {
+            "cells": 949,
+            "pulses": 32,
+            "effective": 693.0400288195589,
+            "max_share": 0.07624203120102976
+          },
+          "change": {
+            "cells": 1071,
+            "pulses": 32,
+            "effective": 765.8149091697917,
+            "max_share": 0.07053346871848729
+          }
+        },
+        "affine_ticks": 1029
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1710,
+          "pulses": 32,
+          "effective": 1078.2080618000173,
+          "max_share": 0.07151855690993333
+        },
+        "causal": {
+          "cells": 832,
+          "pulses": 26,
+          "effective": 570.9755434370561,
+          "max_share": 0.09930949813626172
+        },
+        "matched": {
+          "single": {
+            "cells": 829,
+            "pulses": 26,
+            "effective": 569.200761129537,
+            "max_share": 0.0995086533853981
+          },
+          "pair": {
+            "cells": 706,
+            "pulses": 24,
+            "effective": 499.8165774875156,
+            "max_share": 0.09815700175074381
+          },
+          "triple": {
+            "cells": 620,
+            "pulses": 24,
+            "effective": 445.95751410272874,
+            "max_share": 0.10077871913100024
+          },
+          "change": {
+            "cells": 703,
+            "pulses": 24,
+            "effective": 498.048537460113,
+            "max_share": 0.09882408885664676
+          }
+        },
+        "affine_ticks": 664
+      }
+    }
+  },
+  "primary": {
+    "direct": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2352,
+          "pulses": 32,
+          "effective": 1429.3939095161802,
+          "max_share": 0.055931118619239405
+        },
+        "causal": {
+          "cells": 1258,
+          "pulses": 32,
+          "effective": 817.2139993227947,
+          "max_share": 0.06921202608620043
+        },
+        "matched": {
+          "single": {
+            "cells": 1257,
+            "pulses": 32,
+            "effective": 816.8708533356864,
+            "max_share": 0.06922808351673759
+          },
+          "pair": {
+            "cells": 1067,
+            "pulses": 31,
+            "effective": 737.6691347779346,
+            "max_share": 0.07448587511696357
+          },
+          "triple": {
+            "cells": 948,
+            "pulses": 31,
+            "effective": 675.5211848587898,
+            "max_share": 0.07906435795959953
+          },
+          "change": {
+            "cells": 1061,
+            "pulses": 31,
+            "effective": 733.7957362048949,
+            "max_share": 0.07496944084504586
+          }
+        },
+        "affine_ticks": 1029
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1710,
+          "pulses": 32,
+          "effective": 1078.2080618000177,
+          "max_share": 0.07151855690993333
+        },
+        "causal": {
+          "cells": 881,
+          "pulses": 26,
+          "effective": 571.405225774828,
+          "max_share": 0.10223628775342358
+        },
+        "matched": {
+          "single": {
+            "cells": 880,
+            "pulses": 25,
+            "effective": 571.0348313207982,
+            "max_share": 0.10227325770367056
+          },
+          "pair": {
+            "cells": 726,
+            "pulses": 25,
+            "effective": 497.1579154645394,
+            "max_share": 0.11123191673407219
+          },
+          "triple": {
+            "cells": 624,
+            "pulses": 24,
+            "effective": 439.5307548386581,
+            "max_share": 0.11618182288228107
+          },
+          "change": {
+            "cells": 723,
+            "pulses": 25,
+            "effective": 500.93813597451,
+            "max_share": 0.11234951402414306
+          }
+        },
+        "affine_ticks": 669
+      }
+    },
+    "reverse": {
+      "A": {
+        "eligible": true,
+        "active": {
+          "cells": 2352,
+          "pulses": 32,
+          "effective": 1429.39390951618,
+          "max_share": 0.055931118619239405
+        },
+        "causal": {
+          "cells": 1279,
+          "pulses": 32,
+          "effective": 846.2351244569103,
+          "max_share": 0.0689021402553593
+        },
+        "matched": {
+          "single": {
+            "cells": 1273,
+            "pulses": 32,
+            "effective": 843.8534957615739,
+            "max_share": 0.06901344875738041
+          },
+          "pair": {
+            "cells": 1075,
+            "pulses": 32,
+            "effective": 766.2709267577851,
+            "max_share": 0.07012678561377035
+          },
+          "triple": {
+            "cells": 949,
+            "pulses": 32,
+            "effective": 693.0400288195589,
+            "max_share": 0.07624203120102976
+          },
+          "change": {
+            "cells": 1071,
+            "pulses": 32,
+            "effective": 765.8149091697917,
+            "max_share": 0.07053346871848729
+          }
+        },
+        "affine_ticks": 1029
+      },
+      "B": {
+        "eligible": true,
+        "active": {
+          "cells": 1710,
+          "pulses": 32,
+          "effective": 1078.2080618000173,
+          "max_share": 0.07151855690993333
+        },
+        "causal": {
+          "cells": 832,
+          "pulses": 26,
+          "effective": 570.9755434370561,
+          "max_share": 0.09930949813626172
+        },
+        "matched": {
+          "single": {
+            "cells": 829,
+            "pulses": 26,
+            "effective": 569.200761129537,
+            "max_share": 0.0995086533853981
+          },
+          "pair": {
+            "cells": 706,
+            "pulses": 24,
+            "effective": 499.8165774875156,
+            "max_share": 0.09815700175074381
+          },
+          "triple": {
+            "cells": 620,
+            "pulses": 24,
+            "effective": 445.95751410272874,
+            "max_share": 0.10077871913100024
+          },
+          "change": {
+            "cells": 703,
+            "pulses": 24,
+            "effective": 498.048537460113,
+            "max_share": 0.09882408885664676
+          }
+        },
+        "affine_ticks": 664
+      }
+    }
+  }
+}

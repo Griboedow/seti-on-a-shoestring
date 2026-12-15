@@ -1,0 +1,14 @@
+{
+  "intake.md": "48b321f216370da27134b53f25cf01cf6d54c269e2e01f16672df3b24e26e76f",
+  "acquire.py": "0dd100e0b049dae5aea65ed5b055c3d5e3a4ce0e759c9a7c9c6cd62af57832d8",
+  "../pulsar_swing/archive.py": "d5f861b40b532ecd983898120d3fe2e2cb275004a001f8f3a8127af7c23ab448",
+  "../pulsar_swing/reduce.py": "2dfeed66f2e3997b01581b68e12f719a9c5edc3a75d1d8a08675b38209a1e693",
+  "../pulsar_swing/profiles.npz": "7350ce0e4d51951c99e014cb2dfc87a95a699d74bcc70ebc9bb03e932ba34816",
+  "../pulsar_swing/reference.npz": "a3198bcf097eb3c338d4023f9b5c8b316d7feb08765580b2456a679075b1f8a1",
+  "../pulsar_swing/pilot.json": "9ef99d194ec652b815ade7ffed58a9cfee3fb5ce719e1219e5cc365d3a67725c",
+  "../pulsar_swing/pilot_lock.json": "49a1452b5d47d675c62fe877ca487f0d4d7ce976c9b0927994a0527bbecdbae8",
+  "../pulsar_swing/observation_ranges.json": "a6c8262376dfebd3611676ea2bcbea433655f2fde116313b6aa9876659eea139",
+  "../pulsar_swing/timing_ranges.json": "843eb014a7bc14108782717d1398be6f6f4c74d40dbd6775b932f6d65bad9d84",
+  "../pulsar_swing/protocol.md": "682b202da76f576cfe3eb9fb716b15ef07443f418c25946afa44db5a6475d9ae",
+  "../pulsar_swing/measurements.json": "af307be5fd08a7c62ceeadbbad47506f9da7c75d7c7f73058059a47631306979"
+}

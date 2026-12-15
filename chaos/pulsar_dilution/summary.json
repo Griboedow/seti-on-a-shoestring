@@ -1,0 +1,46 @@
+{
+  "coverage": true,
+  "longitudes": 181,
+  "native": 0,
+  "lead": false,
+  "fractions": [
+    0.1,
+    0.2,
+    0.25,
+    0.3333333333333333,
+    0.4,
+    0.5,
+    0.75
+  ],
+  "centered": [
+    0,
+    0,
+    0,
+    17,
+    24,
+    24,
+    24
+  ],
+  "uncentered": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    24
+  ],
+  "measured_blank": [
+    0,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24
+  ],
+  "sensitivity": false,
+  "controls": true,
+  "alternating": 20,
+  "cycle31": 24
+}

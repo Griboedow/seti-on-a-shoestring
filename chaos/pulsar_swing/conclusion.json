@@ -1,0 +1,23 @@
+{
+  "coverage": true,
+  "repeatability": true,
+  "native": {
+    "longitude": 0,
+    "affine": 0,
+    "static": 0
+  },
+  "replay": {
+    "longitude": 24,
+    "affine": 24,
+    "static": 0
+  },
+  "sensitive": {
+    "longitude": true,
+    "affine": true
+  },
+  "gain": 24,
+  "controls": {
+    "longitude": true,
+    "affine": true
+  }
+}

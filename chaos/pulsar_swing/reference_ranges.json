@@ -1,0 +1,43 @@
+{
+  "file": "uwl_190408_055409_0.sf",
+  "url": "https://data.csiro.au/dap/ws/v2/collections/39725/downloadfile?fileName=raw/uwl_190408_055409_0.sf",
+  "bytes": 12243663360,
+  "pieces": [
+    {
+      "file": "cal",
+      "start": 0,
+      "length": 25920,
+      "sha256": "9c31f76ac5badb7ee0dbe524803365bbe1cdf323f8da8588f295dcb6da3b00ec"
+    },
+    {
+      "file": "cal",
+      "start": 10931844320,
+      "length": 266280,
+      "sha256": "01736dad4be40fd9f5d66c369acef545e1e39d4211e002152b38b09308f2a2ef"
+    },
+    {
+      "file": "cal",
+      "start": 10932110600,
+      "length": 33554432,
+      "sha256": "ea24828fb010e3410991d771b92be3d26ba26ec55ab3470fce82a400e56d1252"
+    },
+    {
+      "file": "cal",
+      "start": 10965665032,
+      "length": 33554432,
+      "sha256": "6be35d06840ba3f65e3e04a21c7eca6a53eab89c73e0a6707a4b98766e4d4221"
+    },
+    {
+      "file": "cal",
+      "start": 10999219464,
+      "length": 33554432,
+      "sha256": "1e3cee1abbf7b3a9b37bba6faff6c73731c40d2c57d7e4c083ea39f4f15867b8"
+    },
+    {
+      "file": "cal",
+      "start": 11032773896,
+      "length": 8388608,
+      "sha256": "38b7d80a905a8914123e1c3ab41e894d73d9eda8f4d978abfc05bfd892812f5d"
+    }
+  ]
+}
