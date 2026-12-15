@@ -1,0 +1,5 @@
+selection,score,angular_rank,n_ctrl,same_angle_ge,n_all,all_angles_ge,any_per_star_ge
+all,1.1191148,1,10,0,600,5,4
+ps1,0.80919071,4,10,0,600,26,10
+vista,1.635655,2,21,0,1260,17,13
+red,1.6700741,1,12,0,720,0,0
