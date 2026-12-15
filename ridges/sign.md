@@ -1,0 +1,7 @@
+# Frequency sign diagnostic before comparison scans
+
+The authors' example code reverses the last index to plot frequency increasing to the right. The headers give negative spacing. We made that reversal before fitting the target scans and [saved the first pass](first_pass.csv) with the signed drift windows from Table 1.
+
+A problem is evident using the target scans alone. MLc3, 4, 5, 6 and 8 move to larger displayed frequencies over successive target scans. MLc7 moves to smaller displayed frequencies. The table gives the opposite signs for these six. Most of the constrained fits sit on the edge of the allowed window. For example, MLc7 moved about −140 Hz in 1,383 s where the paper quotes +0.10 Hz/s. All 48 extracted timestamps and source names match the [2017 scan catalogue](crosscheck.csv) within one second, including both simultaneous pairs.
+
+Before inspecting the comparison scans we therefore add the mirrored sign of **all eight** published drift windows. Keep both sets of results. Choose the physically oriented fit using target-only consistency, checking the independent hit-table orientation if possible. Count both signs, hence 16 paths for the primary comparison calculation. Results from unconnected or weakly constrained tracks do not support any localization inference. No comparison-scan track power was calculated when this note was written. We have checked the value range of each complete data block.

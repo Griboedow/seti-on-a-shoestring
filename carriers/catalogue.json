@@ -1,0 +1,23 @@
+{
+  "tap": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "date_utc": "2026-12-15",
+  "scans_sha256": "9eb581593fc46be4ba4c85b235bed7fa4e5672d5b98318624be5805e581c8fa0",
+  "default": {
+    "sql": "select pl_name,hostname,hip_name,ra,dec,tran_flag,rv_flag,pl_orbper,pl_orbincl,pl_orbeccen,pl_tranmid,pl_orbtper,pl_controv_flag from ps where default_flag=1",
+    "sha256": "50e95091be10b25f7cdc4a869965b49c679c2ef0818e1ba70b91980b1d9a0d12"
+  },
+  "solutions": {
+    "sql": "select pl_name,hostname,hip_name,pl_refname,default_flag,tran_flag,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_tsystemref,pl_orbeccen,pl_orbeccenerr1,pl_orbeccenerr2,pl_orbincl,pl_orbinclerr1,pl_orbinclerr2,pl_orblper,pl_orblpererr1,pl_orblpererr2,pl_orbsmax,pl_orbsmaxerr1,pl_orbsmaxerr2,st_mass,st_masserr1,st_masserr2,pl_bmasse,pl_pubdate,pl_orbtper,pl_orbtpererr1,pl_orbtpererr2 from ps where pl_name in ('55 Cnc e','HD 189733 b','HD 219134 b','HD 219134 c','HD 260655 b','HD 260655 c','HD 97658 b','TOI-2018 b','TOI-2443 b','TOI-260 b','TOI-4527.01')",
+    "sha256": "815f50166456d33d00196f614ee032dde645b5b880ba06de49d6e6f64824fb2a"
+  },
+  "pointings": 692,
+  "default_rows": 6477,
+  "matched_rows": 118,
+  "matched_hosts": 70,
+  "transit_rows": 11,
+  "transit_hosts": 9,
+  "published_orbits": 10,
+  "missing": [
+    "TOI-4527.01"
+  ]
+}
