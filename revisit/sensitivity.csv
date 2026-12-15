@@ -1,0 +1,9 @@
+scale,trials,passed,target_passed,frame
+0.0,456,3,3,sky
+0.25,456,398,404,sky
+0.5,456,445,456,sky
+1.0,456,445,456,sky
+0.0,456,2,2,receiver
+0.25,456,369,373,receiver
+0.5,456,441,453,receiver
+1.0,456,444,456,receiver
