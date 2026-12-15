@@ -1,0 +1,1 @@
+https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Ctic_id%2Cra%2Cdec%2Csy_tmag%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_tranmid%2Cpl_tranmiderr1+from+ps+where+default_flag%3D1+and+pl_name+in+%28%27Kepler-543+b%27%2C%27Kepler-435+b%27%2C%27Kepler-718+b%27%2C%27Kepler-961+b%27%2C%27Kepler-484+b%27%2C%27Kepler-49+b%27%29&format=csv

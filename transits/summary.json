@@ -1,0 +1,43 @@
+{
+  "all_rows": 295187,
+  "rows_with_duration_depth": 69914,
+  "KOIs_with_duration_depth": 779,
+  "rows_clean": 64121,
+  "KOIs_eligible": 277,
+  "stars_eligible": 266,
+  "dispositions": {
+    "CONFIRMED": 234,
+    "CANDIDATE": 27,
+    "FALSE POSITIVE": 16
+  },
+  "rows_eligible": 53651,
+  "train_rows": 26902,
+  "test_rows": 26749,
+  "lengths": {
+    "7": {
+      "n_KOIs": 276,
+      "pairs": 34848
+    },
+    "11": {
+      "n_KOIs": 186,
+      "pairs": 15635
+    },
+    "13": {
+      "n_KOIs": 151,
+      "pairs": 10184
+    },
+    "17": {
+      "n_KOIs": 114,
+      "pairs": 5680
+    },
+    "19": {
+      "n_KOIs": 100,
+      "pairs": 4319
+    }
+  },
+  "shifted_pair_tests": 726934,
+  "selection_sha256": "6ddecc6fa83f4591556e594b6aeda2afaca7290d02e3e468d52967dfaac98ee1",
+  "best_min_r": -0.030938925204607864,
+  "p_phase_family": 0.8834221979918372,
+  "four_positive": 0
+}

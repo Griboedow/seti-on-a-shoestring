@@ -1,0 +1,20 @@
+[
+  {
+    "file": "events.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable3&-out.max=unlimited&-out=KOI%2CN%2Ctn%2CO-C%2Ce_O-C%2CTDV%2Ce_TDV%2CTPV%2Ce_TPV%2COut%2COver&e_TPV=%3E0",
+    "source_time": "Tue, 15 Dec 2026 00:18:59 GMT",
+    "sha256_uncompressed": "3ddf6982e6d05e2aba96bc43ae3020f601c0fed7470f1936a085714e3ca7d656"
+  },
+  {
+    "file": "timing.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable2&-out.max=unlimited&-out=KIC%2CKOI%2CNt%2CPer%2CDur%2CDepth%2CSNR%2CSRatio",
+    "source_time": "Tue, 15 Dec 2026 00:18:59 GMT",
+    "sha256_uncompressed": "324de38789cce7f52d03bd47267b0307a2a817ed8744702335747d4a926423ac"
+  },
+  {
+    "file": "koi.csv.gz",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_pdisposition%2Ckoi_period%2Ckoi_duration%2Ckoi_depth%2Ckoi_impact%2Ckoi_srad%2Ckoi_smass%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+cumulative&format=csv",
+    "source_time": "Tue, 15 Dec 2026 00:19:00 GMT",
+    "sha256_uncompressed": "406594377e14ff28c93eb917fb3e062fbb7f6f858f8019312042005d3e425940"
+  }
+]
