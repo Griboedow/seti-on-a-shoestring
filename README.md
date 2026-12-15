@@ -48,6 +48,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Could dust survive where its temperature matches the excess?](ring/findings.md) | A grey dust ring at the inner edge of stable circumbinary orbits can reproduce the WISE colours. The data allow a wide range of radii and grain properties. |
 | [Was LHS 1817 unusually bright before WISE?](longwave/findings.md) | Spitzer measured 8.22 ± 0.64 mJy at 24 μm in 2008. This is roughly 30% above matched stars and below the 10.69 mJy [constant-ring prediction](ring/predictions.md) after colour correction. |
 | [Did LHS 1817 leave a warm source behind as it moved?](binary/findings.md) | At the old position, SPHEREx measures +0.11 mJy after a local control, against 4.39 mJy predicted for a fixed 582 K source. The large 2010 modulation also failed to recur. |
+| [Does the current spectrum of LHS 1817 match the 2010 dust model?](colour/findings.md) | The broad 4.45–4.98 μm flux was 0.35% above matched stars in SPHEREx DR1. The model predicted 4.27%. The red end of the spectrum rises in both releases. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
@@ -57,7 +58,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 - [Do warm sources switch back to two fixed levels?](switching/protocol.md) We compare 53 infrared outliers with dusty stars and nearby field sources. Earlier infrared colours and power levels must predict later visits.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
-- [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
+- [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual.
 - [A prediction for HD 202410 B](secondary/protocol.md) tests how a persistent source of its 2010 excess would affect the star’s brightness and apparent position at shorter wavelengths.
 
 ## Earlier work
