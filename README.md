@@ -26,6 +26,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
 | [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Can we detect a faint radio line before the catalogue threshold?](eight/findings.md) | No HD 219134 prediction passed. The best stellar frequency had positive contrast on seven of eight dates, then finished below all six comparisons on an extra date. |
+| [Can two Parkes events predict a wider pattern?](southern/comb.md) | Seventeen of 128 predicted frequencies near 3,427 MHz have strong lines. Combining those frequencies reveals a peak in all three reference scans away from Fomalhaut. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
@@ -36,6 +37,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does a planet resume its old transit schedule after a delay?](timing/findings.md) | Kepler-1312 b stood out among 168 planets. Measuring the later events again reduced the apparent 14-minute delay to less than a minute. |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
+| [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
 | [Did optical light change with the infrared in 2010?](redlight/findings.md) | At the predicted phase, 456 red optical measurements give less than 0.3% modulation in both seasons. WISE saw about 5.7%. The closest observations were eight days apart. |
@@ -45,6 +47,9 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
+
+- [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
+- [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/protocol.md) We use the changing flux to isolate its colour and timing from steady starlight.
 
 - [What if the sender corrects for Earth's orbit?](southern/protocol.md) Two frequency windows at Parkes test whether the signal stays fixed at Earth's centre or moves with Fomalhaut.
 - [A wider search for copies of MLc1](trace/design.md) tests predicted frequencies in 17 separate bands of the original observations.
