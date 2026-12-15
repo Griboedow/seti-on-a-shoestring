@@ -1,0 +1,66 @@
+{
+  "field_comparisons": 10240,
+  "field_excess": 13,
+  "field_negative": 0,
+  "pool": 10564,
+  "all": {
+    "n": 549,
+    "old_wise": 355,
+    "quality": 346,
+    "rv": 539,
+    "excess": 3,
+    "inverse": 0,
+    "w3_alone": 7,
+    "w4_alone": 6
+  },
+  "matched": {
+    "n": 538,
+    "old_wise": 355,
+    "quality": 346,
+    "rv": 529,
+    "excess": 3,
+    "inverse": 0,
+    "w3_alone": 7,
+    "w4_alone": 6
+  },
+  "detected": {
+    "n": 506,
+    "old_wise": 329,
+    "quality": 325,
+    "rv": 497,
+    "excess": 3,
+    "inverse": 0,
+    "w3_alone": 7,
+    "w4_alone": 6
+  },
+  "no_rv_cut": {
+    "n": 318,
+    "old_wise": 243,
+    "quality": 318,
+    "rv": 312,
+    "excess": 0,
+    "inverse": 0,
+    "w3_alone": 0,
+    "w4_alone": 1
+  },
+  "primary": {
+    "n": 312,
+    "old_wise": 237,
+    "quality": 312,
+    "rv": 312,
+    "excess": 0,
+    "inverse": 0,
+    "w3_alone": 0,
+    "w4_alone": 1
+  },
+  "common_excess_recovery": {
+    "0.15": 0.028846153846153848,
+    "0.2": 0.10576923076923077,
+    "0.3": 0.6923076923076923,
+    "0.5": 0.9230769230769231
+  },
+  "alternate_counts": {
+    "24": 0,
+    "96": 0
+  }
+}
