@@ -1,0 +1,7 @@
+{
+  "../parkes_count/gates.npz": "981557c21a838dfe8e9e3b63b1b51d27a50c8889f3fa896476975baafe7ba12e",
+  "../parkes_count/template.csv": "76f8659671d050c489a5a2cf16884371784c4bc3eb44bcfa569931aa6a7a7466",
+  "../repeat_sky/J0953_sky.csv": "bc5ed4a937121de52949ae88be50da7611e3e9ea66940a64a87ebc347017dca4",
+  "../repeat_sky/J0953_trials.csv": "08ab798a9975af45a01755854f0e1c25dd74a40ea8ac2636fe25dac5cea22d3b",
+  "protocol.md": "7c8236137018c711d4e365493d4e25178940cf509668d2c811a230d5e85a8f1c"
+}

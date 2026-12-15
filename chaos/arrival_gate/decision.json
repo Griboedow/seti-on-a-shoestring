@@ -1,0 +1,23 @@
+{
+  "arrival": false,
+  "camera": false,
+  "candidate": false,
+  "control_hits": {
+    "column": 0,
+    "coverage": 0,
+    "error": 0,
+    "row": 0,
+    "sky": 0
+  },
+  "detection_depth": 0.01,
+  "distinct": false,
+  "pdc54": 0.00468384176,
+  "pdc55": -0.00598201184,
+  "pdc_rank": 0.563,
+  "preference": false,
+  "preference_depth": null,
+  "sap54": 0.00422954947,
+  "sap55": -0.00582910632,
+  "sap_rank": 0.589,
+  "specific": true
+}

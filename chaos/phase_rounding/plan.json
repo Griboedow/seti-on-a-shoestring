@@ -1,0 +1,8 @@
+{
+  "../hand_reference/model_lock.json": "b019d096084f090fcdf17d541b388c2b9666e3da35bc2b4c62b5efcbca49a473",
+  "compute.py": "6383566d9235868c8341930d354257b143dab0e71c08b01006c13dc8e39b1fd0",
+  "exhaustive.cl": "2ebaa602ca25133543b1ad0563622bbabcee493d30b7b2a7145140a87d0c6bba",
+  "limits.py": "454fb03c4e6b48222e7b7ce55a40b92247ef87bfe7039501141fd858c204d5e1",
+  "protocol.md": "93a260132f5ab694f0fb3d4a3ede39f27cb054495335661570e6897d254a7fb4",
+  "rounding.py": "ed07fa438ed6167c402ca0b229bbaf4c2b70a7b9baed9ba90565c54c7c2cd0cb"
+}

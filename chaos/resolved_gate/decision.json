@@ -1,0 +1,15 @@
+{
+  "bit_grid_depth": 0.02,
+  "candidate": false,
+  "control_hits": {
+    "column": 0,
+    "coverage": 0,
+    "error": 1,
+    "row": 1,
+    "sky": 0
+  },
+  "exact_grid_depth": 0.01,
+  "phase": 19,
+  "sectors_passed": false,
+  "specific": true
+}

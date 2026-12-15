@@ -1,0 +1,5 @@
+method,mjd,bits,certified,passed
+sum,58245,7,0.97959183673469,True
+sum,58298,7,0.96938775510204,True
+opposite,58245,8,0.96938775510204,True
+opposite,58298,8,0.96938775510204,True

@@ -1,0 +1,7 @@
+{
+  "../hand_reference/confirmation.npz": "fc54932f00e7b53d7bdf4e3ffec6026edfc96747d4334342c8432a1d0ccbde86",
+  "../hand_reference/confirmation_layout.csv": "7d10152301d3ac1117c977897b4bd925a5d715e3954a76acd0452ceb31bad13d",
+  "choice_lock.json": "10112c547c709259d7bdacba47534d98ddb1b048ddbb9af57a62f8e4722f4f08",
+  "confirmation.csv": "71e73adaeb533dcee3c2158a84cd09a71d8ac3be9e5bdb300c0c7e90d8701910",
+  "decision.csv": "0408e2d6302262ae4ef27bb8dc03eefbb291e40b3364769bf223a0b95ad61a57"
+}

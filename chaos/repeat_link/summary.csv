@@ -1,0 +1,7 @@
+panel,channel,recovered,false_alarms,useful
+fig2b,difference,32,0,True
+fig2b,receiver,0,0,False
+fig2b,transmitter,32,1,True
+fig3b,difference,32,1,True
+fig3b,receiver,0,0,False
+fig3b,transmitter,0,0,False

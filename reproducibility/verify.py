@@ -81,6 +81,11 @@ def inputs():
         for path in manifests:
             state = json.loads(path.read_bytes())
             hashes = state.get("hashes", state.get("sha256", state))
+            if study == "chaos/hand_reference" and path.name == "acquire_lock.json":
+                # Only files are repository paths. The data section fingerprints
+                # decoded arrays inside the optional Arecibo voltage cache.
+                expect(set(state) == {"files", "data"} and len(state["data"]) == 16, path)
+                hashes = state["files"]
             expect(isinstance(hashes, dict) and hashes, path)
             for name, digest in hashes.items():
                 yield base / name, digest, False

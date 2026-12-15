@@ -1,0 +1,14 @@
+{
+  "acquire_lock.json": "5e9931e5f1a41fc3c004877b7898ef27f2237320cb04a611577fb67d639b9b7f",
+  "confirmation.npz": "fc54932f00e7b53d7bdf4e3ffec6026edfc96747d4334342c8432a1d0ccbde86",
+  "confirmation_accuracy.csv": "70e6cbdc64f8e06947292a9a1c10fad677fb84d1b9734f2e00546107e50861a9",
+  "confirmation_bound.csv": "0f2c628edaadfeebcba7495a9c448f997ad41e9c029a750e5f454e7bcc2c4f9f",
+  "confirmation_layout.csv": "7d10152301d3ac1117c977897b4bd925a5d715e3954a76acd0452ceb31bad13d",
+  "confirmation_outcomes.csv": "ad86fd2a77edb0210079f7d03dc868166942c92eb427d7c4e8e9860141723511",
+  "confirmation_sample.npz": "287646baf82a2e4b61ec35b6399c32c6d9dfc8452d57e33c76ca2cf6d2b91ed7",
+  "confirmation_trials.csv": "5758d7779c78ab98443b3de3dd7e8611ebcee1ec52a7b93f8b971795342bf7b7",
+  "development_lock.json": "7b97b3c9a4427c2de62378c742dc47b5899d9979b7a6e93f141bfe07a57e547d",
+  "model_lock.json": "b019d096084f090fcdf17d541b388c2b9666e3da35bc2b4c62b5efcbca49a473",
+  "ranges.csv": "e966b72a9784627a886ff4a2427360dd952ea18a778733da1dd57187393237f0",
+  "witness.py": "22905530d1973874be1f8b1b1f6f8f7b2f09c0403d61abc8dd9cb59d3954c13a"
+}

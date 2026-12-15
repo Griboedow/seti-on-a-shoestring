@@ -1,0 +1,4 @@
+sector,total,accepted,first_cadence,epoch,words_min,words_max,min_delay,max_delay,max_word_drift
+53,49,42,6551460,6551460,967,1024,0,36.78,0.02
+54,52,50,6663348,6551460,1336,1369,37.09,42.15,0.01
+55,54,52,6780852,6551460,1234,1285,-5.63,36.4,0.02

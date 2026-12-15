@@ -1,0 +1,13 @@
+{
+  "acquire_lock.json": "5e9931e5f1a41fc3c004877b7898ef27f2237320cb04a611577fb67d639b9b7f",
+  "development.npz": "6566ad41dc8fb7ff489a77382ad461b7ec27e0b8be6c3a5c1fde16817c2ce37e",
+  "development_accuracy.csv": "c7e364c71e490111462e0eb0ffbb8b76180393f6873261f1e8b763402ba3d898",
+  "development_bound.csv": "5faccaf08a10b0eba421d867d5d234c3819054d70fc687dc48c7b6a3aaa4978a",
+  "development_layout.csv": "e4fb10b83af0ccccc3f97da62796a61546360b47c30bdfebf7ce9364df55731d",
+  "development_outcomes.csv": "713f1ba07d03fffc606efe76b74b409697c7a0b928765f2c519754e8711dfce8",
+  "development_sample.npz": "186c824db881bfab20a890783a08b026bb19cff58b13e4f61e2749e1996ddc06",
+  "development_trials.csv": "8f333b50952065132e2f9938ef61496628f85cc5bce7a0179069260d23415977",
+  "model_lock.json": "b019d096084f090fcdf17d541b388c2b9666e3da35bc2b4c62b5efcbca49a473",
+  "ranges.csv": "e966b72a9784627a886ff4a2427360dd952ea18a778733da1dd57187393237f0",
+  "witness.py": "22905530d1973874be1f8b1b1f6f8f7b2f09c0403d61abc8dd9cb59d3954c13a"
+}

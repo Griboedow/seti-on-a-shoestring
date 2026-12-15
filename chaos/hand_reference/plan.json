@@ -1,0 +1,8 @@
+{
+  "../band_diversity/inference.py": "5c1e892f2deefafd124d9f58caf8c5b7dc16be1d2b096e39944cac8b369d4b85",
+  "../band_diversity/protocol.md": "a3da737af5be31ab722a4af29ea28893c9c666922cfef20350aab1c081386ca8",
+  "../parallel_reference/reduction.py": "ad903d7885bd66d46ba129e66f2d8a74801dbea1ea8b4b6d73b70e1729060d3e",
+  "../reference_age/agreement.py": "7e125c7eeb91dcfbdfc4fd1d39bfaccb9fd24a64594c44fcae69bf5db9b5f76c",
+  "../reference_age/filters.py": "7b067988df0a7f847c6286ebc304fe4f0222ae731171b19eb8f8038ef0a939d5",
+  "protocol.md": "b7b204d1e59199680c4b9279d0c9b5440a24236817486bab10ee453b99dd1ec4"
+}

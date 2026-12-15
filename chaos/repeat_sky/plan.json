@@ -1,0 +1,17 @@
+{
+  "../maser_phase_control/A_HIP9480.npz": "3bc1b977d9d7c07eeeea6f79c0db2e357d3dfe1fa5f868f87131186fd710f85e",
+  "../maser_phase_control/A_W3.npz": "7a2f24b3f3a49254c23d290b42ea8d9888f6415f159658fe16e807beaf579b32",
+  "../maser_phase_control/B_HIP9480.npz": "68dc76127d228152b3f47b6eccea8b0343f0ac535e965c5d4ce51cf603b61cb1",
+  "../maser_phase_control/B_W3.npz": "757893a83140ded4c9b762856ac9c27a6e082317aa02d3f8e562fb70e4d36f20",
+  "../maser_phase_control/C_HIP9480.npz": "6315d9141cc2d6962b5bad02d62d9a4bda061b2a6903f4c133e10ebc091e1f99",
+  "../maser_phase_control/C_W3.npz": "f888f0177766bfcb6946444bfb4e0b13aa5003ef73312cb84a277e80796bac1e",
+  "../parkes_count/gates.npz": "981557c21a838dfe8e9e3b63b1b51d27a50c8889f3fa896476975baafe7ba12e",
+  "../parkes_count/template.csv": "76f8659671d050c489a5a2cf16884371784c4bc3eb44bcfa569931aa6a7a7466",
+  "../repeat_link/lag.py": "09286867e6cef10eca996bd46ff17db00f7630ea12931b69a94de5280e14c247",
+  "../source_phase/intensity.py": "35bf703b053713a47dcb84c1fd40e37122d8c0b2df5ed3397b91e656a8ddfb6e",
+  "../spin_harmonics/moments.npz": "026d089fd652128fd2b07ca78192604911772931097d2b84c1b001bd60793d1b",
+  "../spin_harmonics/visits.csv": "87fab71c40e427e5d11e91f04f75482042976ee44b2ff82cfb78f3baf5446fca",
+  "phases.py": "be52ec90e47fdb4e535fc0ca5f2723b80f85020271872ffa9050ee6b2fa33db4",
+  "protocol.md": "0a3ff7d39240f0994d8ac6c8f4e27f5dd764a04f0f4f43419b498d3227ff6546",
+  "scan.py": "5b89bf323429ce56942c69c4fefd28363540293f4c7b173fe6e13b3250fbe3bc"
+}

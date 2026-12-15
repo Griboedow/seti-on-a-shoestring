@@ -1,0 +1,13 @@
+{
+  "../resolved_gate/metadata.csv": "3fbe1f5848dc772d88917bf7e340fc4f2307cc4af7188322aa08c35198c7a827",
+  "../resolved_gate/offsets.npz": "c3360af2ce269ccc6ee36638aba09080c8d5dc664ccbab597763dfd44b20252d",
+  "../resolved_gate/timing.csv": "106a3590b2c9b214bd5b8f19953d5708a5de3fc8c67f3ac73fa3b3561b8388da",
+  "../resolved_gate/timing.py": "03b2945c0c0468127448cacf445e188c745a0e1318340c38b1e0183086dd06e9",
+  "../word_clock/later.csv": "2845985c04836a956198a7ca1f6299d371f86b32b6827a6383e96bf58d92ecde",
+  "../word_clock/later.npz": "ab4794bd534e0bdafb2d0f953200236f21c1464b82b149afad0ff9a7f840a261",
+  "../word_clock/selection.csv": "a5a135eee14a821462d1dfbf1beec9827c15b059b3dbb89ef3344c1eef83a5da",
+  "model.py": "5a5022e16f78c8160a6ed13cbe62255447c736312a2088c027d67cf7d20b93ee",
+  "protocol.md": "68d96bd7bc930124e5b3fd3bca0a652001b5dd6bbd1ab8372a204d71c68ca4b5",
+  "source.py": "5fbb533afc98174c995b1f9333157cdb4e3648691a7efa1de022b31a736febaf",
+  "study.py": "1e9238674821d17b80d17e94e6b1b38854c989672f10fd82a604040f4727b562"
+}

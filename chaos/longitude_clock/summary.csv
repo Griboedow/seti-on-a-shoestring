@@ -1,0 +1,15 @@
+condition,bins,input_period,trials,picked_exact,picked_double,any_clock,exact_clock,any_shape,exact_shape
+fitted,4,50,12,0,8,0,0,0,0
+refit,4,50,12,0,3,0,0,0,0
+fitted,16,50,12,12,0,12,12,12,12
+refit,16,50,12,11,0,11,11,11,11
+fitted,16,0,12,0,0,0,0,0,0
+refit,16,0,12,0,0,0,0,0,0
+fresh,16,25,12,12,0,12,12,12,12
+fresh,16,37,12,12,0,12,12,12,12
+fresh,16,50,12,12,0,12,12,12,12
+fresh,16,73,12,12,0,12,12,12,12
+fresh,16,100,12,12,0,12,12,12,12
+fresh,16,127,12,12,0,12,12,12,12
+changing,16,0,12,0,0,0,0,0,0
+different_words,16,50,12,11,0,11,11,0,0

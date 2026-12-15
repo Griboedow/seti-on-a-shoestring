@@ -4,7 +4,7 @@
 
 ## What physical conditions would make the design useful?
 
-[Compare ten possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+[Compare eleven possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
 
 | Requirement | Observable check and limitation |
 |---|---|
@@ -30,7 +30,7 @@ The strongest evidence for different parts of a possible channel occurs in diffe
 | Repeating fast radio bursts | [FRB 121102](repeat_frb/README.md) supplied 1,280 eligible FAST events and five Green Bank bursts with complex voltages. | The early fluence rule and clock failed in 597 later events. A coherent copy at 163.84 µs failed in four further bursts. |
 | Accreting binaries | [18 X-ray systems](accretion/README.md) supplied intensity modulation phase in three bands. Vela X-1 retained its known 8.965-day orbital cycle and relative phase. | No phase-dependent brightness rule transferred across the three epochs. Electric-field phase is unavailable in these data. |
 
-These are different receivers and sensitivity limits. The counts cannot be combined into a population bound. Even a message-free expanding process passes some phase tests. Recovered bits in those studies come only from synthetic additions. The separate radio exposure totals below refer to the stellar intensity surveys.
+A [repeat search on all four classes](repeat_sky/README.md) found a 336 µs delay in three bursts of FRB 20220912A. The first 44 cycles never predicted the next 44 across frequency sets. Smooth random rotations also triggered the original search. The classes have different sensitivity limits and cannot be combined into a population bound. The radio exposure totals below refer to the stellar intensity surveys.
 
 ## Does a natural amplifier or polarization supply a second measurement?
 
@@ -45,6 +45,7 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | [Parkes powers and spin phase](parkes_count/README.md) | The public powers recovered the pulse order across both files. A separate local baseline removed most of a displaced-window correlation. | The original background check failed. Even the widest simulated phase steps recovered only 9% of complete seven-bit words. |
 | [Fewer clean pilots](pilot_budget/README.md) | With 12 rather than 24 pilots per 32 events, the number of usable sign decisions rose from 278 to 734 on the later records. | Accuracy fell from 75.2% to 67.7%. A [pilot-free comparison](differential_tail/README.md) reached only 57.0% on 1,094 transitions. |
 | [Eight bands on the same pulses](band_diversity/README.md) | At twelve pilots, sign recovery rose from 480/740 to 608/740. | Both dates failed the sign rule. A common shift of prompt and tail cancels. [Path separation](path_geometry/README.md) could span several AU. |
+| [Two circular polarizations](hand_reference/README.md) | With unknown phase origins, [seven bits per angle](phase_rounding/README.md) and full magnitudes preserved 191/196 decisions on new pulses. | The search for opposite rotations missed even full simulated switches. |
 | [Magnitude of the phase](phase_magnitude/README.md) | A map can have perfectly random signs and still predict the next sign from the current angle. | Even [six pulses per state](phase_repeats/README.md) failed to recover the injected two-step relation in measured data. |
 | [Polarization of two W3 lines](line_polarization/README.md) | A [half-symbol correction](clock_phase/README.md) found all 128 strong simulated clocks, up from 51 on the same trials. | None of four fresh 2017 stretches confirmed switching. Even a receiver fault could reproduce the signal. |
 | [Angle between the two lines](polarization_angle/README.md) | A simultaneous dot product rejects an arbitrary shared unitary rotation. Averaging eight vectors first recovered 64/64 strong simulated map clocks. | No transfer in six later files. A fault at one frequency exactly imitates the proposed one-line switch. |
@@ -72,6 +73,7 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | Learn the next intensity from clean pilots | On a [recorded chaotic laser](reference_prediction/README.md) a simulated shutter needed 7.3–7.7% attenuation for 10% bit error, versus 27% with linear prediction. | A known waveform needed only 2.5%. The nonlinear advantage did not repeat on five Kepler stars. |
 | Keep a shutter open for half of every integration | Six alternating choices on a [recorded laser](sample_gate/README.md) gave 97–99% accuracy on simulated bits. Six equal choices gave 50%. | [Beta Pictoris](gate_stars/README.md) missed a repeat in later sections. The [MV Lyrae clock](mv_gate/README.md) changed phase across visits and only 2/24 strong injected clocks passed. |
 | Recognize a change of bit across a word boundary | Including transitions between adjacent words recovered [24/24 simulated Kepler clocks](word_clock/README.md) on MV Lyrae. | Only 1/24 transferred through the same test on later TESS records. No observed clock repeated. The [ultraviolet experiment](uv_gate/README.md) also lacked a stable best exposure. |
+| Resolve the two halves of each frame | [Shorter TESS integrations](resolved_gate/README.md) recovered 24/24 matched simulations. | [Barycentric timing](arrival_gate/README.md) recovered 36/36 simulated 2% signals but favored the correct clock in 24. No stable observed phase. |
 | Wait until the next sample looks predictable | [241 TESS stars](state_slots/README.md) supported three comparisons. The local predictor gained a median 1.14% over using all times in later visits. | A linear predictor usually beat it on the same slots. Extra receiver noise of 5% of the calibration scatter halved slot agreement in simulations. |
 | [Limit each timing choice to one frame](paired_slots/README.md) | Checking both possible positions gave 1.90% bit error at 3% simulated attenuation. | Fixed timing gave 1.39% error. No adaptive method repeated a 20% gain near threshold on 32 stars or the laser. |
 | Require changes at learned boundaries in a moving echo | A [boundary check](echo_edges/README.md) rejected all four smooth imitations and kept 76/96 chaotic trials at 40% amplitude. | Random references worked as well. A deterministic counter passed 16/96 times without an external message. |

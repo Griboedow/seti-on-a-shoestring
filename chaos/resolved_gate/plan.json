@@ -1,0 +1,16 @@
+{
+  "../word_clock/../mv_gate/window.py": "903e27642d4b1358e7243bd18f7e56040c8aee1c17b685f44f9ca08b01c30eae",
+  "../word_clock/choice_lock.json": "4e8eee5b41c6335c069ee018b47ddae30ddb97026207da51d000432a644423f5",
+  "../word_clock/early.csv": "39c52dda5954cd0c0f04804992d5c7bde8225d0c0f64b24cb4c81300b3b52858",
+  "../word_clock/early.npz": "47cf06aa0a92e04a0b08696954cfe581ecfba75aec761aa7838dd203db46c5c8",
+  "../word_clock/fast.py": "3a9151c6d8418ad0b6bc61f7b383236728a4f76d1c687306c298a5053448080d",
+  "../word_clock/later.csv": "2845985c04836a956198a7ca1f6299d371f86b32b6827a6383e96bf58d92ecde",
+  "../word_clock/later.npz": "ab4794bd534e0bdafb2d0f953200236f21c1464b82b149afad0ff9a7f840a261",
+  "../word_clock/results_lock.json": "f90025ac14ae968c0a4fde89b44b55ac41536b121c663adf49440a4dc8de7589",
+  "../word_clock/selection.csv": "a5a135eee14a821462d1dfbf1beec9827c15b059b3dbb89ef3344c1eef83a5da",
+  "../word_clock/validation.csv": "4c7f5532a4c3fe9460b68837fb30f1660fe32c5473bf7c6ae35b6b78542bed73",
+  "protocol.md": "16bfb81abd365c17730a4652573ee6f80de93a40b6fa065fcba3690123b7ff55",
+  "scan.py": "ac006ab4764d8ed982d58cd09d29c6b6e51fcc6fa1986e564d754e4c7359a568",
+  "source.py": "8602abd1fbf9226b87514a718dd3afee78edb6ddd483da8045e8988f851e984c",
+  "study.py": "f506c68ff89ed098fad89c9adfbebaba1961340efba9284dd83feac79861d36c"
+}

@@ -1,0 +1,7 @@
+{
+  "../hand_reference/development.npz": "6566ad41dc8fb7ff489a77382ad461b7ec27e0b8be6c3a5c1fde16817c2ce37e",
+  "../hand_reference/development_layout.csv": "e4fb10b83af0ccccc3f97da62796a61546360b47c30bdfebf7ce9364df55731d",
+  "development.csv": "e664be0569dc7af2d7a0184f4efed46e8e685c5e14115a5d5fec5a0ba8f78231",
+  "plan.json": "c716def5773d5e6f56fe83fa055d5a68805b04988e97afaaad17099f6b549798",
+  "selection.json": "fd595e63b3546d222064956e3da61cbaafc9c625081edf290fe4f6365cb4f530"
+}
