@@ -1,0 +1,7 @@
+{
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42",
+  "../chime_grid/audit.py": "c4113415276f3e7fcad91dbed9b9b27327131eb67dda0e6a2f16da7c589047d9",
+  "acquire.py": "a075599ff87ee8c95c0ae5a0254960e54fa59a847cceeb6aae740af8bf47d662",
+  "forecast.json": "f25e53021eda03a288e506d6fe3660de16a68186ba132026b5e73d441bb465c3",
+  "window.py": "d736f2cc968ab31aa2557234e8fbbb85c38e90c6a1e21d1bd04a68bd292ced33"
+}

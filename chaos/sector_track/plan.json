@@ -1,0 +1,12 @@
+{
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42",
+  "../chime_grid/masks.json": "35ab82a453d0297ce20a2752c658f63d14d8cf8734cdf2fffc49a81ff4adee90",
+  "../chime_grid/profiles.npz": "6f7176526f6b4ca190bff8269a84146524be9916099d9ae2a6b8f354bd5acff4",
+  "../chime_grid/search.py": "8c5b3ff5009988fe214cdfc5d54816f7a5aea96dad8f43d224663a10bffe1257",
+  "../sector_bound/README.md": "a5b0513518c2d8f269148eb13e610170c0bd6fba6f7ee315e8fa4794bb744c44",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "../swing_track/protocol.md": "53aca3ad06ff720910704a3bb887b12c675dba77d0dc607ad9b498699854fa71",
+  "../swing_track/retrieve.py": "81fec66379551c23cf951780b45a9db9b0e57d6d711bc0368f295577ef31c6d0",
+  "../swing_track/source.json": "701137e26dc8d801835bebf438b097117fd2cecf2410286f3f063871b1ea64fb",
+  "protocol.md": "5fc9cf165d9b75ccaaeb01bf8c155f57b0a42e5660dee44f8385b266723e3bbb"
+}

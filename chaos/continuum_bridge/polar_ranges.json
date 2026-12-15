@@ -1,0 +1,26 @@
+[
+  {
+    "name": "header1.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 0,
+    "length": 46080,
+    "total": 1937813760,
+    "sha256": "d7d398f8dde1c008ac13292995a068d4727adaa3ac759cac0541a4601920dc99"
+  },
+  {
+    "name": "polar_000.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1250249680,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "413060442fc15a1a9151b5c32df9801da8c93c854cce3e8838718aa511e70caa"
+  },
+  {
+    "name": "polar_016.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1264430800,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "80eb1379e70621abb6e21b6ae0d029526b6213e647e0cbd9243544427512dbb1"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42",
+  "../bright_grid/lock.py": "339e2cc8f56fa1ceb6563e91d934cc95bab0a97ac56d26cd4a5eec19549a7cea",
+  "../chime_grid/masks.json": "35ab82a453d0297ce20a2752c658f63d14d8cf8734cdf2fffc49a81ff4adee90",
+  "../chime_grid/profiles.npz": "6f7176526f6b4ca190bff8269a84146524be9916099d9ae2a6b8f354bd5acff4",
+  "../sector_track/tracker.py": "17fe5e159a07e20d8d4ce1a79a94ad3d13cc118f1728a604927fcbdb6e3248c6",
+  "protocol.md": "a0c3558126420a687967598a43d52b08cc3ae699adfae787563eab9431476fff",
+  "study.py": "c7e313b28c555af51305518b4e9f3e54d6edb07dbd0919b98ea8d0f77cfeb43f"
+}

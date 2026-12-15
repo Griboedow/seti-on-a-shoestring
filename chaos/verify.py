@@ -157,7 +157,9 @@ def main():
                    "slope_pulsar", "kick_reference", "kick_sky", "missing_phase",
                    "phase_winding", "pump_kick", "pump_window", "spacecraft_gap",
                    "gap_clock", "gap_bridge", "maser_gap", "maser_bridge",
-                   "pump_bound", "pump_budget", "chime_grid"))
+                   "pump_bound", "pump_budget", "chime_grid", "continuum_bridge",
+                   "gated_pump", "readout_tuning", "sector_bound", "swing_track",
+                   "sector_track", "sector_table"))
     suites.append(("gate_stars", ["pulsations.py"]))
     suites.append(("qcl_bits", ["check_fusion.py"]))
     for folder, args in suites:

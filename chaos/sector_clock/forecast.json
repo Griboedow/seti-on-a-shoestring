@@ -1,0 +1,11 @@
+{
+  "../chime_grid/profiles.npz": "6f7176526f6b4ca190bff8269a84146524be9916099d9ae2a6b8f354bd5acff4",
+  "../chime_grid/reduction.py": "e9e3ebf4064e92afef109d57bbb4f751104815aa22931368d21622ed3ce94ad2",
+  "../chime_grid/retrieve.py": "bfc8b9001f61f4a126ba0a37e33fc6cb78470a26573fb0902ac58d055a36e6a5",
+  "../chime_grid/selection.md": "bbded215d3e49105d3a03bf5ce1ca1f411b8067cb2f7556041bb550945999440",
+  "../sector_reference/angles.py": "60165f5a39de5d2618a9fe30e026951b611b544c1a7d35b86bc5fb5db3d3be3b",
+  "../sector_track/implementation.json": "e959537cb9923688980c2e12d9f8eaecbd47683dd314e8644ec861631c71d9ad",
+  "../sector_track/tracker.py": "17fe5e159a07e20d8d4ce1a79a94ad3d13cc118f1728a604927fcbdb6e3248c6",
+  "../swing_track/profiles.npz": "6c982cfc56986e2f83349b5f31530de2fb143926d713a58679eacced77aaf71b",
+  "protocol.md": "5c1e0b57a181ca11519ef5901fc271e8a3b20db4e05eb068c5cde55d2d50f083"
+}

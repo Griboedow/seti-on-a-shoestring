@@ -1,0 +1,10 @@
+{
+  "protocol.md": "bddfcec334599f601700d4f9778745a1c6cacc2ccbd09092573d3ee02956192d",
+  "acquire.py": "02f9ecf6425e9d137a5a993b262c696c05a4498b2446f030de5a8248fcaeb83c",
+  "../maser_gap/archive.py": "f3a79a562bb39f4503b702262a00432ab05c48bf01ba3afc883d5d02d675a1fd",
+  "../gap_bridge/protocol.md": "42d34d8f4d707e16eb6bb1cf389ed658b0ad8abfcbb790d27d712607ebacf8da",
+  "../gap_bridge/receiver.py": "68ed5549dfe4f8f0ae36f60658643157ae0b77ce9f83d182972e9519676b928e",
+  "../gap_bridge/experiment.py": "331ca2a0183287e577ec40bcd0c6874dd3b504860e5d2ea464549baf416ea52f",
+  "../gap_clock/signals.py": "e0fb29c61bbe95c176685e8750fbd15710fb929f19a124af40dca34578d980ea",
+  "../gap_clock/pump.npz": "cfa89b3f54240781be8d4fd6f0389169bf0ed5e20d92c6f247ba5e0752df312c"
+}

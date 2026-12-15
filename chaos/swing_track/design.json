@@ -1,0 +1,9 @@
+{
+  "../bright_grid/exposure.py": "331f830b6c35ecbbdf84ec84f650e13ee771ea3a4e012164bbf700a11d727d42",
+  "../chime_grid/audit.py": "c4113415276f3e7fcad91dbed9b9b27327131eb67dda0e6a2f16da7c589047d9",
+  "../sector_track/plan.json": "d22356dadabd6425367d3110fb9955bff5057d8b62376181f7f2743ec7ed54e6",
+  "protocol.md": "53aca3ad06ff720910704a3bb887b12c675dba77d0dc607ad9b498699854fa71",
+  "reconstruct.py": "5e4923b5a0993f31965b16288bc3cb4d529babb6d72f310e064be02224a0b4b5",
+  "retrieve.py": "81fec66379551c23cf951780b45a9db9b0e57d6d711bc0368f295577ef31c6d0",
+  "source.json": "701137e26dc8d801835bebf438b097117fd2cecf2410286f3f063871b1ea64fb"
+}

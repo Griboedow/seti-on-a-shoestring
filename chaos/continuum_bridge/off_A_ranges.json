@@ -1,0 +1,74 @@
+[
+  {
+    "name": "header1.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 0,
+    "length": 46080,
+    "total": 1937813760,
+    "sha256": "d7d398f8dde1c008ac13292995a068d4727adaa3ac759cac0541a4601920dc99"
+  },
+  {
+    "name": "off_A_000.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1369902880,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "dd100c4f3effcf1748cf405db0560d2387157c332564a269fe058781c5003eb6"
+  },
+  {
+    "name": "off_A_016.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1384084000,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "f954a5b1767057b942ee875fb7c59d24f62bc1b45519db7e778da2bd92a2c5b5"
+  },
+  {
+    "name": "off_A_032.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1398265120,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "8cb8ebd8f5b4df5bc1297c9bd3e154f4f817568718654823ff5616676bffd7f6"
+  },
+  {
+    "name": "off_A_048.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1412446240,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "c017be0651e754bb150e19b08315dd70b99a6400696621a1ec27b3bb7d44699f"
+  },
+  {
+    "name": "off_A_064.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1426627360,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "85717281b45714d67cfa70c04a38f3b8dbe635bd105ab157ff7eef6ad066f3b4"
+  },
+  {
+    "name": "off_A_080.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1440808480,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "606c1a3a592b246ccda87ed4b44303794fa5d04a4616b2ed8af34ece0346f57f"
+  },
+  {
+    "name": "off_A_096.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1454989600,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "223eda5f68851a95ec9c611642b6ace379a923e50beaac336fe182f53784e07b"
+  },
+  {
+    "name": "off_A_112.bin",
+    "url": "https://archive.jive.nl/exp/EA035C_060607/fits/ea035c_1_1.IDI1",
+    "start": 1469170720,
+    "length": 14181120,
+    "total": 1937813760,
+    "sha256": "796e7107b6799da82baf74ce49a0736cd6523aa874f1f9ec4140763c2037525c"
+  }
+]

@@ -1,0 +1,7 @@
+# Does the fast result recur within the plotted record?
+
+This diagnostic follows the failed joint [prediction](protocol.md). At 0.33 ms the pooled nearest-marker measurement gave 0.34 V on versus 0.03 V off. The central 0.21 V passed continuously with pumping. Each fast trace has 11 visible gate reversals and some large gaps. A pooled nearest point can come from a different sweep on either side. The [paper](https://arxiv.org/pdf/1901.07764#page=3) discusses the loop shape, without a per-sweep separation count.
+
+Before splitting the measurements, predict at least six of the ten central voltage bins (−0.045 to +0.045 V in steps of 0.01 V) pass the same π/2 criterion in at least four of five successive pairs of visible opposite legs with the pump on, and none do without it. Use complete markers and the existing 0.04 V nearest-coordinate rule and direction assignments. Take consecutive legs from the first observed reversal to the third, third to fifth and so on through the eleventh. Exclude reversal points and the outer fragments. Require actual support on both legs. Count any missing bin against recurrence. Report coverage separately.
+
+This reuses the known drawing and defines no independent sample or causal replication. A pair of consecutive legs is a geometric unit in the plot, without verified hardware timestamps. Preserve the outcome of the original prediction regardless of this check.

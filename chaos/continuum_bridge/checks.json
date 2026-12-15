@@ -1,0 +1,11 @@
+{
+  "pilot_qualified": true,
+  "exposure": true,
+  "raw_exposure": false,
+  "leakage": true,
+  "rotation": false,
+  "qualified": false,
+  "native": 0,
+  "comparison": 0,
+  "sky_lead": false
+}
