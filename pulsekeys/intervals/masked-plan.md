@@ -1,0 +1,9 @@
+# Can an extra pulse train predict all four measurement windows?
+
+This second diagnostic follows the [cross-time check](followup.md). The two pre-pulse fits predicted the opposite halves of the post-pulse contrast with correlations 0.12 and 0.70. Joined, the residual variance increased by 10.8% even though the interval score fell sharply. That subtraction alone is inconclusive.
+
+A separate fold of the off-pulse samples found a narrow train near 2.19747 Hz. This suggests a different check within the same recording. Before fitting the masked series, fix the procedure below. The source and frequency region were selected from these observations. The omitted windows are held out of the fit only. This is diagnostic evidence, not an independent experiment.
+
+1. Keep the same first 832 rotations. Exclude all samples outside the archive off-pulse mask. Also exclude all four 32-bin test windows plus 16 bins on each side. Remove the mean of the remaining bins within each rotation.
+2. Fit one periodic waveform to the remaining bins with no per-window adjustment. Choose a frequency from the 201-point grid within ±0.0005 Hz of 1/0.455060 s. Maximize the sum of squared Fourier projections at the first 16 harmonics, advancing phase across rotations using each trial frequency. Use the center frequency for the small within-rotation offsets in this grid search. Fit the final waveform by least squares at the selected frequency with 32 sine and cosine harmonics. Remove a per-rotation constant from the training basis just as for intensity.
+3. Predict the two withheld gate differences by integrating the common waveform over each of their native bins. Report correlation, variance removed, and the original 2/5 test on each prediction and its residual. Check both time halves. Compare with a waveform displaced by half a period. No change to detection criteria or reclassification of the primary screen.
