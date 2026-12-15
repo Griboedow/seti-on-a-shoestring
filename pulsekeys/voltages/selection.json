@@ -1,0 +1,21 @@
+{
+  "query": "https://seti.berkeley.edu/opendata/api/query-files?target=&file-types=baseband+data&freq-start=1050&freq-end=1500&limit=30000",
+  "entries": 10000,
+  "snapshot_sha256": "20ab94d56dda647b98f24912f4ae701952d3175e68c51744c72ccecb93e7d4ac",
+  "eligible_stars": 26,
+  "scans": 104,
+  "insufficient_on_off_counts": {
+    "HIP57866": [
+      1,
+      0
+    ],
+    "HIP69824": [
+      2,
+      1
+    ],
+    "HIP74190": [
+      2,
+      1
+    ]
+  }
+}

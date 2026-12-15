@@ -1,0 +1,67 @@
+{
+  "sources": 191,
+  "excluded": 1,
+  "rotations": 198144,
+  "rotation_span_s": 130140.49279785156,
+  "validation_frames_per_gate": 587264,
+  "mean_match_on_off": [
+    0.5004609799770962,
+    0.5002075296328404
+  ],
+  "median_match_on_off": [
+    0.49972098214285715,
+    0.5008370535714286
+  ],
+  "slots": {
+    "1": 25,
+    "2": 65,
+    "4": 101
+  },
+  "positive_scores_on_off": [
+    91,
+    98
+  ],
+  "raw_p_below_005_on_off": [
+    12,
+    14
+  ],
+  "passes": 0,
+  "strongest": {
+    "name": "J1910+0728",
+    "rotations": 1024,
+    "slot_bins": 4,
+    "offset_bins": 8,
+    "slot_us": 1271.1845338344574,
+    "test_frames": 1536,
+    "training_score": 1.7564082984933274,
+    "match_on": 0.5201822916666666,
+    "match_off": 0.5013020833333334,
+    "first_contrast": 0.04635416666666667,
+    "second_contrast": 0.0734375,
+    "score_on": 2.9247792676634057,
+    "score_off": 0.7823379900636289,
+    "p_on": 0.0010223388671875,
+    "p_off": 0.22161865234375,
+    "adjusted": 0.1952667236328125,
+    "passed": 0
+  },
+  "population_on_off": {
+    "z": [
+      -0.6214223789722141,
+      0.9410343665058346
+    ],
+    "p": [
+      0.732330322265625,
+      0.1717071533203125
+    ],
+    "leave_one_min": [
+      -0.8352413444769112,
+      0.7551026681996416
+    ],
+    "leave_one_max": [
+      -0.4447529571621716,
+      1.1626160230298297
+    ]
+  },
+  "population_flag": false
+}

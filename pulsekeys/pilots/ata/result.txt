@@ -1,0 +1,20 @@
+Match percent by offset       0       1       2       3       4       5
+pure code               49.826  49.479 100.000  50.104  50.990  49.479     4032/4032 at offset 2
+pure control            49.802  50.397  49.578  50.755  50.964  50.729     1999/4032 at offset 2
+archive beam 0          49.033  49.702  49.851  50.625  49.870  49.714     2010/4032 at offset 2
+archive beam 1          50.149  50.000  48.785  49.792  50.938  50.130     1967/4032 at offset 2
+beam 0 + control 0.10   49.008  49.802  50.372  49.714  49.792  49.531     2031/4032 at offset 2
+  First 96 channels chose 2. Last 96 channels: 50.149%
+beam 0 + code 0.10      48.735  49.876  51.364  49.557  50.599  49.401     2071/4032 at offset 2
+  First 96 channels chose 2. Last 96 channels: 52.282%
+beam 0 + control 0.25   50.050  49.777  48.884  47.995  50.938  50.026     1971/4032 at offset 2
+  First 96 channels chose 4. Last 96 channels: 50.365%
+beam 0 + code 0.25      49.231  49.950  56.696  50.208  49.844  50.286     2286/4032 at offset 2
+  First 96 channels chose 2. Last 96 channels: 56.498%
+beam 0 + control 0.50   49.405  49.256  49.777  49.167  50.026  51.667     2007/4032 at offset 2
+  First 96 channels chose 2. Last 96 channels: 48.859%
+beam 0 + code 0.50      50.322  49.603  67.907  50.026  51.927  50.391     2738/4032 at offset 2
+  First 96 channels chose 2. Last 96 channels: 68.403%
+Repeated trials with injected power 0.25 of the original power
+control: alignment found 12/48, mean held-out match 49.892%, SD 0.908 pp, known offset 50.017%
+code: alignment found 48/48, mean held-out match 56.782%, SD 0.995 pp, known offset 56.782%
