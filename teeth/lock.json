@@ -1,0 +1,15 @@
+{
+  "protocol.md": "76716fc6dd4537079ad52d3cb722d535cb5f6e0c1eab2ea0fe61a2444d355d69",
+  "spectrum.py": "ee16153110fcc3eef2d98f641487fc1b3d9020f2b3094a75fd45d746f6042980",
+  "search.py": "16457bc6c169c453cb9c857c37baf24b8b637856e531b820f1b228466c2ab830",
+  "predictions.csv": "a3715ea8b23d662dbfd3170542d70e680bb72983bd04941de6748047203dbc96",
+  "../doppler/manifest.csv": "42bce3bdf0d329ac07d80d5aaf521da94623f7130732129aa013569854d837cd",
+  "../doppler/stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+  "../doppler/test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+  "../doppler/orbits.csv": "09a68e0dccb1a0071b377aa3d99de0fea4d1d9f4c28b890abe9421217f647da3",
+  "../doppler/selection.csv": "ab65cfbf795fb7ca0d7ae608f8246644c89a90a0326b1cdc32acd1ae0b8d2eb1",
+  "../doppler/refined.py": "de9fe4273c822a5432c39bae06ab7a00da746310e311ebf36c45691b2a7af3c1",
+  "../doppler/inject.py": "27d1f8e278b3fb01a91d5ad4544c8aa2fc92b521316cbc46f6f3c4e884c64ec8",
+  "../doppler/../ellipses/velocity.py": "a69c4e29ae212b51b31bac4b02fd4ab5010f065a8ced4a0e7b84636bb129cbb9",
+  "../doppler/refined.md": "ec817fdd0dfca3eb3584d99851a6f1dab9ad0850aca28ef636d726132cd60178"
+}
