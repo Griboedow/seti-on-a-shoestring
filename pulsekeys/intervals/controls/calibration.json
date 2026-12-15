@@ -1,0 +1,423 @@
+{
+  "rotations": 640,
+  "series_per_case": 2048,
+  "independent_series": 10240,
+  "amplitude": 1.5,
+  "untied_reference": [
+    {
+      "cutoff": 0.01,
+      "ideal_hit_rate": 0.009435653686523438,
+      "ideal_expected_count": 19.32421875
+    },
+    {
+      "cutoff": 0.00019685039370078743,
+      "ideal_hit_rate": 0.0001678466796875,
+      "ideal_expected_count": 0.34375
+    }
+  ],
+  "comparisons": 20,
+  "excess_flags": 2,
+  "reversal_checks": {
+    "pairs_across_both_timings": 4096,
+    "different_p": 0,
+    "z_not_opposite_to_1e_12": 0
+  },
+  "rows": [
+    {
+      "case": "white",
+      "timing": "2/5",
+      "positive_z": 1030,
+      "negative_z": 979,
+      "zero_z": 39,
+      "mean_z": 0.010955534403341814,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 12,
+          "fraction": 0.005859375,
+          "wilson95": [
+            0.0033549988924723487,
+            0.010214011861748465
+          ],
+          "p_excess": 0.9835749611801826,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "white",
+      "timing": "3/4",
+      "positive_z": 990,
+      "negative_z": 1031,
+      "zero_z": 27,
+      "mean_z": -0.02340583389998485,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 25,
+          "fraction": 0.01220703125,
+          "wilson95": [
+            0.00828198750748875,
+            0.017958567574988118
+          ],
+          "p_excess": 0.18370644071060796,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "ar85",
+      "timing": "2/5",
+      "positive_z": 1009,
+      "negative_z": 1014,
+      "zero_z": 25,
+      "mean_z": -0.005012931715339432,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 12,
+          "fraction": 0.005859375,
+          "wilson95": [
+            0.0033549988924723487,
+            0.010214011861748465
+          ],
+          "p_excess": 0.9835749611801826,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "ar85",
+      "timing": "3/4",
+      "positive_z": 991,
+      "negative_z": 1030,
+      "zero_z": 27,
+      "mean_z": -0.021108999732229333,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 15,
+          "fraction": 0.00732421875,
+          "wilson95": [
+            0.004443611308027957,
+            0.012049601983482715
+          ],
+          "p_excess": 0.9135149604749935,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "period3",
+      "timing": "2/5",
+      "positive_z": 946,
+      "negative_z": 1069,
+      "zero_z": 33,
+      "mean_z": -0.08842811545858764,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 21,
+          "fraction": 0.01025390625,
+          "wilson95": [
+            0.006716459348650879,
+            0.01562515901743951
+          ],
+          "p_excess": 0.4836804701216259,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "period3",
+      "timing": "3/4",
+      "positive_z": 477,
+      "negative_z": 1552,
+      "zero_z": 19,
+      "mean_z": -0.699477148294563,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 58,
+          "fraction": 0.0283203125,
+          "wilson95": [
+            0.02197154838747688,
+            0.036435234605188445
+          ],
+          "p_excess": 6.685775865883954e-12,
+          "p_adjusted": 1.3371551731767907e-10,
+          "excess_flag": true
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 3,
+          "fraction": 0.00146484375,
+          "wilson95": [
+            0.000498301344651181,
+            0.0042981017977000565
+          ],
+          "p_excess": 0.008087761602968431,
+          "p_adjusted": 0.16175523205936862,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "bursts",
+      "timing": "2/5",
+      "positive_z": 1022,
+      "negative_z": 994,
+      "zero_z": 32,
+      "mean_z": -0.015585660424055337,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 18,
+          "fraction": 0.0087890625,
+          "wilson95": [
+            0.005566726169095138,
+            0.013850689659705394
+          ],
+          "p_excess": 0.7393230693449315,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 1,
+          "fraction": 0.00048828125,
+          "wilson95": [
+            8.619883093704354e-05,
+            0.0027607359532209534
+          ],
+          "p_excess": 0.3318143945615853,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "bursts",
+      "timing": "3/4",
+      "positive_z": 1047,
+      "negative_z": 976,
+      "zero_z": 25,
+      "mean_z": 0.023150630103567583,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 20,
+          "fraction": 0.009765625,
+          "wilson95": [
+            0.00633062113603759,
+            0.01503626305095618
+          ],
+          "p_excess": 0.5724429837811783,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "tails",
+      "timing": "2/5",
+      "positive_z": 311,
+      "negative_z": 1716,
+      "zero_z": 21,
+      "mean_z": -1.0132866736748118,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 112,
+          "fraction": 0.0546875,
+          "wilson95": [
+            0.045647926257040686,
+            0.0653945024068421
+          ],
+          "p_excess": 7.291824635132637e-46,
+          "p_adjusted": 1.4583649270265273e-44,
+          "excess_flag": true
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 3,
+          "fraction": 0.00146484375,
+          "wilson95": [
+            0.000498301344651181,
+            0.0042981017977000565
+          ],
+          "p_excess": 0.008087761602968431,
+          "p_adjusted": 0.16175523205936862,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "tails",
+      "timing": "3/4",
+      "positive_z": 658,
+      "negative_z": 1355,
+      "zero_z": 35,
+      "mean_z": -0.4477003742863147,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 32,
+          "fraction": 0.015625,
+          "wilson95": [
+            0.011089565843623823,
+            0.021974128492529388
+          ],
+          "p_excess": 0.010675989678043004,
+          "p_adjusted": 0.2135197935608601,
+          "excess_flag": false
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ],
+          "p_excess": 1.0,
+          "p_adjusted": 1.0,
+          "excess_flag": false
+        }
+      ]
+    },
+    {
+      "case": "reversed",
+      "timing": "2/5",
+      "positive_z": 1716,
+      "negative_z": 311,
+      "zero_z": 21,
+      "mean_z": 1.0132866736748118,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 112,
+          "fraction": 0.0546875,
+          "wilson95": [
+            0.045647926257040686,
+            0.0653945024068421
+          ]
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 3,
+          "fraction": 0.00146484375,
+          "wilson95": [
+            0.000498301344651181,
+            0.0042981017977000565
+          ]
+        }
+      ]
+    },
+    {
+      "case": "reversed",
+      "timing": "3/4",
+      "positive_z": 1355,
+      "negative_z": 658,
+      "zero_z": 35,
+      "mean_z": 0.4477003742863147,
+      "thresholds": [
+        {
+          "cutoff": 0.01,
+          "count": 32,
+          "fraction": 0.015625,
+          "wilson95": [
+            0.011089565843623823,
+            0.021974128492529388
+          ]
+        },
+        {
+          "cutoff": 0.00019685039370078743,
+          "count": 0,
+          "fraction": 0.0,
+          "wilson95": [
+            0.0,
+            0.0018722006050613776
+          ]
+        }
+      ]
+    }
+  ]
+}

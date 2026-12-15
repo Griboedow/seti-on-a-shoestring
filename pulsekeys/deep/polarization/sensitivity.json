@@ -1,0 +1,56 @@
+[
+  {
+    "multiple": 1,
+    "kind": "independent",
+    "trials": 48,
+    "passes": 0,
+    "nominal": 2,
+    "alignment": 2,
+    "mean_rate": 0.5003898499503968
+  },
+  {
+    "multiple": 1,
+    "kind": "linked",
+    "trials": 48,
+    "passes": 33,
+    "nominal": 42,
+    "alignment": 42,
+    "mean_rate": 0.5478410993303571
+  },
+  {
+    "multiple": 2,
+    "kind": "independent",
+    "trials": 48,
+    "passes": 0,
+    "nominal": 2,
+    "alignment": 0,
+    "mean_rate": 0.49824993799603173
+  },
+  {
+    "multiple": 2,
+    "kind": "linked",
+    "trials": 48,
+    "passes": 48,
+    "nominal": 48,
+    "alignment": 48,
+    "mean_rate": 0.6838568793402778
+  },
+  {
+    "multiple": 4,
+    "kind": "independent",
+    "trials": 48,
+    "passes": 0,
+    "nominal": 1,
+    "alignment": 1,
+    "mean_rate": 0.4979825458829365
+  },
+  {
+    "multiple": 4,
+    "kind": "linked",
+    "trials": 48,
+    "passes": 48,
+    "nominal": 48,
+    "alignment": 48,
+    "mean_rate": 0.8183078342013889
+  }
+]

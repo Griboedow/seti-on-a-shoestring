@@ -1,0 +1,27 @@
+[
+  {
+    "error_rate": 0,
+    "passed": 548,
+    "trials": 616
+  },
+  {
+    "error_rate": 0.05,
+    "passed": 481,
+    "trials": 616
+  },
+  {
+    "error_rate": 0.125,
+    "passed": 274,
+    "trials": 616
+  },
+  {
+    "error_rate": 0.25,
+    "passed": 65,
+    "trials": 616
+  },
+  {
+    "error_rate": 0.5,
+    "passed": 0,
+    "trials": 616
+  }
+]
