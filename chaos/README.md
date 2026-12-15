@@ -4,7 +4,7 @@
 
 ## What physical conditions would make the design useful?
 
-[Compare eight possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+[Compare nine possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
 
 | Requirement | Observable check and limitation |
 |---|---|
@@ -69,6 +69,7 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | Design | What worked | Limitation |
 |---|---|---|
 | Learn the next intensity from clean pilots | On a [recorded chaotic laser](reference_prediction/README.md) a simulated shutter needed 7.3–7.7% attenuation for 10% bit error, versus 27% with linear prediction. | A known waveform needed only 2.5%. The nonlinear advantage did not repeat on five Kepler stars. |
+| Keep a shutter open for half of every integration | Six alternating choices on a [recorded laser](sample_gate/README.md) gave 97–99% accuracy on simulated bits. Six equal choices gave 50%. | [Beta Pictoris](gate_stars/README.md) missed a repeat in later sections. The [MV Lyrae clock](mv_gate/README.md) changed phase across visits and only 2/24 strong injected clocks passed. |
 | Wait until the next sample looks predictable | [241 TESS stars](state_slots/README.md) supported three comparisons. The local predictor gained a median 1.14% over using all times in later visits. | A linear predictor usually beat it on the same slots. Extra receiver noise of 5% of the calibration scatter halved slot agreement in simulations. |
 | [Limit each timing choice to one frame](paired_slots/README.md) | Checking both possible positions gave 1.90% bit error at 3% simulated attenuation. | Fixed timing gave 1.39% error. No adaptive method repeated a 20% gain near threshold on 32 stars or the laser. |
 | Require changes at learned boundaries in a moving echo | A [boundary check](echo_edges/README.md) rejected all four smooth imitations and kept 76/96 chaotic trials at 40% amplitude. | Random references worked as well. A deterministic counter passed 16/96 times without an external message. |

@@ -1,0 +1,8 @@
+{
+  "../reference_prediction/A_files.csv": "2220aa571d02886faf9dfc220d11c60d258c6f664b93001df4cb7bbd653ba3aa",
+  "../reference_prediction/B_files.csv": "3662a611e35190ca8ead158f489d0fe70291996ee8d510bc74db993576237339",
+  "../reference_prediction/C_files.csv": "3590311666a1121360c1656bc2ca89af837929421a0d35e1692512e8362ee9ba",
+  "../reference_prediction/sample.csv": "b55ba3a823e6f523d34a37ec8fb5dc58686bdf5d96baa0192e0422ebf0d6badf",
+  "protocol.md": "a815a4a6ea6d86d424dda412d25c1bd5036202376206bde90cfd6ea88f8f2135",
+  "window.py": "6400fae15a1cbac180a0107a1f22e452bed6e04df7b7314aae525b1a9ba99b01"
+}

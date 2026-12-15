@@ -1,0 +1,14 @@
+{
+  "../grammar_visits/A.csv": "0aed4826e4260e1e667583ea8a9ef049eed6b77b294c4ceaa3eb86e45891823f",
+  "../grammar_visits/B.csv": "7bba18ed6c6b424dd1335e9c2f46c1f4dc2053fd1c1be222f4cf613b1658b8d4",
+  "../grammar_visits/C.csv": "25085649a68df386b98d0b41b4e1d7258dab8d69a80e235d36a62d6b7f190c89",
+  "../grammar_visits/selection.csv": "1e6444dd7a7e22cf3105876a92d1aed1d7a0f5359288a3483bbec5d75e42618f",
+  "../return_visits/A.csv": "c2b9747021c779c32e514557eb28c81215e41fa04c211a662931f058645a3be7",
+  "../return_visits/B.csv": "0b7d4a2ae826fc698780302dd12af0df30f0def0643532a1d50c6dfdc1319619",
+  "../return_visits/C.csv": "59cecf0d425b1cdf6cfc00b5b42648af45cdcc34be8074d400808e9de9aad39d",
+  "../return_visits/selection.csv": "f3bab7676e66b0379c252ab7d919c3b2205b36be6e91e47fdb330d45a921ea7f",
+  "../sample_gate/plan.json": "dda21767fa713c61a07f5da77e0f2eb09b804efb376047667caec693b73407f0",
+  "../state_slots/slots.py": "1ca76f122c05ce8efe83aed84e85466a7cecc113c0a70e1bacf5c61266a4bc9e",
+  "protocol.md": "56994167b38905e88311d7d39a45e869bb87e5c054898f1df1cae6a554ce5f43",
+  "survey.py": "f36b4fb4a9b4d6f87a9760d349b09d8e94ccda2a5a00f5650705af2a78f43ce4"
+}

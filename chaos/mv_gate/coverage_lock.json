@@ -1,0 +1,11 @@
+{
+  "../reference_prediction/A_files.csv": "2220aa571d02886faf9dfc220d11c60d258c6f664b93001df4cb7bbd653ba3aa",
+  "../reference_prediction/B_files.csv": "3662a611e35190ca8ead158f489d0fe70291996ee8d510bc74db993576237339",
+  "../reference_prediction/C_files.csv": "3590311666a1121360c1656bc2ca89af837929421a0d35e1692512e8362ee9ba",
+  "../reference_prediction/sample.csv": "b55ba3a823e6f523d34a37ec8fb5dc58686bdf5d96baa0192e0422ebf0d6badf",
+  "coverage.md": "507a384bef61888d806d8b9fd173dd9caa94bf1115b65808687751c3d44c3280",
+  "plan_initial.json": "d75bfd6dcc4d9e42a3f53e301f3e07a83ab189944b80c8674bc1b0b08e968ca9",
+  "protocol.md": "a815a4a6ea6d86d424dda412d25c1bd5036202376206bde90cfd6ea88f8f2135",
+  "window.py": "903e27642d4b1358e7243bd18f7e56040c8aee1c17b685f44f9ca08b01c30eae",
+  "window_initial.py": "6400fae15a1cbac180a0107a1f22e452bed6e04df7b7314aae525b1a9ba99b01"
+}

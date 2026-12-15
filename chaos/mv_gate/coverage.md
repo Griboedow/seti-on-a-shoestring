@@ -1,0 +1,5 @@
+# Coverage amendment before the first clock result
+
+The [initial script](window_initial.py) stopped at the first injection, before computing the phase averages or opening the native search. It required 30 complete groups per 360 samples in both the observed and the synthetic test. Pairing two exposures per synthetic output means each group needs 22 contiguous native exposures instead of 11. In A, zero of 51 synthetic chunks supplied 30 groups, with a median of 15 and maximum of 28. Only 14 in B and 46 in C qualified. The resulting three-month test is unavailable under the original coverage criterion. The mask alone gave 68, 92 and 107 eligible chunks in the unpaired MV Lyr data.
+
+Leave every observational criterion unchanged. Use ≥10 groups per chunk for the two-tick injection diagnostic only, retaining the ≥30 chunks per visit and the full rank requirements. Compare sensitivities on the lower-coverage data with care. The [first lock](plan_initial.json) records the first script as window.py. The new lock binds that archived version and this note as well as the current script.

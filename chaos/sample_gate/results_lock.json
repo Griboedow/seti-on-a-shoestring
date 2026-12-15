@@ -1,0 +1,10 @@
+{
+  "coverage.csv": "53dbe65f244cba366a3d203f9aaf8a4c01278e88a3c0fd2031b453194b62b32e",
+  "decisions.npz": "fe0fc1d41eb6d585380576fdb8cee860c243880dc91fb441efe32279c80fe673",
+  "exposure.csv": "6b4c5979db4c844721e339b6c3450cf9796cfcca8d3742ca16a979314fd0ec3a",
+  "lab.csv": "d5e03ca30faf3a175172734525084841c1890e17f967f1816cdc1293bf18e0f0",
+  "lab_coverage.csv": "d1e93254e3ee547e8282c6bf73596f2f8fb0fd7673adcc0f1b6ba28aad1ed9f7",
+  "repeat.csv": "eb7ca2d32acaaabd56a8dc512d7db6a0d002d079f755ce89d80360b4dca58480",
+  "repeat_lock.json": "06f6a5d71fb7f90d6ff368ff5339a089ade3c4a6849a4e61b4649ec3322fb619",
+  "sky.csv": "d4dab6d983481945d2b118f6dae620d48cd625ff7b920334c229e22a19777cf9"
+}

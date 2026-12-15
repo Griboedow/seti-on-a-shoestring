@@ -1,0 +1,11 @@
+{
+  "../reference_prediction/A.npz": "bb4407a9a1650640108c5d62325e0dbca4f1c7d5e383de931f2baee718cd494e",
+  "../reference_prediction/B.npz": "89a3335af52a1a612653218a30b291e82ba312db92f4a1ab0b227aa2b7bfb71f",
+  "../reference_prediction/C.npz": "283f90a14cd9b869e80b7c9f44df6bf0066427784eb6656c2001b6453e893e81",
+  "../reference_prediction/archive.py": "13c0e31345f0d53d637accf9006d5756dadf82cc132308771bde6d60ca719565",
+  "../reference_prediction/laser.py": "ff29419b27afefc7b2d32b9446be27051265ad7de0c5af43b56869054a72749f",
+  "../reference_prediction/predict.py": "ecf37e7aa17a15dca4e0e67a162541090878022a899ed7f51230973ec3c04364",
+  "experiment.py": "ed4f59e13dbba3b0dcb18cc338769064b9181d1982a195c41538a36526df4257",
+  "gate.py": "62d84452952f1d895eca4df401f514033ca5a61084ff455ca0c50fce7a2efb43",
+  "protocol.md": "3b82b82525959a0a6d0f784197c2100662b4a56497927e3b9388b66a768354bc"
+}
