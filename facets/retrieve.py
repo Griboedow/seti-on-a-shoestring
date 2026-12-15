@@ -14,7 +14,7 @@ for path in (ROOT.parent/'sync/cache').glob('pattern_*.txt'):
     if not (SCR/path.name).exists():shutil.copyfile(path,SCR/path.name)
 
 def product(r):
-    row=SimpleNamespace(TICID=int(r.tic),sector=int(r.sector))
+    row=SimpleNamespace(TICID=int(r.tic),sector=int(r.sector),Camera=int(r.Camera),CCD=int(r.CCD))
     res=archive.download(row)
     if res['status']=='ok':
         assert res['camera']==r.Camera and res['ccd']==r.CCD

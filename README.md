@@ -34,6 +34,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Did a transmitter near Fomalhaut compensate for our orbit?](southern/findings.md) | None of 16 emission predictions passed. An unexpected [dip at the exact harmonics](southern/deficit.md) also missed its follow-up threshold. Ordinary starlight is far too faint to explain it by absorption. |
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
 | [Did MLc1 repeat three days later?](revisit/findings.md) | All three sky-frame forecasts gave negative responses on HIP 13402. The strongest positive response came from a pointing 8.11° away. The same test recovered 445 of 456 full-strength replays. |
+| [Could a reflection predict its own Doppler shift?](glint/findings.md) | At π Mensae c a 3.78-hour window gave 10.61 ppm in early TESS data and 0.88 ppm later. Only three of eight spectra had a positive response. Both tests had low sensitivity at 10.61 ppm. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
@@ -87,7 +88,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 ## Ongoing tests
 
 - [Do glints last as long as their stars predict?](facets/protocol.md) We selected 283 planets around 255 other stars for a two-part test with TESS.
-- [Could a reflection predict its own Doppler shift?](glint/forecast.md) Twelve early TESS sectors selected a 3.78-hour window at π Mensae c. We predicted a brightening in twelve later sectors and the reflected spectrum on eight nights.
 - [Do infrared outliers have hidden stellar companions?](companions/protocol.md) We fixed [62 targets](companions/targets.csv) before the Gaia DR4 comparison.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
