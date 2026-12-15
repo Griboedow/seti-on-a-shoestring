@@ -1,0 +1,9 @@
+# Can weak predictions work as a group?
+
+This secondary check was written during the early transfer after the geometry and regression checks, before ranking the sample or retrieving the later data. It does not change the twelve [primary predictions](protocol.md).
+
+If weak features recur at the orbital phase of one particular planet, independent late measurements of the early maxima should be systematically brighter than their own typical phases. To avoid multiplying the evidence from one star, take the best eligible early phase at just one planet per star. Keep **all** such stars in this secondary analysis. Use corrected flux only for the test. Report aperture flux as a check.
+
+Require at least three contributing late sectors, with a valid measurement at the exact predicted phase and at least 60 other valid phase centres per star meeting the same three-sector cut. Rank the predicted signed score against all eligible phase centres at that star, using the midrank fraction with 1 for the highest and 0 for the lowest. Take the unweighted mean over stars. Compare with 19,999 means obtained by independently drawing one valid central phase per star, seed 283255. Include the observed statistic and ties. This keeps the actual sequence of sectors, the phase correlation between them and the properties of each star.
+
+Report one-sided ranks for the full group and, separately, for the subset with predicted planet radius at most three Earth radii. Use 0.025 for each under a two-test correction. This is a check for persistent phase structure. Even a strong result can be caused by ordinary eclipses, secondary planet signals, stellar pulsations or other phase-dependent systematics. The winning phase in one star is selected across more than one planet when several are available, and phase centres are not exchangeable near masked intervals. Report individual examples separately from the population check.

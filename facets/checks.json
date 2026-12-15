@@ -1,0 +1,14 @@
+{
+  "rays": 33960,
+  "max_ray_error": 1.4556134075860427e-12,
+  "solves": 283,
+  "max_solve_error": 3.979039320256561e-13,
+  "min_centres": 178,
+  "max_centres": 346,
+  "early_example": "TOI-2583 A b",
+  "early_sector": 40,
+  "early_bin": 114,
+  "injected": 100.0,
+  "pdc_change": 105.85597097621982,
+  "sap_change": 97.9997319196344
+}
