@@ -1,0 +1,5 @@
+# Times and fluxes
+
+- Screen sectors 1–69. Use 30-second ZTF g and r exposures with a valid CCD 8 quadrant 1 metadata record. Require position >20″ inside a good quadrant. Adopt a window from 15 minutes before to 60 minutes after a TESS peak. Rank by catalogue amplitude divided by 1 + absolute separation in minutes / max(2, catalogue timescale in minutes). Inspect up to 256 distinct star-exposures. Retain the best event for each.
+- Bracket the full ZTF exposure with adjacent unflagged TESS two-minute timestamps, also requiring good neighbouring samples and CROWDSAP ≥0.8. For raw and corrected photometry compare the weaker point, less twice the larger of scatter and reported error, with the brighter flank median from 1–6 hours away. Require 60 samples per flank.
+- Predict 60% of the smaller fractional excess in the two products. Keep up to 64 positive predictions ranked by that estimate. Use the [same ground comparison](../arrivals/ground.py) against nearby stars and other nights. Ignore missing or ambiguous detections. Check the effect of adding the forecast to the measured excess while holding the error fixed.
