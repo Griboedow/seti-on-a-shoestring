@@ -1,0 +1,25 @@
+# Can a receiver read a changing relation without sharing the pulsar key?
+
+## Prediction before opening the new profiles
+
+A sender could change between two quiet time windows after a pulse. A louder first window encodes +1 and a louder second encodes −1. Once per four rotations it sends a sign K, followed one rotation later by K × bit × chip. The sign K can change every time, even if a distant observer has no way to estimate it. Multiplying the two signed contrasts removes K. A bit lasts eight doublets, or 32 rotations. The same relation can be generated without using the pulsar as the key. We test the timing and sign pattern only.
+
+[Transmitted-reference doublets](https://doi.org/10.1109/JSAC.2005.863828) and [differential chaos shift keying](https://arxiv.org/abs/1303.3177) are established communication methods. [Harp et al.](https://arxiv.org/abs/1506.00055) searched astronomical autocorrelations. Earlier repository tests cover [changing envelopes](../../chaos/protocol.md), [complex waveform overlaps](../../chaos/differential_tail/protocol.md) and [locally reconstructed pulsar keys](../deep/response/README.md). The prediction here is a persistent boundary for eight signed doublets in off-pulse intensity contrasts, after removing each repeated position's mean across words.
+
+The [design experiment](search/design.json) compared three sign sequences on artificial noise only. Choose the [Thue–Morse](https://cs.uwaterloo.ca/~shallit/Papers/ubiq15.pdf) prefix (+ − − + − + + −), the parity of the population count of 0 through 7. It had the highest recovery at unit amplitude. It sums to zero against constant, linear and quadratic trends in the eight positions. Only this template can trigger in the new observations.
+
+## Cohort and gates
+
+Use every [selected 1284 MHz record](data/sample.csv) with 1,024 to 2,047 rotations in the [MeerKAT archive](https://doi.org/10.5281/zenodo.18980772) after excluding the two pilots and all 272 earlier campaign targets. Require native 1,024-bin IQUV profiles, finite data, positive weights, contiguous rotation numbers and timestamps within 1% of the median spacing. Keep the [original four windows](../response/protocol.md) from masks alone. Drop a source if the gates do not fit. Use early minus late intensity as D. The primary search ignores the measured pulse energies. Preserve all rotations, including nulls.
+
+## Observable and reference distribution
+
+1. Use every complete consecutive segment of 128 rotations. Subtract the segment median of D, divide by 1.4826 times its median absolute deviation and clip to ±2.5. A zero scale gives all zeros. Drop only the trailing remainder.
+2. Consider all 32 offsets p. Within each segment take three complete words. For word b = 0, 1, 2 and position j = 0 through 7, form z = D[t]D[t+1] at t = p + 32b + 4j. Subtract the mean over the three words separately at each j to get v. This suppresses fixed periodic products. Form the sum over words of (sum of chip times v) squared minus the sum of v squared. Only cross-products between different doublets contribute.
+3. For each of four pair starts modulo four, subtract the mean across its eight word phases. Divide the 32 values in each segment by the total v-squared energy for all 32 offsets there. Scale each of the four lanes by the square root of the sum over segments of its mean squared contrast over eight phases. A zero denominator gives zero. Maximize the summed score over all 32 offsets, breaking ties by smallest p.
+4. In each null draw cyclically rotate the eight word phases by an independent uniform 0–7 in each segment, using the same rotation for all four lanes. Refit the maximum on every draw. Each segment retains its doublets, outliers, local clock modulo four and dependence across phases. This assumes approximate exchangeability of phase origins and independent segments under the null. Edge effects, periodic instrumental patterns, correlated pulsar modes or interference can violate it. Check synthetic noise, correlated noise and intermittent contamination. Repeat the score at lag two as a control.
+5. For each source use 65,535 draws plus the observed score, counting ties within 1e-12. PCG64 seeds are the first eight SHA-256 bytes of `ref-clock-v1/` plus the pulsar name, big endian. Require p times the number of eligible sources ≤ 0.025, positive sums at the winning phase in both halves of segments (split at floor), and a higher maximum than the lag-two control. Report the control rank with the first 4,095 draws. Use the same first 4,095 draws for a population check counting sources with inclusive rank ≤ 40 of 4,096. Under independent uniform ranks compare to the upper binomial tail with probability 40/4096 and require p ≤ 0.025. Report the lag-two count. The control cannot create a detection.
+
+## Recovery
+
+Use noise-only checks and paired injections on recorded backgrounds. Record detailed simulation and decoding rules before computing the new source scores. Report separately the probability of finding the timing, decoding with timing supplied, and passing the source screen. A successful injection does not show that the code exists on the sky.

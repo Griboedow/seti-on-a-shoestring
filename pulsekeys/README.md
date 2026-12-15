@@ -10,6 +10,14 @@
 
 ![Individual validation ranks and decision thresholds for the three tests](ranks.png)
 
+## Can the sender supply the reference?
+
+The [transmitted-reference search](reference/README.md) used 657 further MeerKAT pulsars. It found no qualifying source. On synthetic transmissions the [paired decoder](reference/search/README.md) kept its accuracy as the receiver's local key degraded. The full campaign now covers 926 distinct pulsars and 26 Green Bank stars across different tests, excluding pilots.
+
+## Longer records
+
+A [separate follow-up](deep/README.md) tested 78 additional pulsars, including 77 with suitable response windows. The original population result did not repeat. Longer records raised recovery in [paired synthetic trials](deep/response/README.md). Across the two searches and Green Bank, 295 distinct targets entered at least one test, excluding pilots.
+
 ## Coverage
 
 There are **217 distinct tested targets**. The [pilot observations](pilots/README.md) are separate. We fixed the [Green Bank rule](voltages/protocol.md), [rotation-based polarization rule](handedness/protocol.md), [four-pulse rule](response/protocol.md) and [pulsar list](data/sample.csv) before scoring the expanded samples. The two polarization experiments use different timing references and independent telescopes. The two MeerKAT rows share recordings.
