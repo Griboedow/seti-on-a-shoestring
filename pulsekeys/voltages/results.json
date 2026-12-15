@@ -1,0 +1,22 @@
+{
+  "stars": 26,
+  "on_scans": 52,
+  "off_scans": 52,
+  "bytes": 1292115968,
+  "seconds_per_star_per_direction": 1.4106842453333333,
+  "on_seconds": 36.677790378666664,
+  "ws_per_block_per_channel": 228,
+  "on_valid_words": 142272,
+  "off_valid_words": 142270,
+  "individuals_passing": 0,
+  "individual_threshold": 0.0002403846153846154,
+  "paired_excess": -0.002253415642006988,
+  "paired_p": 0.89084,
+  "on_agreement": 0.4999929712100765,
+  "on_excess": -0.0004751297331439122,
+  "on_other": 0.5004681009432204,
+  "off_agreement": 0.501110528225809,
+  "off_excess": 0.0017782859088630756,
+  "off_other": 0.49933224231694595,
+  "population_pass": false
+}
