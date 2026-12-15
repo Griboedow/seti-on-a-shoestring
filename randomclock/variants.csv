@@ -1,0 +1,8 @@
+model,n,radius,allowance,pointlike,timing_only,timing_and_shape,independent_tilts,K,possible_edges
+reference,27,1.14,0.05,False,13,6,3,2,10
+with_event_2,28,1.14,0.05,False,13,6,3,2,10
+smaller_star,27,1.09,0.05,False,13,6,3,2,11
+larger_star,27,1.17,0.05,False,13,6,3,2,10
+pointlike,27,1.14,0.05,True,13,6,6,2,29
+no_extra_width,27,1.14,0,False,13,6,3,2,10
+double_width,27,1.14,0.1,False,13,6,3,2,11

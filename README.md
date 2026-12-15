@@ -66,10 +66,10 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
 | [Did K2 count the 28 dips of HD 139139 during readout?](smear/findings.md) | The direct image recovers the dips in raw and calibrated counts. The extra rows lack sensitivity. They recovered only 19 of 256 artificial copies with refitted masks. |
+| [Do the dips remain without the saturated column?](halo/findings.md) | The direct image recovers 88% of the nominal depth on common exposures. The remaining pixels recover 9%. A column fault is possible. [Actual planet transits](halo_control/findings.md) can also lose much of the signal. |
+| [Could different objects cross HD 139139 twice in one orbital plane?](randomclock/findings.md) | Only two disjoint pairs of dips fit the geometry. Randomized catalogues did as well or better in 49,115 of 49,999 trials. |
 
 ## Ongoing tests
-
-- For HD 139139, [remove the whole saturated column](halo/protocol.md) and try to infer the light from the shape of the remaining pixels. Separately, [test whether the dips fit repeated crossings in a shared plane](randomclock/protocol.md).
 
 - [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) We fixed [eight flight schedules](passage/predictions.csv). We also measured [errors in the timing](passage_orbits/README.md) and [false pairs caused by one flash](passage/sensitivity.md).

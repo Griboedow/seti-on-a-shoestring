@@ -64,8 +64,8 @@ def fit(name,y,unit,h,valid,X):
     ok = power >= power[0]*0.5
     norm = np.sqrt(np.maximum(0,power-(b[:,1:]**2).sum(axis=1)))
     ok &= norm>0
-    score = b[:,0]/norm
-    coef = score/norm
+    score = np.divide(b[:,0],norm,out=np.full_like(norm,np.nan),where=norm>0)
+    coef = np.divide(score,norm,out=np.full_like(norm,np.nan),where=norm>0)
     assert np.isclose(score[0], e@h[idx]/np.linalg.norm(h[idx]-Q@(Q.T@h[idx])),rtol=1.e-6,atol=1.e-13)
     rank = (score[ok]>=score[0]).mean()
     tabs = pd.DataFrame(dict(shift=np.arange(len(h)),eligible=ok,score_ppm=score*1.e6,scale=coef,template_norm=norm))
