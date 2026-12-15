@@ -1,0 +1,50 @@
+# HD 139139 resolved by Gaia
+
+**Gaia missed the times of all 28 K2 dips.** Three other deep dimmings appeared on the fainter star B. Each occurred at a viewing geometry that turns out to produce strong excursions in dozens of other pairs. They offer little evidence that B caused the K2 dips. A separate [transfer test on 40 pairs](../scanpairs/findings.md) shows why.
+
+![Five excursions at close projected separation and the independent comparison stars](../scanpairs/geometry.png)
+
+## Which events could Gaia see?
+
+The [K2 events](../smear/events.csv) come from [Rappaport et al.](https://arxiv.org/abs/1906.11268). [Gaia DR4](https://gea.esac.esa.int/archive/documentation/GDR4/) provides separate epoch measurements of A and B. We checked time coverage before examining those fluxes. The [photometry plan](https://github.com/Griboedow/seti-on-a-shoestring/blob/6bdac0b/gaiapair/protocol.md) specifies how we treat dilution, visit groups, scatter and flags.
+
+| Quantity | A | B |
+|---|---:|---:|
+| Usable G visits | 85 | 68 |
+| Groups separated by over a day | 34 | 31 |
+| Visits in the K2 interval | 3 | 3 |
+| Closest approach to a dip edge | 17.75 h | 17.75 h |
+| Median formal uncertainty | 559 ppm | 920 ppm |
+| Robust scatter | 951 ppm | 6,135 ppm |
+| Faint / bright excursions | 0 / 2 | 3 / 2 |
+
+B contributes about 5.33% of the combined G flux. With that dilution, a 200 ppm dip in combined light would require a loss of roughly 3,750 ppm in B, or 211 ppm in A. The Gaia and K2 passbands and apertures differ. This is an approximate conversion.
+
+We replayed the K2 event list at randomized phases in 20,000 simulated schedules, preserving the spacing within Gaia visit groups. Although the mean number of visits landing inside dips reached 3.35 for A and 2.68 for B, the added dips created at least one new faint flag in **0 of 20,000** simulations for A and **2,133 of 20,000** for B. Even tripling the losses only raised B to 28.6%. This measures performance at the specified threshold on the recorded fluxes. The probability of detecting recurrence depends on how the events recur.
+
+[Visit summary](summary.csv) · [Injected events](injections.csv) · [Individual visits](visits.csv)
+
+## Three apparent dimmings on B
+
+In the table, a positive number means a loss. The dilution column assumes only B changes. The final column uses the measured sum of both stars within two minutes, relative to the sum of their medians. Time is BJD TDB minus 2,454,833.
+
+| Time | B loss | Loss after dilution | Measured combined loss | Rejected CCDs of 9 |
+|---:|---:|---:|---:|---:|
+| 3839.539177 | 3.080% | 1,641 ppm | −1,580 ppm | 3 |
+| 3839.715323 | 2.476% | 1,320 ppm | +1,402 ppm | 2 |
+| 4023.539186 | 2.152% | 1,147 ppm | −3,000 ppm | 0 |
+
+All nine astrometric-field CCD measurements fell below their own medians on each of the three visits. The median deficits among unflagged measurements were 2.50%, 2.21% and 2.25%. A single focal-plane crossing can affect all nine measurements. None of the three has a usable BP and RP flux pair. On two visits A brightened enough for the sum to rise. Redistribution and calibration are both concerns.
+
+## What did we predict before opening the angles?
+
+The first two faint epochs are 4.23 hours apart. The third follows the first by almost exactly 184 days. We [fixed two grouped checks](https://github.com/Griboedow/seti-on-a-shoestring/blob/6580662/gaiapair/angle_plan.md) before reading the scan directions. Five of B's 68 visits lacked a usable direction in either star. No angle had to be borrowed from A. All three faint visits had valid directions.
+
+* The two groups' orientations differ by 2.53°. In [50 of 465 group pairs](alignment.csv) the difference was at least that small. This missed the 5% threshold.
+* Predicting each observation from five neighbors in other time groups gave rank correlations of 0.121 for signed and 0.229 for absolute deficits. The respective [permutation ranks](transfer.csv) were 0.202 and 0.134. Both missed 0.025 and both median prediction errors exceeded those from a constant.
+
+A different pattern stood out in [the individual measurements](geometry.csv). All three faint excursions and both bright ones fell among just ten visits with absolute separation along the scan below half an arcsecond. We chose this boundary after inspecting the measurements, so we tested the prediction on [other stars](../scanpairs/findings.md). The geometry explains why the Gaia excursions are suspect. Resolving the origin of the original K2 events still requires other evidence, such as the [different parts of the K2 image](../halo/findings.md).
+
+## Reproduce
+
+From this directory run `python download.py`, `python dimming.py`, `python download.py --ccd`, `python download.py --ast` and `python geometry.py`. The two archive identifiers and original photometry hashes are in [summary.csv](summary.csv). The scripts use the public ESA DataLink service and the event table already in this repository. The figure is generated by [plot.py](../scanpairs/plot.py) after the independent comparison.

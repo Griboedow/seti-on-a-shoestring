@@ -1,0 +1,3 @@
+test,wins,eligible,binomial,median_ratio,rotation_rank
+deviation,30,30,9.31322574615e-10,5.93027404039,0.0005
+unc,30,30,9.31322574615e-10,4.32266303726,0.0005

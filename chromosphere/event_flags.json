@@ -1,0 +1,166 @@
+{
+  "target": {
+    "transit_id": "86606652394759337",
+    "epoch": {
+      "transit_acq_flags": 8512,
+      "transit_proc_flags": 8756,
+      "phot_ccd_proc_flags": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7680,
+        7680
+      ],
+      "xp_ccd_info_flags": [
+        0,
+        0
+      ]
+    },
+    "ccd": {
+      "transit_acq_flags": 8512,
+      "ccd_acq_flags": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "transit_proc_flags": 8756,
+      "ccd_proc_flags": [
+        832,
+        8192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phot_ccd_proc_flags": [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7680,
+        7680
+      ]
+    },
+    "seconds_from_rvs": {
+      "g": -55.78291,
+      "bp": -26.47765,
+      "rp": -18.79691
+    }
+  },
+  "neighbor": {
+    "transit_id": "86606652508529992",
+    "epoch": {
+      "transit_acq_flags": 8640,
+      "transit_proc_flags": 8756,
+      "phot_ccd_proc_flags": [
+        0,
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0,
+        7680,
+        7680
+      ],
+      "xp_ccd_info_flags": [
+        0,
+        0
+      ]
+    },
+    "ccd": {
+      "transit_acq_flags": 8640,
+      "ccd_acq_flags": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "transit_proc_flags": 8756,
+      "ccd_proc_flags": [
+        832,
+        8192,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "phot_ccd_proc_flags": [
+        0,
+        0,
+        64,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0,
+        7680,
+        7680
+      ]
+    },
+    "seconds_from_rvs": {
+      "g": -55.75233,
+      "bp": -26.3592,
+      "rp": -18.68223
+    }
+  }
+}

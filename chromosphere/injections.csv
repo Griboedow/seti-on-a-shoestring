@@ -1,0 +1,4 @@
+term,added,recovered,total,test_adjusted,passes
+M cos,0.05,0.0496731726,0.0609653048,2.5e-05,True
+Opposite cos,0.05,0.0496329827,0.046395442,2.5e-05,True
+Opposite +50 cos,0.05,0.049639453,0.043863959,0.000775,True

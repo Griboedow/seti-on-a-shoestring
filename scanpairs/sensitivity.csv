@@ -1,0 +1,5 @@
+method,eligible,deviation_wins,deviation_median,error_wins,error_median
+main,30,30,5.93027404,30,4.322663037
+only_measured_angles,30,30,6.002542216,30,4.322663037
+no_flagged_excursions,23,23,3.636045578,23,4.341323772
+one_visit_per_group,30,30,6.124195887,30,4.34690204
