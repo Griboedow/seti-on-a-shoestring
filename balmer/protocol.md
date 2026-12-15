@@ -1,0 +1,9 @@
+# Would a magnetic white dwarf leave two extra absorption wings?
+
+[O’Brien et al.](https://arxiv.org/abs/2607.11320) detected the white dwarf in LHS 1817 with Hubble. Our [Gaia magnetic diagnostic](../zeeman/findings.md) lacked sensitivity. We found no published test of the **Balmer wings at fields suggested by the [infrared harmonics](../magnetic/harmonic_windows.csv)**. A positive result could support a natural cyclotron explanation. Field strength alone cannot demonstrate emission.
+
+The [STIS G430L](https://www.stsci.edu/instrument-news/handbooks/stis/c13_spec_ref.fm6.html) observation ofem03020 is public. We checked metadata only. Before opening the spectrum, test on real mixtures.
+
+- Use [Hardy et al.](https://arxiv.org/abs/2301.06596) good dipole fits, 5,500–8,500 K and mean visible fields 2–8 MG with usable SDSS spectra. Compare to [ordinary DA](https://doi.org/10.1088/0067-0049/204/1/5) stars at similar temperatures. Mix each with the same set of STIS M dwarfs, including GJ 729. [Gaia controls](anchor.py) set dilution around 460 nm. Use Hβ and Hγ, masking the central 14 Å on each side for emission. Degrade all spectra to roughly 12 Å resolution.
+- Score the change from an ordinary line to displaced absorption wings at [linear Zeeman offsets](https://academic.oup.com/mnras/article/429/4/2934/1009202) averaged over 3–7 MG. Remove a smooth local continuum. This is a fixed shape diagnostic. Quadratic shifts, field geometry, emission and template mismatches can defeat it.
+- Require ≥5 magnetic stars, ≥15 ordinary, ≥4 red stars, ≥80% correct magnetic versus ordinary rankings across mixtures with different red stars, and ≥75% for **each** line. Require both at an added continuum signal-to-noise ratio of 40 per resolution element. Report by star and vary dilution. On failure make no magnetic classification. On success check the actual noise and template consistency separately before interpreting the target.
