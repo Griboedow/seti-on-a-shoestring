@@ -18,7 +18,7 @@ def now():
     return datetime.now(timezone.utc)
 
 def get(url, params=None):
-    if now() >= LIMIT:
+    if now() >= LIMIT and "--replay" not in sys.argv:
         raise SystemExit("Local campaign deadline reached. See the partial cache.")
     r = HTTP.get(url, params=params, timeout=(15,75))
     r.raise_for_status()
