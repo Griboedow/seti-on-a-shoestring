@@ -1,0 +1,8 @@
+# Frequency pairs tied to a common clock
+
+A moving transmitter that derives two carriers from one clock gives them approximately the same fractional drift. Their frequency ratio is insensitive to an unknown common Doppler factor. A fixed frequency grid on Earth can produce exactly this behavior. We require recurrence in the same sky direction and use the interleaved comparison pointings as controls.
+
+Use the 2017 [Breakthrough Listen hit list](https://seti.berkeley.edu/lband2017/downloads.html). Retain primary and comparison rows outside 1.20–1.35 GHz, within 1.1–1.9 GHz, S/N ≥ 25, nonzero drift, and no detection within 600 Hz at opposite pointings in the same run within 1,900 s. Require at least two such pointings. Discard lines with a neighboring hit in the same scan within 2 kHz to avoid treating broadband clusters as separate active carriers.
+
+Use pairs separated by at least 1 MHz and compatible within 0.02 Hz/s after scaling the first drift by the frequency ratio. Compare consecutive groups of three primary pointings on the same target to groups of three interleaved reference scans. A repeating pair must match at a tolerance of 10 parts per billion in frequency ratio, at least twice, with the first frequency changing by 10 Hz to 5 kHz and propagating with the mean of the two measured slopes to within 25 Hz. Report how many pairs and fields survive, and check the same rule with the drift propagation sign reversed. Inspect survivors against all comparison activity and neighboring epochs, and inject synthetic signals before applying the selection. This is a test of a particular class of stable dual emitters, not a general search of the raw voltages.
+
