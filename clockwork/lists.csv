@@ -1,0 +1,17 @@
+sector,url,sha256,count,selected
+97,https://tess.mit.edu/public/target_lists/2m/all_targets_S097_v1.csv,aed95fe0d060e2f52c92a89b5141340d9c5914874677ead3bd5d95260b7f5889,13000,1
+98,https://tess.mit.edu/public/target_lists/2m/all_targets_S098_v1.csv,25e2ab85fc29700b594ca9c30c3dc4672c7b2d8f6df3bc28f654db2bdf942c92,13000,1
+99,https://tess.mit.edu/public/target_lists/2m/all_targets_S099_v1.csv,39cf8d8e933bd949a7cb3aa54df7eb379afc249a458acf5098c8365d355924e9,13000,0
+100,https://tess.mit.edu/public/target_lists/2m/all_targets_S100_v1.csv,ee7908bc46656d1c0370c1762c5a7a83b04c14a8d1b2fe0cf7bb0690a157d7c0,13000,0
+101,https://tess.mit.edu/public/target_lists/2m/all_targets_S101_v1.csv,c6b227cca469c33292f3eab321088edb1145e08138f5a436ee93740433407b69,13000,0
+102,https://tess.mit.edu/public/target_lists/2m/all_targets_S102_v1.csv,0e7af6fc70746d86c7c460e0eb2b9813c4c8ef28b779ba89f98c2236104b9001,13000,0
+103,https://tess.mit.edu/public/target_lists/2m/all_targets_S103_v1.csv,62d7110e5645ee4eb766d339dea0f8a965cc84690bc1f20d31d7b96fb0dfb62b,13000,0
+104,https://tess.mit.edu/public/target_lists/2m/all_targets_S104_v1.csv,e5034ddaaf500046f0cc4b76061c2a8fef9343911d6d5e8ed9cda5f5c976f552,13000,0
+105,https://tess.mit.edu/public/target_lists/2m/all_targets_S105_v1.csv,33c5913544446d3e52fd181c099a966c09e58a415ed2e98d750e0c507db49a69,13000,0
+106,https://tess.mit.edu/public/target_lists/2m/all_targets_S106_v1.csv,dc8eb3f1d0777a907da6ba36e7d136bb5ed57e96b6f6eaedb049bbde3b34e14a,13000,0
+107,https://tess.mit.edu/public/target_lists/2m/all_targets_S107_v1.csv,b03ff304e6fc2a1353512a7aeca19afe77dde8067df6695f46af7c9bfbf2c498,13000,0
+108,https://tess.mit.edu/public/target_lists/2m/all_targets_S108_v1.csv,0f9e31c61c3bf4fdc808238672bf6b81a70c55534be2598b24486ad3f8c48e3d,10802,0
+109,https://tess.mit.edu/public/target_lists/2m/all_targets_S109_v1.csv,02319a029ebfe45cf1d5cbd520423e8efbecede35ed4121bc50b8b419a392ff9,11067,0
+110,https://tess.mit.edu/public/target_lists/2m/all_targets_S110_v1.csv,8706361cbe10ddfa25a9feba1df2e629dd2c5a59284e5acbda064c990bb2c433,11977,0
+111,https://tess.mit.edu/public/target_lists/2m/all_targets_S111_v1.csv,a43c99620d421ec37f31ac8d6f52d81bf5047136f4f5d89b329bd9e563c038ff,11775,0
+112,https://tess.mit.edu/public/target_lists/2m/all_targets_S112_v1.csv,2b1d71c573959891648a5b1b8f6e1e1027c509294a7cdee482ca7f5b8e32f7b1,12268,0

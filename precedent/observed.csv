@@ -1,0 +1,6 @@
+planet,j,case,kind,ppm,n,positive,score,median_ppm,sap_ppm,rank,adjusted,passes
+Kepler-25 b,16,measured,forecast,0,17,4,-1.27075861856,-4.04757896958,-1.09918545758,0.89689,1,False
+Kepler-1193 b,152,measured,forecast,0,0,0,0,,,,,False
+Kepler-403 d,37,measured,forecast,0,17,8,-0.0875461343699,-0.061815249368,-5.13747817059,0.52963,1,False
+Kepler-1130 b,272,measured,forecast,0,17,5,-1.24358253495,-9.79344713308,-11.9269308812,0.88481,1,False
+Kepler-134 c,120,measured,forecast,0,14,6,-0.19333443169,-1.6212395704,1.41270123075,0.58098,1,False
