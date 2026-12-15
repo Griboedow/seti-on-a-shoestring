@@ -50,6 +50,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Was LHS 1817 unusually bright before WISE?](longwave/findings.md) | Spitzer measured 8.22 ± 0.64 mJy at 24 μm in 2008. This is roughly 30% above matched stars and below the 10.69 mJy [constant-ring prediction](ring/predictions.md) after colour correction. |
 | [Did LHS 1817 leave a warm source behind as it moved?](binary/findings.md) | At the old position, SPHEREx measures +0.11 mJy after a local control, against 4.39 mJy predicted for a fixed 582 K source. The large 2010 modulation also failed to recur. |
 | [Does the current spectrum of LHS 1817 match the 2010 dust model?](colour/findings.md) | The broad 4.45–4.98 μm flux was 0.35% above matched stars in SPHEREx DR1. The model predicted 4.27%. The red end of the spectrum rises in both releases. |
+| [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
@@ -58,7 +59,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) The planets’ orbits predict both the departure and the arrival time without fitting either to a light curve.
 - [A single optical line at GJ 1214 b](repeat/protocol.md) ranked in the top 0.76% in the second set of 33 nights. That was insufficient after 80 tests. We are checking the same wavelength on 73 different nights.
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
-- [Do warm sources switch back to two fixed levels?](switching/protocol.md) We compare 53 infrared outliers with dusty stars and nearby field sources. Earlier infrared colours and power levels must predict later visits.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual.

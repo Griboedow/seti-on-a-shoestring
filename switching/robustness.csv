@@ -1,0 +1,10 @@
+field,cut,raw_visits,high,low,high_joint,low_joint,recurs,advantage,mean_distance,consistent,d1,err1,fraction1,d2,err2,fraction2,delta_x,delta_y,delta_correction1,delta_correction2,leave_one_min,leave_one_max
+C05,primary,11,2,9,1,10,False,-4.097159288,2.7695262492,False,,,,,,,,,,,,
+C05,tight,11,1,10,1,10,False,-3.4175361275,2.5824812103,False,,,,,,,,,,,,
+C05,quality10,11,1,10,1,10,False,-3.386617534,2.3016748231,False,,,,,,,,,,,,
+C37,primary,11,3,8,2,9,False,1.0652723973,2.0345391188,False,0.12678180614,0.042798305728,0.029029830327,0.13046564327,0.042045108988,0.046642041927,0.0045253107507,-0.061217219913,-0.003929691961,-0.0053962615556,0.067811229524,0.16139524729
+C37,tight,11,2,9,2,9,False,-1.6452376531,2.3372027245,False,,,,,,,,,,,,
+C37,quality10,5,0,5,,,,,,,,,,,,,,,,,,
+C41,primary,11,10,1,10,1,False,-1.3932616084,2.1164408817,False,,,,,,,,,,,,
+C41,tight,11,11,0,10,1,False,-1.5840499435,2.1094709522,False,,,,,,,,,,,,
+C41,quality10,9,8,1,9,0,False,-2.2504058811,2.4791627342,False,,,,,,,,,,,,
