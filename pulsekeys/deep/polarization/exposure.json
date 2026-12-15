@@ -1,0 +1,794 @@
+{
+  "sources": [
+    {
+      "name": "J0131-7310",
+      "rotations": 3445,
+      "used": 3328,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.3481168746948242,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0449-7031",
+      "rotations": 3756,
+      "used": 3712,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.47916126251220703,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0455-6951",
+      "rotations": 2809,
+      "used": 2688,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.32042884826660156,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0514-4407",
+      "rotations": 5629,
+      "used": 5504,
+      "on": 248,
+      "off": 819,
+      "period_s": 0.3202838897705078,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0519-6932",
+      "rotations": 3419,
+      "used": 3328,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.2632102966308594,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0543-6851",
+      "rotations": 2538,
+      "used": 2432,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.708953857421875,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0555-7056",
+      "rotations": 2173,
+      "used": 2048,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.8278408050537109,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0631+0646",
+      "rotations": 8106,
+      "used": 8064,
+      "on": 537,
+      "off": 25,
+      "period_s": 0.11098670959472656,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0834-4159",
+      "rotations": 7427,
+      "used": 7424,
+      "on": 241,
+      "off": 791,
+      "period_s": 0.1211252212524414,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J0855-4644",
+      "rotations": 3132,
+      "used": 3072,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.06468772888183594,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1016-5819",
+      "rotations": 2280,
+      "used": 2176,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.08783721923828125,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1057-5226",
+      "rotations": 27401,
+      "used": 27392,
+      "on": 676,
+      "off": 116,
+      "period_s": 0.1971263885498047,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1124-5916",
+      "rotations": 4426,
+      "used": 4352,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.13575077056884766,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1141-6545",
+      "rotations": 5200,
+      "used": 5120,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.3941011428833008,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1151-6108",
+      "rotations": 34342,
+      "used": 34304,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.10163116455078125,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1154-6250",
+      "rotations": 3698,
+      "used": 3584,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.2820005416870117,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1159-6409",
+      "rotations": 2048,
+      "used": 2048,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.6674785614013672,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1244-6359",
+      "rotations": 6100,
+      "used": 6016,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.14727783203125,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1337-6306",
+      "rotations": 7540,
+      "used": 7424,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.20793914794921875,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1509-5850",
+      "rotations": 4786,
+      "used": 4736,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.08892059326171875,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1537-4912",
+      "rotations": 2991,
+      "used": 2944,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.3013334274291992,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1538-5551",
+      "rotations": 3216,
+      "used": 3200,
+      "on": 458,
+      "off": 928,
+      "period_s": 0.10466861724853516,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1603-2531",
+      "rotations": 2127,
+      "used": 2048,
+      "on": 421,
+      "off": 928,
+      "period_s": 0.2830619812011719,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1617-5055",
+      "rotations": 13368,
+      "used": 13312,
+      "on": 458,
+      "off": 928,
+      "period_s": 0.06944561004638672,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1627-4706",
+      "rotations": 5857,
+      "used": 5760,
+      "on": 460,
+      "off": 928,
+      "period_s": 0.1407337188720703,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1632-4757",
+      "rotations": 2712,
+      "used": 2688,
+      "on": 460,
+      "off": 928,
+      "period_s": 0.2285623550415039,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1648-6044",
+      "rotations": 3083,
+      "used": 3072,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.5837955474853516,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1649-3935",
+      "rotations": 4503,
+      "used": 4480,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.7708358764648438,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1651-4246",
+      "rotations": 2143,
+      "used": 2048,
+      "on": 460,
+      "off": 928,
+      "period_s": 0.8441257476806641,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1700-4012",
+      "rotations": 5503,
+      "used": 5376,
+      "on": 458,
+      "off": 928,
+      "period_s": 0.2837648391723633,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1701-3130",
+      "rotations": 2062,
+      "used": 2048,
+      "on": 472,
+      "off": 0,
+      "period_s": 0.29132652282714844,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1709-4429",
+      "rotations": 3033,
+      "used": 2944,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.10253429412841797,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1725-0732",
+      "rotations": 2511,
+      "used": 2432,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.23990631103515625,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1734-3058",
+      "rotations": 2854,
+      "used": 2816,
+      "on": 460,
+      "off": 928,
+      "period_s": 0.5412321090698242,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1744-3922",
+      "rotations": 2474,
+      "used": 2432,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.17246055603027344,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1748-2021A",
+      "rotations": 3327,
+      "used": 3200,
+      "on": 468,
+      "off": 0,
+      "period_s": 0.2886161804199219,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1755-0903",
+      "rotations": 3159,
+      "used": 3072,
+      "on": 223,
+      "off": 801,
+      "period_s": 0.19069766998291016,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1757-1500",
+      "rotations": 2202,
+      "used": 2176,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.17935943603515625,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1805+0306",
+      "rotations": 2744,
+      "used": 2688,
+      "on": 461,
+      "off": 928,
+      "period_s": 0.2187051773071289,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1810-1441",
+      "rotations": 2624,
+      "used": 2560,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.2171926498413086,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1810-5338",
+      "rotations": 2300,
+      "used": 2176,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.26104164123535156,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1816-5643",
+      "rotations": 2755,
+      "used": 2688,
+      "on": 467,
+      "off": 0,
+      "period_s": 0.21791744232177734,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1820-0509",
+      "rotations": 2673,
+      "used": 2560,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.33734893798828125,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1824-0132",
+      "rotations": 2730,
+      "used": 2688,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.2237081527709961,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1831-0952",
+      "rotations": 7170,
+      "used": 7168,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.06726551055908203,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1833-1034",
+      "rotations": 58149,
+      "used": 58112,
+      "on": 469,
+      "off": 0,
+      "period_s": 0.06195354461669922,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1836-1324",
+      "rotations": 2286,
+      "used": 2176,
+      "on": 497,
+      "off": 0,
+      "period_s": 0.1787395477294922,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1842+0358",
+      "rotations": 2343,
+      "used": 2304,
+      "on": 710,
+      "off": 110,
+      "period_s": 0.2333059310913086,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1843-0510",
+      "rotations": 4564,
+      "used": 4480,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.67156982421875,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1844-0452",
+      "rotations": 2466,
+      "used": 2432,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.26941871643066406,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1848+0351",
+      "rotations": 17103,
+      "used": 17024,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.19143009185791016,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1848+0826",
+      "rotations": 3635,
+      "used": 3584,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.32863712310791016,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1850+0423",
+      "rotations": 2373,
+      "used": 2304,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.2906913757324219,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1850-0026",
+      "rotations": 5386,
+      "used": 5376,
+      "on": 376,
+      "off": 916,
+      "period_s": 0.16663742065429688,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1855+0700",
+      "rotations": 2359,
+      "used": 2304,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.2586631774902344,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1856+0245",
+      "rotations": 22255,
+      "used": 22144,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.08092308044433594,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1856-0526",
+      "rotations": 2431,
+      "used": 2304,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.37050724029541016,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1857+0300",
+      "rotations": 3572,
+      "used": 3456,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.7726259231567383,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1858+0346",
+      "rotations": 5764,
+      "used": 5760,
+      "on": 461,
+      "off": 928,
+      "period_s": 0.2568216323852539,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1901-0312",
+      "rotations": 2701,
+      "used": 2688,
+      "on": 423,
+      "off": 928,
+      "period_s": 0.3557291030883789,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1905+0902",
+      "rotations": 2656,
+      "used": 2560,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.21823596954345703,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1907+0918",
+      "rotations": 3980,
+      "used": 3968,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.2261524200439453,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1909+0749",
+      "rotations": 7594,
+      "used": 7552,
+      "on": 218,
+      "off": 813,
+      "period_s": 0.2371978759765625,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1913+1050",
+      "rotations": 10990,
+      "used": 10880,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.19005298614501953,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1915+1410",
+      "rotations": 2693,
+      "used": 2688,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.2974720001220703,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1915+1606",
+      "rotations": 3487,
+      "used": 3456,
+      "on": 466,
+      "off": 0,
+      "period_s": 0.05902099609375,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1917+1737",
+      "rotations": 4591,
+      "used": 4480,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.3347015380859375,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1925+1720",
+      "rotations": 17481,
+      "used": 17408,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.07565975189208984,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1926+0737",
+      "rotations": 4612,
+      "used": 4608,
+      "on": 233,
+      "off": 775,
+      "period_s": 0.3180389404296875,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1928+1746",
+      "rotations": 26217,
+      "used": 26112,
+      "on": 491,
+      "off": 0,
+      "period_s": 0.06873035430908203,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1932+2220",
+      "rotations": 6233,
+      "used": 6144,
+      "on": 463,
+      "off": 928,
+      "period_s": 0.14449787139892578,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1934+2352",
+      "rotations": 10080,
+      "used": 9984,
+      "on": 464,
+      "off": 0,
+      "period_s": 0.17846965789794922,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1938+2213",
+      "rotations": 5425,
+      "used": 5376,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.1661233901977539,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1940+2245",
+      "rotations": 2254,
+      "used": 2176,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.25891876220703125,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1941+0121",
+      "rotations": 2762,
+      "used": 2688,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.21730422973632812,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1947+1957",
+      "rotations": 8041,
+      "used": 7936,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.1575021743774414,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J1952+1410",
+      "rotations": 2183,
+      "used": 2176,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.2750082015991211,
+      "ties_on": 0,
+      "ties_off": 0
+    },
+    {
+      "name": "J2002+1637",
+      "rotations": 2170,
+      "used": 2048,
+      "on": 465,
+      "off": 0,
+      "period_s": 0.27648162841796875,
+      "ties_on": 0,
+      "ties_off": 0
+    }
+  ],
+  "excluded": [
+    {
+      "name": "J1107-5907",
+      "reason": "no disjoint 96-bin off gate"
+    },
+    {
+      "name": "J1913+1011",
+      "reason": "unavailable or rejected in shared census"
+    }
+  ]
+}
