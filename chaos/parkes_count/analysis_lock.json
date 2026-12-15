@@ -1,0 +1,19 @@
+{
+  "agreement.csv": "4fd58e69dd8cd125ee8e29ed5b79e4877bf93e023a5305c2ab9ea2cd38f8c751",
+  "archive.py": "7b9fb483c4519d6d136b4c7dbe97f55825a311680e4a33410ce8da2b8d6c805e",
+  "gates.npz": "981557c21a838dfe8e9e3b63b1b51d27a50c8889f3fa896476975baafe7ba12e",
+  "lags.csv": "84f3ca23fecf8d054dade2627373422434520fd8b82b019a4ea52fe138cf2bc8",
+  "longitude.csv": "5045c5f4b1635fa9f629083a53a6e85964cca6acad121cbf38b62885b1efc9ee",
+  "longitude_clock.csv": "bd6e06596805a5d6ea70282f2a8f169760ba636cd072b718a9597895c897d21d",
+  "longitude_lock.json": "474c49cc60e42541294df4a385bcf328f95d18179e57b7cbba4a935c72b549da",
+  "offset.csv": "22597301f6b519493e33d18495327a9e2f9b0ad16c5667cd83cd2c2b9fdef9f8",
+  "period.csv": "a0207fc05456cc84bf942100247422fd8acac3cca481d7c085bd0e906add2cad",
+  "phase_payload.csv": "89c565b9d520c11e8563286452a822f90eceab56ac37a71460ed8d97f8dc0abd",
+  "phase_rates.csv": "ddfa6ce1ed63f1e79f705c06e2ab08c96562455069ad9bd90423bd5c8a11cb52",
+  "phase_recovery.csv": "b83c031fbfbf58df91d6cf3405d03f1cfdf4b6c96d2acd68be9a1afe619de1d4",
+  "phase_rule.csv": "1ef45cc8bfac5304dec7a5c132ad8483b8218bc784d8e5afd5368c33cce19cd3",
+  "phase_trials.csv": "85e4aa53c317ec8aa6a9ef44b6b3c820d170c387d5a82b444033150de10f9d8d",
+  "reference.csv": "14b90906579330a61ad59a852c381d312f22ea6d3786ed1f0be55fbf1e06dcd5",
+  "sums.json": "b32cc58125c57e23ebeb5fd78ffe45c50b40c44d5a5621d8f2575ccc7d65b2d8",
+  "template.csv": "76f8659671d050c489a5a2cf16884371784c4bc3eb44bcfa569931aa6a7a7466"
+}

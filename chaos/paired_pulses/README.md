@@ -6,6 +6,8 @@
 
 ## Two stations and one source
 
+A [later independent reduction of the Parkes powers](../parkes_count/README.md) checks the plotted pulse order, the limitations of background subtraction and the use of spin phase.
+
 [Dawson et al.](https://arxiv.org/abs/2201.05763) measured PSR J0953+0755 at Parkes and FAST. We [digitized 3,900 paired amplitudes](survey.md) from their vector plots. The authors had already aligned the pulses. All 56 jointly flagged outliers remain in our main analysis. A second figure confirms the rendering order by the sign of 3,878 of 3,900 calibration residuals. The plots contain neither voltages nor reliable individual timestamps.
 
 Using each site's first 1,300 pulses for calibration, we evaluated two more sections of 1,300 each. The two sites kept every full eight-pulse group without exchanging a list. A three-bit symbol came from the position of the largest pulse. In a separate comparison the first, fourth and seventh amplitudes gave one bit each by exceeding a local median. Only the latter method used the calibration values.
