@@ -73,6 +73,7 @@
 | [Does the same spatial pattern repeat when TESS crosses its path?](crossings/findings.md) | No match beat time shifts in 776 usable approaches. Other eclipses explain the strongest apparent repeat. |
 | [Do flares stop at a predictable brightness?](ceilings/findings.md) | No plateau repeated in 473 usable stars. Added pairs passed in 412. |
 | [Did both spacecraft see the flash?](parallax/findings.md) | Five brightenings at Gaia times versus none a day away in 58 reserved TESS pairs. No prediction was strong enough to test missing light. |
+| [Did the TESS flares reach Earth?](groundbeam/findings.md) | ZTF saw all 37 flares in 40 calibrated exposures. Nineteen other exposures lacked a reliable comparison. |
 | [Could two stars hide the same compact source?](midpoint/findings.md) | Fitted 4,065 binaries. None of 16 predicted step pairs repeated. We recovered 30 of 256 injected 1% signals on real data. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
@@ -269,7 +270,3 @@
 | [Can the blue spectrum distinguish magnetism?](zeeman/findings.md) | Only 54% of test mixtures were classified correctly. The spectrum supports a white dwarf contributing 7.8% of the G light. |
 | [Can Hubble resolve magnetic absorption?](balmer/findings.md) | The wing test ranked known magnetic stars correctly in 44% of comparisons. We left the target unopened. |
 | [Can different thermal zones fit the infrared variation?](radiance/findings.md) | Two temperatures fit 4.6 and 12 µm. Dust emissivity changes the temperature inferred. The cause of the repeating variation is open. |
-
-## Work in progress
-
-- [Ground exposures](groundbeam/protocol.md) test whether a sustained TESS flare can be missing at Palomar.
