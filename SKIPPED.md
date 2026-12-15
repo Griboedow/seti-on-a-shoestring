@@ -14,3 +14,4 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [RAVE distance discrepancies](https://arxiv.org/abs/1804.08351) | Spectroscopic dimming and an infrared follow-up were already tested. |
 | [Kepler warm dust](https://academic.oup.com/mnras/article/426/1/91/1012043) | An infrared excess search already covers about 180,000 stars. |
 | [ZTF common nights](https://seticommons.org/problems/cg-ztf-common-night-coincidences) | Same-night coincidences with ASAS-SN follow-up are already proposed. |
+| [WISE centroid cuts](https://doi.org/10.3847/1538-3881/153/2/54) | Star–excess offsets in unWISE images are an established blend check. |

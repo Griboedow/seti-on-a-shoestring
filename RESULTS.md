@@ -79,6 +79,7 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Does the power missing from a giant return as heat?](seismic/findings.md) | Seven of 7,194 giants met the dimming cuts. All seven fell below the 22 μm minimum for heat at 150–450 K. |
 | [Do both stars show infrared excess more often after a flyby?](encounters/findings.md) | Both were unusually red in 11/7,434 past and 13/7,842 future encounters. No detectable increase (p = 0.671). |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
@@ -117,7 +118,6 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Synchronized arrivals](arrivals/protocol.md) compare 499 stars using two space cameras and a ground survey.
-- [Red giants](seismic/protocol.md) use stellar oscillations to predict how much heat a dimming screen must emit.
 - [Two-colour X-ray timing](pilots/protocol.md) tests fixed delays across separate detectors at 36 stars.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
