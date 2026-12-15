@@ -1,0 +1,13 @@
+{
+  "protocol.md": "e9b653b6adf0dcadf081a920393462a540503a4ce17f33a666478b8701e935cc",
+  "data.py": "5f1b8397289627aa3802ac3418a6490a74e9b24e94bb8d781dc264e6f2d18a57",
+  "../masers/voltage.py": "c811ae3a36280d4d150fcf3a2baa2a858becd75f2555beb49e5546f98d653d7f",
+  "../masers/fields/intake.py": "7ea29fea44620009e2bff7bcef4bff6cf147459c79e0286c3ce3ecda11abfaba",
+  "../masers/fields/files.csv": "287ecf0d81c23ca9aea4f495eb0c0a3330f7b2bfb298163524b4fbb5b3ac2d3b",
+  "../masers/A_lines.csv": "ae8b9d2213451edd80b26225edf7c29bfa6d15fa64114ba1b35ccb0cb7b4af5a",
+  "../masers/B_lines.csv": "3662004b40d0760a9ca4feafa2749688c6484200f4207fc315682d149386c1b4",
+  "../masers/fields/A_lines.csv": "bc14f8454f0da6d6962ca6de2fbcd0edb31c7a893159a3095dc9289f941b14ce",
+  "../masers/fields/B_OFF_lines.csv": "b5647442ed5a88a7fc03228df16cfbcdd91833c4b1814265f10e5eca25b53bd4",
+  "receiver.py": "79ddf2cdae0707dbd5fe1af2c7b7e82e507760706b469c8b836187c4b62998c3",
+  "search.py": "8f2f3e542870f7a21924e3e8129bdec94dd417b4cc75e6f4911aa08d63c45185"
+}

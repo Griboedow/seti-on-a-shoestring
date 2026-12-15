@@ -1,0 +1,8 @@
+{
+  "plan.json": "8b81d6b6258ec321fca0a7d76093e6cb8f159ad16602ac54cf1736fe435c2939",
+  "fit_ranges.csv": "8bdf7d4c57c3ef56e645c2309f3c1d18c742572b073deafbcd2de9951a40eca5",
+  "fit_lines.csv": "ea24bac1ca5f0d8fd0ce77948641162a708b001c17c40c4151a7d3d48bc57977",
+  "fit_scores.csv": "446fa22da0d5970f3599f0a488d926e1d599f62b7f42f1e7da349d96a7c97cf9",
+  "forecast.json": "392511bfe46e795b8b2f989c99b9f0ab6cedae5fb4b1f53dda80639dc2f35620",
+  "fit.npz": "7380d4037e67d51ef0de0ada83b0731627778e8e55af3e356f404ebbb3af1615"
+}
