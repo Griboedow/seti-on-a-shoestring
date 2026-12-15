@@ -1,0 +1,9 @@
+method,held,key,pairs,on_only,off_only,both,p
+scale,False,source_id,48,13,0,0,0.0001220703125
+scale,False,day,40,12,0,0,0.000244140625
+scale,True,source_id,56,5,0,0,0.03125
+scale,True,day,48,4,0,0,0.0625
+sky,False,source_id,48,14,0,0,6.103515625e-05
+sky,False,day,40,13,0,0,0.0001220703125
+sky,True,source_id,56,5,0,0,0.03125
+sky,True,day,48,4,0,0,0.0625
