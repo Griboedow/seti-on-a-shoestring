@@ -1,0 +1,30 @@
+[
+  {
+    "file": "table3.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable3&-out.max=unlimited&-out=KOI%2CN%2Ctn%2CO-C%2Ce_O-C%2COut%2COver",
+    "sha256_raw": "1f9cab377a153de53e634a9dd074ee004462163007857e3aa8a43f25edfc4d90",
+    "rows": 295187
+  },
+  {
+    "file": "table5.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable5&-out.max=unlimited&-out=KOI%2CModel%2CPer2%2CAmp",
+    "sha256_raw": "3b3a219797b92f0d407a55f45cec5a8e284b1520deda8b3a9c5795e0f4244dcb",
+    "rows": 266
+  },
+  {
+    "file": "table8.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable8&-out.max=unlimited&-out=KOIi%2CKOIo%2CPer1%2CPer2%2CRes%2CPerj",
+    "sha256_raw": "9b867dc8c2775f891e522d4bbf0ad40c58d60bc3d81af08d9b37a5def8b000de",
+    "rows": 59
+  },
+  {
+    "file": "../transits/timing.tsv.gz",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F225%2F9%2Ftable2&-out.max=unlimited&-out=KIC%2CKOI%2CNt%2CPer%2CDur%2CDepth%2CSNR%2CSRatio",
+    "sha256_raw": "324de38789cce7f52d03bd47267b0307a2a817ed8744702335747d4a926423ac"
+  },
+  {
+    "file": "../transits/koi.csv.gz",
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_disposition%2Ckoi_pdisposition%2Ckoi_period%2Ckoi_duration%2Ckoi_depth%2Ckoi_impact%2Ckoi_srad%2Ckoi_smass%2Ckoi_time0bk%2Ckoi_model_snr%2Cra%2Cdec+from+cumulative&format=csv",
+    "sha256_raw": "406594377e14ff28c93eb917fb3e062fbb7f6f858f8019312042005d3e425940"
+  }
+]

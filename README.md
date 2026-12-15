@@ -23,6 +23,7 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
 | [Does TRAPPIST-1 brighten when two planets line up?](alignments/findings.md) | The early d → c pattern faded in six later windows. Pixel data traced two other spikes to the background. |
+| [Does a planet resume its old transit schedule after a delay?](timing/findings.md) | Kepler-1312 b stood out among 168 planets. Measuring the later events again reduced the apparent 14-minute delay to less than a minute. |
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
@@ -30,7 +31,6 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 ## Ongoing tests
 
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations.
-- Can an apparent return to a transit schedule be distinguished from natural orbital interactions or errors in timing?
 
 ## Earlier work
 

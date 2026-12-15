@@ -1,0 +1,1 @@
+https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_tranmid%2Cpl_tranmiderr1%2Cpl_trandur%2Cpl_trandep%2Cpl_rade%2Cdefault_flag%2Cpl_refname+from+ps+where+hostname+in+%28%27Kepler-1312%27%2C%27Kepler-304%27%2C%27Kepler-762%27%2C%27Kepler-1446%27%29+and+default_flag%3D1&format=csv
