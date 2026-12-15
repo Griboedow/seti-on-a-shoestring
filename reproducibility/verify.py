@@ -61,11 +61,16 @@ def inputs():
     for study in (
         "glint", "teeth", "seismic", "pilots", "chaos", "chaos/blind_radio", "chaos/extension",
         "chaos/intervals", "chaos/moments", "chaos/moment_match", "chaos/skewness",
+        "chaos/grammar_optical", "chaos/grammar_radio", "chaos/grammar_visits",
+        "chaos/joint_optical", "chaos/joint_radio", "chaos/joint_visits",
     ):
         base = ROOT / study
-        manifest = json.loads((base / "lock.json").read_bytes())
-        for name, digest in manifest.items():
-            yield base / name, digest, False
+        manifests = sorted(base.glob("*lock.json"))
+        expect(bool(manifests), study)
+        for path in manifests:
+            state = json.loads(path.read_bytes())
+            for name, digest in state.get("hashes", state).items():
+                yield base / name, digest, False
 
     base = ROOT / "facets"
     manifest = json.loads((base / "lock.json").read_bytes())
