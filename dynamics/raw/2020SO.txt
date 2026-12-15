@@ -1,0 +1,50 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+*******************************************************************************
+JPL/HORIZONS                 1966-084B ("2020 SO")                  2021-Feb-23
+Rec #: SPECIAL        Soln.date: 2021-Feb-23_09:35:23    # obs: 602 (2020-2021)
+
+This is a pre-computed trajectory for 1966-084B, an object initially designated 
+as asteroid "2020 SO".  Later identified (P. Chodas, JPL) as the Surveyor 2 
+Centaur booster stage launched on 1966-Sep-20, it was re-categorized by the MPC
+as an artificial object in February 2021. 
+
+The precomputed trajectory here was produced by D. Farnocchia (JPL), and is a 
+fit to all astrometric data, estimating non-gravitational models that include 
+a radial (A1) acceleration proportional to 1/r^2 and gas jets (AJ1, AJ2) to 
+model asymmetries and time variability in the data. See Chesley & Yeomans 
+(2005) for discussion of the gas jet model.  
+
+The trajectory matches the observational data, but propagation of the model 
+outside the given time-span may not be reliable.
+
+IAU76/J2000 helio. ecliptic osc. elements (au, days, deg., period=Julian yrs):
+  EPOCH=  2459175.5 ! 2020-Nov-22.0  (TDB)    Unweighted residual RMS= .3172
+   EC= 0.05853731556560649 QR= 0.9839639238337138 TP= 2459208.026199141939
+   OM= 69.37393298412292   W = 23.94782059540721  IN= 0.2699815530588806
+   A= 1.045143838520647    MA= 329.9964050619808  ADIST= 1.106323753207580
+   PER= 1.0684945200256    N=  0.922443929187320  TP= 2020-Dec-24.526199143 
+ 
+Asteroid physical parameters (km, seconds, rotational period in hours):
+   H= 28.444               RAD= 0.0045            ROTPER= 0.002608
+   G= .150                 
+ 
+Asteroid non-gravitational force model (AMRAT= m^2/kg;A1,A2,A3=au/d^2;R0=au):
+   AMRAT=  0.
+   A1= 3.5566674695484E-9  A2= 0.                  A3= 0.
+
+ Non-standard or simulated/proxy model:
+   ALN=  1.            NK=  0.       NM=  2.       NN=  5.093    R0=  1.
+
+ Gas jets (AJ1,AJ2= jet accel. au/d^2, ET1,ET2= thrust angle deg., 
+           ALF=pole RA deg., DEL=pole DEC deg., DTH= diurnal lag angle, deg.)
+
+   AJ1= 1.540086874644019E-9  ET1= 29.75380103  
+   AJ2= -3.229535491003813E-9 ET2= 82.29876998  
+   ALF= 344.67655805  DEL= 14.19473324  DTH= -4.39095178
+ 
+ASTEROID comments: 
+1: soln ref.= JPL#90, OCC=0
+2: source=ORB; Nongravitational accels. using nonstandard g(r) = (1 au/ r)^2
+*******************************************************************************
