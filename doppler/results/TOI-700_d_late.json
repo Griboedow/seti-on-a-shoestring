@@ -1,0 +1,20 @@
+{
+  "planet": "TOI-700 d",
+  "split": "late",
+  "scheduled": 31,
+  "n_wavelengths": 72677,
+  "input_hashes": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9"
+  },
+  "early_csv": "772997aac5d062ec6f929e058c676f7692160a0a53c93fce6c94029a5986f480",
+  "fraction_positive": 0.5173851424797391,
+  "true_max": 4.248774908413658,
+  "reversed_max": 3.929900567464049,
+  "static_max": 3.360121454059726,
+  "earth_max": 3.1129353270614963,
+  "velocity_span": 94.9460478276542,
+  "median_smear": 0.1675841284425985
+}

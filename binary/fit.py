@@ -11,6 +11,11 @@ import numpy as np,pandas as pd,sys,time,json
 log.setLevel('WARNING')
 # Two fixed AllWISE sources 32 and 34 arcseconds from the 2025 stellar position.
 NEIGHBORS=np.array([[91.358820,60.820694],[91.394609,60.815556]])
+EXTRA='--neighbor' in sys.argv
+if EXTRA:
+    # A fainter 2010 catalog entry has a W2 halo flag and is absent from
+    # the bright comparison sample. Allow it an independent signed flux.
+    NEIGHBORS=np.vstack([NEIGHBORS,[91.379098,60.819429]])
 A=180*3600/np.pi
 def pos(epoch,parallax=True):
     ra=91.375152542
@@ -90,8 +95,9 @@ def solve(points,stars,psf,ok,data,variance,robust=True):
     offset2,m2,q2=refined(d+add*m[:,1])
     out=dict(dx=shift[0],dy=shift[1],star_mJy=q[0],fixed_mJy=q[1],west_mJy=q[2],east_mJy=q[3],err_mJy=noise[1],
              star_err=noise[0],fixed_frac=q[1]/denom,signal_to_noise=denom/noise[0],
-             injection_recovery=(q2[1]-q[1])/add,reduced_chi2=np.sum(r*r)/(len(r)-9),
+             injection_recovery=(q2[1]-q[1])/add,reduced_chi2=np.sum(r*r)/(len(r)-len(q)-2),
              robust_scale=1.4826*np.median(abs(r-np.median(r))),core=m[:,0].sum(),old_core=m[:,1].sum())
+    if EXTRA:out['flagged_mJy']=q[4]
     # Equal separation, 15 alternative angles and a position grid around the
     # old location. Keep the centroid fixed for these diagnostics.
     delta=stars[1]-stars[0]
@@ -127,7 +133,7 @@ def one(r):
     return meta
 def main():
     q=plan()
-    done=SCR/'fits'
+    done=SCR/('neighbor' if EXTRA else 'fits')
     done.mkdir(exist_ok=True)
     failed=set()
     while True:
@@ -148,5 +154,5 @@ def main():
         time.sleep(60)
     if len(list(done.glob('obs*.json')))==len(q):
         d=pd.DataFrame([json.loads(p.read_text()) for p in sorted(done.glob('obs*.json'))])
-        d.to_csv(ROOT/'fits.csv',index=False)
+        d.to_csv(ROOT/('neighbor.csv' if EXTRA else 'fits.csv'),index=False)
 if __name__=='__main__':main()
