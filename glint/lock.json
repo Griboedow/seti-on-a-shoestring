@@ -1,0 +1,14 @@
+{
+  "protocol.md": "c510c664149ec271bcd15dec59223873a1346e735a0b3c8fa6441981e4b61d8c",
+  "geometry.py": "dc9aeb09a5bcb7fa4d3544fb1b629ce32a2e0746e65f350af66494709cc6a463",
+  "photometry.py": "fe24e2c9ecc6c6a86164a44d79d822b240e70e5f76c0a3d1169d021da9e9f855",
+  "tess.py": "e5bbe60b62da1a6816a64b379dcea770f363aeda1152c6b95b7309acf78213a4",
+  "coverage.csv": "5f89d90cdf7752f05fd8e63f6dff483e938d0e5d759970dabb4686bde7670327",
+  "selection.csv": "4fad45899ac7c75a794031050d22b768f2cd23e6a8fc3394e7ad0cc1bb07b59a",
+  "sectors.csv": "dbda58f075176ca031f62d8c4186cda61e550ef966c8cd5e5e74eaaaf553899d",
+  "early_files.csv": "d6315e527247e88f382539497d4462fbaefb3006a269c7799a9ff45cb4f32c85",
+  "prediction.csv": "f844e1b392cb2c72c5adab88d5aa7faae24513b2ef3b6698da3ad48414464e2e",
+  "velocity.csv": "f6c0dd09111789c1450f5073b23eb9e269cf2a107a4402fbec59b6f99fc11189",
+  "../doppler/orbits.csv": "09a68e0dccb1a0071b377aa3d99de0fea4d1d9f4c28b890abe9421217f647da3",
+  "../doppler/manifest.csv": "42bce3bdf0d329ac07d80d5aaf521da94623f7130732129aa013569854d837cd"
+}

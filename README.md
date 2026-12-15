@@ -86,6 +86,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 
 ## Ongoing tests
 
+- [Could a reflection predict its own Doppler shift?](glint/forecast.md) Twelve early TESS sectors selected a 3.78-hour window at π Mensae c. We predicted a brightening in twelve later sectors and the reflected spectrum on eight nights.
 - [Do infrared outliers have hidden stellar companions?](companions/protocol.md) We fixed [62 targets](companions/targets.csv) before the Gaia DR4 comparison.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
