@@ -56,13 +56,18 @@ def field():
     save(u,'controls.csv')
     return u,meta
 
-def run():
-    u,meta=field()
+def run(band=2, folder=ROOT):
+    assert band in (1,2)
+    if band==2:
+        u,meta=field()
+    else:
+        u=pd.read_csv(ROOT/'controls.csv')
+        meta=pd.read_csv(ROOT/'files.csv').iloc[0].to_dict()
     coords=u[['star','ra','dec']].copy()
     coords.loc[-1]=[0,R,D]
     coords=coords.sort_values('star').reset_index(drop=True)
     coords['star']=coords.star.astype(int)
-    info=[dict(run='field',**meta)]
+    info=[dict(meta,run='field')]
     for name,table in TABLES.items():
         x=coords.copy()
         dt=3.25 if name=='neo' else -5.6
@@ -72,11 +77,12 @@ def run():
         q=(f"SELECT ra,dec,mjd,scan_id,frame_num,cc_flags,moon_masked,qual_frame,sso_flg,"
            f"w2mpro,w2sigmpro,w2sat,w2rchi2,TAP_UPLOAD.pos.idx_in FROM {table} WHERE "
            "CONTAINS(POINT(ra,dec),CIRCLE(TAP_UPLOAD.pos.ra_in,TAP_UPLOAD.pos.dec_in,0.0016666667))=1")
+        if band==1: q=q.replace('w2','w1')
         for i in range(0,len(x),48):
             d,m=tap(q,x.iloc[i:i+48])
             print(name,i,len(d),flush=True)
             info.append(dict(run=name,**m))
-    save(pd.DataFrame(info),'files.csv')
+    save(pd.DataFrame(info),folder/'files.csv')
 
 if __name__=='__main__':
     run()

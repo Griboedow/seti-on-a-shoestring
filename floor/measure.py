@@ -8,9 +8,9 @@ from astropy.utils import iers
 iers.conf.auto_download=False
 A=pd.read_csv(ROOT.parent/'epoch/fits.csv').query("mode=='joint' and band=='rv' and not elliptic").iloc[0]
 
-def data():
+def data(band=2, folder=ROOT):
     x=[]
-    for r in pd.read_csv(ROOT/'files.csv').itertuples():
+    for r in pd.read_csv(folder/'files.csv').itertuples():
         if r.run=='field': continue
         b=gzip.decompress((SCR/(r.query[:16]+'.csv.gz')).read_bytes())
         assert hashlib.sha256(b).hexdigest()==r.sha256
@@ -24,13 +24,15 @@ def data():
     age=(d.mjd-57388.5)/365.25*(d.star==0)
     d['off']=np.hypot((d.ra-d.a)*3600*np.cos(np.radians(d.b))-.290189*age,
                      (d.dec-d.b)*3600+.788782*age)
-    ok=((d.off<=1.5)&(d.qual_frame>0)&(d.sso_flg==0)&(d.cc_flags.str[1]=='0')&
-       (d.moon_masked.str[1]=='0')&(d.w2sat==0)&(d.w2rchi2<=5)&(d.w2sigmpro>0)&
+    key='w'+str(band)
+    ceiling={1:.07,2:0.}[band]
+    ok=((d.off<=1.5)&(d.qual_frame>0)&(d.sso_flg==0)&(d.cc_flags.str[band-1]=='0')&
+       (d.moon_masked.str[band-1]=='0')&(d[key+'sat'].between(0.,ceiling))&(d[key+'rchi2']<=5)&(d[key+'sigmpro']>0)&
        ((d.run!='neo')|(d.mjd>=56658)))
     keys=['star','run','scan_id']
     d=d[ok].sort_values('off').drop_duplicates(keys+['frame_num']).copy()
-    f=171787.*10**(-.4*d.w2mpro)
-    d['w']=1./(.4*np.log(10)*f*d.w2sigmpro)**2
+    f={1:309540.,2:171787.}[band]*10**(-.4*d[key+'mpro'])
+    d['w']=1./(.4*np.log(10)*f*d[key+'sigmpro'])**2
     d['wf']=d.w*f
     z=d.groupby(keys).agg(w=('w','sum'),wf=('wf','sum'),mjd=('mjd','mean'),a=('a','first'),b=('b','first'))
     z=z.reset_index().sort_values(['star','mjd'])
