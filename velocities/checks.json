@@ -1,0 +1,53 @@
+{
+  "astropy_with_pm_max_abs_Hz": 3.153934335919928e-07,
+  "DE441_vs_builtin_max_projected_velocity_m_s": 0.0025245737182572215,
+  "DE441_vs_builtin_position_max_km": 115.76061684690914,
+  "DE441_vs_builtin_max_relative_Hz": 0.014865232093891468,
+  "DE441_vs_builtin_max_projected_BJD_s": 0.0001834254540817711,
+  "simple_earth_plus_site_max_abs_difference_m_s": 4.193935164387767,
+  "site_rotation_projected_max_m_s": 164.08836646074846,
+  "perspective_range_m_s": 0.2920310912490978,
+  "bjd_minus_jd_utc_s": [
+    -106.47577154450119,
+    357.59772656019777
+  ],
+  "b_toward_m_s_at_quarters": [
+    8.203215884350357e-12,
+    -133955.6321025262,
+    -1.1658876886144753e-07,
+    133955.6321025262,
+    -1.450693076776588e-08
+  ],
+  "b_timing": {
+    "P_d": 3.092935622641509,
+    "formal_period_sd_s": 0.1611992026672224,
+    "TESS_minus_Spitzer_extrapolated_min": 7.343999999793596,
+    "Spitzer_extrapolated_sd_min": 7.763696933806729,
+    "TESS_period_minus_linear_s": -1.3497962263684826,
+    "TESS_period_sd_s": 0.9504,
+    "TOI_epoch_minus_linear_s": 22.077627904945984,
+    "TOI_minus_linear_during_GBT_s": [
+      -226.16261368348205,
+      -210.9852310455608
+    ],
+    "ExoClock_minus_linear_s": -72.63468670062139
+  },
+  "c_timing": {
+    "P_d": 6.76504376963351,
+    "formal_period_sd_s": 0.5058505461975921,
+    "TESS_minus_Spitzer_extrapolated_min": 127.55520000078832,
+    "Spitzer_extrapolated_sd_min": 90.77748350246333,
+    "TESS_period_minus_linear_s": 9.091903664727852,
+    "TESS_period_sd_s": 3.1104000000000003,
+    "TOI_epoch_minus_linear_s": 96.8050957279047,
+    "TOI_minus_linear_during_GBT_s": [
+      238.454322169855,
+      247.7146831808568
+    ]
+  },
+  "api_shape_verified": [
+    48,
+    16,
+    9
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "rv": {
+    "parameters": {
+      "-source": "J/AJ/170/343/table5",
+      "-out.max": "unlimited",
+      "-out.all": "1",
+      "HD": "219134"
+    },
+    "rows": 1226,
+    "sha256": "cd0189c99d469d63e3a52b8b2fe322de4252101525f35593c598042a30772185"
+  },
+  "sol": {
+    "parameters": {
+      "-source": "J/AJ/170/343/table6",
+      "-out.max": "unlimited",
+      "-out.all": "1",
+      "HD": "219134"
+    },
+    "rows": 8,
+    "sha256": "bfd29eb7b6d85e975d1efae43ffbda80da99afa9e11d99de141b5c49041b539f"
+  },
+  "harpsn": {
+    "parameters": {
+      "-source": "J/A+A/584/A72/table6",
+      "-out.max": "unlimited",
+      "-out.all": "1"
+    },
+    "rows": 97,
+    "sha256": "83d0fef8b4ac1f2ea0bcb1d628425d4120da6ceb98d4c39db1c0760bd89da02e"
+  },
+  "gaia": {
+    "parameters": {
+      "-source": "I/355/gaiadr3",
+      "Source": "2009481748875806976",
+      "-out": "Source,RA_ICRS,DE_ICRS,e_RA_ICRS,e_DE_ICRS,Plx,e_Plx,pmRA,e_pmRA,pmDE,e_pmDE,RUWE,RV,e_RV",
+      "-out.max": "5"
+    },
+    "rows": 1,
+    "sha256": "ce8c4c659042e26ce028630b41f8dda24106277700c4f15adbbcdf7296675167"
+  },
+  "combined_rows": 1256
+}

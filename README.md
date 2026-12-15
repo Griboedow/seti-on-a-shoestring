@@ -24,6 +24,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Does the 1,375 MHz prediction transfer to other signals?](ridges/findings.md#can-the-same-recipe-predict-four-other-candidates) | It predicted nine of twelve target frequencies within one channel. All three misses were for MLc7, where clipping distorted the reference. |
 | [Are two drifting radio lines tied to one clock?](multiplets/findings.md) | The clock inferred at HIP 4845 predicted 12, 13 and 11 harmonics while the telescope pointed elsewhere. |
 | [Does the Doppler drift match a known planet?](carriers/findings.md) | All 931 three-visit radio matches also appeared in other directions. The strongest group followed navigation frequency ratios. |
+| [How accurately can we follow HD 219134 through six months?](velocities/findings.md) | Optical velocities predict stellar motion to within a few Hz under the fitted model. The uncertainty for the planets reaches thousands of Hz, far larger than a radio channel. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Do unrelated planets share a transit-depth sequence?](transits/findings.md) | The winning sequence failed independent extraction from Kepler photometry. |
@@ -44,6 +45,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A comparison to 20 other M stars](colour/protocol.md) asks if the extra heat predicted from WISE is visible at the binary's current position in SPHEREx images.
+- [A prediction for HD 202410 B](secondary/protocol.md) tests how a persistent source of its 2010 excess would affect the star’s brightness and apparent position at shorter wavelengths.
 
 ## Earlier work
 

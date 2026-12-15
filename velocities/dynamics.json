@@ -1,0 +1,167 @@
+{
+  "nominal": {
+    "b": {
+      "max_abs_shift_from_first_Hz": 720.0245574805931,
+      "max_abs_shift_18s_Hz": 0.38678598243646434,
+      "max_abs_shift_scan_Hz": 6.189560093828391,
+      "mass_Earth": 4.148256103746654,
+      "initial_P_d": 3.092899895159673,
+      "initial_Tc": 7126.699136871949,
+      "all_max_TTV_s": 5.734294076683,
+      "all_rms_TTV_s": 2.732357288115332,
+      "campaign_max_TTV_s": 5.500267122988589,
+      "campaign_rms_TTV_s": 2.844788949007645,
+      "anchor_max_error_s": 3.237510100007057e-05
+    },
+    "star": {
+      "max_abs_shift_from_first_Hz": 1.3431751373857035,
+      "max_abs_shift_18s_Hz": 6.888345639277649e-05,
+      "max_abs_shift_scan_Hz": 0.0011018838505978401
+    },
+    "c": {
+      "max_abs_shift_from_first_Hz": 1204.4119012903088,
+      "max_abs_shift_18s_Hz": 0.21654643668949802,
+      "max_abs_shift_scan_Hz": 3.462716036774964,
+      "mass_Earth": 3.098567358881024,
+      "initial_P_d": 6.7657674112484925,
+      "initial_Tc": 7474.083070056837,
+      "all_max_TTV_s": 20.10976946912706,
+      "all_rms_TTV_s": 8.869619916574441,
+      "campaign_max_TTV_s": 18.615801809937693,
+      "campaign_rms_TTV_s": 8.946103569318211,
+      "anchor_max_error_s": 3.237510100007057e-05
+    }
+  },
+  "tight": {
+    "b": {
+      "max_abs_shift_from_first_Hz": 716.6833581318159,
+      "max_abs_shift_18s_Hz": 0.38604655688129697,
+      "max_abs_shift_scan_Hz": 6.177756245667354,
+      "mass_Earth": 4.148256098160572,
+      "initial_P_d": 3.0928998826650194,
+      "initial_Tc": 7126.699136872023,
+      "all_max_TTV_s": 5.845124970073812,
+      "all_rms_TTV_s": 2.808026551899698,
+      "campaign_max_TTV_s": 5.627441548858769,
+      "campaign_rms_TTV_s": 2.952548035584088,
+      "anchor_max_error_s": 3.0960654839873314e-05
+    },
+    "star": {
+      "max_abs_shift_from_first_Hz": 1.3431759672465227,
+      "max_abs_shift_18s_Hz": 6.888952124428638e-05,
+      "max_abs_shift_scan_Hz": 0.0011019815455062254
+    },
+    "c": {
+      "max_abs_shift_from_first_Hz": 1204.413956297797,
+      "max_abs_shift_18s_Hz": 0.21654665929770545,
+      "max_abs_shift_scan_Hz": 3.4627196008939904,
+      "mass_Earth": 3.09856735885978,
+      "initial_P_d": 6.765767411109335,
+      "initial_Tc": 7474.083070055305,
+      "all_max_TTV_s": 20.10968853137456,
+      "all_rms_TTV_s": 8.86966994956653,
+      "campaign_max_TTV_s": 18.615536915604025,
+      "campaign_rms_TTV_s": 8.946124739491776,
+      "anchor_max_error_s": 3.0960654839873314e-05
+    }
+  },
+  "no_f": {
+    "b": {
+      "max_abs_shift_from_first_Hz": 726.6342041922408,
+      "max_abs_shift_18s_Hz": 0.39577951029255587,
+      "max_abs_shift_scan_Hz": 6.334187775257789,
+      "mass_Earth": 4.148256579223649,
+      "initial_P_d": 3.092900958681694,
+      "initial_Tc": 7126.699136042946,
+      "all_max_TTV_s": 5.690589026198722,
+      "all_rms_TTV_s": 2.666001183319078,
+      "campaign_max_TTV_s": 5.45482937595807,
+      "campaign_rms_TTV_s": 2.7830520941106918,
+      "anchor_max_error_s": 1.7130514606833458e-05
+    },
+    "star": {
+      "max_abs_shift_from_first_Hz": 0.19144972997177376,
+      "max_abs_shift_18s_Hz": 6.071939223806222e-06,
+      "max_abs_shift_scan_Hz": 9.753325155156811e-05
+    },
+    "c": {
+      "max_abs_shift_from_first_Hz": 759.4539088841351,
+      "max_abs_shift_18s_Hz": 0.15142576043342615,
+      "max_abs_shift_scan_Hz": 2.424276985046845,
+      "mass_Earth": 3.098567784375444,
+      "initial_P_d": 6.765770198446643,
+      "initial_Tc": 7474.083370138078,
+      "all_max_TTV_s": 14.099315702333115,
+      "all_rms_TTV_s": 7.523451148269423,
+      "campaign_max_TTV_s": 14.09436427638866,
+      "campaign_rms_TTV_s": 7.511853189936949,
+      "anchor_max_error_s": 1.7130514606833458e-05
+    }
+  },
+  "free_b": {
+    "b": {
+      "max_abs_shift_from_first_Hz": 998.7262212651817,
+      "max_abs_shift_18s_Hz": 0.36617278757159966,
+      "max_abs_shift_scan_Hz": 5.851620841551721,
+      "mass_Earth": 4.199407173988703,
+      "initial_P_d": 3.0929563667764683,
+      "initial_Tc": 7126.699138769513,
+      "all_max_TTV_s": 36.79391158511862,
+      "all_rms_TTV_s": 15.999278301269303,
+      "campaign_max_TTV_s": 27.277787978528067,
+      "campaign_rms_TTV_s": 15.058801200318001,
+      "anchor_max_error_s": 0.0011818483471870422
+    },
+    "star": {
+      "max_abs_shift_from_first_Hz": 1.217779734600297,
+      "max_abs_shift_18s_Hz": 6.545101831079148e-05,
+      "max_abs_shift_scan_Hz": 0.0010477176472841743
+    },
+    "c": {
+      "max_abs_shift_from_first_Hz": 675.1342175936339,
+      "max_abs_shift_18s_Hz": 0.08725410260268518,
+      "max_abs_shift_scan_Hz": 1.3956304629715532,
+      "mass_Earth": 3.0988126328038472,
+      "initial_P_d": 6.765565440905237,
+      "initial_Tc": 7474.071777766639,
+      "all_max_TTV_s": 82.28373773745261,
+      "all_rms_TTV_s": 40.79135484447177,
+      "campaign_max_TTV_s": 82.28373773745261,
+      "campaign_rms_TTV_s": 44.3976446540041,
+      "anchor_max_error_s": 0.0011818483471870422
+    }
+  },
+  "both_circular": {
+    "b": {
+      "max_abs_shift_from_first_Hz": 159.3591431041598,
+      "max_abs_shift_18s_Hz": 0.0666869593958026,
+      "max_abs_shift_scan_Hz": 1.065148509071264,
+      "mass_Earth": 4.148256722718004,
+      "initial_P_d": 3.0929012796423914,
+      "initial_Tc": 7126.699138181042,
+      "all_max_TTV_s": 12.753347516991198,
+      "all_rms_TTV_s": 5.487362815378954,
+      "campaign_max_TTV_s": 10.299738252069801,
+      "campaign_rms_TTV_s": 5.4309493633490415,
+      "anchor_max_error_s": 5.972106009721756e-06
+    },
+    "star": {
+      "max_abs_shift_from_first_Hz": 1.3283894134487875,
+      "max_abs_shift_18s_Hz": 6.966199118541017e-05,
+      "max_abs_shift_scan_Hz": 0.001114717220718875
+    },
+    "c": {
+      "max_abs_shift_from_first_Hz": 233.69573292402936,
+      "max_abs_shift_18s_Hz": 0.0372773028841209,
+      "max_abs_shift_scan_Hz": 0.596924184194819,
+      "mass_Earth": 3.1092340072886064,
+      "initial_P_d": 6.765807381548322,
+      "initial_Tc": 7474.085029138322,
+      "all_max_TTV_s": 14.24336627824232,
+      "all_rms_TTV_s": 5.919390522014073,
+      "campaign_max_TTV_s": 11.786187265533954,
+      "campaign_rms_TTV_s": 5.420903820239777,
+      "anchor_max_error_s": 5.972106009721756e-06
+    }
+  }
+}

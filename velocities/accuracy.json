@@ -1,0 +1,316 @@
+{
+  "frequency_Hz": 1420405750.0,
+  "channel_Hz": 2.7939677238464355,
+  "channel_m_s": 0.589698015165447,
+  "dt_s": 18.253611008,
+  "nt": 16,
+  "grid_rate_Hz_s": 0.009566489757225039,
+  "days": 182.28098379629955,
+  "mjd_0": 57622.33394675926,
+  "cases": {
+    "nominal_system": {
+      "integration": {
+        "min_sigma68_Hz": 0.0,
+        "median_sigma68_Hz": 3.94241791989991e-08,
+        "max_sigma68_Hz": 1.576967167959964e-07,
+        "median_half_channel_fraction": 1.0
+      },
+      "scan": {
+        "min_sigma68_Hz": 7.88483583979982e-08,
+        "median_sigma68_Hz": 7.88483583979982e-08,
+        "max_sigma68_Hz": 1.576967167959964e-07,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 0.0,
+        "median_sigma68_Hz": 7.88483583979982e-08,
+        "max_sigma68_Hz": 1.576967167959964e-07,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 0.0,
+        "median_sigma68_Hz": 7.88483583979982e-08,
+        "max_sigma68_Hz": 7.88483583979982e-08,
+        "median_half_channel_fraction": 1.0
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 0.0,
+        "median_sigma68_Hz": 7.88483583979982e-08,
+        "max_sigma68_Hz": 1.576967167959964e-07,
+        "median_half_channel_fraction": 1.0
+      },
+      "from_first": {
+        "min_sigma68_Hz": 6.612223335256129e-05,
+        "median_sigma68_Hz": 0.0002797382059244179,
+        "max_sigma68_Hz": 0.00046172021710699773,
+        "median_half_channel_fraction": 1.0
+      }
+    },
+    "nominal_star": {
+      "integration": {
+        "min_sigma68_Hz": 0.00014508097945231668,
+        "median_sigma68_Hz": 0.00025147106943873565,
+        "max_sigma68_Hz": 0.00033933179520162504,
+        "median_half_channel_fraction": 1.0
+      },
+      "scan": {
+        "min_sigma68_Hz": 0.0023330913856534066,
+        "median_sigma68_Hz": 0.004022866899973387,
+        "max_sigma68_Hz": 0.005431595325619543,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 0.0053589286785199475,
+        "median_sigma68_Hz": 0.00945526647884859,
+        "max_sigma68_Hz": 0.012551318234868547,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 0.010812112684668862,
+        "median_sigma68_Hz": 0.01890223811039371,
+        "max_sigma68_Hz": 0.02516696096051818,
+        "median_half_channel_fraction": 1.0
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 0.015901726910244607,
+        "median_sigma68_Hz": 0.027508299884460016,
+        "max_sigma68_Hz": 0.03687969536448066,
+        "median_half_channel_fraction": 1.0
+      },
+      "from_first": {
+        "min_sigma68_Hz": 1.5564990172214577,
+        "median_sigma68_Hz": 2.2339793933889154,
+        "max_sigma68_Hz": 2.4771499699817205,
+        "median_half_channel_fraction": 0.474365234375
+      }
+    },
+    "free_b_star": {
+      "integration": {
+        "min_sigma68_Hz": 0.00033008761366304373,
+        "median_sigma68_Hz": 0.00035559505760479615,
+        "max_sigma68_Hz": 0.0004162404839830325,
+        "median_half_channel_fraction": 1.0
+      },
+      "scan": {
+        "min_sigma68_Hz": 0.005229822376479065,
+        "median_sigma68_Hz": 0.00567724423227417,
+        "max_sigma68_Hz": 0.006627923620380338,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 0.012517016045031082,
+        "median_sigma68_Hz": 0.013064651010415707,
+        "max_sigma68_Hz": 0.015498196781635332,
+        "median_half_channel_fraction": 1.0
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 0.02390280415392909,
+        "median_sigma68_Hz": 0.025993419490869807,
+        "max_sigma68_Hz": 0.03072234190095391,
+        "median_half_channel_fraction": 1.0
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 0.034727816430031866,
+        "median_sigma68_Hz": 0.037968969666077323,
+        "max_sigma68_Hz": 0.04397386509774004,
+        "median_half_channel_fraction": 1.0
+      },
+      "from_first": {
+        "min_sigma68_Hz": 1.5619914677100888,
+        "median_sigma68_Hz": 2.1606215962728816,
+        "max_sigma68_Hz": 2.877968055687013,
+        "median_half_channel_fraction": 0.328125
+      }
+    },
+    "nominal_b": {
+      "integration": {
+        "min_sigma68_Hz": 0.7818976644570874,
+        "median_sigma68_Hz": 1.5946279386673812,
+        "max_sigma68_Hz": 1.7441203891540353,
+        "median_half_channel_fraction": 0.619873046875
+      },
+      "scan": {
+        "min_sigma68_Hz": 12.534910963823595,
+        "median_sigma68_Hz": 25.516847034272512,
+        "max_sigma68_Hz": 27.86394791239198,
+        "median_half_channel_fraction": 0.0416259765625
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 29.362162554248748,
+        "median_sigma68_Hz": 59.47507210469327,
+        "max_sigma68_Hz": 65.57200784013115,
+        "median_half_channel_fraction": 0.018310546875
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 60.528269702607375,
+        "median_sigma68_Hz": 119.06101250765785,
+        "max_sigma68_Hz": 131.15318954483485,
+        "median_half_channel_fraction": 0.009521484375
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 89.02627758792815,
+        "median_sigma68_Hz": 173.64666845034452,
+        "max_sigma68_Hz": 190.11282810139852,
+        "median_half_channel_fraction": 0.00634765625
+      },
+      "from_first": {
+        "min_sigma68_Hz": 1417.5605127209044,
+        "median_sigma68_Hz": 2521.1508398694973,
+        "max_sigma68_Hz": 4923.085577556664,
+        "median_half_channel_fraction": 0.00048828125
+      }
+    },
+    "free_b_b": {
+      "integration": {
+        "min_sigma68_Hz": 9.290611328191348,
+        "median_sigma68_Hz": 15.239205010691617,
+        "max_sigma68_Hz": 20.94998317224623,
+        "median_half_channel_fraction": 0.00732421875
+      },
+      "scan": {
+        "min_sigma68_Hz": 144.16272109622122,
+        "median_sigma68_Hz": 243.5268765168866,
+        "max_sigma68_Hz": 333.87619509884667,
+        "median_half_channel_fraction": 0.000244140625
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 335.1425841371552,
+        "median_sigma68_Hz": 562.7618089614516,
+        "max_sigma68_Hz": 775.2195916217964,
+        "median_half_channel_fraction": 0.0
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 608.2070226998914,
+        "median_sigma68_Hz": 1114.6474762143298,
+        "max_sigma68_Hz": 1572.3413275538358,
+        "median_half_channel_fraction": 0.0
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 838.9776951847358,
+        "median_sigma68_Hz": 1631.528836979914,
+        "max_sigma68_Hz": 2270.081168976005,
+        "median_half_channel_fraction": 0.0
+      },
+      "from_first": {
+        "min_sigma68_Hz": 13779.914082427294,
+        "median_sigma68_Hz": 37504.98887318356,
+        "max_sigma68_Hz": 70908.98670676451,
+        "median_half_channel_fraction": 0.0
+      }
+    },
+    "small_e_b_b": {
+      "integration": {
+        "min_sigma68_Hz": 3.7263493029074626,
+        "median_sigma68_Hz": 8.458899336725398,
+        "max_sigma68_Hz": 9.714898157837588,
+        "median_half_channel_fraction": 0.12939453125
+      },
+      "scan": {
+        "min_sigma68_Hz": 59.26374195864712,
+        "median_sigma68_Hz": 135.3767652249645,
+        "max_sigma68_Hz": 155.23173518092673,
+        "median_half_channel_fraction": 0.0087890625
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 140.959629905598,
+        "median_sigma68_Hz": 315.9040223752811,
+        "max_sigma68_Hz": 356.5008025245621,
+        "median_half_channel_fraction": 0.003662109375
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 270.0383495102153,
+        "median_sigma68_Hz": 634.103645735084,
+        "max_sigma68_Hz": 706.7508654948872,
+        "median_half_channel_fraction": 0.001953125
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 391.44249484289446,
+        "median_sigma68_Hz": 924.2977267765249,
+        "max_sigma68_Hz": 1037.0373463432124,
+        "median_half_channel_fraction": 0.0009765625
+      },
+      "from_first": {
+        "min_sigma68_Hz": 8788.616940885817,
+        "median_sigma68_Hz": 14532.455633036865,
+        "max_sigma68_Hz": 23892.29770948049,
+        "median_half_channel_fraction": 0.0
+      }
+    },
+    "nominal_c": {
+      "integration": {
+        "min_sigma68_Hz": 3.010879049643213,
+        "median_sigma68_Hz": 12.353477847603166,
+        "max_sigma68_Hz": 18.634007617371747,
+        "median_half_channel_fraction": 0.0970458984375
+      },
+      "scan": {
+        "min_sigma68_Hz": 48.05352970305019,
+        "median_sigma68_Hz": 197.81238265450082,
+        "max_sigma68_Hz": 298.3007926199045,
+        "median_half_channel_fraction": 0.0069580078125
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 109.7139653376318,
+        "median_sigma68_Hz": 467.04371499970233,
+        "max_sigma68_Hz": 688.8772920663284,
+        "median_half_channel_fraction": 0.0029296875
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 218.3728856445426,
+        "median_sigma68_Hz": 918.0090733833938,
+        "max_sigma68_Hz": 1378.124493021621,
+        "median_half_channel_fraction": 0.001708984375
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 319.12074956315837,
+        "median_sigma68_Hz": 1352.822312062358,
+        "max_sigma68_Hz": 2020.6761224623126,
+        "median_half_channel_fraction": 0.001220703125
+      },
+      "from_first": {
+        "min_sigma68_Hz": 19857.820292137447,
+        "median_sigma68_Hz": 28358.056673368228,
+        "max_sigma68_Hz": 66721.24494831506,
+        "median_half_channel_fraction": 0.0
+      }
+    },
+    "free_b_c": {
+      "integration": {
+        "min_sigma68_Hz": 3.00795376923878,
+        "median_sigma68_Hz": 12.057747101960206,
+        "max_sigma68_Hz": 18.6817235561725,
+        "median_half_channel_fraction": 0.0859375
+      },
+      "scan": {
+        "min_sigma68_Hz": 47.722355559008435,
+        "median_sigma68_Hz": 193.10390482580397,
+        "max_sigma68_Hz": 299.0656976052567,
+        "median_half_channel_fraction": 0.00537109375
+      },
+      "on_1_to_on_2": {
+        "min_sigma68_Hz": 108.34891759996329,
+        "median_sigma68_Hz": 457.9158383836663,
+        "max_sigma68_Hz": 690.4666545778546,
+        "median_half_channel_fraction": 0.00244140625
+      },
+      "on_1_to_on_3": {
+        "min_sigma68_Hz": 215.43154731144605,
+        "median_sigma68_Hz": 900.96051196632,
+        "max_sigma68_Hz": 1380.7016590812227,
+        "median_half_channel_fraction": 0.00146484375
+      },
+      "full_visit": {
+        "min_sigma68_Hz": 314.4524617393803,
+        "median_sigma68_Hz": 1323.9533923543004,
+        "max_sigma68_Hz": 2019.4231150375313,
+        "median_half_channel_fraction": 0.000732421875
+      },
+      "from_first": {
+        "min_sigma68_Hz": 19688.456495764432,
+        "median_sigma68_Hz": 28426.046261631513,
+        "max_sigma68_Hz": 65175.192556516005,
+        "median_half_channel_fraction": 0.0
+      }
+    }
+  }
+}
