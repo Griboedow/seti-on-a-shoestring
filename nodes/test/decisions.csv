@@ -1,0 +1,5 @@
+kic,source,receiver,early_ok,late_ok,late_rank,common_threshold,rank_ok,adjusted_rank,passes
+6541920,Kepler-11 d,Kepler-11 c,False,False,1,0.0035714285714286,False,1,False
+9020160,Kepler-191 b,Kepler-191 c,False,False,1,0.0035714285714286,False,1,False
+10130039,Kepler-334 b,Kepler-334 c,True,True,0.0473,0.0035714285714286,False,0.6622,False
+5792202,Kepler-27 d,Kepler-27 c,False,False,1,0.0035714285714286,False,1,False
