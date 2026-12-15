@@ -19,6 +19,9 @@ def fibres(night):
         dest.write_bytes(r.content)
     raw=dest.read_bytes()
     assert hashlib.sha256(raw).hexdigest()==digest
+    return read_fibres(raw)
+
+def read_fibres(raw):
     result={}
     with tarfile.open(fileobj=io.BytesIO(raw)) as tar:
         for obj in tar:
