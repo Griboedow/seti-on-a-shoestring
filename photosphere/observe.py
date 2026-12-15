@@ -3,7 +3,6 @@ from sample import ROOT, REPO, SCR, standards, save, np, pd, sys
 import time
 import json
 import requests
-from datetime import datetime, timezone
 
 sys.path.insert(0, str(REPO / 'colour'))
 import collect
@@ -64,8 +63,6 @@ def run():
             path = dest / (r.key + '.json')
             if path.exists():
                 continue
-            if '--campaign' in sys.argv and datetime.now(timezone.utc) >= datetime(2026, 12, 15, 23, 45, tzinfo=timezone.utc):
-                return
             download = not collect.file_for(r).exists()
             try:
                 t = stars.loc[r.id]

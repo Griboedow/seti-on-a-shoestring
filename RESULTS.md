@@ -90,6 +90,7 @@ Each entry links to the data, methods and limits of a test.
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
 | [Does the 2010 excess near HD 202410 B predict the new spectrum?](secondary/findings.md) | A 600 K prediction is close under the original stellar calibration. Changing the calibration reduces the inferred excess to about 1% or less. |
+| [Does the prediction survive closer optical matches?](photosphere/findings.md) | HD 202410 B ranks ninth of 20 at 4.45–4.98 µm. The earlier 12 µm excess remains about 33%, with unresolved origin. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Does the infrared light rise during optical dips?](reprocess/README.md) | In 49 of 56 events both infrared bands faded. Two simultaneous rises above 2% occurred at different young stars. Neither repeated. |
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
@@ -124,5 +125,4 @@ Each entry links to the data, methods and limits of a test.
 ## Work in progress
 
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
-- [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
