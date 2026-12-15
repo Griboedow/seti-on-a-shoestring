@@ -1,0 +1,15 @@
+# Can the size of the second harmonic distinguish a split profile?
+
+The [weighted split](split.md) and rigid shifts both passed 18 of 32 large-scale maps on the three later Cen X-3 visits. The two sets of successes need not be identical. Multiplying an empirical Fourier coefficient by a cosine suppresses its counting noise as well as its signal. This follow-up simulates **individual photon assignments** and adds a magnitude test, before examining any of its results. The seven visits and their clocks have been studied already.
+
+## Positive intensity model
+
+Each experimental case begins with a measured list of spin phases. For eight Boolean labelings per visit, independently put each photon on a second path with probability one half. Rotate only the second-path events by twice the desired phase with circular boundaries and keep the first-path events fixed. Compare to moving all photons by the desired phase, using the same eight map starts on the same recorded pulses. This preserves all event counts. The two alternatives have identical expected harmonic phases, except at vanishing harmonics. Individual realizations can differ. The path assignment is hypothetical and is independent of observed photon energy or detector.
+
+At harmonic h denote the original photon sum by Z and the sum of those assigned to the second path by S. The randomized split has complex sum Z + [exp(2ihδ)−1]S. Its conditional mean is the weighted result. Its expected squared deviation from that mean is N sin²(hδ), since the individual unit photon phasors receive independent labels. Check this conditional variance against all assignments. Also score the original phase detector under these photon-level rotations.
+
+## Blinded amplitude comparison
+
+For each event stream, read the absolute fundamental phase shift relative to the empirical block direction. In the **other detector group**, divide the magnitude of the second harmonic by the number of photons and then by its average across the block. The correction removes the block's overall modulation strength. Use the same assumed scale s as in the injection. Divide the mean normalized magnitude for shifts of at least 0.8s by that for shifts at most 0.5s, with no interpolation. Require at least 50 spins in each bin and both directions. A ratio ≤0.90 in both directions predicts a split, since the expected second harmonic is attenuated by cos(2δ). A ratio above 0.90 in both predicts a rigid shift. Count mixed or underexposed results as unidentified.
+
+At 22.5° and 45°, require at least seven of eight correct assignments of each type in **every** later visit of a target to call that scale useful, counting only starts that work across visits. A fixed attenuation cut can miss smaller or asymmetric path delays. Test the unmodified measurements at 22.5° for context. Without evidence for the map, the ratio by itself has no interpretation as a physical path split. Variations in pulse emission and phase-dependent absorption remain ordinary explanations. This comparison uses two specific models, one detector setup and reused observations.

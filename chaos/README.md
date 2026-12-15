@@ -4,6 +4,8 @@
 
 ## What physical conditions would make the design useful?
 
+[Compare six possible constraints](conditions.md) with the measurements required to distinguish them from ordinary source and instrument effects.
+
 | Requirement | Observable check and limitation |
 |---|---|
 | An existing source with substantial output, a small actuator and predictable expansion | [A laboratory laser](return_optical/README.md#does-the-receiver-respond-to-a-real-chaotic-source) showed a transferable nonlinear forecast that lost skill at longer delays. None of the stars repeated the full criterion. Passive observations cannot establish control authority. |
@@ -40,12 +42,14 @@ These are different receivers and sensitivity limits. The counts cannot be combi
 | [Magnitude of the phase](phase_magnitude/README.md) | A map can have perfectly random signs and still predict the next sign from the current angle. | Even [six pulses per state](phase_repeats/README.md) failed to recover the injected two-step relation in measured data. |
 | [Polarization of two W3 lines](line_polarization/README.md) | A [half-symbol correction](clock_phase/README.md) found all 128 strong simulated clocks, up from 51 on the same trials. | None of four fresh 2017 stretches confirmed switching. Even a receiver fault could reproduce the signal. |
 | [Angle between the two lines](polarization_angle/README.md) | A simultaneous dot product rejects an arbitrary shared unitary rotation. Averaging eight vectors first recovered 64/64 strong simulated map clocks. | No transfer in six later files. A fault at one frequency exactly imitates the proposed one-line switch. |
+| [Two flanks of one OH feature](maser_phase_control/README.md) | Subtracting the interpolated phase canceled a common offset and delay. The receiver recovered the clock and rule in 64/64 strong simulations. | Only 30/62 and 29/63 signs agreed in the two later stretches. With half the polarized component rotated, no injected rule passed. |
 | [FRB 121102 polarization](polarization_clock/README.md) | Four strong windows retained 88–99.5% integrated linear polarization after correcting for Faraday rotation. | No shared switching pattern. The selected long interval gave too few symbols. A simulated receiver rotation reproduced source switching. |
 | [FRB 20220912A peak polarization](source_phase/README.md) | Relative angles were measurable on 139 peaks. Whole-peak rotations up to 3° recovered the simulated map in 57/64 placements. | No observed phase rule. Changing only the modeled narrow contribution failed in 64/64 trials even at 12°. |
 | [Four-bit words with one lost reading](word_channel/README.md) | Setting a fifth parity sign at initialization improved recovery on both burst backgrounds without a fifth observation. | The initial tolerance halved. Neither comparison with conventional encoders met the required advantage on both bursts. |
 | [Vela microstructure at 1 µs sampling](isolated_peaks/README.md) | In 128 rotations, 211 accepted peaks had median estimated excess fractions of 35–38%. | Interleaved angles differed by about 2.5°. Neither the phase rule nor the predicted advantage of the parity correction transferred. |
 | [All 65,536 fifth-sign choices](word_bank/README.md) | Exactly 256 avoid a single-loss ambiguity. The parity rule is among 32 with the largest worst-case separation. | Choosing the best protected rule separately for each measured sample gained at most 0.55 percentage points over parity. |
 | [Spin phase of Her X-1 and Cen X-3](xray_pulses/README.md) | At equal expected photon loss the known pulse peak improved simulated bit recovery in both accreting systems. | No four-spin rule repeated across 6,101 held-out spins. Refitting the gate recovered no 10% injections in 40 event-level trials. |
+| [Two harmonics of the spin profile](spin_harmonics/README.md) | The second harmonic's magnitude distinguished rigid shifts from two delayed paths in 8/8 simulated trials per target at 45°. | The phases alone can be identical. Small shifts remained ambiguous. No phase rule repeated in the data. |
 
 ## What did a second path or an irregular clock buy?
 

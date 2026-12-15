@@ -1,0 +1,18 @@
+{
+  "intake.md": "cfe47ac0d656e71e9721a1d6f6a537e1d29f76885b1d09ad876ba9a92d78dfe3",
+  "protocol.md": "a0006cd01589b22543eb2312251364b17ff68e980c4849dde9dd7161f7ab07ad",
+  "capture.py": "3b0286005bddd9dbae9c3319e11b9855093fa311fbc0dd6157acd20cf1c96376",
+  "receiver.py": "669d996403b2be2c756520488989d361925f285f2784e53394c868b1ff061120",
+  "study.py": "b94b5a18799ae255dbc24106da4b337c1bd10b2ef8b8f7284efeb70e14ffae15",
+  "../maser_targets/source.py": "3ebac6c61e83c9cc556d4c4cfe30a3550aff36ad98701634afe682b5719aa8aa",
+  "../polarization_angle/files.csv": "c0a9f08aa74bfc2e4ad45e6a3ec02f596a27efbec78e7e6b815346abb541580a",
+  "../polarization_angle/A_W3_ranges.csv": "74a23b553df23d5813d84ab54833854011156e11425bfa86f2fd98f0c4b6ea2d",
+  "../polarization_angle/A_HIP9480_ranges.csv": "ba453ccd5ad2ae1aec3c32654f083633d98ca9563008784e44ce67484b943c98",
+  "../polarization_angle/B_W3_ranges.csv": "0f57358bc931672c50dbc65ce52f5ec991530c23805f48cdeb6b3ce2bd57ee32",
+  "../polarization_angle/B_HIP9480_ranges.csv": "edeadbcd076afbd3e0c941bf99ee7429857f157b20fa0b8670a58ca04e6524c4",
+  "../polarization_angle/C_W3_ranges.csv": "874b1fc7e501ef185d7b1258b50175070c8f9c2f1a63bca8d27a53f1e9bc314f",
+  "../polarization_angle/C_HIP9480_ranges.csv": "217994114fb268190622c0af96da4508a83fe3d27c7157c3880228dd24fffbd2",
+  "A_W3.npz": "7a2f24b3f3a49254c23d290b42ea8d9888f6415f159658fe16e807beaf579b32",
+  "pilot.csv": "3cd064dc7cc3ddb700914a4fd875e531c386eebb13ee9ac3ffbe2945b629c655",
+  "forecast.json": "0ebf1cf9be892cd2ac297fbd524b00d7e73433fe28b915c6aef17a8c6de9e385"
+}

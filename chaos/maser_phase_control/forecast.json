@@ -1,0 +1,12 @@
+[
+  {
+    "method": "long",
+    "origin": 7,
+    "covariance": 0.0008421389449327067
+  },
+  {
+    "method": "short",
+    "origin": 13,
+    "covariance": 0.0023672249230648882
+  }
+]

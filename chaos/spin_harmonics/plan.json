@@ -1,0 +1,20 @@
+{
+  "protocol.md": "7834a8866dba0cbbc52d0c18ee506c28860db14763f91470b2b7c7eacf20bdec",
+  "split.md": "239c569b028e73bec8b1ecf152cdcfb722883c52b81a710362d5a4314b6542e1",
+  "moments.py": "01d14d1fb96115275cc9b5f89d5459bdc1e09236465b6887e3aed0ca835a892c",
+  "reader.py": "6bd348c99799745496aa28459a9042f59f0666033335029319eb212f7587f6e6",
+  "../xray_pulses/lock.json": "923cff24657b42ff310007d4b1827ed5e0b2d4096d052e04f30016d419685e6c",
+  "../phase_magnitude/dynamics.py": "5423db7ccfc62d3b3c1954ec1e7d99ed68d0b2ced859e68cc002f7212a6dc4a1",
+  "../xray_pulses/A_manifest.csv": "0ca176dddfae11e2c3792d41334cfa1369ee4b1208b5665330b637471363b9dc",
+  "../xray_pulses/A_blocks.csv": "4eb7c84df0ee470bba852e7f15e48b53c21dced46565cdfd26a84c1a7609ce06",
+  "../xray_pulses/A_pulses.npz": "d9bbfaa4acd4fcc71d019622f773c5701a16c5d831925a8efb6e50f6c597cb3a",
+  "../xray_pulses/B_manifest.csv": "db3132d7177509a3af2126543b9ee568c3e3c65c5b50dd24cdff7e4fb587256b",
+  "../xray_pulses/B_blocks.csv": "3ed052d4b8ef2c73a974d2a0807efbbbb4eacefdab7dd9e8ac17976946f2473d",
+  "../xray_pulses/B_pulses.npz": "b574792e17a56e12fecb100b90b70c5c51d1dfd0cf0681f5c25a993e43aac9b3",
+  "../xray_pulses/C_manifest.csv": "25e1e28312f782a946ecae3f08c5bf6a28b1bd51d831689f5cab7493c6dd3f7e",
+  "../xray_pulses/C_blocks.csv": "ad50a8dfa2d1c146749f2978e2425b1451cd134d3b45891cbf1b4fbdf4ed2311",
+  "../xray_pulses/C_pulses.npz": "8924f8cefa09cc63776a2e6ff2a7b8ba131051c2b0bf948b303ee2372da0f199",
+  "../xray_pulses/D_manifest.csv": "a6f62d3730fa5c093a5464f086e00f1a5388a1eec0eb1542a4068ec8904cefb8",
+  "../xray_pulses/D_blocks.csv": "d40fd1e04f49e34955f3e0ace08c3b1056723360bb6a5cf028cff0a0f6f130cc",
+  "../xray_pulses/D_pulses.npz": "e021b99d8b94343e156d5e0b68d40de8529b61c42290c5763a617d5e68bd908b"
+}

@@ -1,0 +1,9 @@
+name,scale,kind,correct,phase
+Cen_X-3,22.5,rigid,8,0
+Cen_X-3,22.5,split,1,0
+Cen_X-3,45,rigid,8,2
+Cen_X-3,45,split,8,0
+Her_X-1,22.5,rigid,8,0
+Her_X-1,22.5,split,0,0
+Her_X-1,45,rigid,8,0
+Her_X-1,45,split,8,0

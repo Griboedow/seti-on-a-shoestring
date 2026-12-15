@@ -1,0 +1,8 @@
+name,obsid,stage,spins,shared,shape,one,two,joint
+Her_X-1,3602020501,A,2676,False,False,False,False,False
+Her_X-1,3602020601,B,1251,False,False,False,False,False
+Her_X-1,3602020801,C,1938,False,False,False,False,False
+Cen_X-3,7614010101,A,695,False,False,False,False,False
+Cen_X-3,7614010102,B,912,False,False,False,False,False
+Cen_X-3,7614010103,C,544,False,False,False,False,False
+Cen_X-3,7614010106,D,1456,False,False,False,False,False
