@@ -76,6 +76,7 @@ Each entry links to the data, methods and limits of a test.
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
+| [Are hidden companions unusually common?](companions/findings.md) | Three of 53 infrared outliers versus 10 of 212 controls. C48’s 130-day motion survived an astrometric test. Weak spectra could not confirm it. |
 
 ## LHS 1817
 
@@ -101,7 +102,6 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
-- [Do infrared outliers have hidden stellar companions?](companions/protocol.md) We fixed [62 targets](companions/targets.csv) before the Gaia DR4 comparison.
 - [How well can we predict the spectrum of HD 202410 B?](photosphere/protocol.md) We chose [20 new comparison stars](photosphere/targets.csv) by optical measurements alone.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
 - [Can a field on the white dwarf be detected in blended spectra?](zeeman/protocol.md) The test must distinguish known magnetic white dwarfs first.

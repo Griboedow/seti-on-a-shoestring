@@ -1,0 +1,10 @@
+code,true_mode,injected_scale,n,sign_correct,mode_correct,passes,passes_with_right_sign
+C23,NSS,0,150,,,1,
+C23,NSS,1,150,118.0,150.0,5,4.0
+C23,NSS,2,150,134.0,150.0,0,0.0
+C48,mean,0,150,,,0,
+C48,mean,1,150,114.0,98.0,1,1.0
+C48,mean,2,150,125.0,115.0,4,4.0
+C48,median,0,150,,,2,
+C48,median,1,150,95.0,60.0,1,1.0
+C48,median,2,150,111.0,44.0,5,4.0

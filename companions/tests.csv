@@ -1,0 +1,3 @@
+endpoint,n_targets,n_controls,target_hits,control_hits,equal_stratum_difference,tail_p,passes
+W,52,204,0,1,-0.004807692307692308,1.0,0
+A,53,212,3,10,0.009433962264150943,0.5113635840000003,0
