@@ -1,0 +1,11 @@
+# A prediction for the missing arrivals at Kepler-524
+
+The [eight forecasts](predictions.csv) all failed the [paired test](protocol.md). At Kepler-524, 13 of the 14 measured departures in Q14 had positive three-cadence residuals. Their mean was +1.116. Arrival times were unremarkable. The Q9–17 departure rank changes from 0.00692 to 0.197 when Q14 is omitted. This is a selected, single-endpoint observation. It is not a detection.
+
+## What should happen if there really was a recurrent brightening?
+
+A clock predicting departure every 2.475376 days should also work when the telescope missed the **arrival** for reasons unrelated to departure. We have the Kepler long-cadence files, and we have already used the full photometry for detrending and phase comparisons. We have not extracted the flux at those incomplete trips as a group. We fix this diagnostic before doing so. This is a within-data check with selection and shared observations, not an independent experiment.
+
+- Use the existing Kepler-524 c to b schedule and Q14. Use [the same three-cadence scores](pairs.py), the same masks and the exact schedule. Require departure and arrival to fall inside the quarter. Take only the opportunities at which all three departure exposures were usable but at least one of the three arrival exposures was unavailable. Exclude windows overlapping a previously scored departure or arrival. Report all the times and the reason for the missing data.
+- Our prediction is that the mean departure residual will be positive and rank in the top 5% of the original 4,096 equally spaced schedule phases, each restricted to its own incomplete trips. Require at least six new departures and at least 256 comparison phases within 70–130% of the proposed count. Include phase zero, count ties against it and show the actual distribution. Report complete trips for scale. Test SAP, both centroid axes, both pointing corrections and sky background as diagnostics.
+- Repeat on the other late quarters together and on the early quarters, separately. They do not contribute to the Q14 decision. Variable stellar rotation or gaps at a particular orbital phase can bias all three comparisons. Check the sensitivity to a local straight line and a synthetic flash. The original paired result stands regardless of the answer.
