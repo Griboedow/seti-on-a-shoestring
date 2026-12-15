@@ -30,7 +30,7 @@ def target():
                           jk=phot.Jmag - phot.Kmag, mk=phot.Kmag + 5*np.log10(a['Plx']) - 10))
 
 
-def field_model():
+def reference():
     c = pd.read_csv(ROOT.parent / 'colour' / 'targets.csv', dtype={'id': str}).iloc[1:]
     names = pd.concat([target().to_frame().T, c], ignore_index=True)
     d = gcns('stars')
@@ -48,6 +48,11 @@ def field_model():
             & d.e_W2mag.between(.001, .05) & d.e_Jmag.between(.001, .05))
     f = d[good].copy()
     f = f[np.abs(SkyCoord(f.RA_ICRS, f.DE_ICRS, unit='deg').galactic.b.deg) > 15].copy()
+    return names, d, f
+
+
+def field_model():
+    names, _, f = reference()
     print('Reference stars', len(f), flush=True)
     rows = []
     for dims, scales, tag in [

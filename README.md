@@ -41,6 +41,7 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Did the companion fade as it moved?](secondary/motion.md) | Most of the apparent fading follows the changing source separation. The [southern neighbour](secondary/neighbor.md) contributes [about 0.8%](secondary/w2.md) at 4.6 μm and would have to be unusually red to explain the entire 12 μm excess. |
+| [Does the 2010 excess near HD 202410 B predict the new spectrum?](secondary/findings.md) | A 600 K prediction is close under the original stellar calibration. Changing the calibration reduces the inferred excess to about 1% or less. |
 | [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/findings.md) | AM Herculis shows similar timing but a redder variable component. The 4.6 μm variation at LHS 1817 declined sevenfold, more than in 84 usable controls. Only one magnetic comparison had high sensitivity in both bands. |
 | [Could gas captured by the white dwarf power the changing infrared light?](energy/findings.md) | Efficient capture could supply enough energy. Two Swift exposures recorded five hard photons against 35.2 expected from one steady hot shock. The observations miss the 2010 infrared episode. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
@@ -53,17 +54,16 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
+| [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
 
 ## Ongoing tests
 
 - [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) The planets’ orbits predict both the departure and the arrival time without fitting either to a light curve.
-- [A single optical line at GJ 1214 b](repeat/protocol.md) ranked in the top 0.76% in the second set of 33 nights. That was insufficient after 80 tests. We are checking the same wavelength on 73 different nights.
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual.
-- [A prediction for HD 202410 B](secondary/protocol.md) tests how a persistent source of its 2010 excess would affect the star’s brightness and apparent position at shorter wavelengths.
 
 ## Earlier work
 
