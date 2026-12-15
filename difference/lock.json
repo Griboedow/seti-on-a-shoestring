@@ -1,0 +1,12 @@
+{
+  "protocol.md": "1d78cdbd26e00a918f1a63e9c88e262563899b7fd705cc15e08d9b7c7e4e2cf5",
+  "methods.md": "1f26629b4086662acef92ea44a3ca8c47d6a313bb18f99cbab2b478bf6d8ae46",
+  "spectra.csv": "dea96f023e470de39daa71db82371812d8030367dd4ebdf71f44c9d4d1694e08",
+  "targets.csv.gz": "951c98fb2020ce812c7dabe908c799ede0fcf03ca75da2b2bb7e85024e6d339b",
+  "rank.py": "8042a77667fce7a75eee874ae3f944a7077160ee83a72e9a8f1cbed0758179ab",
+  "reduce.py": "6eb0e9dd4844790861cd056c2409a2215253528a698d17abacb19947a46910c6",
+  "predictions.csv": "7ba25b024ee0dde48befa99c86106c2aec094a98d33c5e1cedc01081a8e7b64b",
+  "controls.csv": "5c3fc49a450e5d721fe95c145ee7d2994685ed9d1dab8634db915af5d6110ac8",
+  "forecasts.csv": "039deed309c9ad938cf4347c192ece783216bb2dbb92296ce52f384efb192491",
+  "early_files.csv": "031ce7a5415cd767c199fbe078d7b98dfc31d5d81e58bd1e879c6ccbf83c6f20"
+}
