@@ -8,6 +8,9 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Can a doublet carry its own reference between pulsar rotations?](pulsekeys/reference/README.md) | No pass in 657 new pulsars. Nine reached the population cutoff against 6.42 expected (p = 0.198). With timing supplied, 3,876 of 4,074 planted bits were read at one noise scale. |
+| [Do longer records reveal the four-pulse relation?](pulsekeys/deep/response/README.md) | No pass on 77 fresh pulsars. With all pairs, 548/616 weak injections passed on long records and 111/616 passed on the first 1,024 rotations. |
+| [Does the polarization alignment recur in longer records?](pulsekeys/deep/polarization/README.md) | None of 78 new pulsars passed. The best adjusted p was 0.03928 against 0.00625. The advantage disappeared in [110 additional rotations of J1836−1324](pulsekeys/deep/tail/README.md). |
 | [Can two triples of polarization vectors share a hidden sign?](pulsekeys/README.md) | No source passed among [26 Green Bank stars](pulsekeys/voltages/README.md) or [191 MeerKAT pulsars](pulsekeys/handedness/README.md). Combined p values were 0.891 and 0.732. |
 | [Do four successive pulses predict a later response?](pulsekeys/response/README.md) | None of 191 pulsars passed. The combined p was 0.0742 against a threshold of 0.0125. Weak responses in ten pulsars were recovered in 7.45% of simulated populations. |
 | [Do eight published radio candidates disappear in other directions?](ridges/findings.md) | Six show clear power on the predicted paths between target visits. Two are sensitive to the assumed drift. A second band independently predicts the trajectory of MLc6. |
@@ -28,6 +31,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the last unexplained fast drift, MLc1, have distant copies?](trace/README.md) | No convincing relative appeared in 17 additional bands. Two new copies of a known interfering line did appear. MLc1 remains unlocalized and the most flexible search had poor sensitivity. |
 | [Did MLc1 repeat three days later?](revisit/findings.md) | All three sky-frame forecasts gave negative responses on HIP 13402. The strongest positive response came from a pointing 8.11° away. The same test recovered 445 of 456 full-strength replays. |
 | [Do 510 stars share a carrier in their own rest frames?](network/findings.md) | The six-star peak falls inside an attenuated band and is unexceptional after velocity permutations and search correction. |
+| [Could we intercept a signal intended for another star?](beyond/findings.md) | None of 24 predicted frequencies survived three visits. We recovered 587 of 768 simulated carriers at twice the local noise scale. |
 | [Could a changing radio envelope arrive in pairs?](chaos/README.md) | Of 20 stellar fields, eight met the validation coverage rule. No forecast passed. Copied noise and a copied chaotic reference were equally detectable in the pilot at one local rms. |
 | [Did the 11.185 ms match toward GJ 180 persist?](chaos/README.md#a-check-on-gj-180) | Only two of 12 new groups showed a positive match above the comparison. Adding a signal at half the local rms raised this to 11 of 12. |
 | [Can we find radio pairs without the clock?](chaos/blind_radio/README.md) | No forecast held up on eight stars. A 9.09 ms delay near 1,546 MHz ranked in the top percentile on 16 of 24 comparison visits and 6 of 24 target visits. |
@@ -64,6 +68,7 @@ Each entry links to the data, methods and limits of a test.
 |---|---|
 | [Could steady beams look like flares?](footprints/findings.md) | Of 107 forecast crossings, 88 had coverage. None reached half the predicted peak in both reductions. We recovered 47 injected signals. |
 | [Does the same spatial pattern repeat when TESS crosses its path?](crossings/findings.md) | No match beat time shifts in 776 usable approaches. Other eclipses explain the strongest apparent repeat. |
+| [Do flares stop at a predictable brightness?](ceilings/findings.md) | No plateau repeated in 473 usable stars. Added pairs passed in 412. |
 | [Could two stars hide the same compact source?](midpoint/findings.md) | Fitted 4,065 binaries. None of 16 predicted step pairs repeated. We recovered 30 of 256 injected 1% signals on real data. |
 | [Do stellar flares trigger a delayed repeat of their own waveform?](echoes/findings.md) | Seven TESS fields had enough flares for a two-epoch test. No selected delay reproduced. Sensitivity to weak copies was low. |
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
@@ -201,6 +206,7 @@ Each entry links to the data, methods and limits of a test.
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
 | [Does the infrared light rise during optical dips?](reprocess/README.md) | In 49 of 56 events both infrared bands faded. Two simultaneous rises above 2% occurred at different young stars. Neither repeated. |
 | [Does an eclipse dim one infrared band and brighten another?](reversal/findings.md) | None of 1,911 systems reached 2.5% in both bands against both shoulders. Sampling hid most injected signals. |
+| [Do changes at 4.6 and 12 µm predict individual 22 µm scans?](difference/findings.md) | Of 10,772 stars, none of the 12 forecasts passed. The best ordering weakened after accounting for detector position. |
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
@@ -235,6 +241,4 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
-- [Variable heat](difference/protocol.md) predicts individual 22 µm scans from two shorter bands.
-- [Flare ceilings](ceilings/protocol.md) predict the height of flat peaks on 512 stars.
-- [Radio interception](beyond/protocol.md) tests whether the future motion of another possible receiver predicts a carrier here.
+- [Two spacecraft](parallax/protocol.md) tests how much light from a Gaia flare should reach TESS.

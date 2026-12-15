@@ -1,0 +1,369 @@
+{
+  "series_per_case": 2048,
+  "rotations": 1024,
+  "random_draws": 4095,
+  "tests": 24,
+  "excess_flags": 0,
+  "rows": [
+    {
+      "case": "white",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 20,
+      "fraction": 0.009765625,
+      "wilson95": [
+        0.00633062113603759,
+        0.01503626305095618
+      ],
+      "p_excess": 0.5301789536535031,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "white",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 108,
+      "fraction": 0.052734375,
+      "wilson95": [
+        0.04386483660553558,
+        0.06327865534196074
+      ],
+      "p_excess": 0.284633985753707,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "white",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 22,
+      "fraction": 0.0107421875,
+      "wilson95": [
+        0.007104658561723914,
+        0.0162116939834631
+      ],
+      "p_excess": 0.35588551153213177,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "white",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 85,
+      "fraction": 0.04150390625,
+      "wilson95": [
+        0.033689617130396914,
+        0.05103498869787714
+      ],
+      "p_excess": 0.9651479030137726,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "ar85",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 17,
+      "fraction": 0.00830078125,
+      "wilson95": [
+        0.005189076271445672,
+        0.013253605378258239
+      ],
+      "p_excess": 0.780192948068653,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "ar85",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 96,
+      "fraction": 0.046875,
+      "wilson95": [
+        0.03853827891729545,
+        0.05690840288104142
+      ],
+      "p_excess": 0.7426798654551479,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "ar85",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 15,
+      "fraction": 0.00732421875,
+      "wilson95": [
+        0.004443611308027957,
+        0.012049601983482715
+      ],
+      "p_excess": 0.8962734145983473,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "ar85",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 87,
+      "fraction": 0.04248046875,
+      "wilson95": [
+        0.034568507358316465,
+        0.05210556682815083
+      ],
+      "p_excess": 0.9451061100792433,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "bursts",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 25,
+      "fraction": 0.01220703125,
+      "wilson95": [
+        0.00828198750748875,
+        0.017958567574988118
+      ],
+      "p_excess": 0.15567746153672582,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "bursts",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 112,
+      "fraction": 0.0546875,
+      "wilson95": [
+        0.045647926257040686,
+        0.0653945024068421
+      ],
+      "p_excess": 0.16694190925454042,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "bursts",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 27,
+      "fraction": 0.01318359375,
+      "wilson95": [
+        0.009076285480360085,
+        0.019113737960310025
+      ],
+      "p_excess": 0.07687840523362834,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "bursts",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 116,
+      "fraction": 0.056640625,
+      "wilson95": [
+        0.04743448379203277,
+        0.06750688158823649
+      ],
+      "p_excess": 0.08707035654794673,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain32",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 20,
+      "fraction": 0.009765625,
+      "wilson95": [
+        0.00633062113603759,
+        0.01503626305095618
+      ],
+      "p_excess": 0.5301789536535031,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain32",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 110,
+      "fraction": 0.0537109375,
+      "wilson95": [
+        0.04475593698235573,
+        0.06433702332333383
+      ],
+      "p_excess": 0.22115456111935775,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain32",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 20,
+      "fraction": 0.009765625,
+      "wilson95": [
+        0.00633062113603759,
+        0.01503626305095618
+      ],
+      "p_excess": 0.5301789536535031,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain32",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 107,
+      "fraction": 0.05224609375,
+      "wilson95": [
+        0.04341962695555322,
+        0.06274913081284647
+      ],
+      "p_excess": 0.31949706143939605,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain37",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 19,
+      "fraction": 0.00927734375,
+      "wilson95": [
+        0.005947313176687884,
+        0.014444836831209267
+      ],
+      "p_excess": 0.6194072063437656,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain37",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 100,
+      "fraction": 0.048828125,
+      "wilson95": [
+        0.040309804259865994,
+        0.059035814254857356
+      ],
+      "p_excess": 0.5946807754364989,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain37",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 17,
+      "fraction": 0.00830078125,
+      "wilson95": [
+        0.005189076271445672,
+        0.013253605378258239
+      ],
+      "p_excess": 0.780192948068653,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "gain37",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 75,
+      "fraction": 0.03662109375,
+      "wilson95": [
+        0.029315270418061,
+        0.04566199361924686
+      ],
+      "p_excess": 0.998205296193772,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "fixed32",
+      "lag": 1,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 18,
+      "fraction": 0.0087890625,
+      "wilson95": [
+        0.005566726169095138,
+        0.013850689659705394
+      ],
+      "p_excess": 0.7040905322716624,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "fixed32",
+      "lag": 1,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 114,
+      "fraction": 0.0556640625,
+      "wilson95": [
+        0.04654078226466153,
+        0.06645111475741448
+      ],
+      "p_excess": 0.1223704497307224,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "fixed32",
+      "lag": 2,
+      "inclusive_rank_limit": 40,
+      "null_probability": 0.009765625,
+      "count": 23,
+      "fraction": 0.01123046875,
+      "wilson95": [
+        0.007495067733155036,
+        0.016796018991128595
+      ],
+      "p_excess": 0.27863163188254336,
+      "p_adjusted": 1,
+      "excess_flag": false
+    },
+    {
+      "case": "fixed32",
+      "lag": 2,
+      "inclusive_rank_limit": 204,
+      "null_probability": 0.0498046875,
+      "count": 102,
+      "fraction": 0.0498046875,
+      "wilson95": [
+        0.041197106108554114,
+        0.06009798076436247
+      ],
+      "p_excess": 0.51418026287602,
+      "p_adjusted": 1,
+      "excess_flag": false
+    }
+  ]
+}
