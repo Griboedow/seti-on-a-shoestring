@@ -1,0 +1,12 @@
+{
+  "protocol.md": "5d1fda0558dd83ebedd1328d961269f8bb9947a1eba282eb5d927d0f99a072b7",
+  "archive.py": "b6921c074b61b6a0a27939f12285388beed7ce7d7743bf6060ce46ebbc705445",
+  "energy.py": "1f9b230e7812733e7d9e0655b6187a4fefd8ef278966fe284f0e76314cbca024",
+  "screen.py": "ed720cbd2852d7046648caab796f8c820ffc43fee0e6f9e4eded64ccb0bd10ae",
+  "inputs.csv": "654f2c0655eae3bc446cea358d511d3078b56363b80aa4bd83246137f5981c73",
+  "floors.csv": "3a6d586400220013bc14a4c1ec07e4851a2583a41a6305b5c6e96414016c8236",
+  "selection.csv": "e2065b6738ecabceacb81c830d5a90913cd5f5a790477483c59bd1d79392beb2",
+  "predictions.csv": "0e37dc8519ff63647002fc7f915b4c1f039225f2a920293d543368bce7a0dd4d",
+  "../radiance/sources.py": "fc10d184f6cfda2ae68abe72c6acc28ee773e0704d49e2583bcf789b0dc76c0e",
+  "../radiance/inputs.csv": "6950b97cfa229aed941397c743a7f4923ae289af64ff3c262beafe8eee18522e"
+}
