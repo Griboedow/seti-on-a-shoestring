@@ -1,0 +1,7 @@
+# Transfer the 1,375 MHz prediction to four more candidates
+
+The [MLc6 test](anchor_test.csv) placed the strongest track in each pointing on the zero-shift prediction. The [frequency ratio](anchor_plan.md) used the weaker of the two brightest lines near 1,375 MHz in the first target scan. Now freeze one rule for the other four candidates linked to the 12.5 MHz families.
+
+Use the same reference estimator and the already fixed nominal frequencies of MLc4, MLc5, MLc7 and MLc8, divided by 1375. Take 4,096 channels centred at 1374.9845 MHz for the HIP 54677 triplet, 1374.9784 MHz for HIP 13402 on MJD 57544, and 1374.9767 MHz for HIP 62207. Select the most intense listed drifting hit within 1 kHz of each of these reference frequencies, then search ±50 Hz at the start and ±0.06 Hz/s in drift. Reuse the same reference for MLc4 and MLc5. Test all 24 predictions, including the final comparison in each case.
+
+We have seen these catalogue hits and know their frequency agreement at roughly the 10 Hz level. The check tests whether a measurement on the native spectrograms recovers the centre of each line to a single channel and predicts the weak interleaved signals. This is a follow-up on the same recordings. We have no similar 1,375 MHz prediction for MLc1, MLc2 or MLc3. A ratio selected after searching can be misleading. The most useful check here is the accuracy of predictions across time and other pointings without refitting a frequency offset.
