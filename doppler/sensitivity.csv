@@ -1,0 +1,129 @@
+planet,model,amplitude,injected,selected,passed_80
+GJ 1132 b,circular,0.002,20,0,0
+GJ 1132 b,circular,0.005,20,0,0
+GJ 1132 b,circular,0.01,20,0,0
+GJ 1132 b,circular,0.02,20,5,1
+GJ 1132 b,circular,0.05,20,19,15
+GJ 1132 b,circular,0.1,20,20,20
+GJ 1132 b,circular,0.2,20,20,20
+GJ 1132 b,circular,0.5,20,20,20
+GJ 1214 b,circular,0.002,20,0,0
+GJ 1214 b,circular,0.005,20,0,0
+GJ 1214 b,circular,0.01,20,0,0
+GJ 1214 b,circular,0.02,20,0,0
+GJ 1214 b,circular,0.05,20,2,0
+GJ 1214 b,circular,0.1,20,15,13
+GJ 1214 b,circular,0.2,20,20,19
+GJ 1214 b,circular,0.5,20,20,20
+GJ 3470 b,circular,0.002,20,0,0
+GJ 3470 b,circular,0.005,20,0,0
+GJ 3470 b,circular,0.01,20,1,0
+GJ 3470 b,circular,0.02,20,4,2
+GJ 3470 b,circular,0.05,20,20,20
+GJ 3470 b,circular,0.1,20,20,20
+GJ 3470 b,circular,0.2,20,20,20
+GJ 3470 b,circular,0.5,20,20,20
+GJ 436 b,circular,0.002,20,0,0
+GJ 436 b,circular,0.005,20,2,0
+GJ 436 b,circular,0.01,20,14,11
+GJ 436 b,circular,0.02,20,18,18
+GJ 436 b,circular,0.05,20,20,20
+GJ 436 b,circular,0.1,20,20,20
+GJ 436 b,circular,0.2,20,20,20
+GJ 436 b,circular,0.5,20,20,20
+GJ 436 b,primary,0.002,20,0,0
+GJ 436 b,primary,0.005,20,1,0
+GJ 436 b,primary,0.01,20,14,10
+GJ 436 b,primary,0.02,20,20,19
+GJ 436 b,primary,0.05,20,20,20
+GJ 436 b,primary,0.1,20,20,20
+GJ 436 b,primary,0.2,20,20,20
+GJ 436 b,primary,0.5,20,20,20
+HD 15337 b,circular,0.002,20,0,0
+HD 15337 b,circular,0.005,20,15,15
+HD 15337 b,circular,0.01,20,20,20
+HD 15337 b,circular,0.02,20,20,20
+HD 15337 b,circular,0.05,20,20,19
+HD 15337 b,circular,0.1,20,20,20
+HD 15337 b,circular,0.2,20,20,20
+HD 15337 b,circular,0.5,20,20,20
+K2-18 b,circular,0.002,20,0,0
+K2-18 b,circular,0.005,20,0,0
+K2-18 b,circular,0.01,20,1,0
+K2-18 b,circular,0.02,20,6,0
+K2-18 b,circular,0.05,20,19,19
+K2-18 b,circular,0.1,20,20,20
+K2-18 b,circular,0.2,20,20,20
+K2-18 b,circular,0.5,20,20,20
+K2-18 b,primary,0.002,20,0,0
+K2-18 b,primary,0.005,20,0,0
+K2-18 b,primary,0.01,20,0,0
+K2-18 b,primary,0.02,20,2,1
+K2-18 b,primary,0.05,20,20,20
+K2-18 b,primary,0.1,20,20,20
+K2-18 b,primary,0.2,20,20,20
+K2-18 b,primary,0.5,20,20,20
+K2-18 b,sarkis,0.002,20,0,0
+K2-18 b,sarkis,0.005,20,0,0
+K2-18 b,sarkis,0.01,20,0,0
+K2-18 b,sarkis,0.02,20,4,2
+K2-18 b,sarkis,0.05,20,20,20
+K2-18 b,sarkis,0.1,20,20,20
+K2-18 b,sarkis,0.2,20,20,20
+K2-18 b,sarkis,0.5,20,20,20
+L 98-59 b,circular,0.002,20,0,0
+L 98-59 b,circular,0.005,20,0,0
+L 98-59 b,circular,0.01,20,3,0
+L 98-59 b,circular,0.02,20,17,15
+L 98-59 b,circular,0.05,20,20,20
+L 98-59 b,circular,0.1,20,20,20
+L 98-59 b,circular,0.2,20,20,20
+L 98-59 b,circular,0.5,20,20,20
+L 98-59 c,circular,0.002,20,0,0
+L 98-59 c,circular,0.005,20,0,0
+L 98-59 c,circular,0.01,20,5,2
+L 98-59 c,circular,0.02,20,19,17
+L 98-59 c,circular,0.05,20,20,20
+L 98-59 c,circular,0.1,20,20,20
+L 98-59 c,circular,0.2,20,20,20
+L 98-59 c,circular,0.5,20,20,20
+L 98-59 d,circular,0.002,20,0,0
+L 98-59 d,circular,0.005,20,0,0
+L 98-59 d,circular,0.01,20,6,3
+L 98-59 d,circular,0.02,20,19,18
+L 98-59 d,circular,0.05,20,20,20
+L 98-59 d,circular,0.1,20,20,20
+L 98-59 d,circular,0.2,20,20,20
+L 98-59 d,circular,0.5,20,20,20
+LHS 1140 b,circular,0.002,20,0,0
+LHS 1140 b,circular,0.005,20,0,0
+LHS 1140 b,circular,0.01,20,0,0
+LHS 1140 b,circular,0.02,20,3,0
+LHS 1140 b,circular,0.05,20,16,14
+LHS 1140 b,circular,0.1,20,20,20
+LHS 1140 b,circular,0.2,20,20,20
+LHS 1140 b,circular,0.5,20,20,20
+LHS 1140 c,circular,0.002,20,0,0
+LHS 1140 c,circular,0.005,20,0,0
+LHS 1140 c,circular,0.01,20,0,0
+LHS 1140 c,circular,0.02,20,2,0
+LHS 1140 c,circular,0.05,20,16,16
+LHS 1140 c,circular,0.1,20,20,20
+LHS 1140 c,circular,0.2,20,20,20
+LHS 1140 c,circular,0.5,20,20,20
+TOI-700 d,circular,0.002,20,0,0
+TOI-700 d,circular,0.005,20,0,0
+TOI-700 d,circular,0.01,20,1,0
+TOI-700 d,circular,0.02,20,7,5
+TOI-700 d,circular,0.05,20,18,17
+TOI-700 d,circular,0.1,20,20,20
+TOI-700 d,circular,0.2,20,20,20
+TOI-700 d,circular,0.5,20,20,20
+pi Men c,circular,0.002,20,10,10
+pi Men c,circular,0.005,20,20,20
+pi Men c,circular,0.01,20,20,20
+pi Men c,circular,0.02,20,20,20
+pi Men c,circular,0.05,20,20,20
+pi Men c,circular,0.1,20,20,20
+pi Men c,circular,0.2,20,20,20
+pi Men c,circular,0.5,20,20,20

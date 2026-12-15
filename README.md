@@ -54,6 +54,8 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 | [Do warm sources switch back to fixed infrared levels?](switching/findings.md) | None of the three stars returned to both levels often enough. The test recovered just 35 of 781 artificial 5% steps. |
 | [Does the reported cool excess at Gaia DR3 2981818948336660224 explain the new spectrum?](lowmass/README.md) | The blended pair is brighter near 5 μm than a simple model predicts. The known neighbour contributes less at longer wavelengths. The stellar calibration is uncertain, and a second 12 μm visit was inconclusive. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
+| [Does a faint optical line follow a planet?](doppler/findings.md) | Across 1,190 spectra of ten hosts and 16 orbital models for 13 planets, none of 80 predictions passed. Recovery varied strongly with the star and the strength of the inserted line. |
+| [How much does orbital shape matter?](ellipses/README.md) | On GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights. Neither the circular nor the eccentric search found a repeat. |
 | [Does the strongest optical lead at GJ 1214 b repeat?](repeat/findings.md) | A line near 6764.762 Å ranked in the top 0.76% in the second set of 33 nights. Its response was negative on 73 further nights. |
 
 ## Ongoing tests
@@ -61,8 +63,6 @@ Can one radio line predict another 61 MHz away? We took a strong line near 1,375
 - [Can the orbit search recover artificial radio signals?](hydroxyl/recovery_plan.md) In [noise-free simulations](bank/findings.md) the orbit bank retained a median 88% of the available signal-to-noise ratio. A nominal orbit retained 18%. We are testing both on measured backgrounds.
 - [Do two flashes coincide with a possible journey between planets?](passage/protocol.md) The planets’ orbits predict both the departure and the arrival time without fitting either to a light curve.
 - [Can light require two planets in just the right positions?](relay/protocol.md) Four measurements separated by combinations of two orbital periods can cancel ordinary phase curves. We are testing 357 Kepler systems.
-- [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
-- [Improved velocities for GJ 436 b and K2-18 b](ellipses/README.md) use eclipses and published stellar radial velocities. For GJ 436 b a circular orbit misses the expected line by more than one resolution element on 130 of 135 nights.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual.
 
 ## Earlier work
