@@ -27,12 +27,14 @@ An unpredictable stellar flare makes a useful test signal. If a reflector or rep
 | [Do both members of a wide binary have excess heat?](twins/findings.md) | None of 390 systems passed both cuts on both stars. |
 | [What produced the excess near the companion of HD 202410?](companion/findings.md) | A known neighbour probably cannot explain it all. Ten exposures span only 0.86 days, and dust or a closer background source remain plausible. |
 | [Does the variable infrared light at LHS 1817 come from the binary?](shortwave/hosts/findings.md) | Its variable 12 μm light falls near the binary. This exploratory outlier was outside the primary sample of 312 stars. |
+| [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
 | [Does the proposed sulfur signature on K2-18 b repeat?](atmospheres/findings.md) | Two more JWST transits reproduce a broad feature explained by an atmosphere containing methane. The more distinctive DMS signature fails the multi-band check. |
 
 ## Ongoing tests
 
 - [A search in the moving frame of 13 exoplanets](doppler/protocol.md) asks whether a weak optical line follows the predicted orbit across early and late HARPS observations. [TOI-700 d](doppler/first.md) is the first completed test.
 - [The LHS 1817 background test](binary/protocol.md) uses the binary’s motion to look for an unrelated emitter near its former sky position.
+- [Predictions at two Spitzer wavelengths](ring/predictions.md) test whether warm material could have been present around LHS 1817 before WISE.
 
 ## Earlier work
 
