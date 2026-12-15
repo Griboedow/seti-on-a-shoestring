@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "archive.py": "0870e2d1d7256ce3c6b5c58eae85b8f3cbd7fc42a18a9c37ea15848c2fe6b580",
+    "motions.py": "eea4665e64893532cbef3ccdd2222515565b96bc0326c9211ee7703423e5a2dd",
+    "surfaces.py": "f4250b15283d407d569aef7b4f96473cda9c92f001dbce8bea3429215a645bb4",
+    "search.py": "5043be39632c4332840ca46265e21dc97ab7e7bf04f5256fb5cfd93f405f035b",
+    "protocol.md": "0d149b4faa36a69259b6da93b5d56a8f6e2aca4df24dc6412f4d2b4517945c23",
+    "forecast.csv": "0218bddf58a11c1de80caca16b3c6d4ab5b00784dc64e1808dcc298966d2ffda",
+    "bounds.csv": "56152b6981f16dd6c0994b5d4f51c405f2f5183b59a938bfc9defa79c7cc2760",
+    "fit_files.csv": "9d51642a7d6fbd96e50b63e7905a4a114c3a20a90fbbbd0a2eb2159cca665aac",
+    "../bank/basis.py": "4b105cfe1c9ec2878531642cd396d27156f07e564a068d22f2d5772ba8bd2f7b",
+    "../eight/stack.py": "9bcbf2b9a8f54d989138644c9f9a64f473e0e5b26cd6bc71fd7029921049b970",
+    "../velocities/core.py": "9328566114c650e0c4f64a7aaf7703fca2f3d0522381622808cfc039ae96d0ab",
+    "../velocities/model.py": "2568920bbdc73b2405a3fe8dbb3c776164e19889d69ecf0a6ec12687da3650e2",
+    "../velocities/fit.json": "07db2c7107c95b19593d87b025566d6de1ded253652bc932a35508555a77ae2b",
+    "../eight/headers.csv": "2aa3488315229da45b688eacb178d9cfadf408a5ca51cb8bb659e006b8921c60"
+  },
+  "predictions": "18ff68bb025fbfba20740e351087f0ca1f2d32a0f307f962246b53ba1972fb83",
+  "templates": 59411,
+  "frequencies": 10001,
+  "exposures": 512
+}

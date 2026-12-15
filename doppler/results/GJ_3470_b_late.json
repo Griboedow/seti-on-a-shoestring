@@ -1,0 +1,20 @@
+{
+  "planet": "GJ 3470 b",
+  "split": "late",
+  "scheduled": 61,
+  "n_wavelengths": 72359,
+  "input_hashes": {
+    "stack.py": "3fb25791076114887e62b487a7333d809f36be349be817f7ac876d7577569c9c",
+    "test.py": "a068f1e4d5ec71e430f0e00768fbf5573037197e56c3580eed61f51862438e8f",
+    "orbits.csv": "78dd4b3e4adab7aaa8c04ba883fcde05e970bacf28300551c450a055e0e0588d",
+    "selection.csv": "72e714d851ac0cf8d957e3ba88df0ce213d664aa43c6627a0c4fd225bc05aad9"
+  },
+  "early_csv": "9ee51585032274dc06b736e480a9aeb11c2a7a4490e4659c2790c1514b33750d",
+  "fraction_positive": 0.5152227089926615,
+  "true_max": 4.133953445397485,
+  "reversed_max": 3.7900750972928,
+  "static_max": 7.531799353475075,
+  "earth_max": 24.88449589212407,
+  "velocity_span": 231.86127491869564,
+  "median_smear": 1.695021807252587
+}
