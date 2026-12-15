@@ -141,7 +141,8 @@ def main():
                    "masers", "repeat_frb", "accretion", "signed_echo", "maser_targets",
                    "drifting_echo", "burst_timing", "stellar_timing", "echo_edges",
                    "reference_prediction", "state_slots", "paired_slots", "stimulated_oh",
-                   "polarization_clock", "line_polarization", "xray_pulses", "scintillation"))
+                   "polarization_clock", "line_polarization", "xray_pulses", "scintillation",
+                   "clock_phase"))
     for folder, args in suites:
         subprocess.run([sys.executable, *args], cwd=HERE / folder, check=True)
     verify_radio()

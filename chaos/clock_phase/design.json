@@ -1,0 +1,9 @@
+{
+  "protocol.md": "24d7bcc3c55362c42e2b4088ad94cfad68af303dcb2b4455643269d9204a8ab7",
+  "resolve.py": "6c6262d43ab12421d86f4dc428f170e7635aeab218a467921458b5655c386952",
+  "benchmark.py": "d5010f4bba049c4516a98f428bbd3e25e4edb2de95b43625e2f2e6279827ba83",
+  "../line_polarization/challenge.json": "1cc0c0a5c1420281d8fb64933226ad815ecc98d0fdcc331fcdd5a7a0c8b59e3d",
+  "../line_polarization/receiver.py": "86d89f8228a9a95e2ed88bafb985704b26a724a6e3e834690c0cce905b4262b6",
+  "../line_polarization/simulate.py": "e83629c629a09a4bf2efd133400ba814e47687da07ccd40ada2b4c5a419cda95",
+  "../line_polarization/survey.py": "11381a530be82b37ac71a98e0ab119d699bb842defeed721c59833e7436943c0"
+}

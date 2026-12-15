@@ -1,0 +1,9 @@
+{
+  "design.json": "dbf61c4277a4546e917e2a2d5295f3d1be93daab0f4163262a4f26785187fab9",
+  "observations.py": "73e236fc01bad102b4ee61782469b0ac74933076a7ec6b3d8164ec845aba24bb",
+  "sensitivity.csv": "c7a2f85ca433276ca3534196b460708ea6c669a97c776f70424309b9ac83224c",
+  "../signed_echo/data.py": "5f1b8397289627aa3802ac3418a6490a74e9b24e94bb8d781dc264e6f2d18a57",
+  "../masers/voltage.py": "c811ae3a36280d4d150fcf3a2baa2a858becd75f2555beb49e5546f98d653d7f",
+  "../masers/A_lines.csv": "ae8b9d2213451edd80b26225edf7c29bfa6d15fa64114ba1b35ccb0cb7b4af5a",
+  "../masers/B_lines.csv": "3662004b40d0760a9ca4feafa2749688c6484200f4207fc315682d149386c1b4"
+}
