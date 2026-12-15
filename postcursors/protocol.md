@@ -1,0 +1,14 @@
+# Can natural bursts conceal synchronized weak companions?
+
+This exploratory test uses bright, narrow events classified as single-component by the [second CHIME/FRB catalog](https://doi.org/10.11570/25.0066). A strong, naturally occurring impulse could act as a timing reference or a carrier for a weak secondary signal. A relay at cosmological distances would face enormous power and geometry constraints. We make no prediction about its abundance. Faint aftershocks and unmodeled propagation are more conventional origins.
+
+## Locked screening choices
+
+1. Keep one-component events with fit S/N at least 30, fitted width below 3 ms, catalog scattering time below 4 ms (missing scattering reported separately), no sidelobe flag and no exclusion flag. Use the same frequency-channel validity and data flags as the archive. Sort sources into discovery and validation using a deterministic SHA-256 split. All known bursts from a repeater stay together. The multicomponent bursts that inspired this question are excluded.
+2. Use measured dedispersed Stokes I and the supplied model. Weight each valid cell by its off-burst noise and form the matched projection of a shifted copy of the model on the data minus the fit. Search delays from 15 to 60 native samples, inclusive, in either direction. A sample is approximately 0.983 ms. Ensure equal usable support, reject poor records, and flag unusually extended pulses.
+3. For the primary population test, take the late minus early projection at each lag, clipping extreme contributions and averaging within each source. Compare the largest positive mean in discovery against sign reversals of whole source vectors. Apply the single selected lag to the untouched validation set. Repeat the check after eliminating the strongest contributor and all repeaters. A natural asymmetric tail invalidates naive time reversal. Compare to simulated tails and neighboring lags before interpreting a result.
+4. For individual candidates, inspect both interleaved frequency subsets, use negative lags and frequency-mismatched projections as controls, and check dispersion, channel concentration, nearby secondary bursts, finite resolution, catalog fit residuals and instrument cadence. Evaluate the look-elsewhere effect across bursts and delays. Keep coincident images of a burst distinct from independent observations.
+5. Inject test echoes at a range of fractional intensities into the measured residuals. These recoveries are conditional on catalog selection and cannot constrain the occurrence of repeaters that would have been classified as multicomponent. Diagnostic variations are exploratory. Save all failures.
+
+A shared observer-frame lag would suggest checking instrumentation first. Normalized source-frame delays, lensing, intrinsic burst structure and unrelated timing models require separate tests. The archive is intensity-only, so this test cannot measure quantum states or phase coherence.
+
