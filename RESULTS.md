@@ -8,6 +8,9 @@ Each entry links to the data, methods and limits of a test.
 
 | Question | Strongest check so far |
 |---|---|
+| [Can one symbol schedule the next two or five rotations later?](pulsekeys/intervals/README.md) | One of 124 new pulsars passed. A [neighboring pulsar](pulsekeys/intervals/instrument/README.md) could explain it. Repeating its profile without a message passed in 210/512 trials. |
+| [Can the receiver recover variable symbol times?](pulsekeys/intervals/recovery/README.md) | At 1.5 noise scales, recovery of both time and sign was 82.57%, or 82.89% after dropping the first 128 rotations. |
+| [Does the second pulse train also appear at Parkes?](pulsekeys/intervals/parkes/README.md) | In a 2014 observation the target spin ranked first of 65 local windows. The neighboring spin ranked 61st. Weak pulses could escape the test. |
 | [Can a doublet carry its own reference between pulsar rotations?](pulsekeys/reference/README.md) | No pass in 657 new pulsars. Nine reached the population cutoff against 6.42 expected (p = 0.198). With timing supplied, 3,876 of 4,074 planted bits were read at one noise scale. |
 | [Do longer records reveal the four-pulse relation?](pulsekeys/deep/response/README.md) | No pass on 77 fresh pulsars. With all pairs, 548/616 weak injections passed on long records and 111/616 passed on the first 1,024 rotations. |
 | [Does the polarization alignment recur in longer records?](pulsekeys/deep/polarization/README.md) | None of 78 new pulsars passed. The best adjusted p was 0.03928 against 0.00625. The advantage disappeared in [110 additional rotations of J1836−1324](pulsekeys/deep/tail/README.md). |
