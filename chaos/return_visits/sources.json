@@ -1,0 +1,8 @@
+{
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F159%2F60%2Ftable2&-out.all=1&-out.max=unlimited",
+  "raw_sha256": "926fe71611567f9ebd1982854c57bdd48fc93f6e419eba553e11993f642ee383",
+  "doi": "10.26093/cds/vizier.51590060",
+  "table": "J/AJ/159/60/table2",
+  "catalogue_sha256": "89dfa0bd1b1f62207998dacc29fc4da11706cc6a2245aea90efea1c2cd9d5c22",
+  "pointings_sha256": "2c8c9d062a4922354dca00365447c343364a273362fbfaf9eb7e756b50f1e040"
+}

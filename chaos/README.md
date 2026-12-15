@@ -1,6 +1,19 @@
 # When would a chaotic transmission leave a visible trace?
 
-**No candidate survived the follow-up checks.** We let the receiver learn which symbols can follow a short history, even without a known code. One [radio pattern](grammar_radio/README.md) transferred to an unrelated pointing. Among [182 new planetary systems](grammar_visits/README.md), only Beta Pictoris repeated a longer-memory rule in all three visits. [Known pulsations reproduced it](grammar_optical/README.md).
+**No candidate survived the follow-up checks.** A reason to use chaos would be a weak control input on an already powered oscillator. Expansion can amplify a tiny command before accumulated uncertainty makes it unreadable. We tested this idea on [measured radio phase residuals](phase_window/README.md), searched [bright radio peaks](return_radio/README.md) for controlled transitions and looked for [hidden order in 320 stars](return_optical/README.md). Three promising short-term forecasting patterns proved sensitive to ordinary stellar cycles.
+
+## What physical conditions would make the design useful?
+
+| Requirement | Observable check and limitation |
+|---|---|
+| An existing source with substantial output, a small actuator and predictable expansion | [A laboratory laser](return_optical/README.md#does-the-receiver-respond-to-a-real-chaotic-source) showed a transferable nonlinear forecast that lost skill at longer delays. None of the stars repeated the full criterion. Passive observations cannot establish control authority. |
+| A known starting state and a readout before uncertainty dominates | A [complex voltage recording](return_phase/README.md) in the Voyager 1 direction preserved short-term phase. All 64 synthetic signs were read correctly, with unchanged instantaneous power. The signal was an engineering control. |
+| Enough gain before the useful forecast expires | [A synthetic input of ±0.352°](phase_window/README.md) grew to ±90° in eight phase doublings. All 120 overlapping phase pairs supported both signs at that delay. At twelve steps uncertainty erased the guarantee. The same linear gain worked equally well. |
+| A persistent choice of paths discernible despite calibration changes | [76 balanced sets](return_optical/README.md#two-forecasts) of four-point orderings hide a restriction from every three-point projection. No set repeated under the test conditions. Ordinary periodic sources can have the same four-point statistics. |
+
+These are separate checks. No target has demonstrated all these properties. The mathematical companion in `Griboedow/chaos-attractor-lab` derives the command and uncertainty bounds in `docs/frontier-control-channel.md` and constructs the balanced sets in `docs/frontier-order-words.md`.
+
+## Survey results
 
 | Test | Sample | Sufficient coverage | Repeated as predicted |
 |---|---:|---:|---:|
@@ -14,8 +27,10 @@
 | [Optical clock, magnitude law and parity](joint_optical/README.md) | 775 stars | 585 stars with 2,029 usable follow-up sectors | 0 |
 | [Learn radio symbol restrictions](grammar_radio/README.md) | 20 stars | 758 of 896 sequence–tile combinations | 1 before follow-up, 0 after |
 | [Learn optical symbol restrictions](grammar_optical/README.md) | 182 additional systems | 170 with three usable visits for memory, 171 for framing | 1 stellar pattern, 0 frames |
+| [Two possible next radio peak areas](return_radio/README.md) | 20 stars | 5 combinations with enough peaks, all in one contaminated band | 0 |
+| [Balanced order and short-horizon dynamics](return_optical/README.md) | 138 new active stars and 182 earlier hosts | 284 for dynamics, 286 for rolling order and 283 for frames | 0 primary, 3 weaker stellar patterns |
 
-The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180), 68.72 seconds for the eight-star search, 160.35 seconds for the joint test and 186.12 seconds for learning and rechecking symbol restrictions. In total we used **690.06 seconds on target** plus equal comparison time before masking, calculated before rounding. TESS provides repeated sectors of two-minute photometry. These data store intensity. They cannot recover the sign of a radio waveform or the optical field phase. Coverage means enough measurements to run a specified check.
+The samples overlap. The original 168 Green Bank scans contributed 240.52 seconds on target. Disjoint portions of those same files added 34.36 seconds for [GJ 180](#a-check-on-gj-180), 68.72 seconds for the eight-star search, 160.35 seconds for the joint test, 186.12 seconds for symbol restrictions and 160.35 seconds for peak areas. In total we used **850.40 seconds on target** plus equal comparison time before masking, calculated before rounding. These scans and TESS photometry store intensity. They cannot recover the electric-field phase. The separate [complex-voltage control](return_phase/README.md) is excluded from that accounting.
 
 ## Can an unfamiliar code look random?
 

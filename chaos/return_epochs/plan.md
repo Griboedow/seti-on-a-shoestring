@@ -1,0 +1,7 @@
+# Additional sectors for three activity-selected stars
+
+The [three-visit experiment](../return_optical/protocol.md) motivated a follow-up of TIC 38586438, 269762258 and 308451526. Their earlier measurements suggested a recurring weak nonlinear forecasting advantage. The follow-up asks whether that pattern persists outside the visits used to select these stars. [Nonlinear forecasting](https://doi.org/10.1038/344734a0) concerns short-term predictability. Neither a positive result nor a larger number of recorded sectors establishes message transmission.
+
+Use the [same two-minute target lists](../return_visits/pointings.csv.gz) and [schedule](../../sync/spans.csv) as the [flare-star sample](../return_visits/plan.md). Include every listed visit in sectors 3–96 with T magnitude at most 14, at least 18 scheduled days and a 20–33 day span. Exclude each star's [A, B and C sectors](../return_visits/selection.csv). The [flare catalogue](https://doi.org/10.26093/cds/vizier.51590060) used sectors 1–2 and contributes no test exposure. Include adjacent sectors and report the three stars separately. Sectors from one star can share activity, neighbours and instrumental effects.
+
+Fix all visits and the analysis checkpoint before retrieval. Use the same two-minute SPOC light curve product for each selected pair. Leave missing products in the accounting and make no replacements. An eligible scheduled visit can still fail data quality checks. This is a follow-up conditional on star selection and covers earlier archival dates between the first and last visits.

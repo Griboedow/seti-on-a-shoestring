@@ -1,0 +1,17 @@
+{
+  "selection.md": "d1bf1847dbc78e610bf3d3a8280e5f0a1ef3850a86e3f7dd8227d5fc9a4842dc",
+  "protocol.md": "2569463b07ea22b55f334ecddfc0311cece48c792c16c81d99093427989de19c",
+  "branch_plan.md": "4263b74f34228e8c4f715b76be3313d02881e18ed0ce73664e537d1488b18429",
+  "acquire.py": "d2a667d140b276f1b66717e7058219b27dcc4a3c1b4e4b8d5f279956a1859b78",
+  "search.py": "237e39e3a3c02b9bdb2652210a958806944caabf77325a2485f5cdd029317e17",
+  "receiver.py": "b61f64b7f130f436dcf7c36fe0c7c20c466e22ad4a96daf481c9ffc579ecd11c",
+  "inject.py": "3322038b0c47dc4ff0df25a92ab4fabe33b851ec9a57c475e7e551a9699686d8",
+  "forecast.csv": "64ed8ed76344bb49ad30454fc8ca259f862061e9a57241d2b804eaeff52b167f",
+  "models.json": "3fb9da1f0b843f2db277c09de9579ab5e629c26d38cfb47f62b05c702e3ff9e8",
+  "manifest.csv": "04c4b692bccedfc37f4960d5cd4907caed732b7d0d84bcfc813a12fc09e8dfcf",
+  "../joint_radio/inputs.py": "faeab3f5fddbba5df14d7705908ad5ba89e04f8d5ebe777e48e9065948dd6e3b",
+  "../archive.csv": "a50af8024305094c6f6a1c2f48f7c852746e95d08ebba1202c4e25249d441bbb",
+  "../extension/archive.csv": "c0559e4cd29fa972a9880d279acc2700ffee104937a2da87661d2d472c879e28",
+  "../manifest.csv": "9408c06d9f4e8231dec2e18bd51bc438a905960800166e3f59403be53aedbcf0",
+  "../extension/manifest.csv": "0690be61a5c44ee666646f27ffb51f17ce32400a1ff5686a067841ad59b9ff69"
+}

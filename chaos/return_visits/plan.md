@@ -1,0 +1,11 @@
+# A separate sample of stars with repeated, large flares
+
+The [previous optical search](../grammar_visits/README.md) selected nearby planet hosts. The [earlier echo test](../../echoes/findings.md) searched for copies of individual flares. The present sample supports a different question. Do restrictions on changes of stellar brightness learned in one visit recur in two later visits to stars already known for bursts of activity? Natural flares, rotation, instrumental effects and contamination are alternatives. A history of flares alone does not establish a chaotic oscillator or deliberate modulation.
+
+## Selection before retrieving the test light curves
+
+Use the [Günther et al. catalogue](https://doi.org/10.26093/cds/vizier.51590060), [Table 2](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FAJ%2F159%2F60%2Ftable2), with one row per target in TESS sectors 1–2. Require at least **five outbursts** and a **maximum relative flare amplitude of at least 0.05**. One outburst can include several flares. Require a zero duplicate flag. Exclude every TIC in the [earlier 775 stars](../joint_optical/forecast.csv), the [182 planet hosts](../grammar_visits/selection.csv) and the [earlier echo sample](../../echoes/manifest.csv), including its additional and fast-cadence products. The thresholds were selected after checking catalogue counts and pointing availability. They are descriptive and were not fitted to any later flux.
+
+Match by TIC to the [two-minute target lists](https://tess.mit.edu/public/target_lists/target_lists.html) in **sectors 3–96 only**. Use visits with target-list T magnitude at most 14 and the project's [schedule coverage cut](../../sync/spans.csv) of at least 18 scheduled days and a 20–33 day span. Fix A and C to the earliest and latest eligible visit. B maximizes the smaller of the two consecutive intervals between scheduled midpoints. Break a tie toward the earlier sector. Require at least 180 days on each side.
+
+Keep all such targets and fix the three visits from metadata. Retrieve A and B first. Record the A/B forecast checkpoint before requesting the C products. Use only two-minute SPOC light curves. Keep missing products and failed quality cuts in the accounting. No star or sector replacements.

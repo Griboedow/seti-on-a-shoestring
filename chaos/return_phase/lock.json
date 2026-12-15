@@ -1,0 +1,8 @@
+{
+  "protocol.md": "190a3744ed0abd59105b757ddac3287fa17e10c888230004447257309b2ab85e",
+  "archive.py": "bd372b66589d9c1506c026c961382a8b9485be9cf443a5e3771eefa7120eae88",
+  "receiver.py": "f76c6a5f04f4269752509d4731c4d12ec056813052ac3e5dbbf0ba7f959ecce1",
+  "run.py": "e71e31796213a0c02ca3ced8beadb3e4ce679eaff12d0c74290d9fa7bae3acc5",
+  "training.csv": "0aa850ed6d49e7bc5079dc45c6cec2d7ad4bf91147ff5377981fdee42f27b8ff",
+  "forecast.json": "289af1757da00d8d41a6ddda4eb4d3b5bbc7f4e2da82caef243431b53609f3af"
+}

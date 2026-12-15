@@ -1,0 +1,14 @@
+{
+  "plan.md": "7a9cec0f61a4295f42fd2e7619dcb7112aacfc02917c0f5f45d6cbe7bb6e9734",
+  "selection.csv": "fe75e3a38b3a0a383d69d6887bb689edf66418fa1363f78aca48f5ef1f244b86",
+  "patterns.csv": "909f0dca8e3805a6f7b9ce019802dbde18294873a031acea289a49bb6995dfa4",
+  "select_epochs.py": "2300969213055426917832b7add351476550ddfe188c2160d4b2d07e6f5fa121",
+  "fetch.py": "d3d34cdb8f57d152d738288e79103ba3fbd79f18ca678405eaa512fbcf2163f5",
+  "../return_visits/pointings.csv.gz": "ffee8065adfeb0de50a64467b3bc04fedffab8cbca4e4f78c3f81ef9af2c8913",
+  "../return_visits/sources.json": "4cb7cc0f7f5180d0d236d27f99dce408e01821f5b7c562b9026036a53dc3256d",
+  "../return_visits/selection.csv": "f3bab7676e66b0379c252ab7d919c3b2205b36be6e91e47fdb330d45a921ea7f",
+  "../../sync/spans.csv": "c3fd2c181f20288e4b8e381ad23cf8f22b031c74d0fd99897955873edc086f41",
+  "../../sync/archive.py": "b6b05946d598d2e8539d9ac1ed4af2f0625777e874c9f52e17078787b963676c",
+  "../../sync/metadata.py": "a931ec48fe6367584b35957ddb11de91f8334d960b0d7838ddde5692377ce978",
+  "../return_optical/epochs_lock.json": "722819caabb8c99917394333c9f13fd466a451460580cac9dc9800802e383820"
+}

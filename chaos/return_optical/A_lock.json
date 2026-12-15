@@ -1,0 +1,15 @@
+{
+  "protocol.md": "d467649b4c0904bcbab8e51ecb56b1e9e0be0a4c5f4253ad0e7bc8cbdffee033",
+  "survey_paths.py": "8ae31251586ae374ad3cd144f972de9e638f8db2bd3f0718ef10fa5d26878509",
+  "signals.py": "4e0f0b7b43a2d0a12848bb241132b6d771328e79a6519eaeecaccebf1c3d2fef",
+  "../grammar_optical/model.py": "3023211b3e7ee4a4db5ce83d551f64f4492b0ac8dccce7fddef14e411538c09a",
+  "../joint_optical/receiver.py": "4a293ad1e0c1b536cf4997a2a25d500c19cc69ec0f12bac11b14fcc8edd53442",
+  "../optical_blind/detector.py": "2b65a5c61e79f7e247c964ecf22171256519ba989ec0b3d16eeaa4537f7a4eab",
+  "../grammar_optical/records.py": "8e1473e84767b80f242d8d908172d1b8359a5a574573f90e80821c189acaf52f",
+  "A.csv": "7d69cfb97597933a5bf36c3c588e124984032673a40961634f730b1d138caf0d",
+  "models.json": "c2d0407af23fe9677e30b3c5fc554ac13aa6ef5cc20ff8e41f5db04963eaa3ad",
+  "../return_visits/selection.csv": "f3bab7676e66b0379c252ab7d919c3b2205b36be6e91e47fdb330d45a921ea7f",
+  "../return_visits/A.csv": "c2b9747021c779c32e514557eb28c81215e41fa04c211a662931f058645a3be7",
+  "../grammar_visits/selection.csv": "1e6444dd7a7e22cf3105876a92d1aed1d7a0f5359288a3483bbec5d75e42618f",
+  "../grammar_visits/A.csv": "0aed4826e4260e1e667583ea8a9ef049eed6b77b294c4ceaa3eb86e45891823f"
+}
