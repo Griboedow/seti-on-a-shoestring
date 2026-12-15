@@ -1,0 +1,19 @@
+# Two radio carriers addressed to one planet
+
+Suppose a sender near another star transmits the same nominal frequency twice. One copy is steady at the Solar System barycentre, the other at Earth's centre. This could identify the intended planet even without agreeing on a standard frequency. A single pointing predicts a **pair** whose separation and relative drift follow Earth's orbit.
+
+[Sentinel and META](https://seti.harvard.edu/seti/setihist.html) searched individual reference frames. [Enriquez et al.](https://arxiv.org/abs/1709.03491) tested persistent lines. Our [Parkes study](../southern/protocol.md) tried two alternative corrections, and [our earlier pairs](../multiplets/protocol.md) had constant ratios and separations ≥1 MHz. Here the two tracks must coexist, typically within 0.2 MHz. We have already used this archive for other questions.
+
+## Prediction
+
+Use the [GBT 2017 hit list](https://seti.berkeley.edu/lband2017/downloads.html). Search every bare HIP name, including named reference visits. Propagate [Hipparcos 2](https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/I/311?format=html) positions from 1991.25 with proper motion and include annual parallax for positive parallaxes. Require agreement with the recorded pointing within 5′. Unnamed offsets and other targets can veto detections.
+
+Define equal nominal frequencies in **TDB at the barycentre** and **TT at the geocentre**. For incoming direction n pointing to the star and GBT site vector r relative to Earth, let B be the derivative of [barycentric arrival time](https://docs.astropy.org/en/stable/time/) with respect to TT, including TDB−TT and the projected light time. Let G be 1 + d(r·n/c)/dt. Hold the apparent geometric direction fixed over one scan. Use the full factors, without rounding velocities or linearizing B/G. A common oscillator frequency f predicts fB and fG in the receiver. Use the tabulated start and the mean slope over 300 s. At 1.5 GHz the separation can reach 150 kHz and change by 0.030 Hz/s. A 15 Hz tolerance can require the sender to predict Earth's orbital phase to about eight minutes.
+
+## Fixed catalogue test
+
+1. Both hits must have S/N ≥25 in 1.10–1.90 GHz excluding 1.20–1.35 GHz. Assign a B hit of frequency b and a G hit of frequency g. Require each drift within 0.018 Hz/s of its own prediction. Allow measured zero drift but require at least one predicted absolute drift ≥0.025 Hz/s. Require |bG/B − b| ≥20 kHz and bG/B at least 16 kHz inside an accepted band.
+2. Use **all** other scans in the same run within 1,900 s and at least 30′ away from the test direction as comparisons, requiring at least two. Reject each line separately if any comparison hit lies within 600 Hz of its measured frequency, regardless of S/N or drift.
+3. Count distinct HIP stars having at least one simultaneous pair with −15 ≤ g/G − b/B < 15 Hz. Repeat for 1,024 adjacent 30 Hz bins centred at ±30, ±60, …, ±15,360 Hz, preserving all other cuts. Report the upper rank including ties and the original bin. This tests local frequency exchangeability. Structured interference can break it. Report counts before veto, source roles, individual matches and the influence of crowded bands.
+4. For each surviving pair predict both lines in every other eligible scan of that HIP using f = (b/B + g/G)/2, with no refit. Require each within 15 Hz, both slopes and both comparison vetoes. Treat recurrence as a diagnostic because the primary count uses all scans. A single pair merits inspection. Any new power-spectrum check needs separately frozen coordinates.
+5. Inject one pair per scan independently, uniformly in the accepted bands at S/N 35, rounding to channel and drift resolution. Measure recovery conditional on geometry and through all catalogue cuts. Include channel-scale noise, orbital timing errors and pointing uncertainty. Check signs, second-order terms, and the difference between observer and geocentre time. No raw voltages or spectra enter this test.

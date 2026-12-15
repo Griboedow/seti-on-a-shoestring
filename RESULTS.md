@@ -29,6 +29,7 @@ Each entry links to the data, methods and limits of a test.
 | [Did the 11.185 ms match toward GJ 180 persist?](chaos/README.md#a-check-on-gj-180) | Only two of 12 new groups showed a positive match above the comparison. Adding a signal at half the local rms raised this to 11 of 12. |
 | [Can we find radio pairs without the clock?](chaos/blind_radio/README.md) | No forecast held up on eight stars. A 9.09 ms delay near 1,546 MHz ranked in the top percentile on 16 of 24 comparison visits and 6 of 24 target visits. |
 | [Do a clock, a nonlinear law and a code recur together in radio power?](chaos/joint_radio/README.md) | No joint matches in 756 usable sequence–tile combinations across 20 stars. All 20 persistent clocks failed the comparison-direction check. |
+| [Can we learn a radio code from short symbol histories?](chaos/grammar_radio/README.md) | One of 758 combinations repeated. On new blocks the HIP 112190 rule passed two of three visits there and all three toward HIP 68469. |
 | [Can one pulse interval predict the next?](chaos/intervals/README.md) | No two-branch match appeared in 266 target and 331 comparison windows counted per frequency tile. At six times the background rms, 198 of 236 covered simulations passed. |
 | [What survives averaging neighbouring samples?](chaos/half_sample/README.md) | Third moments rescued 46 of 64 simulated radio pairs missed by the original shape test. Asymmetric random pulses also passed. |
 | [Does normalization help with changing strength?](chaos/moments/README.md) | At double strength the new shape test kept all 160 correctly located pairs. At unit strength a random process with memory passed both checks 62 times in 192 trials. |
@@ -62,6 +63,10 @@ Each entry links to the data, methods and limits of a test.
 | [Would a slow chaotic intensity pattern recur?](chaos/optical/findings.md) | No predicted fold passed in two TESS sectors for 178 testable stars. With eight minutes per symbol, 10 of 24 simulated signals at 0.2% peak brightness passed at the right duration. |
 | [Can we learn the optical period and the brightness rule together?](chaos/optical_blind/findings.md) | None of 70 usable TESS pairs showed matching clocks. At 0.3% peak brightness the receiver recovered 16 of 48 simulations with unfamiliar update rules. |
 | [Does the same optical clock predict a brightness rule and a code?](chaos/joint_optical/README.md) | No joint match in 2,029 usable follow-up sectors on 585 stars. Only HD 61518 repeated a parity rule. |
+| [Do unknown symbol rules repeat around nearby planet hosts?](chaos/grammar_optical/README.md) | Among 182 new systems, only Beta Pictoris repeated a memory rule across three visits. Its published pulsations reproduced the pattern. No frame repeated. |
+| [Can ordinary stellar variability pass both randomized controls?](chaos/grammar_optical/periods.md) | Of 17 such development targets, 14 lost the crossing after subtracting periodic variability. The other three lost it under transit masking. |
+| [What happens at the predicted planetary transits?](chaos/grammar_transits/README.md) | Six of eight earlier matched stars lost the effect when transit windows were removed. One retained it and one lacked coverage. |
+| [Does excluding concentrated spectra improve recovery?](chaos/grammar_optical/README.md#rejecting-concentrated-spectra) | The extra cut removed 35 of 38 oscillatory mimics while retaining 82 of 82 correct recoveries. The transits of WASP-18 still triggered the receiver. |
 | [Why did HD 61518 look coded?](chaos/joint_optical/README.md#six-further-visits) | On six additional visits, 537 of 705 tested six-bit words were all zeros or all ones. The full parity check also passed at alternative durations on four visits. |
 | [Did two stars time flashes to arrive together?](arrivals/findings.md) | No pair passed in 3,473 TESS trials. ZTF covered six full pairs and recovered three of six simulated 10% flashes. |
 | [Could a timing pulse mark a second channel?](pilots/findings.md) | Three of 22 X-ray delays repeated. All three appeared in background fields and other stars. None significantly favoured the predicted photon order. |
@@ -124,5 +129,7 @@ Each entry links to the data, methods and limits of a test.
 
 ## Work in progress
 
+- [A compact source between two stars](midpoint/protocol.md) would disappear twice with predictable durations and equal light loss.
+- [Two radio carriers](twoframes/protocol.md) could identify Earth through their changing frequency separation.
 - [Eclipse colours](reversal/protocol.md) test whether the same event removes light at 3.4 μm and adds it at 4.6 μm.
 - [A fresh set of 85 comparison stars](edge/protocol.md) tests whether the rise beyond 4.8 μm at LHS 1817 is unusual. [Independent spectra](chemistry/protocol.md) predict which stars should most closely resemble it.
