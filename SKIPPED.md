@@ -18,3 +18,4 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 | [WISE short-period binaries](https://academic.oup.com/mnras/article/493/2/2271/5734513) | Period searches in the W1 light curves already exist. |
 | [Broadband stellar radio](https://arxiv.org/abs/2611.31943) | VLASS already covered 210,191 nearby stars. [Population stacking](https://seticommons.org/problems/r2-rad-stacked-continuum-mean-leakage) is also proposed. |
 | [Radio proper motions](https://arxiv.org/abs/2306.08059) | FIRST, VLASS and RACS were already matched for moving stars. |
+| [Processed material in white dwarfs](https://arxiv.org/abs/2605.29811) | A meteorite comparison exists. [Rechecking the same candidates](https://seticommons.org/problems/fu-art-polluted-wd-processed-composition) is proposed. |
