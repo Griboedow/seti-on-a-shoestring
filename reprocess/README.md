@@ -61,3 +61,7 @@ python report.py
 ~~~
 
 The [IRSA archive](https://irsa.ipac.caltech.edu/data/SPITZER/CSI2264/index.html) provides the data. Source links, quality flags and exact timing rules are in [protocol.md](protocol.md). The first photometry run must precede the reserve run. The separate output files retain source IDs, event times, raw and comparison contrasts, leave-one-event-out scores and injections. All contrasts are fractional flux except where explicitly labeled as percentages. [counts.csv](counts.csv) and [sensitivity.csv](sensitivity.csv) summarize the two halves. The report recalculates all 56 dipper event contrasts from direct time masks and checks their agreement to 10⁻¹⁰ in fractional flux. The synthetic checks verify timing, disjoint pairing, sign and field vetoes, rotation ranks and recovery.
+
+## Spectroscopic follow-up
+
+A [separate check of Mon-1144 with 21 VLT/GIRAFFE spectra](spectra.md) finds strong blue Hα emission during the optical dip. The summed wings rank fourth of 18 usable dates. The result falls short of the preselected criterion and cannot establish a causal link to the infrared rise.
