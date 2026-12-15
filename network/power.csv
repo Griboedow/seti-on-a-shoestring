@@ -1,0 +1,15 @@
+group,injected,past_threshold_and_localized,trials,required_stars
+matched,3,0,200,29
+matched,5,0,200,29
+matched,10,0,200,29
+matched,20,0,200,29
+matched,29,115,200,29
+matched,32,200,200,29
+matched,58,200,200,29
+quiet,3,0,200,8
+quiet,5,0,200,8
+quiet,8,184,200,8
+quiet,10,200,200,8
+quiet,11,200,200,8
+quiet,16,200,200,8
+quiet,20,200,200,8

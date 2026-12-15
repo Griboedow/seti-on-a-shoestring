@@ -1,0 +1,18 @@
+{
+  "archive_rows": 28858709,
+  "on_rows": 14537464,
+  "on_scans": 2411,
+  "on_names": 692,
+  "rv_names": 653,
+  "qualified_names": 510,
+  "qualified_rows": 10198142,
+  "slope_rows": 48817,
+  "local_clean_rows": 5756,
+  "quiet_rows": 6862,
+  "quiet_names": 244,
+  "local_clean_names": 382,
+  "intersection_rows": 40,
+  "eligible_names": 510,
+  "off_rows": 14321245,
+  "off_scans": 2388
+}
