@@ -15,6 +15,7 @@ python native.py
 python quiet.py
 python nights.py
 python unmatched.py
+python pixels.py
 python figure.py
 ~~~
 

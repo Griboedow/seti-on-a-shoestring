@@ -19,3 +19,26 @@ disjoint quiet pairs, including shot noise. Compare against propagated errors
 and local scatter. The model omits colour-dependent image shapes and cannot
 exclude unresolved blends or uncatalogued sources. Multiple exposures of one
 flare share data. This check does not change the original predictions.
+
+## Results
+
+All [40 mean positions](pixels.csv) met the half-pixel criterion. The median
+separation was 2.32″, the maximum 6.92″. No pair split by a full pixel.
+Eight positions also had another ZTF detection within half a pixel. At node
+204, the mean signal was only 5.08 noise scales. The later reference alone
+gave a 0.82-pixel offset.
+
+**Node 180 was ambiguous in TESS.** The mean lay closer to a neighbour than
+to TIC 352239584 (0.226 versus 0.326 pixel). ZTF resolved two sources 9.13″
+apart. Before local calibration, the [target](dr24.csv) brightened by
+196.16% ± 3.58% and [neighbour 827101100009396](dr24_controls.csv) by
+10.09% ± 2.42%.
+
+The fits recovered 5,844 of 5,848 injections within half a pixel. Yet 22
+measured offsets exceeded their own simulated 95th percentile. The ideal
+Gaussian understates real positional errors. As an additional check, injecting
+the closest alternative in the eight crowded cases led to 16 of 1,174 fits
+nearer the target.
+
+Run `python pixels.py` after the [ground replay](replay.md). It reads cached
+ZTF catalogues and [TESS pixel subsets](pixels_files.csv) by HTTP byte range.
