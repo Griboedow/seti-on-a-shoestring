@@ -8,4 +8,4 @@ The losses of 5.60 and 6.21 mJy amount to **73% and 83%** of the early semiampli
 
 [Subsets](calibration.csv) selected by colour, brightness or distance on the sky shift either loss by ≤0.10 mJy. A possible [background source](neighbour.csv) changes the result. Stellar activity and calibration remain alternatives.
 
-[Plan](protocol.md) · [Methods](methods.md) · Run `retrieve.py`, `measure.py`, `uncertainty.py`, `neighbour.py`, `figure.py`.
+[Direct phase comparison](matched.md) · [Plan](protocol.md) · [Methods](methods.md) · Run `retrieve.py`, `measure.py`, `uncertainty.py`, `neighbour.py`, `figure.py`.
