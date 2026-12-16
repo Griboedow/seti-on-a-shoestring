@@ -8,11 +8,17 @@ Use the same clock and scales for field stars. Rank the smaller of the two seaso
 
 ## Result
 
+![LHS 1817 scan differences and both seasonal contrasts for all 250 controls](matched.png)
+
 | 2010 reference | Loss near maximum | Loss near minimum | Difference |
 |---|---:|---:|---:|
 | March | 8.81 mJy | −2.22 mJy | 11.03 mJy |
 | September | 11.86 mJy | 0.03 mJy | 11.83 mJy |
 
-The smaller contrast was **8.37%** of early mean light. The largest among [250 controls](matched_controls.csv) was 2.60%. Each season uses just seven [early scans](matched_scans.csv) in the two windows. [Omitting any one](matched_sides.csv) leaves ≥9.50 mJy contrast. Both scan directions agree. The March minimum brightened slightly. A constant minimum remains uncertain.
+The smaller contrast was **8.37%** of the simple seasonal mean. The largest among [250 controls](matched_controls.csv) was 2.60%. This rank is descriptive. The controls contribute to calibration.
 
-[Plan before calculation](https://github.com/Griboedow/seti-on-a-shoestring/blob/19333cf/floor/matched.md) · Run `match.py` after `measure.py`.
+Seven [2010 scans](matched_scans.csv) per season fall in the windows. [Dropping any one](matched_sides.csv) leaves ≥9.50 mJy contrast with later seasons pooled, ≥9.36 mJy split by season. Little change near minimum remains plausible.
+
+**Uncertainty check** · Rematch the target with all 4,096 [velocity clocks](../epoch/rv.csv.gz). Repeat with independent Gaussian measurement errors per scan, sharing the same draw across comparisons. Keep calibration fixed. Report the middle 95% of both losses and their contrast.
+
+[Plan before calculation](https://github.com/Griboedow/seti-on-a-shoestring/blob/19333cf/floor/matched.md) · Run `match.py` after `measure.py`, then `matched_figure.py`.
