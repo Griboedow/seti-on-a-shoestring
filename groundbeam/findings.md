@@ -6,6 +6,6 @@
 
 The conservative forecast itself never reached five error units. [Hot flares](colours.md) on cool stars predict more light. Twelve forecasts reached the threshold under that assumption. In [7,762 comparisons](quiet.csv) on other nights, 45 also brightened. Only one conservative forecast could flag a missing flash on any of its comparison nights.
 
-Nineteen exposures lacked a reliable comparison. Two of these showed [7.58 and 6.04 times](nights.csv) the usual flux of TIC 89546779. Only two stable controls qualified.
+Nineteen exposures lacked a reliable primary comparison. [Direct image checks](unmatched.csv) recovered three further brightenings of 54–95%. Two exposures of TIC 89546779 reached [7.58 and 6.04 times](nights.csv) the usual flux with only two stable controls.
 
 [Plan](protocol.md) · [Data and reproduction](replay.md)
