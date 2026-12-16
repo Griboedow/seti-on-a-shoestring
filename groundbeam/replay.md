@@ -16,6 +16,7 @@ python quiet.py
 python nights.py
 python unmatched.py
 python pixels.py
+python resolved.py
 python figure.py
 ~~~
 

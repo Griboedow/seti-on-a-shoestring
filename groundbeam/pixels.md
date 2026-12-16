@@ -34,6 +34,13 @@ apart. Before local calibration, the [target](dr24.csv) brightened by
 196.16% ± 3.58% and [neighbour 827101100009396](dr24_controls.csv) by
 10.09% ± 2.42%.
 
+An exploratory [seven-star recalibration](resolved.csv) excludes both from
+the reference. The neighbour contributes only 3.34% as much additional
+ground-band light as the target. Its 3.18-scale residual is modest. Three
+of [274 other nights](resolved_nights.csv) gave at least as large an absolute
+score. The unknown colours and [crowding](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_extended_cautionary_notes.pdf#page=7)
+limit extrapolation to TESS.
+
 The fits recovered 5,844 of 5,848 injections within half a pixel. Yet 22
 measured offsets exceeded their own simulated 95th percentile. The ideal
 Gaussian understates real positional errors. As an additional check, injecting
