@@ -19,6 +19,6 @@ The smaller contrast was **8.37%** of the simple seasonal mean. The largest amon
 
 Seven [2010 scans](matched_scans.csv) per season fall in the windows. [Dropping any one](matched_sides.csv) leaves ≥9.50 mJy contrast with later seasons pooled, ≥9.36 mJy split by season. Little change near minimum remains plausible.
 
-**Uncertainty check** · Rematch the target with all 4,096 [velocity clocks](../epoch/rv.csv.gz). Repeat with independent Gaussian measurement errors per scan, sharing the same draw across comparisons. Keep calibration fixed. Report the middle 95% of both losses and their contrast.
+[Uncertainty](matched_errors.csv) · All 4,096 [spectroscopic orbits](../epoch/rv.csv.gz) yielded matches. Adding one Gaussian error per scan, shared across comparisons, gave central 95% contrast ranges of **7.82–15.20 and 8.57–15.33 mJy**. Faint-side losses spanned −4.69 to −0.04 and −2.11 to +2.14 mJy. These ranges hold calibration fixed and omit blending and period changes.
 
-[Plan before calculation](https://github.com/Griboedow/seti-on-a-shoestring/blob/19333cf/floor/matched.md) · Run `match.py` after `measure.py`, then `matched_figure.py`.
+[Plan before calculation](https://github.com/Griboedow/seti-on-a-shoestring/blob/19333cf/floor/matched.md) · [Error plan](https://github.com/Griboedow/seti-on-a-shoestring/blob/b7501fc/floor/matched.md) · Run `match.py` after `measure.py`. Both `matched_errors.py` and `matched_figure.py` run offline.
