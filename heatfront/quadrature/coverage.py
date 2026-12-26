@@ -27,7 +27,7 @@ def blackbody():
 def model(response):
     from astropy.io import fits
     from retrieve import CACHE,atmos
-    from spectral import measure,delta
+    from spectral import measure,delta,angular
     mean,proj,boost=[],[],[]
     for t in [3200,*TEMP]:
         with fits.open(CACHE/atmos(t),memmap=False) as ff:
@@ -40,9 +40,8 @@ def model(response):
             w=x[keep]
             spectrum=a.data[:,keep].astype(float)
             count=lambda f,D=1.:measure(f,w,response,D)
-            projected=spectrum*mu[:,None]
-            disk=np.trapezoid(projected,mu,axis=0)
-            dipole=np.trapezoid(projected*mu[:,None],mu,axis=0)
+            disk=angular(spectrum,mu)
+            dipole=angular(spectrum,mu,2)
             mean.append(count(disk))
             proj.append(SINI*count(dipole))
             boost.append(delta(count,V,disk)/V)

@@ -214,9 +214,37 @@ def surfaces():
             np.testing.assert_allclose((ref*raw[0]-raw[1])/width,nominal,atol=1e-7)
 
 
+def spectra():
+    q=read("quadrature","spectral")
+    for d in (q,read("quadrature","alternate")):
+        np.testing.assert_allclose(d.relative,(d.deficit_nm-d.boost_nm)/(d.star_nm-d.hot_nm),atol=5e-8)
+        np.testing.assert_allclose(d.relative,d.q-d.p,atol=1e-8)
+    earlier=read("../tides","passbands").query("band=='TESS'").iloc[1]
+    expected={"blackbody":earlier.b_planck,"PHOENIX":earlier.b_phoenix,
+              "XP_planck_fixed":earlier.b_xp_planck,"XP_flat_fixed":earlier.b_xp_flat}
+    for model,ref in expected.items():
+        np.testing.assert_allclose(q[q.input==model].M_coefficient,ref,rtol=3e-4)
+    phx=q[q.input=="PHOENIX"]
+    assert np.all((phx.relative<0)==(phx.spot==3000))
+    real=read("quadrature","empirical")
+    assert len(real)==6 and real.feasible.all() and real.total.between(.31,.36).all()
+    np.testing.assert_allclose(real.cover2600+real.cover3000,real.total,atol=1e-8)
+    for r in real.itertuples():
+        measured=q[q.input==r.input+"_fixed"]
+        assert len(measured)==6 and abs(measured.star_nm.mean()-r.mean_nm)<.002
+        assert abs(measured.beam_ppm.mean()-r.beam_ppm)<.02
+    draws=read("quadrature","boot")
+    drop=read("quadrature","delete")
+    assert len(draws)==2 and len(drop)==48 and drop.valid.all()
+    assert (draws.physical==2048).all() and (draws.below_half==2048).all()
+    d=read("quadrature","coverage").query("atmosphere=='PHOENIX' and populations==2 and reference_shift_nm==0")
+    assert np.all(draws.central.values>=d.outer.values-1e-7)
+    assert np.all(draws.central.values<=d.inner.values+1e-7)
+
+
 if __name__=="__main__":
     for folder in ("radio","pixels"):
         subprocess.run([sys.executable,"verify.py"],cwd=ROOT/folder,check=True)
-    for check in (spiders,cold,planck,steady,flares,transfer,quadrature,surfaces):
+    for check in (spiders,cold,planck,steady,flares,transfer,quadrature,surfaces,spectra):
         check()
         print(check.__name__,"passed")

@@ -26,6 +26,19 @@ def delta(count,velocity,f):
     return (count(f,D)-count(f,1/D))/2
 
 
+def angular(spectrum,mu,power=1):
+    # Linear interpolation of intensity between the actual mu nodes, zero
+    # below the first one. Two Gauss points integrate each cubic exactly.
+    assert mu[0]>0 and mu[-1]==1 and np.all(np.diff(mu)>0)
+    weights=np.zeros_like(mu)
+    gap=np.diff(mu)
+    for f in (.5-.5/np.sqrt(3),.5+.5/np.sqrt(3)):
+        u=.5*gap*(mu[:-1]+f*gap)**power
+        weights[:-1]+=u*(1-f)
+        weights[1:]+=u*f
+    return weights@spectrum
+
+
 def model_grid():
     data={}
     for t in (3200,2600,2800,3000):
@@ -36,7 +49,7 @@ def model_grid():
             x=(h["CRVAL1"]+np.arange(h["NAXIS1"])*h["CDELT1"])/10
             mu=ff[1].data.astype(float)
             keep=(x>300)&(x<1200)
-            out=np.trapezoid(a.data[:,keep].astype(float)*mu[:,None],mu,axis=0)
+            out=angular(a.data[:,keep].astype(float),mu)
             if data:
                 assert np.array_equal(w,x[keep])
             w=x[keep]

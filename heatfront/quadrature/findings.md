@@ -1,8 +1,8 @@
 # LHS 1817 needs more than a single fixed response
 
-The center of the optical light varies out of phase with brightness. A fixed source varying at one color misses this component in **four of five TESS visits**. Motion of the binary on the sky is too small to explain it. Our simple prediction for a cool spot plus Doppler modulation also fails. Two cool patch temperatures can reproduce the sign and amplitude along the camera direction. This is compatible with ordinary activity.
+The center of the optical light varies out of phase with brightness. A fixed source varying at one color misses this component in **four of five TESS visits**. Motion of the binary on the sky is too small to explain it. The simple prediction for one blackbody spot plus Doppler modulation also fails. Two cool patch temperatures can reproduce the sign and amplitude along the camera direction in all five visits. This is compatible with ordinary activity.
 
-![Measured quadratures, contribution from sky motion and two example spot mixtures](quadrature.png)
+![Measured quadratures, contribution from sky motion and spot mixtures for three spectral models](quadrature.png)
 
 ## What changes phase?
 
@@ -43,7 +43,7 @@ A second component of sine amplitude B at effective position q gives H = CB(q �
 
 For blackbodies a velocity boost is a temperature change. Its derivative at 3,220 K favors shorter wavelengths than the deficit from a cooler patch. This ordering holds through any common nonnegative passband. The ratio of temperature derivatives at a shorter and longer wavelength increases with temperature, since x coth x increases for x > 0. The deficit integrates those derivatives up to 3,220 K. A monotone position response favoring short wavelengths in the flare direction then implies q − p ≥ 0. [Flat-band examples](planck.csv) from 600 to 1,000 nm give +5% to +16% of the flare displacement if the second cosine has the photospheric color. **Real molecular spectra and detector dispersion can violate these assumptions.**
 
-A [check using the Gaia spectrum](atmospheres.md) gives the same positive sign if fractional contrast preserves the red dwarf’s molecular absorption pattern. Mixing an absolute Planck deficit and an observed Doppler spectrum can reverse it.
+The [measured Gaia spectrum](atmospheres.md) gives the same positive sign if the patch maintains the molecular absorption pattern of the red dwarf. The PHOENIX atmosphere can reverse it for a 3,000 K patch. The sign alone cannot identify the temperature.
 
 ## An ordinary counterexample
 
@@ -53,13 +53,13 @@ A [two-temperature construction](mixture_plan.md) can cancel part of the brightn
 * The implied effective temperatures are 3,121 and 3,093 K. At fixed bolometric luminosity relative to 0.29 solar radii at 3,220 K these require 0.309 and 0.314 solar radii. Compare [published estimates](https://arxiv.org/pdf/2607.11320#page=5) and the [rotation-based radius](../../tides/findings.md) of 0.329 ± 0.015 solar radii.
 * This fits the camera-aligned first harmonic only. It fixes a reference color for the double wave and neglects limb darkening, surface evolution during visits, higher-order velocity products and nonlinear color response. The coverage is illustrative. The data cannot determine patch temperatures, demonstrate a Doppler origin or locate a companion this way.
 
-The [minimum coverage calculation](coverage.md) brackets the optimum over these dipoles. A third temperature improves the two illustrative budgets by less than 0.2 percentage points.
+An [atmospheric calculation](coverage.md) includes molecular absorption, limb darkening and the actual TESS passband. The models fit all five visits with 19–23% mean coverage. Matching the mean spectrum to Gaia gives examples requiring 31–36%. The [pixel test](../pixels/findings.md) checks image shapes excluded from this calculation. A single pattern misses substantial structure outside the aperture.
 
 ## Reproduce
 
 After [extracting the TESS data](../flares/findings.md#how-to-check), run the following in the [project environment](../../requirements.txt).
 
-The field checks reuse versioned light curves in the local shutter study cache or retrieve them from the public TESS archive. The alternate passband calculation fetches Gaia and SVO measurements and checks the numerical arrays against fixed digests.
+The field checks reuse versioned light curves in the local shutter study cache or retrieve them from the public TESS archive. The spectrum and atmosphere calculations fetch the [Gaia spectrum, TESS response](../../tides/models.csv) and [cooler models](../../tides/cool_models.csv). They check the original file digests or, for Gaia and SVO, the numerical arrays.
 
 ~~~sh
 python measure.py
@@ -70,7 +70,11 @@ python control_star.py
 python blend.py
 python mixture.py
 python common.py
-python coverage.py
+python retrieve.py
+python retrieve.py --phoenix
+python spectral.py --phoenix
+python coverage.py --phoenix
+python robustness.py
 python alternate.py
 python figure.py
 ~~~

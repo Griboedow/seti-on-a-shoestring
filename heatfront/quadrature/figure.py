@@ -1,8 +1,7 @@
-"""Illustrate the reversed quadrature and one ordinary surface construction."""
+"""Illustrate the reversed quadrature and the spectral dependence of spot coverage."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
 
@@ -16,7 +15,7 @@ orbit=pd.read_csv("astrometry.csv").query('channel=="along"')
 fig,axes=plt.subplots(1,2,figsize=(11.4,5.3),gridspec_kw={"width_ratios":[1.25,1]})
 fig.subplots_adjust(left=.077,right=.96,bottom=.22,top=.75,wspace=.31)
 fig.text(.059,.911,"LHS 1817   /   One fixed position misses the optical wave",size=16.5,weight="bold")
-fig.text(.06,.851,"The position signal changes sign when the first cosine changes sign. It points opposite to the simple cool-spot prediction.")
+fig.text(.06,.851,"A single blackbody spot plus velocity modulation predicts the opposite sign. Two cool temperatures can fit the wave.")
 i=np.arange(5)
 ax=axes[0]
 ax.set_title("Moment out of phase with brightness",loc="left",pad=10)
@@ -35,23 +34,28 @@ ax.set_yticks([-10,0,10,20,30,40])
 ax.set_ylabel("H (thousandths of a pixel)")
 ax.set_xlabel("TESS sector")
 a=axes[1]
-a.set_title("Two cool temperatures can fit",loc="left",pad=10)
-a.grid(axis="y",color="#dce8ee",lw=.8)
+a.set_title("Mean area covered by cool regions",loc="left",pad=10)
+a.grid(axis="x",color="#dce8ee",lw=.8)
 a.set_axisbelow(True)
-s=pd.read_csv("common.csv").query('mode=="spotted"')
-for j,(temp,group) in enumerate(s.groupby("flare")):
-    row=group.iloc[0]
-    a.bar(j,row.cover2600*100,color=BLUE,width=.46)
-    a.bar(j,row.cover3000*100,bottom=row.cover2600*100,color=GREEN,width=.46)
-    a.text(j,row.cover2600*50,"2,600 K",va="center",ha="center",color="white",size=10)
-    a.text(j,(row.cover2600+row.cover3000*.5)*100,"3,000 K",va="center",ha="center",color="white",size=10)
-    a.text(j,row.mean_cover*100+1,f"{row.mean_cover:.1%}",ha="center",va="bottom",weight="bold")
-a.set_ylabel("Mean covered area (%)")
-a.set_xlabel("Assumed flare spectrum")
-a.set_xticks([0,1],["8,000 K","12,000 K"])
-a.set_ylim(0,51)
-a.set_xlim(-.5,1.5)
+s=pd.read_csv("coverage.csv").query('populations==2 and reference_shift_nm==0')
+xp=pd.read_csv("empirical.csv")
+for j,fl in enumerate((8000,12000)):
+    models=s.query("flare==@fl").set_index("atmosphere")
+    empir=xp.query("flare==@fl").total
+    offsets=[models.loc["Planck","inner"],models.loc["PHOENIX","inner"],empir.mean()]
+    for idx,val in enumerate(offsets):
+        y=2-idx+(.135 if j==0 else -.135)
+        color=(BLUE,GREEN)[j]
+        a.barh(y,val*100,height=.205,color=color,label=f"{fl:,} K flare" if idx==0 else None)
+        tag=f"{val:.1%}" if idx!=2 else f"{100*empir.min():.1f}–{100*empir.max():.1f}%"
+        a.text(val*100+1,y,tag,ha="left",va="center",color=INK,size=9)
+a.set_yticks([2,1,0],["Planck","PHOENIX","Scaled to\nGaia"])
+a.set_xlabel("Mean covered area (%)")
+a.set_xticks(np.arange(0,51,10))
+a.set_xlim(0,55)
+a.set_ylim(-.5,2.5)
 fig.legend(*ax.get_legend_handles_labels(),loc="lower center",ncol=2,frameon=False,
            bbox_to_anchor=(.293,.016),columnspacing=1.15,handletextpad=.5,fontsize=9.6)
-fig.text(.777,.061,"One illustration, with no change in mean coverage.",ha="center",fontsize=9.6)
+fig.legend(*a.get_legend_handles_labels(),loc="lower center",ncol=2,frameon=False,
+           bbox_to_anchor=(.777,.016),columnspacing=1.15,handletextpad=.5,fontsize=9.6)
 fig.savefig("quadrature.png",dpi=154)
