@@ -1,0 +1,7 @@
+model,trials,both_i,all_bands,chosen,overlap,i_match,i_pass,color_match,full_pass
+before_only,5460,565,434,1426,1284,2,0,2,0
+half_opacity,5460,565,434,478,336,21,0,11,0
+opaque,5460,565,434,1426,1284,303,76,240,65
+outer_image,5460,565,434,1003,845,146,22,122,17
+post_shift,5460,565,434,1426,1284,154,24,116,22
+uniform_disk,5460,565,434,1372,1244,278,55,222,48

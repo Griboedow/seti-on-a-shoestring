@@ -60,10 +60,12 @@ def calibrate(z, y, error, u0, blue):
     return report, (keep, (b+lens-y[keep])/lens, scale*sigma[keep]/lens)
 
 
-def read(r, part):
+def read(r, part, reverse=False):
     """I pre = South Africa/Australia before t0. I post = Chile after t0."""
     blue = part == 'V'
     allowed = {'pre': 'AS', 'post': 'C', 'V': 'ASC'}[part]
+    if reverse and blue:
+        raise ValueError('V already includes both wings')
     data, reports = [], []
     with tarfile.open(SCR/f'{r.code}.tar.gz') as archive:
         for member in archive:
@@ -75,6 +77,8 @@ def read(r, part):
             site, field = token[1], int(token[2])
             raw = archive.extractfile(member).read().splitlines()
             for sign in ([-1, 1] if blue else [-1] if part == 'pre' else [1]):
+                if reverse:
+                    sign = -sign
                 t0 = 2400000+r.t0
                 lines = [line for line in raw if line.strip() and not line.startswith(b'#')
                          and sign*(float(line.split()[0])-t0) > 0]
@@ -83,8 +87,12 @@ def read(r, part):
                 # V files omit the magnitude columns in this release.
                 ncol = len(lines[0].split())
                 assert ncol in (6, 8)
-                t, diff, err, fwhm, secz = np.loadtxt(io.BytesIO(b'\n'.join(lines)),
-                    usecols=[0, 1, 2, ncol-3, ncol-1], ndmin=2).T
+                t, diff, err, fwhm, sky, secz = np.loadtxt(io.BytesIO(b'\n'.join(lines)),
+                    usecols=[0, 1, 2, ncol-3, ncol-2, ncol-1], ndmin=2).T
+                if ncol == 8:
+                    mag = np.loadtxt(io.BytesIO(b'\n'.join(lines)), usecols=[3], ndmin=1)
+                else:
+                    mag = np.full(len(t), np.nan)
                 # pySIS stores reference minus observed flux.
                 y = -diff
                 valid = np.isfinite(t+y+err) & (err > 0) & (fwhm > 0) & (fwhm <= 9)
@@ -98,7 +106,10 @@ def read(r, part):
                 keep, d, noise = measurements
                 day = np.floor(t[valid][keep]+SITES[site]/24).astype(int)
                 data.append(pd.DataFrame(dict(z=z[keep], d=d, sigma=noise, day=day,
-                                   sign=sign, field=field, site=site)))
+                                   sign=sign, field=field, site=site,
+                                   fwhm=fwhm[valid][keep], sky=sky[valid][keep],
+                                   secz=secz[valid][keep], t=t[valid][keep],
+                                   mag=mag[valid][keep], y=y[valid][keep], sigma_y=err[valid][keep])))
     values = (pd.concat(data, ignore_index=True) if data else
               pd.DataFrame(columns=['z', 'd', 'sigma', 'day', 'sign', 'field', 'site']))
     return Measures(values, part), reports
