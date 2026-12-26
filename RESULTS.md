@@ -8,6 +8,9 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can a companion reflect the pulses of J1719−1438?](radiofront/reflector/findings.md) | No extra distortion in 26 turning-point sessions. Equal-strength echoes passed 0/128 trials, tenfold echoes 128/128 in the folding model. |
+| [Does a SiO maser predict two exact harmonics?](radiofront/multiples/findings.md) | No triple on 32 dates at WX Ser. Ordinary gas velocities matched all three lines on 15 dates. |
+| [Do both methanol lines share a fixed sideband spacing?](radiofront/sidebands/findings.md) | No four-sided match in 89 clumps, p = 0.320 against transferred spacings. The population test passed 64/64 ideal 0.4-rad simulations and 0/64 velocity controls. |
 | [Do pulsars dim where a plasma lens should focus them?](radiofront/lens/findings.md) | No reversal in 40 pulsars. The same 240-day screen survived both telescopes in 1/256 trials on B1937+21 at γ = 2. |
 | [Does polarization reveal an offset radio source?](radiofront/photocenter/findings.md) | The more polarized visit lay farther from the star in 38/70 pairs, 34/70 after accounting for position errors. |
 | [Can a steady flat spectrum explain half the 3 GHz flux?](heatfront/steady/findings.md) | Three of 31 stars with repeat ASKAP coverage failed, only BD+18 1512 on detections alone. A later VLASS visit also gave 1.0 ± 0.3 mJy against 4.57 predicted there. |
@@ -60,6 +63,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Could Proxima’s planets convert a UV flare into detectable visible light?](fluorescence/findings.md) | The measured May 2019 pulse gives under 0.05 photon per planet in a perfect 10 cm pupil at unit yield. TESS scatter was about 7,040 electrons. |
+| [Can a flare light the planet when we see a full phase?](fluorescence/findings.md#which-side-of-the-star-flared) | A central patch is hidden at full phase. On Proxima b its optimum for a hypothetical 39 m telescope shifts to 113° and 63 photons at unit yield. |
 | [Can metal sorting predict a second abundance ratio?](twinspectra/findings.md) | None of 24 wide binaries passed. WB05 gave −0.058 dex in Fe/Si and +0.030 in Ni/Cr. Only 2/48 simulated changes of 0.06 dex passed. |
 | [Could a reflection predict its own Doppler shift?](glint/findings.md) | At π Mensae c a 3.78-hour window gave 10.61 ppm in early TESS data and 0.88 ppm later. Only three of eight spectra had a positive response. Both tests had low sensitivity at 10.61 ppm. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
@@ -80,16 +85,25 @@
 
 | Question | Strongest check so far |
 |---|---|
-| [Did the pipeline remove a flash shaped like the host?](dropped/findings.md) | Four of 589,243 early outside-transit images passed. Extra pixels and inconsistent phase weaken the case for a stellar pulse. |
+| [Can TESS predict the direction of displaced flare light?](heatfront/transfer/findings.md) | A signed camera prediction from LHS 1817 landed within 13° in 12 of 12 visits on three other stars. Only the true assignment reached the score among 34,560 permutations within stars. |
+| [Which optical peaks disappear behind the impulse flag?](quality512/findings.md) | Of 247 positive peaks with fast support, 83 had the slow flag. In 60 of those 83 all six 20 s samples were unflagged. Both products share photons. |
+| [Did stars dim just before flaring?](quality512/findings.md#a-false-dip-before-a-flare) | None of nine apparent dips with fast support passed against both sides of the baseline separately. One lacked adequate earlier coverage. |
+| [Does the two-sum filter measure a unique duration?](shutterloss/duration.md) | In 131,072 simulations per shape, 67,010 two-second blackouts and 3,645 four-second half-depth events passed. All 3,645 crossed a 20 s boundary. |
+| [Can the neighboring sample resolve this ambiguity?](shutterloss/duration.md#a-sharper-rule-on-new-draws) | A stricter rule kept 93.4% of two-second successes and 0/3,619 four-second rectangles on new draws. With ramps 780/7,467 four-second successes remained. |
+| [Can a clock hide entirely in removed charge?](hiddenclock/findings.md) | Only ten images on seven stars passed in 632,946 early Kepler exposures. None supplied six events for timing. |
+| [Can a passing clock predict the wrong period?](hiddenclock/findings.md#how-a-good-score-predicts-the-wrong-clock) | Of 375 simulated transfers only one had correct timing. On a new set of 1,600 stable clocks, fitting exposure intervals raised correct transfers from zero to 1,343. |
+| [Do delayed eclipses exchange colors?](transitfront/farside/findings.md) | Two of eight pairs repeated in I. Neither passed V. OGLE-SMC-ECL-01194 also repeated in older data, but modeling the stellar disks reduced its larger historical loss from 2.15% to 0.29%. |
+| [Did the Kepler-491 field flash a fifth time?](offaxis/findings.md#was-the-fifth-image-light) | A loose match on one later channel missed the calibrated corner measurement by five local scales. The full error was exceeded by 159/2,048 simulated point sources. |
+| [Did the pipeline remove a flash shaped like the host?](dropped/findings.md) | Four of 589,243 early outside-transit images passed. None of the three nominated fields repeated on other channels in Q10–17. |
 | [Does restored light compensate a transit?](dropped/findings.md#what-was-measured) | No central image passed in 3,348 trials. Brightest-pixel removal allowed 289/659 artificial replacements through. Complete removal suppressed all of them. |
-| [Do flashes repeat beside the target?](offaxis/findings.md) | Two of 49 testable sky forecasts matched on four channels, against 1.87 expected from swapped fields. Neither repeated in the next four quarters. |
+| [Do flashes repeat beside the target?](offaxis/findings.md) | Two of 49 testable sky forecasts matched on four channels, against 1.87 expected from swapped fields. Neither passed all four in Q10–13 or Q14–17. |
 | [Does the flash spill into the star’s aperture?](offaxis/findings.md#the-withheld-pixels) | Near Kepler-7 the model predicted 20.60 noise scales and gave 1.85 measured. Near Kepler-491 it predicted only 0.16. |
 | [Can one light source disappear in both eclipses?](transitfront/twice/findings.md) | Of 1,900 OGLE binaries, one had a raw 2.47% deficit. It lacked full later coverage. Two distorted stars can mimic the effect and predicted later measurements better than spheres. |
 | [A broadband pulse inside X-ray eclipses?](transitfront/darktime/findings.md) | No central excess passed for 11 Swift/BAT and RXTE/ASM binaries. A strong displaced control in Her X-1 fell before totality. Five-percent injections passed both bands for two systems. |
 | [Did a ring block one microlensed image?](transitfront/annulus/findings.md) | KMT-2024-BLG-0671 lost 47% and 45% of the excess in two windows, but other telescopes and V disagreed. None of six coverage-matched forecasts passed. |
 | [Can Trojan shadows trade area?](transitfront/lagrange/findings.md) | Five pairs of shadows at ±60° led in 274 K2 ephemerides. None repeated. We recovered 91/274 simulated pairs at 0.5% combined depth. |
 | [Does an eclipse remove long-term fading?](transitfront/shutter/findings.md) | None of six OGLE predictions passed. OGLE-SMC-ECL-07482 lost about 7% of the light both in and out of primary eclipse. |
-| [Does a microlensing angle predict later flashes?](transitfront/gain/findings.md) | Of 130 KMTNet events, six Chilean forecasts reached the second test. None passed in Australia and South Africa. A 1% clock error cut recovery of simulated 10% pulses from 21 to zero. |
+| [Does a microlensing angle predict later flashes?](transitfront/gain/findings.md) | None of nine forecasts passed across 197 KMTNet events in two samples. A 1% timing error cut simulated 10% pulse recovery from 34 to zero. |
 | [Does only the primary eclipse keep time at Earth?](transitfront/earthtime/findings.md) | Of 2,253 usable OGLE binaries, eight were selected and four had later fits. None passed. Separate V data favored heliocentric timing in all four. |
 | [Do paired reflections recur on either side of transit?](orbitchecks/findings.md#mirror-phases) | At π Men c the mean amplitudes at ±106° had opposite signs in later TESS sectors. We recovered 99/135 simulated 30 ppm pairs and 0/135 at 10 ppm. |
 | [Do two planets each repeat an alternating depth pattern?](orbitchecks/findings.md#two-alternating-planets) | Kepler-113 led seven pairs. The even transit excess reversed on b and the odd excess weakened on c. |
@@ -249,6 +263,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can cold thermal emission supply stellar radio flux?](heatfront/cold/findings.md#what-planck-sees) | In 20 of 50 cases Planck maps fall below both predictions for a substantial constant 5–28 K contribution at 3 GHz with ≥95% injection recovery. Only 11 pass at 4 GHz. |
 | [Can a companion return pulsed GeV power?](heatfront/spiders/findings.md) | Six of seven contrasts exceed the nominal intercepted wind power, none in a favorable case. A prompt point relay would retain at most 1.32% of spin amplitude at the nominal orbits. |
 | [Do two infrared bands keep varying in opposite directions?](irchecks/findings.md#opposite-changes) | None of 53 outliers passed. One of 759 field sources did, but the result depended on calibration. |
 | [Does a two-year infrared color loop repeat?](irchecks/findings.md#two-year-loops-and-fading) | No early match in 53 outliers. Simulated 4% waves passed both screens in 169 of 759 comparisons. |
@@ -277,8 +292,8 @@
 | Question | Strongest check so far |
 |---|---|
 | [Could a cold shell contribute to the 3 GHz source?](heatfront/cold/findings.md) | A shell of 2″ radius gave 0.15 ± 0.27 mJy. Only 270 of 700 injected 1 mJy shells cleared four noise scales. A shell reradiating 0.01% of starlight is far below sensitivity. |
-| [Do optical outbursts favor the infrared peak?](heatfront/flares/findings.md#orbital-phase) | Eleven rises gave opposite preferences in two sectors (combined p = 0.413). A strongly modulated simulated rate passed in only 56% of trials. |
-| [Does the apparent flare position repeat?](heatfront/flares/findings.md#effective-positions) | Seven weaker outbursts reproduced offsets seen in three stronger ones. The eastward sign reversed between detectors and the offsets tracked the camera axes. |
+| [Do optical outbursts favor the infrared peak?](heatfront/flares/findings.md#orbital-phase) | Two samples of 11 and 15 rises gave weak preferences (p = 0.413 and 0.116). The strongest later outbursts all missed the selected window. |
+| [Does the apparent flare position repeat?](heatfront/flares/findings.md#effective-positions) | An apparent offset reversed in sky coordinates. The camera axis predicted the displacement between orbital harmonics within 3.7° on three further visits. |
 | [Does the 2010 infrared clock predict later radio peaks?](heatfront/radio/findings.md) | Four VLASS peaks from 9.74 to 1.25 mJy allow an orbital wave, a decline over time or a flare above a steady source. |
 | [Does the radio spectrum extend to 145 MHz?](heatfront/radio/findings.md#does-the-spectrum-continue-down-to-145-mhz) | All three LOFAR pointings disfavor a steady 0.50 mJy contribution at 3 GHz with slope −0.7. A weaker flat component remains viable. |
 | [Did circular polarization repeat at low frequency?](heatfront/radio/findings.md#was-there-a-polarized-burst-or-optical-flare) | Neither 2023 visit met the threshold. TESS saw no large, fast optical flare in the January window. June lacked coverage. |

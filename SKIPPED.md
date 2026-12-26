@@ -4,6 +4,11 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Flare-driven fluorescence](https://doi.org/10.1093/mnras/stz1842) | The mechanism has been proposed. We [constrain a measured UV pulse and joint visibility](fluorescence/plan.md). |
+| [Fast flare substructure](https://doi.org/10.3847/1538-4357/ac426e) | The structures are known. We [test impulse flags on paired TESS samples](quality512/plan.md). |
+| [Scattered stellar light echoes](https://doi.org/10.3847/1538-3881/ac05be) | A delayed flare can preserve its waveform. We [predict opposite-star eclipse colors](transitfront/farside/plan.md). |
+| [Maser line overlap](https://doi.org/10.3847/1538-4365/ad7d80) | The WX Ser velocity tracks have been studied. We [test exact multiples](radiofront/multiples/plan.md). |
+| [ATLASGAL line velocities](https://doi.org/10.1051/0004-6361/202346227) | Velocity differences were measured. We [transfer both sidebands in frequency units](radiofront/sidebands/plan.md). |
 | [Neighboring Kepler flares](https://doi.org/10.1093/mnras/stab166) | Nearby flaring stars have been identified. We [predict repeated positions and fluence in restored charge](offaxis/plan.md). |
 | [A point hidden halfway between two stars](midpoint/protocol.md) | Earlier work modeled its paired contact times. We [bound the flux missing in both eclipses](transitfront/twice/plan.md) without assigning a shape or position. |
 | [X-ray eclipse ephemerides](https://doi.org/10.1051/0004-6361/201425191) | Orbital clocks are established. We [test central excess in two instruments](transitfront/darktime/plan.md). |
