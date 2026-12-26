@@ -7,11 +7,17 @@ from scipy.special import ndtr
 from extract import CACHE, PROJECT, RADIO, SECONDS
 
 
-def load(sector):
+def path(sector):
+    if sector==73:
+        return CACHE/"s73.fits"
     rows = pd.read_csv(PROJECT/"phase/archive.csv")
     name = rows[rows.name.str.contains(f"-s{sector:04d}-") &
                 rows.name.str.endswith("-s_lc.fits")].name.iloc[0]
-    with fits.open(RADIO/name if (RADIO/name).exists() else CACHE/name) as f:
+    return RADIO/name if (RADIO/name).exists() else CACHE/name
+
+
+def load(sector):
+    with fits.open(path(sector)) as f:
         d = f[1].data
         time = d["TIME"].astype(float) + f[1].header["BJDREFI"]+f[1].header.get("BJDREFF",0.)
         x = np.column_stack([d[k].astype(float) for k in ("SAP_FLUX","MOM_CENTR1","MOM_CENTR2",
@@ -33,14 +39,15 @@ def fit(time,data,center,start,corrected=True,pre=False,add=None,full=False):
     y = np.column_stack((fl,fl[:,None]*pos))
     base = (dt<-5) | ((dt>30)&(not pre))
     use = (dt>-.1)&(dt<9.5)
-    if base.sum()<15 or use.sum()!=5:
+    cadence = int(round(86400*np.median(np.diff(time[:100]))))
+    if base.sum()<1800//cadence or use.sum()!=600//cadence:
         return None
     model = np.column_stack([np.ones(len(dt)),dt])
     expected = model @ np.linalg.lstsq(model[base],y[base],rcond=None)[0]
     extra = (y-expected)[use]
     if add is not None:
         signal,shift = add
-        extra += (signal*expected[use,0])[:,None] * np.r_[1.,np.broadcast_to([shift,0.] if np.isscalar(shift) else shift,(2,))][None,:]
+        extra += (signal*expected[use,0])[:,None] * np.r_[1.,[shift,0.] if np.isscalar(shift) else shift][None,:]
     delta = extra[:,0]
     location = delta @ extra[:,1:] / (delta @ delta)
     result = (delta/expected[use,0], location)

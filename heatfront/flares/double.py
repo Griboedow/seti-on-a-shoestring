@@ -13,14 +13,15 @@ def measures(t,data,center,clock,events,corrected):
     x = data[:,1:3]-center - corrected*data[:,3:5]
     y = np.column_stack((sap,sap[:,None]*x))
     y = np.column_stack((y, y + .005*waves[:,2,None]*np.array([1.,0.75,-.5])))
-    use = (abs(sap/baseline(t,sap,15).ravel()-1)<.01)
+    cadence = int(round(86400*np.median(np.diff(t))))
+    use = (abs(sap/baseline(t,sap,1800//cadence).ravel()-1)<.01)
     for event in events:
         use &= abs(t-event)>30/1440
     blocks = ((t-t[0])/2).astype(int)
     out=[]
     for block in np.unique(blocks):
         ok = (blocks==block)&use
-        if ok.sum()<300:
+        if ok.sum()<36000//cadence:
             continue
         dt = t[ok]-np.mean(t[ok])
         design = np.stack((np.ones(len(dt)),dt,dt**2),axis=1)
