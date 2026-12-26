@@ -8,6 +8,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Does a fixed polarization fringe span the frequency gap?](radiofront/splitter/findings.md) | The 44.225 ns ripple failed in the second MeerKAT band and on both ASKAP dates. A changing background predicted about half its UHF amplitude. |
+| [Does polarization make the same tilted turn in four channels?](radiofront/winding/findings.md) | Three single-band fits among 1,271 MeerKAT pulsars failed to transfer. On 490 stars with common coverage the receiver found 14,455 of 31,360 inserted turns at the right slot. |
 | [Can a companion reflect the pulses of J1719−1438?](radiofront/reflector/findings.md) | No extra distortion in 26 turning-point sessions. Equal-strength echoes passed 0/128 trials, tenfold echoes 128/128 in the folding model. |
 | [Does a SiO maser predict two exact harmonics?](radiofront/multiples/findings.md) | No triple on 32 dates at WX Ser. Ordinary gas velocities matched all three lines on 15 dates. |
 | [Do both methanol lines share a fixed sideband spacing?](radiofront/sidebands/findings.md) | No four-sided match in 89 clumps, p = 0.320 against transferred spacings. The population test passed 64/64 ideal 0.4-rad simulations and 0/64 velocity controls. |
@@ -63,6 +65,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can a planet’s dark face outspend the energy it intercepts?](nightside/findings.md) | No excess passed on 59 Kepler systems. The strongest early estimate at Kepler-475 b fell from 60 ± 21 to 13 ± 32 ppm against a nominal limit of 16 ppm. |
+| [Could a star mimic a luminous night hemisphere?](nightside/findings.md#a-stellar-signal-that-passes-the-same-test) | Replacing a 500 ppm simulated night component with a stellar sinusoid retained all 38 passes. Even the best eclipse separated the two by only 0.35 noise unit. |
 | [Could Proxima’s planets convert a UV flare into detectable visible light?](fluorescence/findings.md) | The measured May 2019 pulse gives under 0.05 photon per planet in a perfect 10 cm pupil at unit yield. TESS scatter was about 7,040 electrons. |
 | [Can a flare light the planet when we see a full phase?](fluorescence/findings.md#which-side-of-the-star-flared) | A central patch is hidden at full phase. On Proxima b its optimum for a hypothetical 39 m telescope shifts to 113° and 63 photons at unit yield. |
 | [Can metal sorting predict a second abundance ratio?](twinspectra/findings.md) | None of 24 wide binaries passed. WB05 gave −0.058 dex in Fe/Si and +0.030 in Ni/Cr. Only 2/48 simulated changes of 0.06 dex passed. |
@@ -85,6 +89,11 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did two Kepler-718 flashes arrive 26 orbits apart?](dropped/pair.md) | The miss was only 11.71 min. Both hits were on channel 29. Only 5/3,473 stellar simulations gave as large an aperture error on the first. The second had a bright extra pixel. |
+| [Can unrelated corrections look like stellar flashes?](dropped/pair.md#was-the-same-source-responsible) | Of 18,387 translated patches, 169 passed at least once. Patches from 34 other stars even met the stronger Kepler-718 score. |
+| [Can a Doppler shadow predict two extra dips?](transitfront/outriders/findings.md) | The strongest exterior spacing failed in HARPS and in 23 TESS transits of HD 189733 b. A single trailing shadow fooled the original rule in 1,008/4,096 opaque injections. |
+| [Does δ Cephei meet a fixed apparent edge?](transitfront/limbcap/findings.md) | All three edges worsened the fit to 67 angular diameters. The selected 85% threshold also failed in 27 ground-based K and 24 Spitzer measurements. |
+| [Does the apparent flare location retrace the same path?](heatfront/transfer/findings.md#at-equal-brightness) | In 57 pairs at matched flux, only 30 moved toward the quiescent position on the decline. A 0.05 pixel return passed 498 of 1,000 injections. |
 | [Can TESS predict the direction of displaced flare light?](heatfront/transfer/findings.md) | A signed camera prediction from LHS 1817 landed within 13° in 12 of 12 visits on three other stars. Only the true assignment reached the score among 34,560 permutations within stars. |
 | [Which optical peaks disappear behind the impulse flag?](quality512/findings.md) | Of 247 positive peaks with fast support, 83 had the slow flag. In 60 of those 83 all six 20 s samples were unflagged. Both products share photons. |
 | [Did stars dim just before flaring?](quality512/findings.md#a-false-dip-before-a-flare) | None of nine apparent dips with fast support passed against both sides of the baseline separately. One lacked adequate earlier coverage. |
@@ -291,6 +300,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do the TESS position and flux oscillate together at LHS 1817?](heatfront/quadrature/findings.md) | Four of five 99% block intervals exclude one fixed response. The Gaia orbit is too small to account for the measured phases. Two cool patch temperatures can fit the camera-aligned component. |
 | [Could a cold shell contribute to the 3 GHz source?](heatfront/cold/findings.md) | A shell of 2″ radius gave 0.15 ± 0.27 mJy. Only 270 of 700 injected 1 mJy shells cleared four noise scales. A shell reradiating 0.01% of starlight is far below sensitivity. |
 | [Do optical outbursts favor the infrared peak?](heatfront/flares/findings.md#orbital-phase) | Two samples of 11 and 15 rises gave weak preferences (p = 0.413 and 0.116). The strongest later outbursts all missed the selected window. |
 | [Does the apparent flare position repeat?](heatfront/flares/findings.md#effective-positions) | An apparent offset reversed in sky coordinates. The camera axis predicted the displacement between orbital harmonics within 3.7° on three further visits. |

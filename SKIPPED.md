@@ -4,6 +4,9 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Joint Cepheid radius fits](https://ui.adsabs.harvard.edu/abs/2015A%26A...584A..80M/abstract) | Earlier work combined photometry, velocities and interferometry. We [transfer a fixed clipping level from angular size to infrared light](transitfront/limbcap/plan.md). |
+| [Rings in stellar velocities](https://ui.adsabs.harvard.edu/abs/2017MNRAS.472.2713D/abstract) | Rings already have a predicted Rossiter–McLaughlin signature. We [transfer two detached shadow positions into photometry](transitfront/outriders/plan.md). |
+| [Optical night hemispheres](https://doi.org/10.1088/0004-637X/804/2/150) | Optical phase curves have been measured. We [bound every thermal mixture and test a stellar impostor](nightside/plan.md). |
 | [Flare-driven fluorescence](https://doi.org/10.1093/mnras/stz1842) | The mechanism has been proposed. We [constrain a measured UV pulse and joint visibility](fluorescence/plan.md). |
 | [Fast flare substructure](https://doi.org/10.3847/1538-4357/ac426e) | The structures are known. We [test impulse flags on paired TESS samples](quality512/plan.md). |
 | [Scattered stellar light echoes](https://doi.org/10.3847/1538-3881/ac05be) | A delayed flare can preserve its waveform. We [predict opposite-star eclipse colors](transitfront/farside/plan.md). |
