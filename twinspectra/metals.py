@@ -117,8 +117,53 @@ def save(table, filename):
     table.to_csv(ROOT / filename, index=False, float_format='%.10g')
 
 
+def screen(m, s, lo, hi, n):
+    """Rows are eligible binaries, columns are FeSi, NiCr, CoMn."""
+    leader = np.argmax(abs(m[:, 0]) / s[:, 0])
+    x, y, z = m.T
+    primary = (np.abs(m[:, :2]) >= .06 - 1e-12) & (np.abs(m[:, :2]) >= 2*s[:, :2])
+    stable = np.all((lo[:, :2]*m[:, :2] > 0) & (hi[:, :2]*m[:, :2] > 0), axis=1)
+    agree = (x*y > 0) & (abs(y-x) <= .04 + 1e-12)
+    third = (n[:, 2] < 2) | ((x*z > 0) & (abs(z-x) <= .06 + 1e-12))
+    return leader, primary.all(axis=1) & stable & agree & third
+
+
 def validate(forecast, data, lines):
-    raise NotImplementedError("Validation follows the forecast")
+    names = forecast.index[forecast.eligible]
+
+    def array(col):
+        return data.pivot(index='binary', columns='ratio', values=col).loc[names, RATIOS].to_numpy()
+
+    m, s, lo, hi, n = map(array, ['offset', 'scatter', 'omit_min', 'omit_max', 'count'])
+    k, passed = screen(m, s, lo, hi, n)
+    assert names[k] == forecast.index[forecast.selected][0]
+    distance = abs(m[:, 1] - m[k, 0])
+    assert np.isfinite(distance).all()
+    print('Error rank', np.count_nonzero(distance <= distance[k]+1e-12), 'of', len(names))
+    print('Other passes', names[passed].tolist())
+    print(data[data.binary == names[k]].to_string(index=False))
+    params = load(1).set_index('Name')
+    data['temperature_difference_K'] = data.binary.map({
+        key: int(params.at[key+'A', 'Teff']) - int(params.at[key+'B', 'Teff'])
+        for key in forecast.index})
+    data['passes_cuts'] = data.binary.map(dict(zip(names, passed)))
+    save(data, 'ratios.csv')
+    save(lines, 'matches.csv')
+    trials = []
+    # Additive shifts in dex do not affect line matching, MAD or omission ordering.
+    for model, response in [('metals', [1., 1., 1.]), ('iron', [1., 0., 0.]),
+                             ('common', [0., 0., 0.])]:
+        for shift in [-.20, -.10, -.06, .06, .10, .20]:
+            for i, name in enumerate(names):
+                delta = np.zeros_like(m)
+                delta[i] = np.array(response)*shift
+                winner, ok = screen(m+delta, s, lo+delta, hi+delta, n)
+                trials.append(dict(model=model, dex=shift, binary=name, winner=names[winner],
+                                   recovered=int(i == winner and ok[i] and
+                                                 (m[i, 0]+delta[i, 0])*shift > 0)))
+    trials = pd.DataFrame(trials)
+    save(trials, 'trials.csv')
+    print(trials.groupby(['model', 'dex']).recovered.sum().unstack())
 
 
 def main():
