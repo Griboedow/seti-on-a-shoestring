@@ -1,0 +1,13 @@
+stage,group,level,through,trials,detected
+pilot,compact,0.005,0.0,512,0
+pilot,compact,0.005,0.5,512,0
+pilot,compact,0.005,1.0,512,0
+pilot,compact,0.02,0.0,512,0
+pilot,compact,0.02,0.5,512,0
+pilot,compact,0.02,1.0,512,0
+pilot,compact,0.05,0.0,512,0
+pilot,compact,0.05,0.5,512,0
+pilot,compact,0.05,1.0,512,0
+pilot,compact,0.1,0.0,512,0
+pilot,compact,0.1,0.5,512,0
+pilot,compact,0.1,1.0,512,0
