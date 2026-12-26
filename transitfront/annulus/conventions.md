@@ -1,0 +1,3 @@
+# Difference-flux convention
+
+The initial pre-peak I read tried the tabulated difference flux directly. All 130 events lacked a usable template because positive lensing gave negative slopes. A check on KMT-2024-BLG-0001, already excluded when defining the parent sample, gives correlations below −0.99999 between difference flux and 10^(−0.4 mag) in all six I files. Use the **negative** of the tabulated difference flux so that increasing brightness is positive, keeping the planned S > 0 requirement. A constant reference cancels in B. V files of the excluded event have six columns without magnitudes. Read seeing and airmass as the third-from-last and last columns in both formats. These corrections were made before opening post-peak I or V in the search sample.
