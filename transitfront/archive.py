@@ -139,6 +139,9 @@ def main():
     print(len(d), 'selections', len(sources), 'photometry files', flush=True)
     output = ROOT / args.test
     d.to_csv(output / 'selection.csv', index=False)
+    if args.test == 'gain':
+        # See gain/conventions.md for the archive interruption before scoring.
+        sources = sources[:130]
     if not args.catalog_only:
         manifest.extend(fetch(args.test, sources))
         pd.DataFrame(manifest).to_csv(output / 'files.csv', index=False)
