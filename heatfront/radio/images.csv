@@ -1,0 +1,7 @@
+name,url,bytes,sha256
+ql1,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS1.1.ql.T25t05.J060359%2B603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,55425600,13177cad2ed13545d41d8fb94c0efd408deec1f2bbc0b795c29b42631689fdf2
+ql2,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS2.1.ql.T25t05.J060359%2B603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,55431360,72c2779a0e87616f9507d588527ff6cad12cb64d39b38386cae54e6da12a16ac
+ql3,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS3.1.ql.T25t05.J060359%2B603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,55483200,3f0a551c67c496a6eb3eb9f1bd7c5a24c3249fb95c97da1f1a171e664f3bdd55
+ql4,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS4.1.ql.T25t05.J060359%2B603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits,55483200,4dc176b1da55a00489b6cff11e4df21befe20ee6c0d69abcdfd785ffd58ad5c3
+se2,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS2.1.se.T25t05.J060359%2B603000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits,154005120,5ed688a89760bacde593d526282348159529437816b115c87e71fb6910b511d7
+se3,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/VLASS/VLASS3.1.se.T25t05.J060359%2B603000.06.2048.v1.I.iter3.image.pbcor.tt0.subim.fits,154005120,8a37359d868f8ee7daa5ef7731fa6db90ac5b30b3f6e08692358b57191041b94
