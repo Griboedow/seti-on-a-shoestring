@@ -28,6 +28,15 @@ The [intervals](quadratures.csv) use 20,000 resamples of two-day blocks, with 1%
 
 We [projected](response_plan.md) the [Gaia orbit](../../wobble/findings.md) through each detector. Refitting the visit equations at the updated clock gives cosine (−0.028, −0.328) and sine (+0.371, −0.033) mas east and north. The [white dwarf contribution](../../photocentre/findings.md) changes the effective orbit size by an estimated factor 1.063 from Gaia G to TESS. We multiply by the header target fraction and assume unit centroid response. [Subtracting this motion](astrometry.csv) leaves all five signs intact. Even doubling the response to a 0.5 mas semimajor axis at arbitrary orientation gives |H| below the observed central values in four visits.
 
+## Could ordinary contamination give these shifts?
+
+We [added](field_plan.md) the two observed LHS flux harmonics to 20 [bright TESS fields](../../shutterloss/plan.md) in the same sectors 59, 60 and 73. We aligned their spacecraft times with LHS 1817. A single fixed position gave |H| at least as large as at LHS 1817 in [one of 20 tests](field.csv), whether injected at the field center or 0.1 pixel away. The sign was opposite. Planting the LHS phase shift gave the right sign at ≥50% amplitude in 19 fields. The stars are brighter, some on other cameras. This check targets shared timing effects.
+
+The [exception](control_star.csv), TIC 149833117 in sector 60, has a poorly defined camera direction and a larger excursion perpendicular to it. Its flux peaks at 3.286 cycles/day, near the binary's 3.227. Fitting this signal and three overtones independently in each two-day block reduces |H| from 0.0189 to 0.0057 pixel and the perpendicular shift from 0.0377 to 0.0002.
+
+* At LHS 1817 we [searched](blend_plan.md) for a second clock between one cycle per visit and 0.3 cycles/day away from the fundamental, fitting each extra frequency and its three overtones coherently across each visit. The best [photometric fits](nearby.csv) reduced squared error by 0.9–2.9%. No trial reversed any H. Even optimizing each frequency for the smallest |H| left 48–95% of the original amplitude. Closer or evolving signals remain possible.
+* With two achromatic variable sources, the vector H has to lie along their separation. After subtracting the Gaia orbit, a line between 102° and 112° east of north can cross all five [99% error disks](blend.csv). Omitting the orbit leaves only four compatible. A common direction remains possible, even before allowing for the binary's proper motion and changes in the aperture.
+
 ## Why the Doppler prediction failed
 
 A second component of sine amplitude B at effective position q gives H = CB(q − p)/(C² + S²). Adopt B = 0.003106 times the target fraction from the [tidal calculation](../../tides/methods.md). Interpreting H entirely this way would take **q − p < 0 in all five visits**, averaging −0.052 pixel before correcting for the orbit. A 0.05 pixel positive separation injected in the sine moment clears the 99% noise window in 23–100% of trials per sector under resampled block errors.
@@ -46,10 +55,15 @@ A [two-temperature construction](mixture_plan.md) can cancel part of the brightn
 
 After [extracting the TESS data](../flares/findings.md#how-to-check), run the following in the [project environment](../../requirements.txt).
 
+The field checks reuse versioned light curves in the local shutter study cache or retrieve them from the public TESS archive.
+
 ~~~sh
 python measure.py
 python colours.py
 python controls.py
+python field.py
+python control_star.py
+python blend.py
 python mixture.py
 python common.py
 python figure.py

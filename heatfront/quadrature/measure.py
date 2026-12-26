@@ -16,7 +16,7 @@ N=20000
 
 
 def extended(t,data,center,clock,events,corrected,order,*,days=2.,clip=.01,window=30,bg=None,
-             reference=False):
+             reference=False,design=False):
     angle=2*np.pi*(t-clock.epoch)/clock.period
     waves=np.column_stack([trig(angle*j) for j in range(1,order+1) for trig in (np.cos,np.sin)])
     sap=data[:,0]/np.median(data[:,0])
@@ -43,8 +43,13 @@ def extended(t,data,center,clock,events,corrected,order,*,days=2.,clip=.01,windo
         if bg is not None:
             dw=np.column_stack((dw,bg[ok]))
         m=np.column_stack((waves[ok],y[ok]))
+        if design:
+            out.append((t[ok],m,np.linalg.qr(dw)[0]))
+            continue
         resid=m-dw@np.linalg.lstsq(dw,m,rcond=None)[0]
         out.append(resid[:,:2*order].T@resid)
+    if design:
+        return out
     out=np.array(out)
     if order==2 and days==2 and clip==.01 and window==30 and bg is None and not reference:
         ref=measures(t,data,center,clock,events,corrected)
