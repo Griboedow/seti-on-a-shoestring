@@ -1,0 +1,5 @@
+# Diagnostics after the I-band decision
+
+None passed the planned test. Four forecasts had usable later I fits. The two highest later scores came from SMC720. Compare coefficients with those of unselected systems on the same field and use a shift of the timing template by a quarter year as a negative control. This need not be orthogonal under seasonal sampling.
+
+Before inspecting V-band flux, use these same four systems for a check on sensitivity. The archive sizes imply only about 80 V observations per star across the entire orbit. Use a single spline for each primary over all I dates with clock a=0, then a=1. Fit by weighted least squares under the earlier quality cuts, with no free timing shift or trend. Predict the V observations in the same ±0.17 window, allowing only an affine magnitude transformation fit to V. Compare χ² of residuals at the quoted errors with the same floor. Also give the norm of the expected difference in units of V errors after fitting the brightness coefficients. Color-dependent limb darkening and poor sampling make this descriptive. No post-selection result rescues a failed prediction.
