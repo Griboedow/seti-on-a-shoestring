@@ -1,0 +1,5 @@
+name,url,scale,nx,ny,pixels_sha256
+P089+59,https://lofar-surveys.org/public/DR3/fields/P089+59/image_full_ampphase_di_m.NS.int.restored.fits,0.969,1041,1041,ab035ee2a74e00a5aaa8a5090551ad22b181eb21a6447fbc4c47ee3f6e74dd6f
+P094+59,https://lofar-surveys.org/public/DR3/fields/P094+59/image_full_ampphase_di_m.NS.int.restored.fits,1.059,1041,1041,b4c4e45c6309c5ee3ee30a8fa1285c8b3a0d807f4bc3963cfe9e5aa41f1dd821
+P091+62,https://lofar-surveys.org/public/DR3/fields/P091+62/image_full_ampphase_di_m.NS.int.restored.fits,1.006,1041,1041,703e5aa709f56abc568c09aba4611ef824eca1841e541a2acc3b017beb932d18
+mosaic,https://lofar-surveys.org/dr3-cutout.fits?pos=91.376%2060.818&size=28,1.0,1120,1120,26b22f688afcec21ea09842808090d6dafc1f575e2dbb6c73e86d6e8a9e6f031
