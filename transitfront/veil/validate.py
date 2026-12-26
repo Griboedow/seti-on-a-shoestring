@@ -64,7 +64,7 @@ def other(data):
     table = pd.DataFrame(dict(window=ids, nmodels=n, date=paired.date, max_i=x,
                               i_depth=paired['median']-baseline(data, 'i'),
                               r_depth=red.loc[ids, 'median']-baseline(data, 'r'),
-                              max_r_depth=depth(hi)))
+                              max_r_depth=np.where(hi >= 1.-1.e-12, np.nan, depth(hi))))
     table['excess'] = table.r_depth-table.max_r_depth
     table['test'] = table.i_depth.between(.2, 2.5)
     return table
