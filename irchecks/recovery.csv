@@ -1,0 +1,9 @@
+test,group,level,trials,early_pass,both
+exchange,field,0.04,759,445,300
+exchange,field,0.1,759,725,650
+fade,field,0.015,759,397,289
+fade,field,0.03,759,621,524
+loop,field,0.04,759,234,169
+loop,field,0.1,759,715,672
+orbit,binary,0.04,79,28,15
+orbit,binary,0.1,79,46,34

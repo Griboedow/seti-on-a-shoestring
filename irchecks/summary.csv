@@ -1,0 +1,11 @@
+test,group,eligible,early_pass,both
+exchange,candidate,53,0,0
+exchange,dust,10,0,0
+exchange,field,759,1,1
+fade,candidate,53,1,0
+fade,dust,10,1,0
+fade,field,759,0,0
+loop,candidate,53,0,0
+loop,dust,10,0,0
+loop,field,759,0,0
+orbit,binary,79,2,0
