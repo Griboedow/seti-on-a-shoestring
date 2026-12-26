@@ -29,6 +29,8 @@ On the nominal sky transformation, strong offsets were (−2.28″, +2.03″) an
 
 In [sector 20](later_axes.csv), observed on a different detector immediately after sector 19, the fundamental and double-wave positions differed by 0.053 pixel. Their displacement fell **2.8°** from the [predicted axis](axis_plan.md) against a 20° cutoff, or 3.3° without pointing decorrelation. Five pooled outbursts lay 0.57° away from that axis. The [phase preference](later_scores.csv) stayed weak (p = 0.493). One event near −0.377 cycles had a minimum rise of just 1.94%, below the [separate 5% requirement](positions_plan.md). The only event above 5% rose at +0.284 cycles. These checks require at least two additional sectors for confirmation.
 
+Could the same neighboring star be flaring in two different apertures? We [inverted](blend_plan.md) the second cosine and pooled outburst positions through each actual mask for 525 achromatic elliptical Gaussian responses. To reproduce the observations a second source must lie **west** of the double wave in sector 19 and **east** in sector 20. Even allowing ±0.03 pixel along each coordinate, the [full grid](blend.csv) gives an eastward separation at most −1.76″ and at least +3.24″ respectively. Increasing quadrature order changed unperturbed bounds by less than 0.001″. Changing the mask alone did not rescue a fixed neighbor in this model. Asymmetric, color-dependent responses or multiple variables remain possible.
+
 [Wavelength sensitivity in Kepler pixels](https://doi.org/10.3847/1538-3881/abd31c) motivates asking whether a cooling outburst's position shifts during decay. The [within-event test](cooling_plan.md) used the three available sectors. Three of four strong outbursts had bright enough tails. All three [shifted back](cooling.csv) along the predicted detector axis, on average 0.049 pixel, but the [conditional tail fraction](cooling_test.csv) of 0.0145 missed 0.01. Only two met the brightness cut with a linear baseline. For a simulated 20% return, just 24,390 of 100,000 sets passed the main statistical and sign cuts. No temperature change is established.
 
 ## How to check
@@ -51,6 +53,7 @@ python extract.py --download --followup --sectors 20
 python phase.py --followup
 python axes.py --followup
 python cooling.py
+python blend.py
 ~~~
 
 Sectors 59 and 73 returned HTTP 503. To run the full three-sector follow-up use `python extract.py --download --followup`, `python phase.py --followup` and `python axes.py --followup`.
