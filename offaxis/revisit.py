@@ -12,8 +12,9 @@ def aligned(e,forecast):
             1/1.4<=e['amplitude']/forecast.amplitude<=1.4)
 
 
-def run(restore=False):
-    catalog = pd.read_csv(ROOT/'return_files.csv')
+def run(restore=False, extra=False):
+    stage = "extra" if extra else "return"
+    catalog = pd.read_csv(ROOT/f'{stage}_files.csv')
     rows,events,summary = [],[],[]
     for t in targets().itertuples():
         rng = np.random.default_rng([219429,t.kepid])
@@ -67,9 +68,9 @@ def run(restore=False):
                             recovered=mask.all(axis=1).sum() if full else np.nan))
     for name,table in [('coverage',pd.DataFrame(rows)),('images',pd.DataFrame(events,columns=COLUMNS+['match'])),
                        ('summary',pd.DataFrame(summary))]:
-        table.to_csv(ROOT/f'return_{name}.csv',index=False,float_format='%.10g')
+        table.to_csv(ROOT/f'{stage}_{name}.csv',index=False,float_format='%.10g')
     print(pd.DataFrame(summary).to_string(index=False))
 
 
 if __name__ == '__main__':
-    run('--restore' in sys.argv)
+    run('--restore' in sys.argv, '--extra' in sys.argv)
