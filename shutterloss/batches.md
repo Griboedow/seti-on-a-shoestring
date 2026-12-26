@@ -1,0 +1,5 @@
+# Staged retrieval under intermittent archive access
+
+A full manifest can take longer than the available observing-analysis window. Four consecutive early targets were present at this checkpoint, including the two [engineering pairs](pilot.md). Freeze their predictions together before asking for their later sectors. Process additional early targets in disjoint consecutive cohorts of 12, then 32, then the remaining list. Retain the same [cuts](plan.md) and do not change a forecast after seeing its later data. Stop a final partial cohort at the last downloaded target and label it partial. Prefer completing an earlier cohort to enlarging the sample. Preserve the file names, checksums and any missing pairs.
+
+The shared-time veto can use only other stars in the same sector and stage of that cohort. Report this limited coverage. A surviving repeat would need a further veto against all downloaded stars in that sector, including outside its cohort. Cohorts supplement the same survey. Do not count the first two stars twice. Time coverage and efficiency remain conditional on a successful download. The forward model does not use any of the later fluxes.
