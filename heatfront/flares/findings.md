@@ -25,6 +25,12 @@ After measuring the strong events we [predicted](weak_plan.md) that the weaker e
 
 On the nominal sky transformation, strong offsets were (−2.28″, +2.03″) and (+3.98″, +2.89″) east and north. The fundamental positions also moved, by (−1.08″, +0.63″) and (+1.36″, +1.22″). In detector coordinates all six offsets lie within **12° of the axis with the smaller local plate scale**. This [exploratory observation](axes.csv) came after the position test. The [TESS handbook §7.6](https://archive.stsci.edu/missions/tess/doc/TESS_Instrument_Handbook_v0.1.pdf#page=49) describes a field-dependent, slightly chromatic pixel response. Changes in spectrum, pointing, asymmetric aperture losses and blending can move the apparent center of extra light. No color calibration here converts these displacements to temperatures. Neither detector resolves the binary.
 
+## Checks on other data
+
+In [sector 20](later_axes.csv), observed on a different detector immediately after sector 19, the fundamental and double-wave positions differed by 0.053 pixel. Their displacement fell **2.8°** from the [predicted axis](axis_plan.md) against a 20° cutoff, or 3.3° without pointing decorrelation. Five pooled outbursts lay 0.57° away from that axis. The [phase preference](later_scores.csv) stayed weak (p = 0.493). One event near −0.377 cycles had a minimum rise of just 1.94%, below the [separate 5% requirement](positions_plan.md). The only event above 5% rose at +0.284 cycles. These checks require at least two additional sectors for confirmation.
+
+[Wavelength sensitivity in Kepler pixels](https://doi.org/10.3847/1538-3881/abd31c) motivates asking whether a cooling outburst's position shifts during decay. The [within-event test](cooling_plan.md) used the three available sectors. Three of four strong outbursts had bright enough tails. All three [shifted back](cooling.csv) along the predicted detector axis, on average 0.049 pixel, but the [conditional tail fraction](cooling_test.csv) of 0.0145 missed 0.01. Only two met the brightness cut with a linear baseline. For a simulated 20% return, just 24,390 of 100,000 sets passed the main statistical and sign cuts. No temperature change is established.
+
 ## How to check
 
 We used raw SAP flux times the first moments relative to the nominal target pixel after pointing correction. At an outburst, fit excess moment against excess flux over ten minutes relative to a local linear baseline. [Control positions](positions.csv) include a pre-event baseline, no pointing correction and synthetic additions. A [Gaussian approximation](aperture.csv) to the aperture gives less than 0.10 pixel displacement at the target, but misses the structure of the real response.
@@ -41,6 +47,10 @@ python double.py
 python weak.py
 python axes.py
 python figure.py
+python extract.py --download --followup --sectors 20
+python phase.py --followup
+python axes.py --followup
+python cooling.py
 ~~~
 
-The [axis prediction](axis_plan.md) and [phase window](positions_plan.md) for sectors 20, 59 and 73 remain open. The archive was unavailable during these checks. To run them use `python extract.py --download --followup`, `python phase.py --followup` and `python axes.py --followup`.
+Sectors 59 and 73 returned HTTP 503. To run the full three-sector follow-up use `python extract.py --download --followup`, `python phase.py --followup` and `python axes.py --followup`.

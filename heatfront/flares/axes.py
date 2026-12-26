@@ -21,7 +21,8 @@ def analyze(later=False):
     prefix = "later_" if later else ""
     events = pd.read_csv(prefix+"events.csv")
     cases=[]
-    for sector in ([20,59,73] if later else [19,60]):
+    sectors = pd.read_csv("later_cuts.csv").sector.tolist() if later else [19,60]
+    for sector in sectors:
         t,data,center,_ = load(sector)
         aperture = fits.getheader(path(sector),2)
         visit = fits.getheader(path(sector))

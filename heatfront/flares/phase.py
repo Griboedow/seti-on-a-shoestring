@@ -78,7 +78,7 @@ def evaluate(data,key,clock,scenario):
 
 
 def main(later):
-    sectors = [20,59,73] if later else [19,60]
+    sectors = pd.read_csv("later_cuts.csv").sector.tolist() if later else [19,60]
     data = pd.concat([pd.read_csv(CACHE/f"s{s}.csv") for s in sectors],ignore_index=True)
     reference = clocks(data.time.median())
     rows = [evaluate(data,"main",clock,k) for k,clock in reference.items()]

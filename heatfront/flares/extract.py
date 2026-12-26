@@ -113,8 +113,9 @@ if __name__=="__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--download",action="store_true")
     p.add_argument("--followup",action="store_true")
+    p.add_argument("--sectors",type=int,nargs="+",choices=[20,59,73],default=[20,59,73])
     args = p.parse_args()
     CACHE.mkdir(exist_ok=True)
-    timing = [20,59,73] if args.followup else [19,60]
+    timing = args.sectors if args.followup else [19,60]
     rows = [process(s,args.download) for s in timing]
     pd.DataFrame(rows).to_csv("later_cuts.csv" if args.followup else "cuts.csv",index=False)
