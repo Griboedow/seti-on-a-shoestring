@@ -53,6 +53,15 @@ def verify():
     for r in rec.itertuples():
         t = trials[(trials.model==r.model)&(trials.level==r.level)]
         assert len(t)==r.hosts and t.both.sum()==r.both and t.stress_both.sum()==r.stress
+    info = pd.read_csv(ROOT/'information.csv')
+    assert (info.maximum<=info.ceiling+1e-10).all()
+    assert (info.partial<=info.raw+1e-10).all() and info.cycles.sum()==8428
+    np.testing.assert_allclose(info.needed*info.projected,2500.)
+    sub = pd.read_csv(ROOT/'substitution.csv.gz')
+    assert np.array_equal(sub.planet & sub.both,sub.overlap)
+    for r in pd.read_csv(ROOT/'impostors.csv').itertuples():
+        t = sub[(sub.model==r.model)&(sub.level==r.level)]
+        assert t.planet.sum()==r.planet and t.both.sum()==r.star and t.overlap.sum()==r.common
     print('Checked disk overlap, passive energy limits, phase fits and all paired insertions.')
 
 

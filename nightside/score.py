@@ -17,8 +17,10 @@ def score(quarters,day,night,error,bound):
     return pd.DataFrame(dict(day=d,night=amp,error=scale,z=z,low=night.min(axis=0),passed=pos))
 
 
-def evaluate(k,group,bound,simulation):
+def evaluate(k,group,bound,simulation,settings=None):
     scenarios = [('exact',0)] if not simulation else [(m,v) for m in MODELS for v in LEVELS]
+    if settings is not None:
+        scenarios = settings
     quarters,day,night,boots = [],[],[],[]
     df = []
     for q,g in group.groupby('quarter'):

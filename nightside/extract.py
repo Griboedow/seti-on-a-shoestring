@@ -1,4 +1,4 @@
-"""Keep only consecutive, individually usable Kepler orbits for the energy test."""
+"""Keep only individually usable Kepler orbits for the energy test."""
 import hashlib
 import sys
 import numpy as np
@@ -43,7 +43,7 @@ def metadata(restore=False):
     return files,pd.DataFrame(catalog).drop(columns=['Index']),raw
 
 
-def estimate(x,y,r):
+def estimate(x,y,r,noise=None):
     dt,duration = DT/r.koi_period,r.koi_duration/(24.*r.koi_period)
     if len(x)*dt<.60 or np.min(x)>-.35 or np.max(x)<.35:
         return None
@@ -73,10 +73,23 @@ def estimate(x,y,r):
                day=base[-2],night=base[-1],residual=np.sqrt(np.mean((y-mat@base)**2)))
     for i,name in enumerate(MODELS):
         row['d_'+name],row['n_'+name] = response[-2:,i]
+    if noise is not None:
+        distinct = fraction*(1.-np.cos(angle))*.5
+        upper = np.sin(np.pi*(duration+dt)/2)**2
+        assert distinct.max()<=upper+1e-10
+        residual = distinct-mat@(W@distinct)
+        row.update(noise=noise,limit=upper,maximum=distinct.max(),
+                   raw=np.sum((500*distinct/noise)**2),partial=np.sum((500*residual/noise)**2))
+        for deg in [0,-45,45,-90,90]:
+            signal = .5*day-.5*np.cos(angle-np.deg2rad(deg))
+            u = W@signal
+            row[f'd_s{deg}'],row[f'n_s{deg}'] = u[-2:]
+            if not deg:
+                np.testing.assert_allclose(u[-2:],np.array([.5,1.])+(W@distinct)[-2:],atol=1.e-9)
     return row
 
 
-def window(f,r,others,restore=False):
+def window(f,r,others,restore=False,details=False):
     file = path(f.kepid,f.quarter)
     if restore:
         assert fetch(f.kepid,f.quarter).get('sha256')==f.sha256
@@ -90,6 +103,9 @@ def window(f,r,others,restore=False):
             return dict(**meta,status='aperture'),[]
         t = a['TIME'].astype(float)
         y = a['FLUX'][:,mask].astype(float).sum(axis=1)
+        if details:
+            error = np.sqrt((a['FLUX_ERR'][:,mask].astype(float)**2).sum(axis=1))
+            cad = a['CADENCENO'].astype(int)
         keep = (a['QUALITY']==0)&np.isfinite(t)&np.isfinite(y)
     for planet in others.itertuples():
         if planet.koi_period>0 and planet.koi_duration>0 and np.isfinite(planet.koi_time0bk):
@@ -98,6 +114,12 @@ def window(f,r,others,restore=False):
     phase = (t[keep]-r.koi_time0bk)/r.koi_period
     n = np.floor(phase).astype(int)
     use = y[keep]
+    noise = None
+    if details and len(use):
+        delta = np.diff(use)[np.diff(cad[keep])==1]
+        mad = np.median(abs(delta-np.median(delta)))*1.4826/np.sqrt(2.)
+        noise = max(mad,np.nanmedian(error[keep]))*1.e6/(np.median(use)*crowd)
+        assert np.isfinite(noise) and noise>0
     out = []
     for cycle in np.unique(n):
         k = n==cycle
@@ -105,7 +127,7 @@ def window(f,r,others,restore=False):
             continue
         x = phase[k]-cycle-.5
         flux = (use[k]/np.median(use[k])-1)*1.e6/crowd
-        row = estimate(x,flux,r)
+        row = estimate(x,flux,r,noise)
         if row is not None:
             out.append(dict(**meta,cycle=cycle,**row))
     return dict(**meta,status='ok' if len(out)>=4 else 'few',usable=len(phase),
