@@ -1,0 +1,4 @@
+local,url,size,sha256
+ecl.dat,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/ecl.dat,799126,8a93fe86b8550344a1d747cffc4b1805314d84d1b405feec9985a3edf5b62a45
+ident.dat,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/ident.dat,1211080,7c88ad30c9e1c5fcc757098d7e5af54464a18e33c07af806fd621fbfe4fc8c9c
+phot.tar.gz,https://www.astrouw.edu.pl/ogle/ogle4/OCVS/smc/ecl/phot.tar.gz,156414869,3cd9478f5fb9b70d9fdd687a8c589cebb83ba45506cad74f3f28741f0a26c3bd
