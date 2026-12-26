@@ -1,0 +1,10 @@
+batch,stage,requested,acquired,usable,samples,events,passed,forecasts
+batch1,early,4,4,4,80556,0,0,0
+batch1,late,4,4,4,161532,0,0,0
+batch2,early,12,12,12,293922,0,0,0
+batch2,late,12,12,12,517392,0,0,0
+batch3,early,32,32,32,719856,0,0,0
+batch3,late,32,32,32,1144284,0,0,0
+batch4,early,100,100,99,2273508,0,0,0
+batch4,late,86,86,84,3229752,0,0,0
+batch5,early,64,64,64,1580958,0,0,0
