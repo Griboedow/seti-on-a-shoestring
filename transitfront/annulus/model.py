@@ -60,7 +60,7 @@ def calibrate(z, y, error, u0, blue):
     return report, (keep, (b+lens-y[keep])/lens, scale*sigma[keep]/lens)
 
 
-def read(r, part, reverse=False):
+def read(r, part, reverse=False, mask_only=False):
     """I pre = South Africa/Australia before t0. I post = Chile after t0."""
     blue = part == 'V'
     allowed = {'pre': 'AS', 'post': 'C', 'V': 'ASC'}[part]
@@ -98,7 +98,12 @@ def read(r, part, reverse=False):
                 valid = np.isfinite(t+y+err) & (err > 0) & (fwhm > 0) & (fwhm <= 9)
                 valid &= (secz >= 1) & (secz <= 2.5)
                 z = sign*(t[valid]-t0)/r.ts
-                info, measurements = calibrate(z, y[valid], err[valid], r.u, blue)
+                measured = y[valid].copy()
+                if mask_only:
+                    # Calibration uses only z <= 1.75 or z >= 8.5.
+                    measured[(z > 1.75) & (z < 8.5)] = 0.
+                    mag[:] = np.nan
+                info, measurements = calibrate(z, measured, err[valid], r.u, blue)
                 reports.append(dict(event=r.event, part=part, site=site, field=field,
                                     sign=sign, good=len(z), **info))
                 if measurements is None:
@@ -109,7 +114,7 @@ def read(r, part, reverse=False):
                                    sign=sign, field=field, site=site,
                                    fwhm=fwhm[valid][keep], sky=sky[valid][keep],
                                    secz=secz[valid][keep], t=t[valid][keep],
-                                   mag=mag[valid][keep], y=y[valid][keep], sigma_y=err[valid][keep])))
+                                   mag=mag[valid][keep], y=measured[keep], sigma_y=err[valid][keep])))
     values = (pd.concat(data, ignore_index=True) if data else
               pd.DataFrame(columns=['z', 'd', 'sigma', 'day', 'sign', 'field', 'site']))
     return Measures(values, part), reports
