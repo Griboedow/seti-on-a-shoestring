@@ -149,6 +149,18 @@ def quadrature():
     assert (a.corrected<0).all() and (abs(a.H)>a.double_bound).sum()==4
     np.testing.assert_allclose(a.H-a.orbit_H,a.H_after,rtol=2e-7)
     assert (read("quadrature","planck").relative>0).all()
+    photos=read("quadrature","field")
+    for case in ("mean","displaced"):
+        inject=photos[photos.case==case]
+        assert len(inject)==20 and inject.exceeds.sum()==1 and inject.longer.sum()==1
+        assert np.all(inject.exceeds==(abs(inject.along)>=abs(inject.target)))
+    assert photos[photos.case=="planted"].same_half.sum()==19
+    grid=read("quadrature","nearby")
+    assert len(grid)==15 and grid.ratio.min()>.48
+    sky=read("quadrature","blend").query("case=='main' and scale==1")
+    diff=abs((sky.PA-106+90)%180-90)
+    assert (diff<=sky.halfwidth).all()
+    np.testing.assert_allclose(sky.length,np.hypot(sky.east,sky.north),rtol=1e-7)
     w=read("quadrature","common")
     assert len(w)==20 and w.feasible.all() and w.max_cover.max()<.67
     for temp in (2600,3000):
@@ -159,7 +171,8 @@ def quadrature():
 
 
 if __name__=="__main__":
-    subprocess.run([sys.executable,"verify.py"],cwd=ROOT/"radio",check=True)
+    for folder in ("radio","pixels"):
+        subprocess.run([sys.executable,"verify.py"],cwd=ROOT/folder,check=True)
     for check in (spiders,cold,planck,steady,flares,transfer,quadrature):
         check()
         print(check.__name__,"passed")
