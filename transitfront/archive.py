@@ -27,12 +27,12 @@ PS = (TAP + 'pl_name%2Cpl_orbper%2Cpl_tranmid%2Cpl_trandur%2Cpl_orbpererr1'
 session = requests.Session()
 
 
-def fetch(test, sources):
+def fetch(test, sources, more=False):
     """Check archived hashes on replay. Refuse silent changes to file contents."""
     folder = SCR / test
     folder.mkdir(exist_ok=True, parents=True)
     records = []
-    dest = ROOT / test / 'files.csv'
+    dest = ROOT / test / ('more/files.csv' if more else 'files.csv')
     archive = pd.read_csv(dest).set_index('local') if dest.exists() else None
     for i, (name, url) in enumerate(sources):
         path = folder / name
@@ -134,16 +134,21 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('test', choices=['gain', 'lagrange', 'shutter'])
     parser.add_argument('--catalog-only', action='store_true')
+    parser.add_argument('--remaining', action='store_true')
     args = parser.parse_args()
+    if args.remaining and args.test != 'gain':
+        parser.error('--remaining requires gain')
     d, manifest, sources = globals()[args.test]()
     print(len(d), 'selections', len(sources), 'photometry files', flush=True)
     output = ROOT / args.test
     d.to_csv(output / 'selection.csv', index=False)
     if args.test == 'gain':
         # See gain/conventions.md for the archive interruption before scoring.
-        sources = sources[:130]
+        sources = sources[130:] if args.remaining else sources[:130]
+        if args.remaining:
+            output = output / 'more'
     if not args.catalog_only:
-        manifest.extend(fetch(args.test, sources))
+        manifest.extend(fetch(args.test, sources, args.remaining))
         pd.DataFrame(manifest).to_csv(output / 'files.csv', index=False)
 
 

@@ -120,7 +120,7 @@ def validate(keys, grid, j, seed):
                 south_africa=sa, rank=rank, passed=bool(ok))
 
 
-def injected(r, train, late, candidates):
+def injected(r, train, late, candidates, limit):
     code = int(r.code[2:])
     actual = int(np.random.default_rng(code).integers(len(PHASE)))
     for strength in (.03, .10):
@@ -130,7 +130,7 @@ def injected(r, train, late, candidates):
             pick = choose(grid)
             ahead = sum(k != r.event and s >= pick['score'] for k, s in candidates.items())
             j = pick['origin']
-            nominated = j >= 0 and ahead < 6
+            nominated = j >= 0 and ahead < limit
             near = j >= 0 and illumination(PHASE[j], PHASE[actual])
             kept = False
             if nominated and near:
@@ -140,9 +140,12 @@ def injected(r, train, late, candidates):
                        nominated=nominated, near=near and nominated, recovered=kept)
 
 
-def run(test=False):
-    meta = pd.read_csv(ROOT / 'selection.csv').iloc[:130]
-    files = pd.read_csv(ROOT / 'files.csv')
+def run(test=False, remaining=False):
+    output = ROOT / "more" if remaining else ROOT
+    limit = 3 if remaining else 6
+    all_events = pd.read_csv(ROOT / 'selection.csv')
+    meta = all_events.iloc[130:] if remaining else all_events.iloc[:130]
+    files = pd.read_csv(output / 'files.csv')
     assert set(meta.code+'.tar.gz') == set(files.loc[files.local.str.endswith('tar.gz'), 'local'])
     reports = []
     training = {}
@@ -154,13 +157,13 @@ def run(test=False):
             training[r.event] = blocks
     early = pd.DataFrame(reports)
     ordered = early.dropna(subset=['score']).sort_values(['score', 'event'], ascending=[False, True])
-    top = ordered.head(6)
+    top = ordered.head(limit)
     print('Training', len(early), '>=4 nights', int((early.n >= 4).sum()), 'eligible', len(ordered))
     print(top.to_string(index=False), flush=True)
-    path = ROOT / 'predictions.csv'
+    path = output / 'predictions.csv'
     snapshot = top.to_csv(index=False, float_format='%.10g')
     if not test:
-        early.to_csv(ROOT / 'early.csv', index=False, float_format='%.10g')
+        early.to_csv(output / 'early.csv', index=False, float_format='%.10g')
         path.write_text(snapshot)
         return
     assert path.read_text() == snapshot
@@ -174,16 +177,16 @@ def run(test=False):
             y = validate(key, grid, j, int(r.code[2:]))
             control = night_scores(r, later, uniform=True)[1]
             checks.append(dict(event=r.event, **counts, **y, time_score=scores(control)[2][j]))
-        additions.extend(injected(r, training[r.event], later, candidates))
+        additions.extend(injected(r, training[r.event], later, candidates, limit))
     checks = pd.DataFrame(checks)
     print(checks.to_string(index=False))
-    checks.to_csv(ROOT/'checks.csv', index=False, float_format='%.10g')
+    checks.to_csv(output/'checks.csv', index=False, float_format='%.10g')
     a = pd.DataFrame(additions)
     result = a.groupby(['strength', 'factor']).agg(events=('event', 'size'),
         nominated=('nominated', 'sum'), near=('near', 'sum'), recovered=('recovered', 'sum'))
-    result.to_csv(ROOT/'recovery.csv')
+    result.to_csv(output/'recovery.csv')
     print(result)
 
 
 if __name__ == '__main__':
-    run('--validate' in sys.argv)
+    run('--validate' in sys.argv, '--remaining' in sys.argv)
