@@ -1,0 +1,4 @@
+model,trials,available,chosen,overlap,i_match,i_pass
+before_only,5208,775,688,638,4,0
+half_opacity,5208,775,168,125,20,3
+opaque,5208,775,688,638,398,171
