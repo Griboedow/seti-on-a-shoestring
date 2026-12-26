@@ -1,5 +1,7 @@
 # Eleven minutes from recurrence on Kepler-718
 
+**Follow-up.** The [other-channel test](extended.md) found no repeat in 202 later orbital windows at Kepler-718. The image comparisons below address the original pair.
+
 **Two apparent flashes missed 26 orbital periods by only 11.71 minutes. Their images weaken a stellar interpretation.** The two occurred on the same detector, in the same quarter. They do not satisfy the requirement for a repeat on other channels. Kepler-718 b has a 2.05235 d period. Each Kepler measurement integrates about 29.4 minutes.
 
 ![Two restored images at Kepler-718, the expected stellar pattern and residuals. The black box marks an excess outside the second aperture.](pair.png)

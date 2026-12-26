@@ -1,0 +1,13 @@
+model,test,level,exposures,hits,schedules,covered,repeated
+complete,center,1.0,2104,0,78,24,0
+complete,outside,0.005,38307,0,312,108,0
+complete,outside,0.02,38307,0,312,108,0
+complete,outside,0.1,38307,0,312,108,0
+partial,center,1.0,2104,930,78,24,15
+partial,outside,0.005,38307,34171,312,108,108
+partial,outside,0.02,38307,37080,312,108,108
+partial,outside,0.1,38307,37068,312,108,108
+particle,center,1.0,2104,0,78,24,0
+particle,outside,0.005,38307,1,312,108,0
+particle,outside,0.02,38307,0,312,108,0
+particle,outside,0.1,38307,0,312,108,0
