@@ -11,9 +11,9 @@ TEST = 65535
 BANDS = ('diam', 'k')
 
 
-def photometric(mag, error, temp):
+def photometric(mag, error, temp, wavelength=2.16e-6):
     # theta is proportional to the square root of flux / surface brightness.
-    exponent = 1.438776877e-2/(2.16e-6*temp)
+    exponent = 1.438776877e-2/(wavelength*temp)
     diameter = 10.**(-.2*mag)*np.sqrt(np.expm1(exponent))
     diameter /= np.median(diameter)
     return diameter, diameter*(.2*np.log(10))*error
@@ -29,7 +29,7 @@ def ranks(null, observed):
 
 
 class Scan:
-    def __init__(self, band, spectra, offset=0., baseline=True, custom=None):
+    def __init__(self, band, spectra, offset=0., baseline=True, custom=None, wavelength=2.16e-6):
         self.band = band
         self.t, y, error, length = observe(band) if custom is None else custom
         self.nights, self.groups = np.unique(np.floor(self.t), return_inverse=True)
@@ -40,7 +40,7 @@ class Scan:
         self.temp = spectra.temperature(self.phase)
         nuisance = [np.ones_like(self.t)]
         if band == 'k':
-            y, error = photometric(y, error, self.temp)
+            y, error = photometric(y, error, self.temp, wavelength)
         elif baseline:
             nuisance.append((250./length)**2-1.)
         self.y, self.length = y, length
@@ -76,8 +76,9 @@ class Scan:
         projection = np.maximum(0., self.weights.T @ y)
         return projection[1:]**2-projection[0]**2
 
-    def null(self):
-        seed = 724 if self.band == 'diam' else 725
+    def null(self, seed=None):
+        if seed is None:
+            seed = 724 if self.band == 'diam' else 725
         flips = signs(len(self.nights), TEST, seed)
         data = self.mean[:, None]+self.resid[:, None]*flips[self.groups]
         return self.gains(data)
