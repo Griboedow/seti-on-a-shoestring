@@ -11,6 +11,7 @@ from fetch import ROOT,PROJECT,CACHE,MANIFEST
 
 sys.path.insert(0,str(ROOT.parent/"quadrature"))
 from measure import extended,load,path
+from positions import fit as flare_fit
 
 N=4096
 
@@ -52,7 +53,7 @@ def read(rec,t,data,mask):
     return flux,inside,grid[valid],xy,err*1e6
 
 
-def flare(t,flux,inside,starts):
+def flare(t,flux,inside,starts,gap=5.):
     # Flux-weighted first-moment fit from flares/positions.py, one column per pixel.
     num,den=0,0
     events=0
@@ -60,7 +61,7 @@ def flare(t,flux,inside,starts):
     for start in starts:
         ok=abs(t-start)<60/1440
         dt=(t[ok]-start)*1440
-        base=(dt<-.1)|(dt>30)
+        base=(dt<-gap)|(dt>30)
         use=(dt>-.1)&(dt<9.5)
         if base.sum()<1800//cadence or use.sum()!=600//cadence:
             continue
@@ -189,6 +190,11 @@ def process(rec,clock,events,rng):
     assert location<1e-5,location
     F,n=flare(t,flux,inside,starts[starts.main].time.values)
     np.testing.assert_allclose(F[inside].sum(),1)
+    raw=[flare_fit(t,data,center,start,corrected=False,full=True) for start in starts[starts.main].time]
+    accepted=[result for result in raw if result is not None]
+    assert n==len(accepted)
+    expected=np.average([f[1] for f in accepted],weights=[f[2] for f in accepted],axis=0)
+    np.testing.assert_allclose(F[inside]@mask,expected,atol=5e-6)
     axis,prior=coefficients(sec)
     factors=prior[1:]/prior[0]
     checks=[]

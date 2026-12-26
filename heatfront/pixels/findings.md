@@ -1,6 +1,6 @@
 # LHS 1817 in individual TESS pixels
 
-**Interim check.** The pattern of flare light predicted some aspects of the orbital image inside the aperture on both available visits. The main prediction made the residual larger outside. The archive returned service errors for sectors 20, 60 and 73. Two sectors are too few to meet the [three-visit requirement](plan.md).
+A template from flare light predicted some of the image changes at the orbital period. Inside the aperture it reduced squared error by **15–67% on all five visits**, after we removed total light and both position terms. Four of the five forecasts were worse outside. The pattern could reflect wavelength dependence of the camera. One pattern cannot explain all the observations.
 
 ![Predicted and measured orbital images after removing the total light and centroid](shape.png)
 
@@ -24,11 +24,20 @@ The table shows percentage reduction in squared error relative to predicting zer
 | Sector | P − D inside | H inside | P − D outside | H outside |
 |---|---:|---:|---:|---:|
 | 19 | +50% | +44% | −42% | +7% |
-| 59 | +52% | +56% | −22% | +9% |
+| 20 | +15% | +11% | −3% | −1% |
+| 59 | +52% | +56% | −23% | +9% |
+| 60 | +67% | +8% | −4% | −1% |
+| 73 | +60% | −24% | +5% | +0.4% |
 
-* In 4,096 resamples of two-day blocks per sector we centered the fluctuations and added either zero or the predicted signal. In both sectors the predicted P − D improved the internal error in over 99% of trials under the signal model and less than 1% under the zero model. The exterior test also had high simulated sensitivity. These rates condition on F and on the centroid coefficients. A noisy flare image, color-dependent aperture losses, background leakage or pointing errors could mimic disagreement.
-* The [aperture check](checks.csv) reproduces the archived sums within 0.12 parts per million of the median flux and the raw centroids within 0.000001 pixel. The fitted pixel centroids can differ from corrected estimates because the pipeline pointing correction moves the coordinates. We fit pointing terms to each pixel. This does not deconvolve the optics.
-* An [additional prediction](orbit_plan.md) uses the in-phase image itself in place of flare light. If a single achromatic neighbor varies alongside a source of the second harmonic, H = (b/a)(P − D) as entire images. We predict one group of blocks from the other. The [first two sectors](linked.csv) give −1% and +47% inside. Neither improves outside. This test awaits at least two more sectors.
+The [primary test](plan.md) required lower error for P − D inside every available aperture across at least three visits. It passed, despite one half of sector 20 showing a loss. Summed over the five sectors, squared error fell 56% inside and rose 14% outside. H was less predictable. Its combined interior error rose 11%, largely due to sector 73.
+
+In 4,096 resamples of two-day blocks per sector we centered the fluctuations and added either zero or the predicted signal. In every sector P − D reduced the internal error in all 4,096 signal trials and at most one zero trial. Simulated exterior sensitivity was 82–100%. These rates condition on F and on the centroid coefficients. A noisy flare image, color-dependent aperture losses, background leakage or pointing errors could mimic disagreement.
+
+## How stable is the result?
+
+* The [aperture check](checks.csv) reproduces the sums in 69,603 images within 0.13 parts per million of the median flux and the raw centroids within 0.000001 pixel. The flare displacement without pointing correction differed by up to 0.092 pixel from the earlier estimate. We [estimated](pointing_plan.md) the response of each pixel to the two pipeline pointing coordinates away from the events and subtracted that effect in the flare images. All five internal P − D scores stayed positive. Three exterior scores remained negative.
+* [Removing any one flare](pointing.csv) retained positive internal P − D scores in the four sectors with multiple complete events. Only one event contributed to sector 73. Halving the event exclusion to 30 minutes also retained five positive scores. We corrected an initial error in the flare baseline gap from 0.1 to five minutes before the event. The previous internal scores differ by less than one percentage point.
+* An [additional prediction](orbit_plan.md) replaces the flare template with the in-phase image itself. With a single achromatic variable neighbor and a steady double-wave reference, H = (b/a)(P − D) as entire images. Predicting either group from the other gave −1% and +47% inside the first two sectors, 19 and 59. In [reserved sectors](linked.csv) 20, 60 and 73, only sector 20 improved (+22%, −13%, −17%). Both losses can change sign under deletion of one block. The test failed its requirement of three improvements.
 
 The images and the earlier centroids use the same photons. These comparisons cannot establish the surface temperature or assign an origin to the variability.
 
@@ -39,6 +48,7 @@ After [extracting the light curves](../flares/findings.md#how-to-check), run the
 ~~~sh
 python fetch.py
 python image.py
+python pointing.py
 python verify.py
 python figure.py
 ~~~

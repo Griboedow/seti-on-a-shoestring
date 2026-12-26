@@ -53,6 +53,16 @@ def verify():
             gain=np.sum(obs**2,axis=0)-np.sum((obs-cross)**2,axis=0)
             np.testing.assert_allclose([q.fold0,q.fold1],gain,atol=1e-11,rtol=1e-6)
             np.testing.assert_allclose(q.gain,gain.sum()/np.sum(obs**2),atol=1e-6)
+    system=pd.read_csv(ROOT/"pointing.csv").query('wave=="P" and zone=="shape"')
+    assert set(checks.index)=={19,20,59,60,73}
+    assert (system.gain>0).all() and (system[system.n>1].without_min>0).all()
+    assert (system[system.n==1].without_min.isna()).all()
+    primary=scores.query('wave=="P" and zone=="shape"').sort_values("sector")
+    initial=system.query('case=="original"').sort_values("sector")
+    np.testing.assert_allclose(primary.gain.values,initial.gain.values,atol=1e-8)
+    assert (scores.query('wave=="P" and zone=="outer"').gain<0).sum()==4
+    hold=linked.query('reserved and zone=="shape"')
+    assert set(hold.sector)=={20,60,73} and (hold.gain>0).sum()==1
     print("Spatial check passed for",len(checks),"visits")
 
 
