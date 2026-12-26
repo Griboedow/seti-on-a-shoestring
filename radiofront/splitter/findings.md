@@ -1,6 +1,6 @@
 # A strong polarization ripple fails across a frequency gap
 
-**The 44.225 ns prediction failed in the second MeerKAT subarray and on two ASKAP dates.** In the [fixed-path test](plan.md) a passive splitter would produce regularly spaced oscillations of circular polarization V across frequency, without putting the same pattern into total intensity I. We used one main pulse of ASKAP J1839−0756 on 18 February 2024. The UHF oscillation looked strong in both time halves. It later proved sensitive to the comparison intervals.
+**The 44.225 ns prediction failed in the second MeerKAT subarray and on two ASKAP dates.** In the [fixed-path test](plan.md) a passive splitter would produce regularly spaced oscillations of circular polarization V across frequency, without putting the same pattern into total intensity I. We used one main pulse of ASKAP J1839−0756 on 18 February 2024. The UHF oscillation looked strong in both time halves. It later proved sensitive to the comparison intervals. The [moving background](background.md) also has a different Faraday rotation from the pulse, consistent with foreground or instrumental contamination.
 
 | Data | Channels | Fitted V coefficient | V score | Blank score | I score | Block rank p |
 |---|---:|---:|---:|---:|---:|---:|

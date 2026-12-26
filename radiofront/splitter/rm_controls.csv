@@ -1,0 +1,9 @@
+band,gate,peak,omission_min,omission_max,delay_rank,ratio
+UHF,pulse,0.25,0.25,0.5,,
+UHF,early,-216.5,-217.75,-216,5,16.78049391
+UHF,late,-217.25,-218,-216.5,1,20.35862146
+S,pulse,6.5,5.75,9.5,,
+S,early,-212.5,-217,-210.5,1,213.5468885
+S,late,-222,-228,-219.25,1,207.4389011
+feb,pulse,213.75,213.75,214,,
+mar,pulse,218,217.75,218,,
