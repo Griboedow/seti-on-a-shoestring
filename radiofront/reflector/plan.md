@@ -1,0 +1,29 @@
+# A reflected pulsar signal can survive folding near an orbital turning point
+
+A companion can intercept part of a pulsar beam. A suitably oriented reflector or powered relay could redirect a delayed copy. The path length changes over a multi-minute observation, so the reflected pulses normally smear into a background when folded at the direct spin period. Twice per circular orbit the extra path is stationary to first order. **The fitted pulse shape should be worst in the exposure covering such a turning point**, in two independent radio receivers. This predicts neither an eclipse nor a gain in the direct beam.
+
+## Prior checks and scope
+
+We searched OpenAlex for pulsar planets, radio echoes and reflected emission, inspected the [NANOGrav archive](https://doi.org/10.5281/zenodo.16051178) and searched this repository. [Bailes et al.](https://doi.org/10.1126/science.1208890) discovered the compact companion of J1719−1438. More specific online lookups of this system returned service or rate-limit errors. The calculation uses the published timing solution in the archive. [Orbital diffraction](https://arxiv.org/abs/2612.14589) concerns occulted burst spectra. [Earlier echo work](../../chaos/drifting_echo/protocol.md) looked at electric fields and [our shadow test](../shadow/plan.md) used losses of mean flux in four other binaries. Here test the effect of orbital acceleration on the goodness of fit of a folded radio profile. A companion of planetary mass need not have formed as a planet. Its dimensions and reflectivity are unknown.
+
+We compared exposure schedules for J1719−1438, B1257+12 and J0337+1715. Only J1719−1438 has a released timing solution here and several short integrations per visit. We inspected template shapes, integration durations, time stamps, channel counts and precision of printed numbers, with about 27 exposures covering a turning point. The goodness-of-fit values and their correlations with orbital phase have not been examined. The same telescope may appear in earlier studies, which did not use this statistic.
+
+## Predictions fixed before measuring profile errors
+
+* Use the initial narrowband Green Bank GUPPI tables of J1719−1438 (Rcvr_800 and Rcvr1_2). Group by file and subintegration. Keep ≥20 finite positive `-gof` measurements with finite `-snr`, median duration ≥120 s. Use median arrival time as the UTC center and median `-gof` (reported reduced χ²) as the shape discrepancy. Do not select for brightness. Convert to TDB at the Earth center, add barycentric propagation from the built-in Astropy ephemeris and fitted ecliptic position, and subtract the pulsar's circular orbital light time. Phases 0.25 and 0.75 from TASC are the turning points. Group integrations within each receiver into sessions at gaps >0.2 d.
+* In each session with ≥3 usable integrations take the center closest to a turning point. Include it only if the exposure contains that point. Count other integrations in the same session with strictly lower discrepancy. Use the exact upper tail of the sum of independent discrete uniforms from 0 to each session size minus one. Ties count against the prediction. Require p ≤0.01 in **both** receivers. Report both conjunctions separately, ±30 s center shifts, and control clocks shifted forward 1/8 and 1/4 orbit. Require positive median target minus session-control median in each band and a larger fraction of comparisons won than at either shifted clock. Also report the rank test on median S/N. Correlated interference, scintillation and position within a session can violate exchangeability.
+* Evaluate the same rule with simulated profile mismatches added to individual channel statistics. Retain the original times, channels and noise. The displaced clocks use these same changed measurements. This is a sensitivity experiment on reported summaries. The raw profiles and exact fitting noise estimates are unavailable.
+
+## Physical model for sensitivity
+
+Take a 1.4-solar-mass pulsar, Kepler's law and the measured projected pulsar axis to solve for companion mass and total separation a. Use 16 evenly weighted midpoints uniform in cos i from zero to one. In the circular approximation the echo delay is
+
+    τ(t) = (a/c) [1 − sin i sin(2π(t−TASC)/PB)].
+
+Use 64 nonzero harmonics of each 2,048-bin Stokes I standard profile from the archive, removing the baseline. This retains over 99.9% of each template's pulsed power. Multiply the kth Fourier coefficient by the exposure mean of exp(−2πi k F0 τ(t)). Compute over real integration lengths, accounting for acceleration. Check against direct quadrature. Ignore higher-order retardation, small eccentricity, beam sweep toward the companion, finite scatterer size, dispersion along the reflected path and changes in the spin during the extra travel time.
+
+For each inclination take eight random additional phase offsets uniform in turns, common to all visits and both bands, NumPy default_rng(100417). For a ratio f of incident redirected to direct pulsed flux before smearing, add f times the folded echo to the standard profile. Refit a single template with nonnegative amplitude and free circular lag. Let E be residual squared norm divided by original squared norm. Approximate the incremental reduced χ² by
+
+    [λ + 2 sqrt(λ) Z] / (2048 − 3),    λ = S/N² E,
+
+using independent standard normal Z per channel and trial. Approximate the reported S/N as a matched-filter amplitude in noise units. Round perturbed values to three significant digits. Reuse noise for f = 0.1, 1, 3, 10, 30 and 100. Compare a control at f = 30 with the echo model displaced by 1/4 orbit. Hold the original schedule fixed even if the added signal could itself change which arrival times are retained. The highest ratios are stress tests. Report the equivalent aperture for ideal coherent collection and reradiation and explain the assumptions.
