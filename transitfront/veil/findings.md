@@ -2,6 +2,8 @@
 
 **Limb darkening alone struggles to explain two published color changes.** At the reported peak depths of KIC 8633785, even the most favorable screen needs at least 41% of the baseline W1 light to come from an unocculted component. In J181254.05−192612.1 (J1812), a calibration and timing allowance can change the conclusion. Dusty edges, scattered light, unresolved companions or survey differences remain ordinary explanations. Neither case points to engineering.
 
+A [direct archive check](giants.md) now measures the same event from Gaia and NEOWISE, tests for motion of the infrared centroid and predicts the infrared depths of a second giant, KIC 9962694.
+
 ![Infrared depth against the optical lower bound and optical reddening against the gray upper bound](colors.png)
 
 The left panel uses approximate readings of a published plot. The right uses ZTF observations up to two hours apart. Its error bars use the quoted errors in the two bands and omit shared calibration uncertainty. The axes share the r measurement.

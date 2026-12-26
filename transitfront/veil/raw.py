@@ -1,4 +1,4 @@
-"""Re-query the early KIC halo with the same target using public archive APIs."""
+"""Retrieve Gaia DR4, AllWISE and NEOWISE data for two dimming giants."""
 import argparse
 import hashlib
 import io
