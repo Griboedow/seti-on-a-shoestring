@@ -24,7 +24,8 @@ def diagnostics():
     for label, kwargs in cases:
         cut = [s.exterior(**kwargs) for s in velocities]
         fit = Selection(cut)
-        row = dict(control=label, best=OFFSETS[fit.winner], harps_fixed=fit.slope[j],
+        row = dict(control=label, best=OFFSETS[fit.winner], harps_best=fit.slope[fit.winner],
+                   fixed=OFFSETS[j], harps_fixed=fit.slope[j],
                    cycle_best=fit.p_cycle[fit.winner], signs_best=fit.p_wild[fit.winner])
         for group, records in flux.items():
             data = [s.exterior(**kwargs) for s in records]
