@@ -1,0 +1,4 @@
+epoch,clock,lag,id,covered,v_pass,n1,n2,ne1,ne2,d1,d2,predicted1,predicted2,vs_zero,vs_same
+III,IV,0.1,OGLE-SMC-ECL-01194,False,False,1,4,5,5,,,,,,
+III,III,0.1,OGLE-SMC-ECL-01194,False,False,1,4,4,5,,,,,,
+IV,IV,0.1,OGLE-SMC-ECL-01194,True,False,3,4,5,4,0.454161292543,0.124631192038,0.0188298641326,0.0204338255755,3.97655984948,1.63428716677

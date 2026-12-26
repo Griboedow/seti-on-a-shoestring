@@ -1,0 +1,6 @@
+local,url,size,sha256
+README,https://www.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/README,4316,db2093cc4797df1fe1da6a27c6eb875a3f4336dc0007e315b11b90100ba9b470
+ident.dat,https://www.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/ident.dat,620132,12793e53b7b4c470a819c8e8bd0cc612aa7ac302bf15f03552fd5965e3b5bb99
+ecl.dat,https://www.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/ecl.dat,521731,471250c99e66c079d0c1d7159b81e1bcda6b884c49713cf64f4717611cb5ca62
+remarks.txt,https://www.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/remarks.txt,8329,569590c858a5d8f4a242a752cbf6a6a5ff48084303fb8e3a8fa1852b41bc5242
+phot.tar.gz,https://www.astrouw.edu.pl/ogle/ogle3/OIII-CVS/smc/ecl/phot.tar.gz,40760554,246a7ddaa192d8493778b8bad6d0e3d883451a9dcc898b5f0cbb080bb6b31d76
