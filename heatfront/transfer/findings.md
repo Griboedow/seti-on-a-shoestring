@@ -26,6 +26,12 @@ The median displacement was **0.257 pixel**. The four [other visits](visits.csv)
 * Injected profiles centered on the local mean light cleared the angle criterion in 1,875/12,000 trials. At 0.15 pixel in the forecast direction they cleared it in 11,994/12,000. These simulations resample excess profiles on real quieter data. They condition on successful flare discovery and do not simulate optics.
 * These [known active fields](../../echoes/targets.csv) are relatively uncrowded. Unlike LHS 1817, we take a reference from the quiescent light in the aperture. Blending can bias that reference. A field-dependent response to bluer flare light is plausible given [the instrument handbook §7.6](https://archive.stsci.edu/missions/tess/doc/TESS_Instrument_Handbook_v0.1.pdf#page=49). Flux-dependent response and aperture losses also merit testing. We cannot infer a flare temperature from this directional agreement.
 
+## At equal brightness
+
+A response to instantaneous count rate could also move centroids. We [matched](loop_plan.md) a rising and a falling 20 s measurement at similar excess in each flare, including windows with incomplete short-cadence coverage. If color changes during the flare, the position could shift back as it cools even at the same brightness. This prediction failed. Of [57 pairs](pairs.csv) within 0.05 in natural log fractional excess, 30 shifted back. The median shift along the predicted direction was **0.0033 pixel**. The one-sided sign test gave p = 0.396 and reversing all signs together by visit gave 0.403. Only five of ten visit medians and one of three stellar medians were positive. AP Col supplies 48 of the 57 pairs.
+
+The [results](pair_stats.csv) vary with pointing correction. Without it the median reaches 0.109 pixel, still with a sign-test p of 0.145. Restricting the difference to 0.03 in log excess gives 23 of 47 positive shifts. Replaying the selection with [synthetic signals](pair_power.csv) in quieter windows passed 7/1,000 times at a fixed offset and 498/1,000 with a 0.05 pixel return. Subpeaks, missing reads and same-band photometry limit this check. It cannot distinguish thermal evolution from changes in flux response.
+
 ## Reproduce
 
 Run the following here using the [project environment](../../requirements.txt). The [archive script](../../quality512/fetch.py) verifies the two manifest pairs and caches them under the quality study. The position and scoring scripts read the same paired light curves independently of its flare selection.
@@ -34,5 +40,6 @@ Run the following here using the [project environment](../../requirements.txt). 
 python ../../quality512/fetch.py
 python measure.py
 python score.py
+python loop.py
 python figure.py
 ~~~
