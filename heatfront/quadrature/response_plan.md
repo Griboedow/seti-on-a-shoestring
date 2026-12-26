@@ -9,3 +9,7 @@ All five fitted q − p are negative, opposite to the ideal Planck expectation. 
 ## Alternative archive
 
 HEASARC currently returns 503. We have the Gaia spectrum and the [SVO TESS band](https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=TESS/TESS.Red). Interpolating the latter directly gives Planck and PHOENIX beaming factors of 5.54 and 6.54, close to the archived 5.59 and 6.53. SVO labels it an energy response. If the official file remains unavailable, bracket the convention by using the SVO table both directly and divided by wavelength in our photon integral. Label these distinctly. Neither is the verified v2 passband. The other predictions are unchanged. No band-weighted wavelength shifts have been inspected yet.
+
+## Consistency of the assumed spot contrast
+
+Using an absolute Planck deficit on top of the observed Gaia spectrum in the SVO band reverses the simple sign. This mixed diagnostic compares a blue model photosphere to a much redder real one. Add a check in which the deficit at each wavelength is the **observed** red dwarf multiplied by 1 − Bλ(Tspot)/Bλ(3220 K). This holds the empirical molecular absorption pattern fixed while the temperature-dependent continuum changes. Retain the original blackbody and, if available, PHOENIX predictions separately. No temperature or transfer function is fitted.
