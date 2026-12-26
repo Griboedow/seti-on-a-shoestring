@@ -1,0 +1,7 @@
+case,window,eligible,missing,ambiguous,median_width
+one_year,both,1526,2,45,0.3743527485
+one_year,early,1526,0,753,1.953922299
+steady,both,1525,0,20,0.2706767441
+steady,early,1525,0,404,1.01817355
+two_years,both,1523,2,113,0.46019603
+two_years,early,1523,0,1266,5.456662345

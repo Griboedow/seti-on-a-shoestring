@@ -89,8 +89,34 @@ def saved():
             assert len(q)==r.trials and q.passed.sum()==r.passes and q.recovered.sum()==r.correct
 
 
+def predictions():
+    from soft import stats
+    from ambiguity import summary
+    d = pd.read_csv(HERE/"soft_trials.csv.gz")
+    assert len(d)==19200 and not d.duplicated(["kepid","seed","case"]).any()
+    assert not (d.refit.astype(bool)&d.feasible.astype(bool)).any()
+    for prefix in ["mid_", "soft_"]:
+        good = ((abs(d[prefix+"drift"])<=1) & (d[prefix+"later_offset"]<=1)
+                & d[prefix+"passed"])
+        np.testing.assert_array_equal(good, d[prefix+"recovered"])
+    pd.testing.assert_frame_equal(stats(d),pd.read_csv(HERE/"soft.csv"),
+                                  check_dtype=False,check_exact=False)
+    g = pd.read_csv(HERE/"ambiguity_trials.csv.gz")
+    assert len(g)==9600 and not g.duplicated(["kepid","seed","case","window"]).any()
+    totals = summary(g).reset_index()
+    pd.testing.assert_frame_equal(totals, pd.read_csv(HERE/"ambiguity.csv"),
+                                  check_dtype=False,check_exact=False)
+    q = g[g.phases>0]
+    assert (q[["low_slack_s","high_slack_s"]] >= -1e-4).all().all()
+    np.testing.assert_array_equal(q.ambiguous, q.low*(1+DT/800)<q.high*(1-DT/800))
+    joined = q.pivot(index=["kepid","seed","case"],columns="window",values="width")
+    assert not (joined.both > joined.early+1.e-7).any()
+    assert (g.loc[(g["case"]=="steady")&g.eligible,"phases"]==1).all()
+
+
 if __name__=='__main__':
     test_window()
     test_intervals()
     saved()
+    predictions()
     print('Checked exact folds, cycle votes, charge flags and interval fits.')

@@ -32,6 +32,26 @@ Each row uses 1,600 injected clocks. [Counts](intervals.csv) · [Paired records]
 
 The original estimator sometimes improves with jitter because the wider spread of arrivals can fill the window and reduce its edge bias. The interval method reverts to it if no common solution exists. Neither test knows how often the pipeline would actually remove a flash. Leaving a quarter of the signal in the corrected pixels let just one of 51,519 planned injections through the quiet-star selection. None of the 800 scrambled real series could form a forecast with so few hits. That provides no useful estimate of contamination in richer fields.
 
+## If the clock wanders
+
+On [new trials](soft_plan.md) we refitted a straight line to nearby pulses if the exposure intervals had no common solution. With 0.12 cadence of independent jitter, correct transfers rose from 1,423 to **2,635 of 3,200**. The increase was 37.9 percentage points (35.4 to 40.3 by resampling stars). At 0.40 cadence it was 23.9 points (22.1 to 25.7). Both passed the specified margins. Refitting gained three stable transfers without losing any. A smooth oscillation in arrival time changed this picture. The refit helped at one year but **lost 145 net** at two years, with 267 gains against 412 losses. [Six cases](soft.csv) · [Paired trials](soft_trials.csv.gz)
+
+## Which period is identifiable?
+
+We gave the analysis the correct pulse identities, cycle numbers and orbit amplitude and period. Even with this advantage the finite exposures often admitted two clocks whose periods were too far apart for a single estimate to be correct for both. The [test](ambiguity.md) certifies this with explicit clock pairs. It disregards missing pulses. Counting only the 128 phases tested, with a slightly narrowed exposure, gives lower bounds.
+
+| Simulated light-time delay | Eligible early series | Ambiguous early | Ambiguous using both spans |
+|---|---:|---:|---:|
+| None | 1,525 | 404 | 20 |
+| 499 s, annual | 1,526 | 753 | 45 |
+| 792 s, two years | 1,523 | 1,266 | 113 |
+
+With a two-year wave the fraction dropped from **83.1% to 7.4%**, meeting both predictions. Two combined series in each orbital case missed every grid solution and are included in the denominator. The test only addresses the period tolerance. It does not imply a guarantee of correct timing in every remaining case. [Counts](ambiguity.csv) · [Witnesses](ambiguity_trials.csv.gz)
+
+![Two clocks fit all early simulated flashes but miss every later one.](ambiguity.png)
+
+For illustration take one of the widest early intervals that narrows to under half a tolerance unit, using at least 40 early hits. On the timestamps of KIC 5972334, draw 3020, two periods **21.68 seconds apart** fit all 45 early flashes and neither fit any of the 33 later ones at the assigned cycle numbers. These are simulated pulses. The scheduling lesson is to preserve independent time spans even at the expense of denser sampling during the first span.
+
 ## Reproduction
 
-In the [project environment](../requirements.txt) with a C++17 compiler, run `python extract.py --restore` and `python clock_search.py`, followed by each command with `--late` added. Run `python recovery.py`, `python correct.py`, `python verify.py` and `python plot.py`. The two simulations cache completed stars under `scratch/`. The verifier checks the rapid fold against explicit windows, the interval fit against linear programming and the saved per-trial decisions.
+In the [project environment](../requirements.txt) with a C++17 compiler, run `python extract.py --restore` and `python clock_search.py`, followed by each command with `--late` added. Run `python recovery.py`, `python correct.py`, `python soft.py`, `python ambiguity.py`, `python witnesses.py`, `python verify.py` and `python plot.py`. The large period scans cache completed stars under `scratch/`. The verifier checks the rapid fold against explicit windows, the interval fit against linear programming and the saved per-trial decisions.
