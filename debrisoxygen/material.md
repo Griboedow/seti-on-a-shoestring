@@ -29,6 +29,8 @@ All six abundances and errors agree with [Xu et al. Table 5](https://arxiv.org/p
 
 Neither the elemental errors nor the 958 abundance templates represent all possible geologies, covariance or systematics. The fresh sample consists of just two literature objects, selected for complete chemistry. The two contrasts share a star and a sinking model. Their disjoint elements do not justify multiplying two significance levels.
 
+An [independent audit](audit.md) preserved all 90 contrast decisions with exact bounds. Substituting ultraviolet Fe reduced the Ti margin at PG 1225−079 to 1.16 errors.
+
 ## Reproduce
 
 Run `python minerals.py`, then `python minerals.py --transfer`, `python mix.py`, `python contrast.py`, `python contrast.py --transfer`, `python stress.py`, `python material_checks.py` and `python plot.py` here. Inputs come from the [pinned compilation](findings.md#files-and-reproduction) and its stellar compositions file, whose digest is in [minerals.py](minerals.py). The verifier checks supporting lines against every uncompressed reference, the contrast extrema by numerical scans, and the published decisions.

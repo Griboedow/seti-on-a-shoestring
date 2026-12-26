@@ -25,6 +25,8 @@ We [froze the strongest case](forecast.csv) despite the failed cut. Allowing two
 * Seven systems are inside both He grids. The interpolated overshoot times reproduce the stored times for all seven to two parts per million or better. This verifies consistency, without providing an independent measurement. No extrapolation was used. We fixed gravity, effective temperature and calcium abundance at their catalog values for the sinking calculation.
 * Without overshoot, the Mg time at WD 1425+540 is 0.719 million years in place of 1.520 million. At one Mg time the fractions are 93.6% without carbon and 65.9% with it. Neither grid yields a robust case. [Coverage](coverage.csv)
 
+An [audit with the original published settling times](audit.md#oxygen) raised the dry shortfall fraction at WD 1425+540 to 98.2%. Including carbon lowered it to 75.0%.
+
 ## Files and reproduction
 
 The [input compilation](https://github.com/andrewmbuchan4/PyllutedWD_Public/tree/9738ca37ca83710c9aca4b943701373686e07033) includes edited entries, missing measurements and alternative reductions. We use its [pinned tables](sources.csv) directly. The authors' current modeling software ignores the legacy times used in our first calculation. Names and literature labels in the primary table follow the compilation. The composition model here is our own. Do not generalize its counts to a population.
