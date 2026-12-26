@@ -30,7 +30,7 @@ def midpoint(early,pred):
     return dict(pred,period=period,offset=offset),True
 
 
-def scheduled(data,period,offset,rate,jitter,seed):
+def scheduled(data,period,offset,rate,jitter,seed,wave=None):
     t = data[:,0]
     start = 100+offset
     epoch = np.arange(np.floor((t[0]-start)/period)-1,np.ceil((t[-1]-start)/period)+2)
@@ -38,6 +38,9 @@ def scheduled(data,period,offset,rate,jitter,seed):
     rng = np.random.default_rng(seed)
     used = rng.random(len(epoch))<rate
     arrival = truth+rng.normal(0,jitter*DT,len(epoch))
+    if wave is not None:
+        orbit,seconds,phase = wave
+        arrival += (seconds/86400)*np.sin((truth-100)*2*np.pi/orbit+phase)
     selected = used & (arrival>=t[0]-DT/2)&(arrival<=t[-1]+DT/2)
     pulses = arrival[selected]
     right = np.searchsorted(t,pulses).clip(max=len(t)-1)
