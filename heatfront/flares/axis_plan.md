@@ -1,0 +1,11 @@
+# A camera prediction for the other TESS sectors
+
+A [known instrumental issue](https://archive.stsci.edu/missions/tess/doc/TESS_Instrument_Handbook_v0.1.pdf#page=49) is that TESS's pixel response changes across the field and with color and temperature (§7.6). I checked that handbook and earlier project work on [TESS pixel localization](../../parallax/methods.md) and [orbital photometry](../../phase/findings.md). The [weak-event check](weak.csv) reproduced the bright-event displacement. This does not imply a second star.
+
+After looking at sectors 19 and 60, I noticed that the displacement vectors lie near the detector direction with the smallest local angular scale. Relative to the second cosine centroid, the strong outbursts have **opposite eastward signs** in the two sectors. The directions are within 11.2° and 0.1° of that detector axis. The first optical harmonic gives 0.3° and 5.9°. This choice is retrospective.
+
+If their raw data become accessible, predict before computing centroid shifts in sectors 20, 59 and 73 as follows.
+
+* Diagonalize JᵀJ, where J is the 2 × 2 angular coordinate matrix in the aperture header. Use the eigenvector with smaller eigenvalue, modulo sign. Require a scale ratio ≥1.01 to define an axis. Use the same two-day regression on SAP flux and first moments with both pointing corrections and the previous event exclusions. Require at least 300 samples per block at two minutes or 180 at 200 seconds and six blocks. Use all qualifying sectors.
+* Predict the vector from the orbital second cosine centroid to the fundamental centroid, projected as before onto the first sine and cosine. A measurable vector must exceed 0.03 pixels and the 95th percentile of the length of resampling errors. Count this comparison as corroborated only with at least two measurable sectors and **all** such directions within 20° of the predicted line. Also give results with pointing corrections omitted. This does not establish a chromatic origin and the visits may repeat camera geometry.
+* As a secondary check, assess displacement toward the weaker or stronger outbursts, pooling all positive events by sum of squared excess flux. Include only events with five samples for a fit or three for a 200-second cadence. Report angular misses even when large. No significance from assuming random detector orientations.

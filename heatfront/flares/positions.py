@@ -24,7 +24,7 @@ def load(sector):
     return time[use],x[use],center,offsets
 
 
-def fit(time,data,center,start,corrected=True,pre=False,add=None):
+def fit(time,data,center,start,corrected=True,pre=False,add=None,full=False):
     idx = np.abs(time-start)<60/1440
     dt = (time[idx]-start)*1440
     a = data[idx]
@@ -40,10 +40,11 @@ def fit(time,data,center,start,corrected=True,pre=False,add=None):
     extra = (y-expected)[use]
     if add is not None:
         signal,shift = add
-        extra += (signal*expected[use,0])[:,None] * np.array([1.,shift,0.])[None,:]
+        extra += (signal*expected[use,0])[:,None] * np.r_[1.,np.broadcast_to([shift,0.] if np.isscalar(shift) else shift,(2,))][None,:]
     delta = extra[:,0]
     location = delta @ extra[:,1:] / (delta @ delta)
-    return delta/expected[use,0], location
+    result = (delta/expected[use,0], location)
+    return result + (delta @ delta,) if full else result
 
 
 def clipped(mask, sigma, shift):
