@@ -1,0 +1,13 @@
+errors,extra,outer,admitted,profiles
+0,0,False,0,360
+0,0.02,False,0,360
+0,0.05,False,0,360
+1,0,False,0,360
+1,0.02,False,0,360
+1,0.05,False,0,360
+2,0,False,0,360
+2,0.02,True,74,360
+2,0.05,True,350,360
+3,0,True,354,360
+3,0.02,True,360,360
+3,0.05,True,360,360
