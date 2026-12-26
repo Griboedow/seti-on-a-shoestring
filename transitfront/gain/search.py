@@ -182,6 +182,8 @@ def run(test=False, remaining=False):
     print(checks.to_string(index=False))
     checks.to_csv(output/'checks.csv', index=False, float_format='%.10g')
     a = pd.DataFrame(additions)
+    if remaining:
+        a.to_csv(output/'insertions.csv', index=False)
     result = a.groupby(['strength', 'factor']).agg(events=('event', 'size'),
         nominated=('nominated', 'sum'), near=('near', 'sum'), recovered=('recovered', 'sum'))
     result.to_csv(output/'recovery.csv')
