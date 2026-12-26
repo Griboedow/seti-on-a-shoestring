@@ -1,0 +1,6 @@
+sweeps,fraction,period_error,trials,first,second,both
+3,0.2,0,64,0,17,0
+3,1,0,64,62,61,59
+3,1,1,64,60,62,58
+1,1,0,64,0,0,0
+2,1,0,64,0,0,0
