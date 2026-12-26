@@ -7,6 +7,6 @@ The first five high-latitude comparison sources all clear the five-scale cut but
 
 ## Width check
 
-The added selection was empty. On checking [the catalog paper §4](https://arxiv.org/abs/1507.02058), the specified extension measure is the geometric mean of the two ellipse widths. The sample VizieR schema record at 545 GHz lists axes 5.0344′ and 4.8497′ but GauFWHMEff = 27.426054. The latter is not their geometric mean. Retain the original values and apply the same selection to √(GauSemi1 × GauSemi2), using both widths as FWHM as labeled in the metadata.
+The added selection was empty. On checking [the catalog paper §5](https://arxiv.org/abs/1507.02058), the specified extension measure is the geometric mean of the two ellipse widths. The sample VizieR schema record at 545 GHz lists axes 5.0344′ and 4.8497′ but GauFWHMEff = 27.426054. The latter is not their geometric mean. Retain the original values and apply the same selection to √(GauSemi1 × GauSemi2), using both widths as FWHM as labeled in the metadata.
 
 Since the existing fields may not contain enough sources, add up to 15 more PCCS2 positions per band from that revised selection in the full high-latitude sky. Choose evenly spaced indices in the order returned after sorting by name. Use each source's detection coordinates at the tested frequency. Use only its own map for comparison. These are exploratory calibrations. Selection on agreement of two flux estimates favors uncomplicated sources.

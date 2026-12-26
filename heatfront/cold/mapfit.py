@@ -1,6 +1,5 @@
 """Empirical Planck screening thresholds at 50 stars and six controls."""
 import hashlib
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -45,12 +44,12 @@ def patch(sky,maps,center):
     return xy,maps[use]
 
 
-def fits(xy,data,width=5.):
+def fits(xy,data,width=5.,inject=None,trials=TRIALS):
     # Return the linear point amplitudes and the responses to shifted injections.
     var=width**2/(8*np.log(2))
     beam=2*np.pi*var*MINUTE**2
     pts,match=[],[]
-    for idx,origin in zip(cKDTree(xy).query_ball_point(TRIALS,12.),TRIALS):
+    for idx,origin in zip(cKDTree(xy).query_ball_point(trials,12.),trials):
         assert len(idx)>125
         loc=xy[idx]-origin
         plane=np.column_stack((np.ones(len(idx)),loc))
@@ -58,18 +57,23 @@ def fits(xy,data,width=5.):
         shape=temp-plane@np.linalg.lstsq(plane,temp,rcond=None)[0]
         weights=(shape/np.sum(shape**2,axis=0)).T
         pts.append(weights@data[idx]*1e6*beam)
-        match.append(weights@temp)
+        if inject is None:
+            match.append(weights@temp)
+        else:
+            sim=np.exp(-np.sum((loc[:,None,:]-inject[None,:,:])**2,axis=2)/(2*var))
+            match.append(weights@sim)
     match=np.stack(match)
-    np.testing.assert_allclose(np.diagonal(match,axis1=1,axis2=2),1.,atol=1e-12)
+    if inject is None:
+        np.testing.assert_allclose(np.diagonal(match,axis1=1,axis2=2),1.,atol=1e-12)
     return np.stack(pts),match
 
 
-def summarize(row,band,pred,pts,response):
+def summarize(row,band,pred,pts,response,positive=False,fraction=.75):
     center=max(pts[0])
     blanks=pts[1:].max(axis=1)
     med=np.median(blanks)
     noise=1.4826*np.median(abs(blanks-med))
-    upper=max(0.,center+5*noise)/.75
+    upper=max(0.,(max(0.,center) if positive else center)+5*noise)/fraction
     out=dict(name=row["name"],control=row.control,GHz=band,center_Jy=pts[0,0],max_Jy=center,
              blank_median=med,scatter_Jy=noise,blanks=len(blanks),upper_Jy=upper,
              above5=(blanks>5*noise).sum())
@@ -79,7 +83,7 @@ def summarize(row,band,pred,pts,response):
     else:
         for radio in (3,4):
             floor=pred.loc[row["name"],f"S{band}_{radio}"]
-            injected=pts[1:,:,None]+.75*floor*response[1:]
+            injected=pts[1:,:,None] + fraction*floor*response[1:]
             recovered=injected.max(axis=1)>5*noise
             out[f"floor{radio}"]=floor
             out[f"recovery{radio}"]=recovered.mean()
@@ -105,7 +109,7 @@ def run(width=5.,name="map_fits.csv"):
     print(tab[tab.control>0].to_string(index=False))
     for f in ["flag3","flag4"]:
         test=select.groupby("name")[f].all()
-        print(f,select.groupby("GHz")[f].sum().to_dict(),"both",test.sum())
+        print(f,select[f].astype(int).groupby(select.GHz).sum().to_dict(),"both",test.sum())
         print("unresolved",list(test.index[~test]))
 
 

@@ -14,6 +14,12 @@ import requests
 BASE="https://irsa.ipac.caltech.edu/data/Planck/release_3/all-sky-maps/maps/"
 CACHE=Path(__file__).resolve().parent/"scratch"
 MINUTE=np.pi/10800
+EXPECTED={
+    ("map",545):"3c9cc22a9113375a9c9294656bdc660022051eeddde2245583831e5b5a6d4176",
+    ("map",353):"fec8fcb1e5b965557399d26116851ab68c72cfd3b3e73d432176e1ee53268947",
+    ("point",545):"d1f63b607373ec2aba57901350a3858e2142c0256af3df6fb71e9b29a0cd4166",
+    ("point",353):"e7fafe3d658d30d26520145dae81345b746e259f5d92b8d903aca56b53b88e9e",
+}
 
 
 def vectors(pixels,order):
@@ -36,12 +42,12 @@ def target_positions():
     return cfg,centers
 
 
-def region(center):
+def region(center,radius=92):
     # Subdivide cells near the center with a generous parent-pixel margin.
     ids=np.arange(12*16**2)
     for order in range(4,12):
         margin=2./2**order if order<11 else 0
-        ids=ids[(vectors(ids,order)@center)>=np.cos(92*MINUTE+margin)]
+        ids=ids[(vectors(ids,order)@center)>=np.cos(radius*MINUTE+margin)]
         if order<11:
             ids=(4*ids[:,None]+np.arange(4)).ravel()
     return ids
@@ -62,7 +68,7 @@ def read_range(url,start,end):
         return content
 
 
-def download(band,ids):
+def download(band,ids,stem='map'):
     url=BASE+f"HFI_SkyMap_{band}_2048_R3.01_full.fits"
     headers=CACHE/f"p{band}.hdr"
     if not headers.exists():
@@ -92,8 +98,10 @@ def download(band,ids):
         keep.append(raw[group-group[0],0])
     output=np.concatenate(keep)
     assert len(output)==len(ids) and np.all(np.isfinite(output)) and np.min(output)>-1e20
-    print(band,"sha256",hashlib.sha256(output.astype("<f4").tobytes()).hexdigest())
-    np.savez_compressed(CACHE/f"map{band}.npz",pixel=ids,I=output)
+    digest=hashlib.sha256(output.astype("<f4").tobytes()).hexdigest()
+    print(band,"sha256",digest)
+    assert digest==EXPECTED[stem,band]
+    np.savez_compressed(CACHE/f"{stem}{band}.npz",pixel=ids,I=output)
 
 
 if __name__=="__main__":
