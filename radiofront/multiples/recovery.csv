@@ -1,0 +1,5 @@
+inject,scatter,edges,trials,median_added,median_visible,median_wins,pass
+harmonic,0.1,False,1024,32,32,14,1024
+harmonic,0.4,False,1024,32,16,9,492
+harmonic,0.1,True,1024,7,7,5,163
+gas,0.1,False,1024,32,0,0,0

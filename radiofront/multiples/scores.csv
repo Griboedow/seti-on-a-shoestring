@@ -1,0 +1,5 @@
+model,second,third,both,mirror,early,late,pairs,wins,losses,p,pass
+harmonic,13,0,0,1,0,0,15,0,0,1,False
+gas,25,20,15,1,6,9,15,4,0,0.0625,False
+mirror,11,7,1,1,0,1,15,1,0,0.5,False
+rounded,13,0,0,1,0,0,15,0,0,1,False
