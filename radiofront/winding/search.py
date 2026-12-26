@@ -70,8 +70,9 @@ def scan(u, ok):
     return out
 
 
-def observations(name):
-    archive = load(name)
+def observations(name, archive=None):
+    if archive is None:
+        archive = load(name)
     results = []
     for target, file, values, weights in zip(
         archive["star"], archive["name"], archive["raw"], archive["good"], strict=True
