@@ -1,0 +1,5 @@
+sign,frame,fields,forecasts,passes,null_mean,null_max,rank
+1,sky,50,49,2,1.874087409,8,0.5753
+1,detector,50,49,2,1.854285429,7,0.5621
+-1,sky,50,0,0,0,0,1
+-1,detector,50,0,0,0,0,1
