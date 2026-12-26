@@ -1,0 +1,7 @@
+id,initial,reserved,v_covered,v_expected,v_loss,v_error,h_reserved,i_pass,v_pass,joint
+OGLE-SMC-ECL-07482,False,True,False,,,,0.1274731592,False,False,False
+OGLE-SMC-ECL-08259,True,True,False,,,,0.01163976329,False,False,False
+OGLE-SMC-ECL-05062,False,True,True,0.02417402889,-0.01010929685,0.008634394956,0.03338652113,False,False,False
+OGLE-SMC-ECL-08287,True,True,False,,,,0.03301251731,False,False,False
+OGLE-SMC-ECL-05569,False,False,True,0.01410067964,0.009630156285,0.00521190627,,False,False,False
+OGLE-SMC-ECL-01983,False,True,True,0.02432345677,0.0004514832411,0.01464439922,0.005192342138,False,False,False

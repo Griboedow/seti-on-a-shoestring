@@ -1,0 +1,5 @@
+uniform,fraction,n,selected,reserve_I,covered_both,passed_I,passed_both,recovered
+False,0.1,878,437,812,527,237,148,145
+False,0.25,878,738,812,527,539,364,361
+True,0.1,878,337,812,527,55,22,22
+True,0.25,878,617,812,527,55,27,26
