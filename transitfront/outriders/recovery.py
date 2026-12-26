@@ -43,6 +43,7 @@ def accept(data, y, choice, opacity):
     observed = np.vstack(y)
     decisions = np.zeros(COUNT, dtype=bool)
     signs_pass = decisions.copy()
+    matched = decisions.copy()
     for j in range(len(OFFSETS)):
         ind = choice == j
         if not ind.any():
@@ -57,7 +58,8 @@ def accept(data, y, choice, opacity):
         same_size = (opacity[ind]*.5 <= median) & (median <= opacity[ind]*2.)
         signs_pass[ind] = sign_ok & (slopes.min(axis=0) > 0)
         decisions[ind] = signs_pass[ind] & same_size
-    return decisions, signs_pass
+        matched[ind] = decisions[ind] & (slopes.min(axis=0) >= .5*slopes.max(axis=0))
+    return decisions, signs_pass, matched
 
 
 def main():
@@ -78,7 +80,7 @@ def main():
         passed, signs = [], []
         for data, error in zip(samples, phot_noise):
             trial = add_signal(error, data, i, mode, tau)
-            confirmation, dips = accept(data, trial, chosen, estimate)
+            confirmation, dips, _ = accept(data, trial, chosen, estimate)
             passed.append(confirmation)
             signs.append(dips)
         confirmed = np.logical_and.reduce(passed)
