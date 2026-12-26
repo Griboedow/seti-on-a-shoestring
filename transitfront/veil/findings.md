@@ -36,6 +36,13 @@ We used [archived PS1 and ZTF measurements](https://github.com/macrogrants/skyde
 
 These are selected case studies. The comparisons are sensitive to nonsimultaneous measurements and PS1, ZTF and proxy-filter differences. A partially transparent disk with color-dependent extinction can depart from the bound, even if its core is opaque. No population limit or statistical significance is inferred.
 
+## Corrected observations of J1812
+
+After the first test we found a [December 24 correction](https://github.com/macrogrants/skydex/blob/f205d7195f75d4dc7d2f4ef040277e73ab3c698f/findings/followups/j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip.md). The initial four infrared visits ended before the fade. Difference images show an infrared eclipse too, and PS1 caught a 2011 dip. The object is a candidate young star with a disk. These are public preliminary reports.
+
+* [Excluding 2011 and replacing the 2018 anchor](audit.csv) with the corrected ZTF stack moved the PS1 g and r baselines by 0.0015 and 0.005 mag. The 26/28 count persisted. The two-error check with 0.02 mag extra admitted 86 profiles after both changes.
+* The two infrared bands see almost identical stellar profiles. A common mask can change the fraction of light blocked between these bands by at most 0.0116 across 180 model pairs. We used the [W1 recovery relative to five bright and three dim visits](update.md) to [predict late W2](w2_forecast.csv) in `050b7b4` before checking those points. [Both predictions](w2.csv) agreed within one propagated noise scale, but that scale was about 38% of the entire W2 contrast. Adding half a recovery amplitude in either direction was detected in only 29–30% of [16,384 simulated pairs](w2_noise.csv) per case. This agreement has little diagnostic power.
+
 ## Reproduce
 
 From `transitfront/`, using the project requirements and the committed figure readings, run the following. The downloader checks the [pinned files](files.csv) by SHA-256 and Git blob ID.
@@ -51,4 +58,7 @@ python veil/continuous.py
 python veil/shared.py
 python veil/plot.py
 python veil/test_veil.py
+python veil/audit.py
+python veil/transfer.py
+python veil/infrared.py
 ```
