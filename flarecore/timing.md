@@ -1,0 +1,9 @@
+# If the emitter cannot see the TESS read clock
+
+At 30% of the peak fluence, a simulated component contained in one two-second read passed 351,806/495,616 times under the measured thresholds. Equal division across two reads in the same 20 s interval gave zero. We [expected a boundary effect in dimmings](../shutterloss/duration.md). The [first flare experiment](plan.md) fixes the bright component at a read midpoint, which need not reflect an actual pulse. This check is prompted by that difference. No new sky selection.
+
+Use the same 242 peak envelopes and independent noise draws. Put 30% of the excess into a rectangular bright component of width 0.1, 0.5, 1, 2, 3 or 4 s. Draw its **center** uniformly in the peak 20 s bin conditional on the entire pulse remaining in the recorded two minutes. It can cross into an adjacent 20 s bin. Predict that a physically two-second component passes fewer than 60% as often as the original one-read component at equal fluence. Count cases crossing a read boundary and cases crossing a 20 s group separately.
+
+The typical measured R scale was over three times the simple shot plus read-noise model. For a second noise treatment sum the measured residual of a **random other complete group** in the same sector with the simulated *noiseless* coadd difference. Use groups at least an hour from this peak, quality zero in both products, and remove their overall median. Hold the six measured flux levels and all selection cuts fixed. This is a separate stress test, avoiding double counting background photon noise. It omits signal-dependent changes to clipping under pointing motion or noise.
+
+Use 2,048 draws per recorded envelope and width. Repeat at 50% fluence. Include explicitly the two near misses on AP Col in sector 109, but never relax the 15% criterion. These simulations do not update a detection significance or an occurrence rate.
