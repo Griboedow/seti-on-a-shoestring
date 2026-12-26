@@ -1,0 +1,30 @@
+# Is one side of TRAPPIST-1 e persistently darker?
+
+**No consistent lead or trail in four JWST transits.** The June visits preferred opposite signs at all four trial spacings. The formal [forecast](forecast.csv) picked extra absorption **behind** the planet by six planet radii, about 11–12 minutes. It failed the initial agreement rule. July and October both gave the chosen sign, with a combined score of just **0.74** against the required 3.
+
+![Four transit fits at different offsets, with simulation sensitivity for four opacity levels](visits.png)
+
+## What part of the transit survives a conventional fit?
+
+We fitted 1,324 white-light measurements 12–50 minutes from mid-transit. A pair of equal-sized patches along the orbit changes which side of transit is darker. We measure the difference in opacity after projecting out the planet, a clock shift, duration, limb-to-limb gradient, equal patches and a smooth time baseline. The centrally placed gap omits the reported July flare peak and the same interval on every other date. [Design and prior work](plan.md)
+
+At the selected distance only 24–27% of the weighted squared signal was independent of all nuisance terms. Specifically adding the timing term retained 90–93% of what the other terms had left. At the smallest distance, 2.1 radii, this last fraction was below half. This is a geometric loss, not an event rate.
+
+| Transit in 2023 | Leading minus trailing opacity at six radii |
+|---|---:|
+| June 22 | +0.003% ± 1.130% |
+| June 28 | −1.412% ± 1.091% |
+| July 23 | −1.000% ± 1.127% |
+| October 28 | −0.115% ± 1.419% |
+
+The [two later visits](late.csv) gave −0.657% ± 0.883%. Two- and five-minute noise blocks, a ten-second clock adjustment in either direction and a higher resolution integration all left the late score below one. A cubic baseline reversed its sign. [June estimates](early.csv) · [Predictions](transfer.csv) · [Controls](controls.csv)
+
+## Would it have worked?
+
+Adding one absorbing patch at the four tested distances and repeating the search gave 884 passes at 2% opacity and 6,969 at 5%, out of 8,192 trials at each level. Only 642 and 5,862 also identified the correct distance. Two trials passed without a patch, two with a ten-second timing error and none with a symmetric pair. The fits share noise scales, simulated residuals and the same underlying visits. Block signs do not recreate every possible stellar fluctuation. [Trials](recovery.csv)
+
+A 5% opacity refers to the patch, **not 5% of the star**. Its projected area is one planet disk. This conditional test cannot exclude thinner material, a changing separation, an ordinary moon moving between transits or a symmetric belt. A repeated signal could also come from starspots or dust.
+
+## Reproduce
+
+From this directory run `python fit.py`, `python transfer.py`, `python verify.py`, then `python plot.py` in the [project environment](../requirements.txt). The code verifies the SHA-256 digest of the 51.9 MB [DREAMS archive](https://doi.org/10.5281/zenodo.16125662) and reads text inside it without running the authors' programs. The radial integral is checked against uniform disk overlap. The verifier also recomputes transfer decisions one trial at a time on a separate random sample.
