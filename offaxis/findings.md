@@ -1,6 +1,6 @@
 # Flashes beside the star
 
-**Two apparent four-channel repeaters are consistent with accidental matches.** In a search of the pixels left out of Kepler light curves we found nearly the same number of repeaters when we substituted other sky fields. The brighter case also failed a prediction for the light falling inside the stellar aperture. Neither appeared again in the first seven independent quarter files retrieved.
+**Two apparent four-channel repeaters are consistent with accidental matches.** In a search of the pixels left out of Kepler light curves we found nearly the same number of repeaters when we substituted other sky fields. The brighter case also failed a prediction for the light falling inside the stellar aperture. Neither appeared again in the first eight independent quarter files retrieved.
 
 ## A small blind survey
 
@@ -45,7 +45,7 @@ At the two **actual forecast locations**, keeping the original winners as compet
 
 ## More observations
 
-The [unchanged predictions](continuation.md) were frozen before retrieving Q10–17. The first seven [later files](return_files.csv) delivered Q10–12 on Kepler-7 and Q10–13 on Kepler-491. None of their [157 accepted images](return_images.csv) matched both position and fluence. The former still lacked one roll. At the latter, adding a round flash on one random usable exposure per roll gave **44/2,048** passes on all four but only **7/2,048** trials missed every roll. Zero hits therefore challenge this specific schedule more than failure of the four-hit threshold alone. The count of complete misses is descriptive. These injections assume exactly one well-placed pulse per roll. Gaps, variability and other profiles can change the conclusion. [Later counts](return_summary.csv)
+The [unchanged predictions](continuation.md) were frozen before retrieving Q10–17. The first eight [later files](return_files.csv) covered Q10–13 on both fields. None of their [189 accepted images](return_images.csv) matched both position and fluence. Adding a round flash on one random usable exposure per roll gave **1,907/2,048** passes on all four at Kepler-7. No trial missed every roll there. At Kepler-491, only **44/2,048** passed on all four but just **7/2,048** missed every roll. Zero hits therefore challenge this specific schedule more than failure of the four-hit threshold alone. The count of complete misses is descriptive. These injections assume exactly one well-placed pulse per roll. Gaps, variability and other profiles can change the conclusion. [Later counts](return_summary.csv)
 
 ## Reproduction
 

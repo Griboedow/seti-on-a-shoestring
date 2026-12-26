@@ -1,3 +1,3 @@
 kepid,quarters,rolls,matching_rolls,complete,passed,trials,found0,found1,found2,found3,missed_all,recovered
-5780885,3,3,0,False,,2048,2012,1999,2006,,0,
+5780885,4,4,0,True,0,2048,2012,1999,2006,2030,0,1907
 6849046,4,4,0,True,0,2048,1944,896,1832,105,7,44

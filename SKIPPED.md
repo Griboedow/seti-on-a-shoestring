@@ -4,6 +4,12 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Neighboring Kepler flares](https://doi.org/10.1093/mnras/stab166) | Nearby flaring stars have been identified. We [predict repeated positions and fluence in restored charge](offaxis/plan.md). |
+| [A point hidden halfway between two stars](midpoint/protocol.md) | Earlier work modeled its paired contact times. We [bound the flux missing in both eclipses](transitfront/twice/plan.md) without assigning a shape or position. |
+| [X-ray eclipse ephemerides](https://doi.org/10.1051/0004-6361/201425191) | Orbital clocks are established. We [test central excess in two instruments](transitfront/darktime/plan.md). |
+| [Occultation in microlensing](https://doi.org/10.1086/342880) | Finite lenses can hide images. We [predict two finite intervals of half the excess flux](transitfront/annulus/plan.md). |
+| [Cold stellar halos](https://arxiv.org/abs/2608.31153) | The idea is published. We [test a thermal radio tail on VLASS images](heatfront/cold/findings.md). |
+| [Directional shifts in SRSC v2](https://doi.org/10.5281/zenodo.23875628) | All 5,567 selected radio positions lie on a 0.1° grid. Use the [archived scalar distances](radiofront/photocenter/findings.md) instead. |
 | [Technetium in stellar spectra](https://arxiv.org/abs/2612.32630) | A survey already covered 222 stars. We [compare metal ratios between binary components](twinspectra/plan.md). |
 | [NANOGrav time patterns](https://doi.org/10.5281/zenodo.25159355) | Periods, chirps and pulse trains have been tested. We [predict a change across frequency](radiofront/bands/plan.md). |
 | [Kepler Trojan search](https://doi.org/10.1088/0004-637X/774/2/156) | Extra periodic dips near the triangular points have been sought. We [test a trade in depth](transitfront/lagrange/findings.md) between the two positions. |
