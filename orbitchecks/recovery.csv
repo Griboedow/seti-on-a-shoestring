@@ -1,0 +1,8 @@
+test,added,trials,selected,recovered
+mirror,10,135,34,0
+mirror,30,135,125,99
+depth,0.5,7,6,3
+depth,1,7,7,5
+timing,0.5,29,11,0
+timing,1,29,21,4
+single sine,1,29,7,0
