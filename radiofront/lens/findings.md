@@ -27,8 +27,16 @@ A sinusoidal sheet with a 240-day crossing time at 100 km/s has a period of 13.8
 
 At γ = 2, [recoveries](recovery.csv) were 64/64 and 55/64 for B1937+21 at Arecibo and Green Bank, and 8/64 for J1600−3053 at Green Bank. Each pair kept its original measurement errors and dates. Severe dimming could remove the visits needed for detection. Strong scintillation or a different lens geometry could also erase the relation. There is no useful limit here on the prevalence of such screens.
 
+## Would the dimmed visits survive?
+
+After the primary search we [specified a follow-up](visibility-plan.md) on those three sensitive pairs. All 76 archived wideband configurations apply a signal-to-noise cut of 25. We increased DM uncertainty as the signal faded, removed visits failing the cut and rebuilt all triple selections.
+
+For γ = 2 the earlier 64, 55 and 8 successes fell to **53, 30 and 0** respectively. With increased DM noise alone they were 54, 30 and 0. At γ = 4 there were no recoveries at all under either adjustment. More extreme absorption can destroy the timing measurement needed to recognize it.
+
+The original injections normalized each lens at a receiver-specific frequency. For **one physical screen** referenced to 820 MHz and the same 240-day period at both telescopes, γ = 2 gave 111/256 passes at Green Bank and 1/256 at Arecibo for B1937+21. Only that one passed at both sites. Across six periods there were five joint passes out of 1,536 at γ = 2. A one-year cycle yielded none at either site across all strengths, consistent with removing an annual term. These [simulations](visibility.csv) are conditional on what was detected in the first place.
+
 ## Reproduce
 
 Run `python search.py && python verify.py && python figure.py` from this directory using the repository requirements. [Verification](verify.py) reconstructs all triple selections, both rank scores and all shuffled tails directly. It also checks sample rays with a bracketed root solver and numerical magnification derivatives.
 
-The [reduced file](visits.csv.gz) keeps paired dates, observing parameters, DM, uncertainty and flux from clean wideband timing tables for all pairs with at least 36 visits. To rebuild it first run `python reduce.py`. Source [NANOGrav v2.1.0](https://doi.org/10.5281/zenodo.16051178), [Agazie et al.](https://doi.org/10.3847/2041-8213/acda9a), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 639 MB. Replaying the archive reproduced the reduced data and all result tables byte for byte.
+The [reduced file](visits.csv.gz) keeps paired dates, observing parameters, DM, uncertainty and flux from clean wideband timing tables for all pairs with at least 36 visits. For the observation-loss extension run `python visibility.py` using [archived signal-to-noise values](snr.csv.gz). To rebuild both inputs first run `python reduce.py && python snr.py`. Source [NANOGrav v2.1.0](https://doi.org/10.5281/zenodo.16051178), [Agazie et al.](https://doi.org/10.3847/2041-8213/acda9a), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 639 MB. Replaying the archive reproduced the reduced data and all result tables byte for byte.

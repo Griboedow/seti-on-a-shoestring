@@ -82,14 +82,15 @@ def summarize(name, d):
 
 
 class Check:
-    def __init__(self, obs, index, block=4):
+    def __init__(self, obs, index, block=4, shuffles=True):
         self.obs = obs
         self.block = block
         self.idx = halves(obs["mjd"], block)
         self.m = [curvature(obs["mjd"], j) for j in self.idx]
         self.trend = [detrend(obs["mjd"][:, j]) for j in self.idx]
-        rng = random(index, int(block == 8))
-        self.perm = np.hstack([pairings(len(idx), block, rng) for idx in self.idx])
+        if shuffles:
+            rng = random(index, int(block == 8))
+            self.perm = np.hstack([pairings(len(idx), block, rng) for idx in self.idx])
         self.adjust = 1.6 * np.log(
             obs["reference"] / np.median(obs["reference"], axis=1, keepdims=True)
         )
