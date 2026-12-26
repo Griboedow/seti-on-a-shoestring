@@ -1,0 +1,7 @@
+# Are the two I features real local dips?
+
+01194 and 05354 passed the frozen later-I test. The next step is the already specified V color comparison. Before opening V we also specify ordinary diagnostics for these two. They are motivated by the I observations and leave thresholds unchanged.
+
+* At each predicted position compare the nightly median within one Gaussian width to both adjacent intervals 1.5–2.7 widths away. Use the same centers at both I epochs and in V. An apparent deficit after subtraction can arise from extrapolating the continuum over a poorly fit main eclipse.
+* Compare the Gaussian approximation with a direct-only model that allows a range of physical ingress profiles. Use a spherical overlap of luminous disks with linear limb darkening and constant projected velocity local to each eclipse. Allow independent impact parameters, durations, centers within 0.02 cycles, amplitudes and limb coefficients, plus the same seasonal baseline and two harmonics. Estimate shape on **early I only**. Transfer that shape to later I and V, refitting direct amplitudes and baselines. Recompute free delayed-depth estimates and the color comparison with the original lag and early ratios. Also try four harmonics with the original Gaussian shapes.
+* Check orientation ambiguity in the 0.5-cycle system, survey cadence, remarks, plausible geometry, and whether a symmetric dip on the other side of a conjunction is as good an explanation. No new detection criterion is assigned to these checks.
