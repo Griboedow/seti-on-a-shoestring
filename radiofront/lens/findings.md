@@ -35,6 +35,10 @@ For γ = 2 the earlier 64, 55 and 8 successes fell to **53, 30 and 0** respectiv
 
 The original injections normalized each lens at a receiver-specific frequency. For **one physical screen** referenced to 820 MHz and the same 240-day period at both telescopes, γ = 2 gave 111/256 passes at Green Bank and 1/256 at Arecibo for B1937+21. Only that one passed at both sites. Across six periods there were five joint passes out of 1,536 at γ = 2. A one-year cycle yielded none at either site across all strengths, consistent with removing an annual term. These [simulations](visibility.csv) are conditional on what was detected in the first place.
 
+## Additional literature check
+
+After scoring, the literature service recovered enough to check the direct precedents in [J2051−0827](https://doi.org/10.1093/mnras/stab1811) and [B1957+20](https://doi.org/10.1093/mnras/stac3456). Both studies recover **ordinary** refractive intensity variations from DM during eclipses. Our question was whether dimming instead recurs at the expected focus, with each receiver predicting the other. The much slower sampling here limits that comparison.
+
 ## Reproduce
 
 Run `python search.py && python verify.py && python figure.py` from this directory using the repository requirements. [Verification](verify.py) reconstructs all triple selections, both rank scores and all shuffled tails directly. It also checks sample rays with a bracketed root solver and numerical magnification derivatives.

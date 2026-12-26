@@ -19,6 +19,8 @@ The circular [model disks](geometry.csv) span radii of 0.53–2.29 million km. E
 
 We injected equal losses across both bands on the observed sampling. The joint decision passed 0, 20, 384 and 512 out of 512 [trials](recovery.csv) at 25%, 50%, 75% and 90% loss. At 75% all 128 misses were J0740+6620, with just four low-band opportunities. A 90% / 25% chromatic control passed 0/512. Trials vary channel noise with the same sky variability, controls and observed inferior-conjunction veto. If eclipses remove entire pulses before the initial timing tables are made, the test can miss them. These conditional recoveries give no population bound.
 
+After scoring we could check additional eclipse studies. A [close binary in NGC 6266](https://doi.org/10.1086/379190) shows irregular radio eclipses, while [J2051−0827](https://doi.org/10.1093/mnras/stab1811) can show large flux changes during an eclipse with little mean loss. The present test would be poorly suited to either behavior.
+
 ## Reproduce
 
 From this directory with the repository requirements, run `python search.py && python verify.py && python figure.py`. The independent check solves the transit edges numerically, checks the flux medians in [matched visits](matches.csv) and uses inclusion–exclusion to recount rank outcomes. [Perturbed results](sensitivity.csv) use the same cuts.
