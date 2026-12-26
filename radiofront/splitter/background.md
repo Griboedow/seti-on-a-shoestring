@@ -33,6 +33,12 @@ The [independent reduction](imaging.md) used the same dishes and observation. It
 
 The fixed fringe failed the [imaging test](imaging.csv) in both bands. The phase transfer from early to late intensity ranked 28/229 and 9/229 in UHF and S. The beamformed spectra gave 1/229 in both. Adding the measured beamformed wave in units of each channel's scatter gave 1/229 on both arrays even with ±60 s timing errors. Flux scales and interferometric responses differ. The discrepancy does not locate the signal.
 
+## Two limits on interpretation
+
+A [static leakage model](leakage.md) allows a different three-component gain from I into Q,U,V in each channel. We fit one set of time samples and tested the other. In UHF, a 10% cap saved only 13.0% and 17.9% of squared error relative to predicting zero in the two quarters. Using the other samples' measured polarization directly saved 89.8% and 93.9%. Noiseless 10% leakage was recovered exactly. [Individual S-channel predictions](leakage.csv) were poor even from polarization itself. This comparison disfavors small static leakage as the whole UHF effect. It does not test time-varying mixing or multiple receiver paths.
+
+If the motion came entirely from [Earth rotating a fixed baseline](geometry.md), the equivalent oscillatory lengths would be [35.4 m from V and 38.1 m from I](sidereal.csv). [Omitting frequency blocks](sidereal_blocks.csv) gave 35.0–36.1 m and 36.8–38.8 m respectively. The two ranges differ. A 27 m limit, twice a dish diameter, still retained 97.8% of the V score and 95.5% of the intensity transfer. With the same fitted coefficients, ordinary quadratic drift and the sidereal model differ by less than 0.020 rad even at 2.625 GHz over the recorded interval. These are conditional scales. There is no unique baseline or evidence for a particular terrestrial transmitter.
+
 ## Replay
 
 After [the main analysis](findings.md#reproduction), run these commands from this directory. The imaging files add about 107 MB of downloads to the checked cache.
@@ -45,6 +51,10 @@ python imaging.py
 python faraday.py
 python verify_faraday.py
 python plot_faraday.py
+python geometry.py
+python leakage.py
 ```
 
 [Independent regression with explicit time and channel indicators](verify_rank.py) and a Hermitian eigenproblem reproduced all 112 [primary blocks](rank_blocks.csv). The [RM control protocol](faraday_checks.md) separates the direct ASKAP measurement, alternate block sizes and shifted paths.
+
+A complete replay of this directory reproduced all 30 saved arrays, tables, parameter files and figures byte for byte in the repository environment.
