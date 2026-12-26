@@ -24,6 +24,8 @@ def read(url, start=None, end=None):
         try:
             with requests.get(url, headers=hdr, stream=True, timeout=100) as response:
                 response.raise_for_status()
+                if response.status_code == 202:
+                    raise RuntimeError(f"Archive staging {url}. Retry after the file becomes available.")
                 if hdr and response.status_code != 206:
                     raise ValueError(f"server did not allow range {start}..{end}")
                 if hdr:
