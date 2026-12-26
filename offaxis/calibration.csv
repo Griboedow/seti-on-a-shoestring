@@ -1,0 +1,9 @@
+module,output,url,size,sha256
+7,1,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr07.1_2011265_prf.fits,6079680,5a81aa2255274b35edf857d4f1470dee6986a4283d15c6f02107bf2b262ecd23
+17,1,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr17.1_2011265_prf.fits,6079680,fed3a64bd15d6a56a0448c9da47c6b169c1d638bcd58285616c19e84ea06572e
+19,1,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr19.1_2011265_prf.fits,6079680,1665ba90c429321578fd1165c0ed2ab85ecf22f07ebe090dc497f51c6341f940
+9,1,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr09.1_2011265_prf.fits,6079680,7ebeb0492c49a886650f7b96e1e2267a797a4f4f4054c640fdfbbf3b447ebcbd
+12,3,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr12.3_2011265_prf.fits,6079680,0c408d4fb61c1fc4d4532fa72dbccf66329a74d5885c6664e1c50c14b39d550f
+18,3,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr18.3_2011265_prf.fits,6079680,f880e09a98e8ee1b74ad0624a61f7fbbc73761dff46d1ca76041d550b4ca8112
+14,3,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr14.3_2011265_prf.fits,6079680,67c7f857214ed9d8feb99bd62889296d0681e3e5f1a8ff7cdff81412b9c03295
+8,3,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr08.3_2011265_prf.fits,6079680,12f22002251140b874a5cf8da8baaa68d0dc5ac49c71fc713fe9e1352c000725

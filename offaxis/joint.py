@@ -18,8 +18,9 @@ def targets():
     return forecasts[(forecasts.frame=='sky') & (forecasts.repeated==1)]
 
 
-def stack(t):
-    info = pd.concat([fields(False),fields(True)]).query('kepid == @t.kepid')
+def stack(t, info=None):
+    if info is None:
+        info = pd.concat([fields(False),fields(True)]).query('kepid == @t.kepid')
     frames = {}
     for entry in info.itertuples():
         row,p = read(entry)
