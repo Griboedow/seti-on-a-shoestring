@@ -1,0 +1,2 @@
+seconds,samples,pairs,rate,noise_rate,formal,noise_counts,strongest_q,strongest_cadence,strongest_time,strongest_fraction,pdc_fraction,peak_n,peak_time,peak_fraction
+95.04,1408,1404,138023.828125,74.07293992728,41.9573841095,7039.892210688,512,271757,1604.899510763,0.009127613268769,0.008526814580878,2,1604.900899686,0.001123673731608
