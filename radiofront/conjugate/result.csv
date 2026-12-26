@@ -1,0 +1,2 @@
+velocity_hits,flux_hits,joint_hits,velocity_mae,trend_mae,translation_mae,log_flux_mae,optical_mae,rank,p,close,velocity,flux,low_rank,passed,sum_at_start,sum_per_year,gain,early_missing,early_above_5rms,late_missing,late_above_5rms
+9,3,0,0.492028126,0.1776546068,0.7677896918,1.508228528,1.06560245,384,0.75,False,False,False,False,False,8.544644462,0.04333833658,1.405070772,4,4,5,5
