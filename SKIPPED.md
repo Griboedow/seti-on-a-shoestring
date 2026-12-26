@@ -4,6 +4,10 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [AS-049 KIC 8633785](https://doi.org/10.5281/zenodo.25618859) and [the J1812 correction](https://github.com/macrogrants/skydex/blob/f205d7195f75d4dc7d2f4ef040277e73ab3c698f/findings/followups/j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip.md) | Earlier reports identified long dimmings. We [bound every gray mask and test two late infrared forecasts](transitfront/veil/plan.md). |
+| [Excess oxygen at GD 61](https://doi.org/10.1126/science.1239447) | The oxygen excess has been measured. We [bound arbitrary recent delivery profiles](debrisoxygen/plan.md). |
+| [Refractory enrichment at PG 1225−079](https://arxiv.org/pdf/1302.4799#page=19) | High Ca and Ti are known. We [bound contrasts across mixtures and settling times](debrisoxygen/material.md). |
+| [High-cadence TESS flare profiles](https://doi.org/10.3847/1538-4357/ac426e) | The 20 s morphology is studied. We [compare missing fluence in simultaneous coadds](flarecore/plan.md) inside those peaks. |
 | [Joint Cepheid radius fits](https://ui.adsabs.harvard.edu/abs/2015A%26A...584A..80M/abstract) | Earlier work combined photometry, velocities and interferometry. We [transfer a fixed clipping level from angular size to infrared light](transitfront/limbcap/plan.md). |
 | [Rings in stellar velocities](https://ui.adsabs.harvard.edu/abs/2017MNRAS.472.2713D/abstract) | Rings already have a predicted Rossiter–McLaughlin signature. We [transfer two detached shadow positions into photometry](transitfront/outriders/plan.md). |
 | [Optical night hemispheres](https://doi.org/10.1088/0004-637X/804/2/150) | Optical phase curves have been measured. We [bound every thermal mixture and test a stellar impostor](nightside/plan.md). |
