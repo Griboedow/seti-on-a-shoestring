@@ -4,6 +4,9 @@ import pandas as pd
 
 from archive import ROOT
 from centroid import assess, estimates, scores
+from continuous import verify
+from envelope import loss
+from forecast import BANDS
 from reduce import summarize
 import raw
 
@@ -72,8 +75,20 @@ def check_tables():
             assert mins[(s.ng-1)//2]-1e-8 <= s.forecast <= mins[s.ng//2]+1e-8
 
 
+def check_continuous():
+    # Bound discretization error at every matched visit and every stress input.
+    g = pd.read_csv(ROOT/'depths.csv').g.unique()
+    rp = pd.read_csv(ROOT/'bp.csv').rp.to_numpy()
+    rows = [verify('KIC', a, b, loss(np.r_[g, g-.02]), laws, True) for a, b, laws in BANDS[:2]]
+    rows.append(verify('KIC', 'I', 'B', loss(np.r_[rp, rp+.02]), ('quad',), False))
+    for row in rows:
+        print(row['band_a'], row['band_b'], row['samples'], row['mag_gap_4096'])
+        assert row['mag_gap_4096'] < 1.e-6
+
+
 if __name__ == '__main__':
     check_positions()
     check_magnitudes()
     check_tables()
+    check_continuous()
     print('Direct archive checks passed.')
