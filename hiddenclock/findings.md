@@ -50,7 +50,9 @@ With a two-year wave the fraction dropped from **83.1% to 7.4%**, meeting both p
 
 ![Two clocks fit all early simulated flashes but miss every later one.](ambiguity.png)
 
-For illustration take one of the widest early intervals that narrows to under half a tolerance unit, using at least 40 early hits. On the timestamps of KIC 5972334, draw 3020, two periods **21.68 seconds apart** fit all 45 early flashes and neither fit any of the 33 later ones at the assigned cycle numbers. These are simulated pulses. The scheduling lesson is to preserve independent time spans even at the expense of denser sampling during the first span.
+For illustration take one of the widest early intervals that narrows to under half a tolerance unit, using at least 40 early hits. On the timestamps of KIC 5972334, draw 3020, two periods **21.68 seconds apart** fit all 45 early flashes and neither fit any of the 33 later ones at the assigned cycle numbers. These are simulated pulses. The later span broke this ambiguity. We did not compare schedules at fixed exposure count.
+
+Direct [inversion of the delay](exact.md) on 512 phases gave 1,272 early and 115 combined cases for the two-year wave and no empty grids. Cycle numbers are relative, up to a common shift. We modeled a cadence as a continuous rectangular window. In the actual Kepler files a long cadence combines 270 integrations separated by readout gaps, with a live fraction near 92%. These bounds describe the simulated timing geometry. They do not measure actual sensitivity to flashes that fall between reads.
 
 ## Reproduction
 

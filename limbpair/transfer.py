@@ -62,7 +62,8 @@ def insert(visits, errors):
 def main():
     variants = [("primary", {}), ("2min", dict(block=2)), ("5min", dict(block=5)),
                 ("plus", dict(shift=10)), ("minus", dict(shift=-10)),
-                ("cubic", dict(degree=3)), ("resolution", dict(order=96, samples=23))]
+                ("cubic", dict(degree=3)), ("resolution", dict(order=96, samples=23)),
+                ("july_flare", dict(mask="104")), ("all_masked", dict(mask="all"))]
     selected = pd.read_csv(HERE/"forecast.csv").iloc[0]
     k = SEP.index(selected.spacing)
     tests, measurements = [], []

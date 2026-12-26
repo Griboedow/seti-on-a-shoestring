@@ -80,8 +80,11 @@ def projection(design, sigma, v):
     return v-design@coeff
 
 
-def analyze(z, visit, shift=0., degree=2, block=3, order=48, samples=9):
+def analyze(z, visit, shift=0., degree=2, block=3, order=48, samples=9, mask=None):
     time, y, error, dt, p = load(z, visit)
+    if mask == "all" or mask == visit:
+        keep = (time < -24.) | (time > -6.)
+        time, y, error = time[keep], y[keep], error[keep]
     t = time-shift/60
     loss = lambda times: model(times, dt, p, order, samples)
     m = loss(t)
