@@ -31,6 +31,8 @@ The [camera prediction](axis_plan.md) passed in all three remaining visits. The 
 
 ![Camera axis and predicted tolerance for the three additional TESS sectors](camera.png)
 
+Taking the end of the line with increasing detector row predicts the **signed** flare displacement on [three other stars](../transfer/findings.md) within 13° in 12 of 12 qualifying visits. This makes an instrumental contribution particularly important to check.
+
 The [phase preference](later_scores.csv) stayed weak (p = 0.116, block shift p = 0.139). The sign was negative in sector 73. The [injection](later_cuts.csv) recovered 40,688 of 40,822 starts at 2%, and the strong preference model passed in 75,360 of 100,000 trials. The [separate phase window](positions_plan.md) at −0.378 ± 0.05 cycles also failed. Two [events](later_events.csv) inside had minimum rises of 1.94% and 3.49%, below the 5% requirement. The three above 5% rose at +0.284, −0.014 and +0.271 cycles. The latter two had background warnings.
 
 Could the same neighboring star be flaring in two different apertures? We [inverted](blend_plan.md) the second cosine and pooled outburst positions through each actual mask for 525 achromatic elliptical Gaussian responses. To reproduce the observations a second source must lie **west** of the double wave in sector 19 and **east** in sector 20. Even allowing ±0.03 pixel along each coordinate, the [full grid](blend.csv) gives an eastward separation at most −1.76″ and at least +3.24″ respectively. Increasing quadrature order changed unperturbed bounds by less than 0.001″. Changing the mask alone did not rescue a fixed neighbor in this model. Asymmetric, color-dependent responses or multiple variables remain possible.
