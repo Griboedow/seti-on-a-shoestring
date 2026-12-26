@@ -1,0 +1,13 @@
+case,N,larger,adjusted
+all,70,38,34
+first,35,19,16
+second,35,19,18
+obs_higher,39,17,17
+obs_lower,31,21,17
+obs_equal,0,0,0
+I_higher,39,21,19
+I_lower,30,17,15
+I_equal,1,0,0
+error_higher,24,17,12
+error_lower,15,5,6
+error_equal,31,16,16
