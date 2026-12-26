@@ -1,8 +1,10 @@
 # Is one side of TRAPPIST-1 e persistently darker?
 
-**No consistent lead or trail in four JWST transits.** The June visits preferred opposite signs at all four trial spacings. The formal [forecast](forecast.csv) picked extra absorption **behind** the planet by six planet radii, about 11–12 minutes. It failed the initial agreement rule. July and October both gave the chosen sign, with a combined score of just **0.74** against the required 3.
+**No consistent lead or trail in four JWST transits.** Visits 001 and 002 preferred opposite signs at all four trial spacings. The formal [forecast](forecast.csv) picked extra absorption **behind** the planet by six planet radii, about 11–12 minutes. It failed the initial agreement rule. Visits 003 and 104 both gave the chosen sign, with a combined score of just **0.74** against the required 3.
 
 ![Four transit fits at different offsets, with simulation sensitivity for four opacity levels](visits.png)
+
+The split follows the preselected IDs. The paper's dates do not run in numerical order. We [corrected the original date labels](plan.md#visit-labels-corrected-during-independent-review) during review. This is a transfer between visits, not a chronological forecast.
 
 ## What part of the transit survives a conventional fit?
 
@@ -12,12 +14,12 @@ At the selected distance only 24–27% of the weighted squared signal was indepe
 
 | Transit in 2023 | Leading minus trailing opacity at six radii |
 |---|---:|
-| June 22 | +0.003% ± 1.130% |
-| June 28 | −1.412% ± 1.091% |
-| July 23 | −1.000% ± 1.127% |
-| October 28 | −0.115% ± 1.419% |
+| 001 · June 28 | +0.003% ± 1.130% |
+| 002 · October 28 | −1.412% ± 1.091% |
+| 003 · June 22 | −1.000% ± 1.127% |
+| 104 · July 23 | −0.115% ± 1.419% |
 
-The [two later visits](late.csv) gave −0.657% ± 0.883%. Two- and five-minute noise blocks, a ten-second clock adjustment in either direction and a higher resolution integration all left the late score below one. A cubic baseline reversed its sign. [June estimates](early.csv) · [Predictions](transfer.csv) · [Controls](controls.csv)
+The [two validation visits](late.csv) gave −0.657% ± 0.883%. Two- and five-minute noise blocks, a ten-second clock adjustment in either direction and a higher resolution integration all left the late score below one. A cubic baseline reversed its sign. [Selection estimates](early.csv) · [Predictions](transfer.csv) · [Controls](controls.csv)
 
 ## Would it have worked?
 

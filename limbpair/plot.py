@@ -14,7 +14,7 @@ a.axhline(0., c="#8a94a5", lw=1)
 for i, v in enumerate(VISITS):
     table = data[(data.method == "primary") & (data.visit == v)]
     a.errorbar(table.spacing+.065*(i-1.5), 100*table.estimated, yerr=100*table.sigma,
-               color=colors[i], capsize=3, fmt="o", label=["22 June","28 June","23 July","28 Oct"][i])
+               color=colors[i], capsize=3, fmt="o", label=["28 June","28 Oct","22 June","23 July"][i])
 a.set_xticks(SEP)
 a.set_xlabel("Offset (planet radii)")
 a.set_ylabel("Leading minus trailing opacity (%)")
