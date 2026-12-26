@@ -170,9 +170,53 @@ def quadrature():
     np.testing.assert_allclose(w.radius_equiv**2*w.T_eff**4,.29**2*3220**4,rtol=1e-6)
 
 
+def surfaces():
+    obs=read("quadrature","quadratures").query("case=='main' and channel=='along'").set_index("sector")
+    shifts=read("quadrature","astrometry").query("channel=='along'").set_index("sector")
+    grid=read("quadrature","basis")
+    table=read("quadrature","coverage")
+    maps=read("quadrature","maps")
+    keys=["atmosphere","populations","flare","reference_shift_nm"]
+    for tags,parts in maps.groupby(keys):
+        atm,count,flare,delta=tags
+        fit=table.set_index(keys).loc[tags]
+        basis=grid[grid.atmosphere==atm]
+        star=basis.iloc[0]
+        ref=star.moment+delta
+        width=ref-star[f"hot{flare}"]
+        assert fit.outer<=fit.inner and 0<fit.inner<1
+        for sec,g in parts.groupby("sector"):
+            assert len(g)==count and set(parts.sector)==set(obs.index)
+            co=g.cover.values
+            vectors=g[["cosine","sine"]].values
+            assert np.all(np.linalg.norm(vectors,axis=1)<co+1e-7)
+            assert np.linalg.norm(vectors.sum(axis=0))+co.sum()<=1+1e-7
+            np.testing.assert_allclose(co.sum(),fit.inner,atol=1e-8)
+            cool=basis.set_index("temperature").loc[g.temperature.values]
+            mix=np.r_[1-co.sum(),co]
+            temp=np.r_[star.temperature,g.temperature.values].astype(float)
+            teff=(mix@temp**4)**.25
+            np.testing.assert_allclose(teff,fit.T_eff,rtol=1e-8)
+            r=obs.loc[sec]
+            ast=shifts.loc[sec]
+            a=r.B/.003106
+            mean=1-co.sum()+co@cool.flux.values
+            area=a*.97/mean
+            moments=["dip_flux","dip_moment"]
+            dip=cool[moments].values-star[moments].values.astype(float)
+            raw=area*dip.T@vectors
+            effects=["velocity","velocity_moment"]
+            beta=basis.set_index("temperature").loc[temp,effects].values
+            wd=basis.iloc[-1][effects].values.astype(float)
+            raw[:,1]+=(125.877/299792.458)*(area*(mix@beta)-a*.03*(.27/.804)*wd)
+            nominal=[r.C*ast.p_relative,(r.S-r.B)*ast.p_relative+r.B*ast.q_relative]
+            np.testing.assert_allclose(raw[0],[r.C,r.S],atol=1e-7)
+            np.testing.assert_allclose((ref*raw[0]-raw[1])/width,nominal,atol=1e-7)
+
+
 if __name__=="__main__":
     for folder in ("radio","pixels"):
         subprocess.run([sys.executable,"verify.py"],cwd=ROOT/folder,check=True)
-    for check in (spiders,cold,planck,steady,flares,transfer,quadrature):
+    for check in (spiders,cold,planck,steady,flares,transfer,quadrature,surfaces):
         check()
         print(check.__name__,"passed")

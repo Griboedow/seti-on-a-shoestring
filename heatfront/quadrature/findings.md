@@ -43,6 +43,8 @@ A second component of sine amplitude B at effective position q gives H = CB(q �
 
 For blackbodies a velocity boost is a temperature change. Its derivative at 3,220 K favors shorter wavelengths than the deficit from a cooler patch. This ordering holds through any common nonnegative passband. The ratio of temperature derivatives at a shorter and longer wavelength increases with temperature, since x coth x increases for x > 0. The deficit integrates those derivatives up to 3,220 K. A monotone position response favoring short wavelengths in the flare direction then implies q − p ≥ 0. [Flat-band examples](planck.csv) from 600 to 1,000 nm give +5% to +16% of the flare displacement if the second cosine has the photospheric color. **Real molecular spectra and detector dispersion can violate these assumptions.**
 
+A [check using the Gaia spectrum](atmospheres.md) gives the same positive sign if fractional contrast preserves the red dwarf’s molecular absorption pattern. Mixing an absolute Planck deficit and an observed Doppler spectrum can reverse it.
+
 ## An ordinary counterexample
 
 A [two-temperature construction](mixture_plan.md) can cancel part of the brightness modulation while retaining a different color. Take two cool patch populations on a rotating 3,220 K sphere. Their 2,600 and 3,000 K local fractional coverages are aⱼ + uⱼ·n, with n the local normal and uⱼ an equatorial vector. Lambertian disk averaging multiplies each longitudinal sinusoid by (2/3) sin i, with inclination i = 31.32°. Solve the two flux and two moment equations for the four vector components. The scale comes from the same visit's measured displacement between the double wave and flare light. We assume a linear relation to mean photon wavelength and 8,000 or 12,000 K flares.
@@ -51,11 +53,13 @@ A [two-temperature construction](mixture_plan.md) can cancel part of the brightn
 * The implied effective temperatures are 3,121 and 3,093 K. At fixed bolometric luminosity relative to 0.29 solar radii at 3,220 K these require 0.309 and 0.314 solar radii. Compare [published estimates](https://arxiv.org/pdf/2607.11320#page=5) and the [rotation-based radius](../../tides/findings.md) of 0.329 ± 0.015 solar radii.
 * This fits the camera-aligned first harmonic only. It fixes a reference color for the double wave and neglects limb darkening, surface evolution during visits, higher-order velocity products and nonlinear color response. The coverage is illustrative. The data cannot determine patch temperatures, demonstrate a Doppler origin or locate a companion this way.
 
+The [minimum coverage calculation](coverage.md) brackets the optimum over these dipoles. A third temperature improves the two illustrative budgets by less than 0.2 percentage points.
+
 ## Reproduce
 
 After [extracting the TESS data](../flares/findings.md#how-to-check), run the following in the [project environment](../../requirements.txt).
 
-The field checks reuse versioned light curves in the local shutter study cache or retrieve them from the public TESS archive.
+The field checks reuse versioned light curves in the local shutter study cache or retrieve them from the public TESS archive. The alternate passband calculation fetches Gaia and SVO measurements and checks the numerical arrays against fixed digests.
 
 ~~~sh
 python measure.py
@@ -66,5 +70,7 @@ python control_star.py
 python blend.py
 python mixture.py
 python common.py
+python coverage.py
+python alternate.py
 python figure.py
 ~~~
