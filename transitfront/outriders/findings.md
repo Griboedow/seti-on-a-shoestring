@@ -36,6 +36,8 @@ The upper endpoints use order statistics with at least 97.5% one-sided coverage 
 
 At the forecast scale recovery was only 103/4,096 and only 68 of those chose the correct spacing. **A single-sided shadow can fool the original rule.** A fully opaque trailing disk alone passed 1,008/4,096 times. Retrospectively requiring the two partial photometric slopes to agree within a factor two removed all the single-sided passes in these simulations. This measures a narrow failure mode under the chosen noise model. Dust, stellar activity, asymmetric disks and pipeline artifacts remain possible contaminants.
 
+After archive access returned we checked the [CaRM paper](https://doi.org/10.1051/0004-6361/202142353), [binary planet and exomoon velocity signals](https://doi.org/10.1088/0004-637X/758/2/111) and [transiting starshades](https://doi.org/10.1093/mnras/stx1078). Our comparison transfers detached exterior signatures from velocity to two photometric campaigns.
+
 ## Reproduce
 
 From `transitfront/` use the repository environment. The scripts verify Git blob IDs and SHA-256 for [the primary files](files.csv) and [the control files](extra_files.csv).

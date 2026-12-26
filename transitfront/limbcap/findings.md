@@ -28,6 +28,8 @@ Lower loss is better. FLUOR losses at 55% and 70% were 113.94 and 71.16. We fixe
 
 The three probes come from different campaigns for one star, with a shared published clock and prior joint modeling. The draws condition on fitted ramps, temperature and residual sizes. Atmospheric shocks, phase-dependent projection, orbital motion, calibration errors and temperature lags can violate those assumptions. These checks address a centered stable screen in this narrow model. They give no population bound.
 
+A later OpenAlex and Crossref check recovered the [SPIPS paper](https://doi.org/10.1051/0004-6361/201525954) and [resolved structure around δ Cephei](https://doi.org/10.1051/0004-6361/201528005). Phase-dependent atmosphere and circumstellar emission are relevant to the baseline control. The original prediction remains unchanged.
+
 ## Reproduce
 
 From `transitfront/` with the repository requirements, run the following. The downloader checks the pinned SHA-256 and parses the public data as literals.

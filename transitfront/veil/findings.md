@@ -43,6 +43,8 @@ After the first test we found a [December 24 correction](https://github.com/macr
 * [Excluding 2011 and replacing the 2018 anchor](audit.csv) with the corrected ZTF stack moved the PS1 g and r baselines by 0.0015 and 0.005 mag. The 26/28 count persisted. The two-error check with 0.02 mag extra admitted 86 profiles after both changes.
 * The two infrared bands see almost identical stellar profiles. A common mask can change the fraction of light blocked between these bands by at most 0.0116 across 180 model pairs. We used the [W1 recovery relative to five bright and three dim visits](update.md) to [predict late W2](w2_forecast.csv) in `050b7b4` before checking those points. [Both predictions](w2.csv) agreed within one propagated noise scale, but that scale was about 38% of the entire W2 contrast. Adding half a recovery amplitude in either direction was detected in only 29–30% of [16,384 simulated pairs](w2_noise.csv) per case. This agreement has little diagnostic power.
 
+A later OpenAlex check recovered the [coefficient paper](https://doi.org/10.1051/0004-6361/201116451) and the related [Gaia17bpp eclipse](https://doi.org/10.3847/1538-4357/aceda7). Searches by the two exact target names returned no records. We subsequently found a [correction to J1812](update.md) in the source repository and tested its effect.
+
 ## Reproduce
 
 From `transitfront/`, using the project requirements and the committed figure readings, run the following. The downloader checks the [pinned files](files.csv) by SHA-256 and Git blob ID.
