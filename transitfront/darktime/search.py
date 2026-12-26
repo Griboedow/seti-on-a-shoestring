@@ -25,8 +25,10 @@ def correction(mjd, ra, dec):
 def read(row, path, soft):
     with fits.open(SCR / path, memmap=False) as ff:
         h, d = ff[1].header, ff[1].data
-        if not soft:
-            assert abs(h['RA_OBJ']-row.ra) <= .001 and abs(h['DEC_OBJ']-row.dec) <= .001
+        assert abs(h['RA_OBJ']-row.ra) <= .001 and abs(h['DEC_OBJ']-row.dec) <= .001
+        if soft:
+            assert np.all(d['BAND'] == 'SUM') and np.all(d['BARYCENTER'] == 'F')
+            assert np.max(abs(.5*(d['T_START_OBS']+d['T_STOP_OBS'])-d['TIME'])) < 1e-8
         t = d['TIME'].astype(float)
         dt = d['TIMEDEL'].astype(float)
         y, e = d['RATE'].astype(float), d['ERROR'].astype(float)

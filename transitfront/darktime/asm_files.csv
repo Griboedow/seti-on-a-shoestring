@@ -1,0 +1,12 @@
+name,local,url,sha256
+SMC X-1,xa_smcx1_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_smcx1_d1.lc,601d5797f04cbe52ea294e5bab79db2a3992c2050fc27f17780424b03b4d0ce3
+LMC X-4,xa_lmcx4_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_lmcx4_d1.lc,948bed887457724e0c53c624639bb4828da844d033b7bc9e6f5fca16647f7d3a
+Vela X-1,xa_velax1_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_velax1_d1.lc,7e348498c0189f0c5d1d0e6a27129103741e763098cb42401208a132feabebb5
+Cen X-3,xa_cenx3_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_cenx3_d1.lc,0e9cb403c69df5f62c9f8af0dd7ae83e7f1f3f272f118185eee130e30fa900d3
+4U 1538-522,xa_x1538-522_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1538-522_d1.lc,22e217ef84186d6be11da81c7489e50f7cca25f75c70f1b364daae83873ee3f2
+Her X-1,xa_herx1_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_herx1_d1.lc,73f01a2cb35a2c3299ad165b57148fbcf4c232d987f4532a790e493e119f31bc
+OAO 1657-415,xa_x1657-415_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1657-415_d1.lc,39869f81d11e71f2deaf6c22dd171f2ac027ab933368e5c86673289de2b66781
+4U 1700-377,xa_x1700-377_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_x1700-377_d1.lc,62570ae51393d46c827bfc62516c393bb2b9a1dea0029b43bc4eac433b6e5d1a
+IGR J17252-3616,xa_exo1722-363_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_exo1722-363_d1.lc,1340d074e645eef9ee1b4bc7b66e344a19ad474d33f5031540ad5a79c114ea2e
+IGR J18027-2016,xa_igrj18027-2017_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_igrj18027-2017_d1.lc,515d4ae79505dbfa1225f1efb9329daabb09a6b71769cb55d2b1e4c7ea880a1e
+XTE J1855-026,xa_xtej1855-026_d1.lc,https://heasarc.gsfc.nasa.gov/FTP/xte/data/archive/ASMProducts/definitive_1dwell/lightcurves/xa_xtej1855-026_d1.lc,605596c3ddbff09657a4e914351d1244963280038f7d8b4ae5e9de4cc42b1165
