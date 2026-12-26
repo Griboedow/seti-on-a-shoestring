@@ -1,0 +1,7 @@
+case,window,eligible,original,exact128,exact512,bounded512,empty_original,empty128,empty512
+one_year,both,1526,45,45,46,46,2,2,0
+one_year,early,1526,753,754,755,753,0,0,0
+steady,both,1525,20,20,20,20,0,0,0
+steady,early,1525,404,404,404,402,0,0,0
+two_years,both,1523,113,113,115,115,2,2,0
+two_years,early,1523,1266,1267,1272,1268,0,0,0
