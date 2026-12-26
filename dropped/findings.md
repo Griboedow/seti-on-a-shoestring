@@ -33,10 +33,14 @@ All four have positive raw-count differences even after a local offset correctio
 
 Particles often affect several adjacent pixels. All of these discrepancies weaken a stellar interpretation. We kept the three [phase predictions](checkpoint_forecast.csv) unchanged for independent later observations. Kepler-636 uses the stronger minimum of the two projections, which selects Q4. A [separate off-axis survey](../offaxis/plan.md) excluded these four exposures and their neighborhoods.
 
+## Later test of the first three forecasts
+
+All 24 quarter files for Q10–17 [arrived](priority_files.csv). Thirteen allowed clean transit images. Eight lacked adequate transits and three failed the aperture cut. On channels other than the original one, **zero images passed** among 4,016 eligible exposures at Kepler-636, 18,480 at Kepler-74 and 16,263 at Kepler-702. None could repeat at the frozen phase on two orbits. We retained the full ten-field penalty from the [continuation](../offaxis/continuation.md). These observations overlap the larger analysis and must be counted only once. [Validation](priority_validation.csv)
+
 ## Could the screen see its own signal?
 
 In the [measured-background trials](checkpoint_injections.csv.gz), removing only the brightest pixel gave 10,223 recoveries in 11,945 opportunities at 0.5% added light, 11,692 at 2% and 11,700 at 10%. The corresponding transit compensation test recovered 289/659. These are individual exposures before the recurrence test. The trials assume ideal removal of the core and retention of the rest, with the cataloged quality bit forced on. Single-pixel deposits and fully corrected flashes both gave zero passes. Complete removal leaves no independent bright pixels. A real four-pixel particle is more challenging than this single-pixel control.
 
 ## Reproduce
 
-Run `python checkpoint.py --restore` in the project environment to fetch the admitted stamps and check their hashes. With cached data use `python checkpoint.py` and `python verify.py`. The [early events](checkpoint_events.csv) and [raw checks](checkpoint_checks.csv) can be examined without downloading images. The larger study uses `python acquire.py`, `python scan.py`, `python decisions.py`, `python diagnostics.py` and the same sequence with `--late` after the forecasts are frozen.
+Run `python checkpoint.py --restore` in the project environment to fetch the admitted stamps and check their hashes. With cached data use `python checkpoint.py` and `python verify.py`. The [early events](checkpoint_events.csv) and [raw checks](checkpoint_checks.csv) can be examined without downloading images. Run `python revisit.py --restore` for the first three follow-ups. The larger study uses `python acquire.py`, `python scan.py`, `python decisions.py`, `python diagnostics.py` and the same sequence with `--late` after the forecasts are frozen.
