@@ -1,0 +1,5 @@
+# A further four rolls
+
+Q10–17 have not been opened. Prioritize KIC 6849046, where the stellar aperture has almost no power to test the off-axis flux, then KIC 5780885, where the held-out light is missing. If the archive recovers, test the [original](forecast.csv) sky position and flux of the positive source unchanged, on each available roll, using [the same cuts](plan.md). Require a match on **all four** rolls with four different channels. Report exposure counts and probability of recovery by inserting one artificial round flash on a random usable cadence in each roll. A missing roll is incomplete coverage. Missing data cannot reject a signal.
+
+For the three early [on-target nominees](../dropped/checkpoint_forecast.csv) use the [frozen phase prediction](../dropped/plan.md) independently, retaining the full ten-target multiplicity penalty if only this subset is accessible. In all cases favor the actual detector image over a numerical score. The two programs share files but their selected fields are disjoint.
