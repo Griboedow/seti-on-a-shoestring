@@ -4,6 +4,15 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Technetium in stellar spectra](https://arxiv.org/abs/2612.32630) | A survey already covered 222 stars. We [compare metal ratios between binary components](twinspectra/plan.md). |
+| [NANOGrav time patterns](https://doi.org/10.5281/zenodo.25159355) | Periods, chirps and pulse trains have been tested. We [predict a change across frequency](radiofront/bands/plan.md). |
+| [Kepler Trojan search](https://doi.org/10.1088/0004-637X/774/2/156) | Extra periodic dips near the triangular points have been sought. We [test a trade in depth](transitfront/lagrange/findings.md) between the two positions. |
+| [Eclipse depth variations](https://doi.org/10.3847/1538-3881/ae0f15) | Depth changes are already monitored. We [predict flux during eclipse and in a second band](transitfront/shutter/findings.md). |
+| [Microlensing as a SETI target](https://doi.org/10.3847/0004-637X/828/1/19) | Amplification alone is an existing proposal. We [predict pulses at equal steps of image angle](transitfront/gain/plan.md). |
+| [G 249-36 at 3 GHz](https://arxiv.org/abs/2611.31943) | The radio association, variability and co-motion of LHS 1817 are known. We [test its orbital phase and low-frequency spectrum](heatfront/radio/findings.md). |
+| [Orbital gamma-ray modulation in spiders](https://arxiv.org/abs/2510.11699v2) | The modulation is known. We [test the intercepted wind power and spin delays](heatfront/spiders/plan.md). |
+| [Subminute TESS flashes](https://seticommons.org/problems/cg-tess-20s-subminute-flashes) | A positive pulse search is listed. We [compare the loss of negative pulses in two sums](shutterloss/plan.md). |
+| [Planet–flare phases](https://doi.org/10.1093/mnras/stad3398) | Orbital clustering has been studied. We [compare removed charge to a transit image](dropped/plan.md). |
 | [Chaotic pulse timing](https://arxiv.org/abs/nlin/0211019) and our [logarithmic wait test](chaos/burst_timing/protocol.md) | Binary phase sectors give the [same two allowed innovations](chaos/sector_reference/limits.md). Skip another wait search and measure angular reference recovery instead. |
 | [HARPS laser survey](https://arxiv.org/abs/2508.08628) | A narrow-line scan already covers 2,821 stars. |
 | [Project Hephaistos II](https://arxiv.org/abs/2405.02927) | The Gaia, 2MASS and WISE excess search already covers five million sources. |

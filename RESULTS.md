@@ -8,6 +8,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do stellar radio detections recur three times per rotation?](radiofront/thirds/findings.md) | Matched optical clocks gave opposite results in two sky regions covering 148 stars. Fully detectable sweeps on a fifth of the stars passed 0/64 trials. |
+| [Can frequency averaging hide a changing radio delay?](radiofront/bands/findings.md) | No transfer in 49 records of 47 pulsars. At B1937+21 the mean agreement was +0.221 at Arecibo and −0.017 at Green Bank. |
+| [Does the opposite pole fill gaps in a long radio pulse?](radiofront/poles/findings.md) | The +40 s offset selected on ASKAP J1839−0756 failed at ASKAP and ATCA on later dates. Simulated 30% shutters passed 62/64 trials. |
+| [Do pulsars dim behind a screen around their companions?](radiofront/shadow/findings.md) | No recurring deep shadow in 61 conjunctions of four binaries. Only seven had both bands in one orbit. Equal 75% losses passed 384/512 trials. |
 | [Can pulse shape alternate at fixed brightness?](pulsechecks/findings.md#j09530755) | Both Parkes streams showed an even–odd shape contrast at J0953+0755. Both exceeded the allowed change in total brightness. [FAST check](pulsechecks/findings.md#simultaneous-brightness-check) |
 | [Do eight pulsar rotations form a mirror word?](pulsechecks/findings.md#mirror-words) | None of 1,049 MeerKAT pulsars passed. At twice the measured scatter, 47/48 simulated patterns passed at the correct offset. |
 | [Do paired polarization steps share a 32 µs clock?](pulsechecks/findings.md#vela) | Only 44/82 Vela rotations favored the predicted timing. All 24 simulated 5° trials passed. |
@@ -53,6 +57,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can metal sorting predict a second abundance ratio?](twinspectra/findings.md) | None of 24 wide binaries passed. WB05 gave −0.058 dex in Fe/Si and +0.030 in Ni/Cr. Only 2/48 simulated changes of 0.06 dex passed. |
 | [Could a reflection predict its own Doppler shift?](glint/findings.md) | At π Mensae c a 3.78-hour window gave 10.61 ppm in early TESS data and 0.88 ppm later. Only three of eight spectra had a positive response. Both tests had low sensitivity at 10.61 ppm. |
 | [Did five optical lines move with π Men c?](doppler/men.md) | All five gave positive scores again, but shuffled orbits worked just as well. A pattern fixed at the observatory predicted the later spectra. |
 | [Would an eccentric orbit reveal an emission line on K2-18 b?](doppler/k218.md) | Three fixed velocity curves selected fifteen optical peaks. None repeated in 51 later nights. Weak injected lines were usually missed. |
@@ -72,6 +77,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can Trojan shadows trade area?](transitfront/lagrange/findings.md) | Five pairs of shadows at ±60° led in 274 K2 ephemerides. None repeated. We recovered 91/274 simulated pairs at 0.5% combined depth. |
+| [Does an eclipse remove long-term fading?](transitfront/shutter/findings.md) | None of six OGLE predictions passed. OGLE-SMC-ECL-07482 lost about 7% of the light both in and out of primary eclipse. |
+| [Does a microlensing angle predict later flashes?](transitfront/gain/findings.md) | Of 130 KMTNet events, six Chilean forecasts reached the second test. None passed in Australia and South Africa. A 1% clock error cut recovery of simulated 10% pulses from 21 to zero. |
+| [Does only the primary eclipse keep time at Earth?](transitfront/earthtime/findings.md) | Of 2,253 usable OGLE binaries, eight were selected and four had later fits. None passed. Separate V data favored heliocentric timing in all four. |
 | [Do paired reflections recur on either side of transit?](orbitchecks/findings.md#mirror-phases) | At π Men c the mean amplitudes at ±106° had opposite signs in later TESS sectors. We recovered 99/135 simulated 30 ppm pairs and 0/135 at 10 ppm. |
 | [Do two planets each repeat an alternating depth pattern?](orbitchecks/findings.md#two-alternating-planets) | Kepler-113 led seven pairs. The even transit excess reversed on b and the odd excess weakened on c. |
 | [Can two harmonics predict an eight-transit timing pattern?](orbitchecks/findings.md#eight-transit-times) | Kepler-686 b led among 29 planets. Both estimates changed sign in 24 later blocks. Recovery depended on the starting phase. |
@@ -230,6 +239,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can a companion return pulsed GeV power?](heatfront/spiders/findings.md) | Six of seven contrasts exceed the nominal intercepted wind power, none in a favorable case. A prompt point relay would retain at most 1.32% of spin amplitude at the nominal orbits. |
 | [Do two infrared bands keep varying in opposite directions?](irchecks/findings.md#opposite-changes) | None of 53 outliers passed. One of 759 field sources did, but the result depended on calibration. |
 | [Does a two-year infrared color loop repeat?](irchecks/findings.md#two-year-loops-and-fading) | No early match in 53 outliers. Simulated 4% waves passed both screens in 169 of 759 comparisons. |
 | [Does fading continue at the same rate in both bands?](irchecks/findings.md#two-year-loops-and-fading) | Only C16 qualified among 53 outliers. Its predicted 1.87% annual decline failed in 11 later visits. |
@@ -256,6 +266,11 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Does the 2010 infrared clock predict later radio peaks?](heatfront/radio/findings.md) | Four VLASS peaks from 9.74 to 1.25 mJy allow an orbital wave, a decline over time or a flare above a steady source. |
+| [Does the radio spectrum extend to 145 MHz?](heatfront/radio/findings.md#does-the-spectrum-continue-down-to-145-mhz) | All three LOFAR pointings disfavor a steady 0.50 mJy contribution at 3 GHz with slope −0.7. A weaker flat component remains viable. |
+| [Did circular polarization repeat at low frequency?](heatfront/radio/findings.md#was-there-a-polarized-burst-or-optical-flare) | Neither 2023 visit met the threshold. TESS saw no large, fast optical flare in the January window. June lacked coverage. |
+| [Could two radio visits separate a wave from a decline?](radioclock/findings.md) | In 12 example pairs for 2027 the stable wave requires a rise of at least 6.25 mJy within half an orbit, or 4.48 mJy with wider errors. This awaits observations. |
+| [Would the changing flux fit on the white dwarf?](radioclock/findings.md#can-the-changing-part-fit-on-the-white-dwarf) | At 3 GHz a disk limited to 10¹² K needs a radius of 42,642 km. The white dwarf is smaller. A magnetosphere can be larger. |
 | [Do magnetic binaries share the infrared behaviour of LHS 1817?](magnetic/findings.md) | AM Herculis shows similar timing but a redder variable component. The 4.6 μm variation at LHS 1817 declined sevenfold, more than in 84 usable controls. Only one magnetic comparison had high sensitivity in both bands. |
 | [Could gas captured by the white dwarf power the changing infrared light?](energy/findings.md) | Efficient capture could supply enough energy. Two Swift exposures recorded five hard photons against 35.2 expected from one steady hot shock. The observations miss the 2010 infrared episode. |
 | [Can the orbital sampling explain the infrared excess?](phase/findings.md) | LHS 1817’s infrared colour changed in 2010. The observing schedule accounts for little of the excess, and the same modulation weakened in later years. |
