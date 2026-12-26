@@ -2,6 +2,8 @@
 
 **Four images survived our outside-transit screen on three stars. None establishes a pulse train.** At mid-transit no event met the image tests for a pulse replacing the blocked light. These results are for the first 71 catalog hosts at a download interruption. The [intake](intake.md) includes 199 hosts. The [plan](plan.md) fixed the image, phase and sensitivity tests before scoring.
 
+A [larger checkpoint of 115 hosts](pair.md) produced four more hits, including two separated by 26 orbital periods to within 11.71 minutes near Kepler-718. Both have image discrepancies. The sections below document the original 71 hosts and their follow-up.
+
 ## What was measured?
 
 A transit shows how light from a particular star spreads over the detector. We looked for the inverse of that image in the sum of removed and remaining charge. We separately required positive projections on both corrected and other pixels. Missing measurements, poor templates and fully subtracted flashes are major blind spots.
