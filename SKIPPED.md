@@ -4,6 +4,8 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Gaia eclipse localization](https://doi.org/10.5281/zenodo.25537876) | We [predict shifts in separate NEOWISE seasons from the dilution needed to hide a gray eclipse](transitfront/veil/centroid.md). |
+| [TRAPPIST-1 e atmosphere fits](https://arxiv.org/abs/2509.05414) | The four transmission spectra have been analyzed. We [transfer an odd contact profile](limbpair/plan.md) and [predict the visit ordering in a separate band](limbpair/stellar.md). |
 | [AS-049 KIC 8633785](https://doi.org/10.5281/zenodo.25618859) and [the J1812 correction](https://github.com/macrogrants/skydex/blob/f205d7195f75d4dc7d2f4ef040277e73ab3c698f/findings/followups/j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip.md) | Earlier reports identified long dimmings. We [bound every gray mask and test two late infrared forecasts](transitfront/veil/plan.md). |
 | [Excess oxygen at GD 61](https://doi.org/10.1126/science.1239447) | The oxygen excess has been measured. We [bound arbitrary recent delivery profiles](debrisoxygen/plan.md). |
 | [Refractory enrichment at PG 1225−079](https://arxiv.org/pdf/1302.4799#page=19) | High Ca and Ti are known. We [bound contrasts across mixtures and settling times](debrisoxygen/material.md). |

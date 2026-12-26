@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,12 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did Kepler-718 repeat on another detector?](dropped/extended.md) | No match in 202 orbital windows on three other channels. We recovered 193/193 artificial 2% flashes at that phase if only the brightest pixel was clipped. |
+| [Did TESS lose a brief blackout in the slow sum?](shutterloss/findings.md) | None in 10,001,760 fast samples. With a 2% fast deficit and full clipping we recovered 12,922/19,200 bright-star pairs and 0/7,168 white dwarf program pairs. |
+| [Can motion predict opposed jumps in different stars?](shutterloss/findings.md#two-stars-opposite-excursions) | Nine comparison stars on other CCDs predicted all four signs and over half of both stars’ excursions on two simultaneous exposures. |
+| [Is one side of TRAPPIST-1 e persistently darker?](limbpair/findings.md) | Two selection visits preferred opposite sides. A trailing patch scored 0.74 errors on the other two JWST transits, falling to 0.23 under correlated noise. |
+| [Did KIC 9962694 fade in the infrared?](transitfront/veil/giants.md) | A common opaque mask predicted at least 0.080 and 0.079 mag loss at W1 and W2. NEOWISE gave 0.006 and 0.014 before field correction. The nearest Gaia points were 16 days away. |
+| [Did an infrared neighbor shift the centroid?](transitfront/veil/giants.md#did-a-neighbor-shift-the-centroid) | KIC 8633785 moved in opposite directions between seasons. We recovered 4/16 simulated shifts for a 1″ separation and 16/16 at 3″. Close blends remain possible. |
 | [Can any opaque silhouette fit two long eclipses?](transitfront/veil/findings.md) | KIC 8633785 would need at least 41% steady W1 dilution at the reported peak depths. J1812 exceeded 26/28 nominal color bounds but extra calibration and timing uncertainty matter. |
 | [Could short flashes hide inside stellar flares?](flarecore/findings.md) | None of 242 paired peaks met the 15% loss rule. Two AP Col peaks were missing 13.31% and 11.63% of their excess in the slow sum. |
 | [How much does timing within a TESS read matter?](flarecore/findings.md#read-boundaries-change-the-result) | At a 30% share of the fluence, random timing cut simulated two-second recoveries from 351,806 to 199,337 in 495,616 tries. |
@@ -112,8 +118,8 @@
 | [Can a passing clock predict the wrong period?](hiddenclock/findings.md#how-a-good-score-predicts-the-wrong-clock) | Of 375 simulated transfers only one had correct timing. On a new set of 1,600 stable clocks, fitting exposure intervals raised correct transfers from zero to 1,343. |
 | [Do delayed eclipses exchange colors?](transitfront/farside/findings.md) | Two of eight pairs repeated in I. Neither passed V. OGLE-SMC-ECL-01194 also repeated in older data, but modeling the stellar disks reduced its larger historical loss from 2.15% to 0.29%. |
 | [Did the Kepler-491 field flash a fifth time?](offaxis/findings.md#was-the-fifth-image-light) | A loose match on one later channel missed the calibrated corner measurement by five local scales. The full error was exceeded by 159/2,048 simulated point sources. |
-| [Did the pipeline remove a flash shaped like the host?](dropped/findings.md) | Four of 589,243 early outside-transit images passed. None of the three nominated fields repeated on other channels in Q10–17. |
-| [Does restored light compensate a transit?](dropped/findings.md#what-was-measured) | No central image passed in 3,348 trials. Brightest-pixel removal allowed 289/659 artificial replacements through. Complete removal suppressed all of them. |
+| [Did the pipeline remove a flash shaped like the host?](dropped/extended.md) | Ten of 1,388,222 early images passed. Six of eight nominees had follow-up on other channels. None repeated. Two lacked follow-up. |
+| [Does restored light compensate a transit?](dropped/extended.md#was-there-enough-sensitivity) | No central match in 7,925 early and 2,672 later measurements. Brightest-pixel removal allowed 930/2,104 artificial replacements through. |
 | [Do flashes repeat beside the target?](offaxis/findings.md) | Two of 49 testable sky forecasts matched on four channels, against 1.87 expected from swapped fields. Neither passed all four in Q10–13 or Q14–17. |
 | [Does the flash spill into the star’s aperture?](offaxis/findings.md#the-withheld-pixels) | Near Kepler-7 the model predicted 20.60 noise scales and gave 1.85 measured. Near Kepler-491 it predicted only 0.16. |
 | [Can one light source disappear in both eclipses?](transitfront/twice/findings.md) | Of 1,900 OGLE binaries, one had a raw 2.47% deficit. It lacked full later coverage. Two distorted stars can mimic the effect and predicted later measurements better than spheres. |
@@ -281,6 +287,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can one stellar pattern predict the longer wavelengths of TRAPPIST-1 e?](limbpair/spectra.md) | The visit ordering ranked first in only one of six reductions. Allowing one visit to differ singled out July in four and October in two. |
 | [Can cold thermal emission supply stellar radio flux?](heatfront/cold/findings.md#what-planck-sees) | In 20 of 50 cases Planck maps fall below both predictions for a substantial constant 5–28 K contribution at 3 GHz with ≥95% injection recovery. Only 11 pass at 4 GHz. |
 | [Can a companion return pulsed GeV power?](heatfront/spiders/findings.md) | Six of seven contrasts exceed the nominal intercepted wind power, none in a favorable case. A prompt point relay would retain at most 1.32% of spin amplitude at the nominal orbits. |
 | [Do two infrared bands keep varying in opposite directions?](irchecks/findings.md#opposite-changes) | None of 53 outliers passed. One of 759 field sources did, but the result depended on calibration. |
