@@ -1,0 +1,9 @@
+# How much could a different component assignment rescue?
+
+After seeing zero joint forecasts and five late B2 dates without R1, check whether confusion between the red peaks could hide a strong constant-gain copy. This is a retrospective upper bound. It gives the model the entire test set to fit. There is no new significance test.
+
+Use all epochs 26–50 of [table 4](plan.md), retaining each date with at least one reported pair under the stated assignment. Compare fixed B2 and R1, B2 with either red peak, and any of the four blue with either red peak. In the last two cases let the identity of the counterpart change on every date. Count an epoch once even with many matches.
+
+Maximize the number of dates with flux ratio within a factor 1.5 of any one positive gain. Then require in addition that a **single** straight line fitted anywhere in velocity sum versus time pass within 0.4 km/s of a qualifying pair on each counted date. Compare a 0.5 km/s limit allowing another 0.1 for rounding the two velocities. Keep the two fluxes and velocities from the same pair. Include a diagnostic with unconstrained gain to show the velocity ceiling alone.
+
+This optimization has a finite exact solution. At any optimum with at least two dates, choose one qualifying pair per counted date. Their gain intervals have a common lower endpoint of the intersection, equal to a measured ratio divided by 1.5. Their closed strips in intercept and slope intersect in a bounded polygon since dates differ. A vertex at two strip boundaries preserves all of the chosen matches. Enumerate these possibilities using integer cross products, then check independently in floating point. A maximum below 75% rules out even a retrospective fit on the listed peaks. Hidden or blended features, strongly changing gain and weak copies remain outside the test.
