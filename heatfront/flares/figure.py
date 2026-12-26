@@ -59,3 +59,43 @@ items.append(Line2D([],[],linestyle="--",color="#8698a2",label="Smaller plate sc
 fig.legend(handles=items,frameon=False,ncol=5,loc="lower center",bbox_to_anchor=(.524,.022),
            columnspacing=1.1,handletextpad=.4,fontsize=9.6)
 fig.savefig("centers.png",dpi=165)
+
+# Camera-axis prediction. This panel uses only the three additional visits.
+plt.close(fig)
+held = pd.read_csv("later_axes.csv").query("corrected")
+fig, panels = plt.subplots(1,3,figsize=(10.7,4.7))
+fig.subplots_adjust(left=.077,right=.982,bottom=.22,top=.75,wspace=.10)
+fig.text(.063,.91,"LHS 1817   /   The camera predicts the offset on three more visits",
+         fontsize=15.4,fontweight="bold")
+fig.text(.064,.845,"Each dashed line comes from the image scale alone. The shaded region spans the preselected ±20° tolerance.")
+from matplotlib.patches import Wedge, Circle
+for j,(sec,ax) in enumerate(zip((20,59,73),panels)):
+    d = held.query("sector==@sec").set_index("signal")
+    a,b = d.loc["first"],d.loc["pooled"]
+    ax.set_title(f"Sector {sec}  ·  CCD {int(a.ccd)}  ·  miss {a.degrees:.1f}°",loc="left",pad=6,fontsize=10.4)
+    theta = np.rad2deg(np.arctan2(a.axis_row,a.axis_col))
+    for angle in (theta,theta+180):
+        ax.add_patch(Wedge((0,0),.43,angle-20,angle+20,color="#e1eef4",zorder=0))
+    ax.set_aspect("equal")
+    ax.set_ylim(-.085,.224)
+    ax.set_xlim((-.07,.295) if not j else (-.25,.115))
+    ax.plot(np.array([-.38,.38])*a.axis_col,np.array([-.38,.38])*a.axis_row,
+            color="#7a90a1",lw=1.4,ls="--",zorder=1)
+    ax.set_axisbelow(True)
+    ax.grid(color="#e0e9ee",lw=.8)
+    ax.set_xlabel("Column offset (pixels)")
+    ax.set_yticks([-.05,0,.05,.1,.15,.2])
+    if not j:
+        ax.set_ylabel("Row offset (pixels)")
+    else:
+        ax.tick_params(labelleft=False)
+    ax.scatter(0,0,c=INK,s=68,marker="s",zorder=5,edgecolor="white")
+    ax.add_patch(Circle((a.col,a.row),a.error95,facecolor="none",edgecolor=BLUE,zorder=3,lw=.8))
+    ax.scatter(a.col,a.row,c=BLUE,s=74,marker="^",zorder=5,edgecolor="white")
+    ax.scatter(b.col,b.row,c=RED,s=78,marker="o",zorder=5,edgecolor="white")
+items = [Line2D([],[],marker=m,linestyle="",color=c,label=l,markersize=7) for m,c,l in
+         [("s",INK,"Double wave"),("^",BLUE,"Fundamental"),("o",RED,"Outbursts together")]]
+items.append(Line2D([],[],linestyle="--",color="#7a90a1",label="Smaller plate scale"))
+fig.legend(handles=items,frameon=False,ncol=4,loc="lower center",bbox_to_anchor=(.515,.025),
+           columnspacing=1.65,handletextpad=.45,fontsize=10)
+fig.savefig("camera.png",dpi=165)

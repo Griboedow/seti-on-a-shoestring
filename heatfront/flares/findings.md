@@ -1,6 +1,6 @@
 # LHS 1817 outbursts repeat a detector offset
 
-The eleven optical rises do **not** cluster at the predicted infrared peak. Seven weaker events with measurable positions do repeat a displacement first seen in three strong ones. **It points east on one detector and west on the other.** The measurements suggest a camera response worth checking before assigning outbursts to a different object.
+Neither eleven optical rises nor a second sample of fifteen cluster significantly at the predicted infrared peak. Seven weaker events with measurable positions do repeat a displacement first seen in three strong ones. **It points east on one detector and west on the other.** The measurements suggest a camera response worth checking before assigning outbursts to a different object.
 
 ![Outbursts by orbital phase above and effective positions relative to the second cosine below](centers.png)
 
@@ -27,11 +27,15 @@ On the nominal sky transformation, strong offsets were (−2.28″, +2.03″) an
 
 ## Checks on other data
 
-In [sector 20](later_axes.csv), observed on a different detector immediately after sector 19, the fundamental and double-wave positions differed by 0.053 pixel. Their displacement fell **2.8°** from the [predicted axis](axis_plan.md) against a 20° cutoff, or 3.3° without pointing decorrelation. Five pooled outbursts lay 0.57° away from that axis. The [phase preference](later_scores.csv) stayed weak (p = 0.493). One event near −0.377 cycles had a minimum rise of just 1.94%, below the [separate 5% requirement](positions_plan.md). The only event above 5% rose at +0.284 cycles. These checks require at least two additional sectors for confirmation.
+The [camera prediction](axis_plan.md) passed in all three remaining visits. The directions between the fundamental and double-wave positions missed the predicted axis by **2.80°, 3.63° and 0.29°** in sectors 20, 59 and 73. The cutoff was 20°. Without pointing correction, the misses were 3.27°, 2.86° and 1.86°. The [measured lengths](later_axes.csv) of 0.053, 0.085 and 0.059 pixel exceed their respective 95th percentile resampling errors of 0.014, 0.008 and 0.007 pixel. The circles show these errors. The positions weighted by squared excess flux of the outbursts also lie within 5.2° of the axis. Sectors 20 and 59 revisit familiar parts of the same two detectors. Sector 73 gives another angle but just one outburst and coarser 200-second cadence. There is no assumption of random independent orientations.
+
+![Camera axis and predicted tolerance for the three additional TESS sectors](camera.png)
+
+The [phase preference](later_scores.csv) stayed weak (p = 0.116, block shift p = 0.139). The sign was negative in sector 73. The [injection](later_cuts.csv) recovered 40,688 of 40,822 starts at 2%, and the strong preference model passed in 75,360 of 100,000 trials. The [separate phase window](positions_plan.md) at −0.378 ± 0.05 cycles also failed. Two [events](later_events.csv) inside had minimum rises of 1.94% and 3.49%, below the 5% requirement. The three above 5% rose at +0.284, −0.014 and +0.271 cycles. The latter two had background warnings.
 
 Could the same neighboring star be flaring in two different apertures? We [inverted](blend_plan.md) the second cosine and pooled outburst positions through each actual mask for 525 achromatic elliptical Gaussian responses. To reproduce the observations a second source must lie **west** of the double wave in sector 19 and **east** in sector 20. Even allowing ±0.03 pixel along each coordinate, the [full grid](blend.csv) gives an eastward separation at most −1.76″ and at least +3.24″ respectively. Increasing quadrature order changed unperturbed bounds by less than 0.001″. Changing the mask alone did not rescue a fixed neighbor in this model. Asymmetric, color-dependent responses or multiple variables remain possible.
 
-[Wavelength sensitivity in Kepler pixels](https://doi.org/10.3847/1538-3881/abd31c) motivates asking whether a cooling outburst's position shifts during decay. The [within-event test](cooling_plan.md) used the three available sectors. Three of four strong outbursts had bright enough tails. All three [shifted back](cooling.csv) along the predicted detector axis, on average 0.049 pixel, but the [conditional tail fraction](cooling_test.csv) of 0.0145 missed 0.01. Only two met the brightness cut with a linear baseline. For a simulated 20% return, just 24,390 of 100,000 sets passed the main statistical and sign cuts. No temperature change is established.
+[Wavelength sensitivity in Kepler pixels](https://doi.org/10.3847/1538-3881/abd31c) motivates asking whether a cooling outburst's position shifts during decay. The [within-event test](cooling_plan.md) was fixed to sectors 19, 60 and 20 while the other two were unavailable. Three of four strong outbursts had bright enough tails. All three [shifted back](cooling.csv) along the predicted detector axis, on average 0.049 pixel, but the [conditional tail fraction](cooling_test.csv) of 0.0145 missed 0.01. Only two met the brightness cut with a linear baseline. For a simulated 20% return, just 24,390 of 100,000 sets passed the main statistical and sign cuts. No temperature change is established.
 
 ## How to check
 
@@ -48,12 +52,10 @@ python positions.py
 python double.py
 python weak.py
 python axes.py
-python figure.py
-python extract.py --download --followup --sectors 20
+python extract.py --download --followup
 python phase.py --followup
 python axes.py --followup
 python cooling.py
 python blend.py
+python figure.py
 ~~~
-
-Sectors 59 and 73 returned HTTP 503. To run the full three-sector follow-up use `python extract.py --download --followup`, `python phase.py --followup` and `python axes.py --followup`.
