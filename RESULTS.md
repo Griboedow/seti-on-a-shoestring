@@ -8,6 +8,9 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can pulse shape alternate at fixed brightness?](pulsechecks/findings.md#j09530755) | Both Parkes streams showed an even–odd shape contrast at J0953+0755. Both exceeded the allowed change in total brightness. [FAST check](pulsechecks/findings.md#simultaneous-brightness-check) |
+| [Do eight pulsar rotations form a mirror word?](pulsechecks/findings.md#mirror-words) | None of 1,049 MeerKAT pulsars passed. At twice the measured scatter, 47/48 simulated patterns passed at the correct offset. |
+| [Do paired polarization steps share a 32 µs clock?](pulsechecks/findings.md#vela) | Only 44/82 Vela rotations favored the predicted timing. All 24 simulated 5° trials passed. |
 | [Can one symbol schedule the next two or five rotations later?](pulsekeys/intervals/README.md) | One of 124 new pulsars passed. A [neighboring pulsar](pulsekeys/intervals/instrument/README.md) could explain it. Repeating its profile without a message passed in 210/512 trials. |
 | [Can the receiver recover variable symbol times?](pulsekeys/intervals/recovery/README.md) | At 1.5 noise scales, recovery of both time and sign was 82.57%, or 82.89% after dropping the first 128 rotations. |
 | [Does the second pulse train also appear at Parkes?](pulsekeys/intervals/parkes/README.md) | In a 2014 observation the target spin ranked first of 65 local windows. The neighboring spin ranked 61st. Weak pulses could escape the test. |
@@ -69,6 +72,9 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do paired reflections recur on either side of transit?](orbitchecks/findings.md#mirror-phases) | At π Men c the mean amplitudes at ±106° had opposite signs in later TESS sectors. We recovered 99/135 simulated 30 ppm pairs and 0/135 at 10 ppm. |
+| [Do two planets each repeat an alternating depth pattern?](orbitchecks/findings.md#two-alternating-planets) | Kepler-113 led seven pairs. The even transit excess reversed on b and the odd excess weakened on c. |
+| [Can two harmonics predict an eight-transit timing pattern?](orbitchecks/findings.md#eight-transit-times) | Kepler-686 b led among 29 planets. Both estimates changed sign in 24 later blocks. Recovery depended on the starting phase. |
 | [Could steady beams look like flares?](footprints/findings.md) | Of 107 forecast crossings, 88 had coverage. None reached half the predicted peak in both reductions. We recovered 47 injected signals. |
 | [Does the same spatial pattern repeat when TESS crosses its path?](crossings/findings.md) | No match beat time shifts in 776 usable approaches. Other eclipses explain the strongest apparent repeat. |
 | [Do flares stop at a predictable brightness?](ceilings/findings.md) | No plateau repeated in 473 usable stars. Added pairs passed in 412. |
@@ -224,6 +230,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do two infrared bands keep varying in opposite directions?](irchecks/findings.md#opposite-changes) | None of 53 outliers passed. One of 759 field sources did, but the result depended on calibration. |
+| [Does a two-year infrared color loop repeat?](irchecks/findings.md#two-year-loops-and-fading) | No early match in 53 outliers. Simulated 4% waves passed both screens in 169 of 759 comparisons. |
+| [Does fading continue at the same rate in both bands?](irchecks/findings.md#two-year-loops-and-fading) | Only C16 qualified among 53 outliers. Its predicted 1.87% annual decline failed in 11 later visits. |
+| [Does mean flux track orbital amplitude as in LHS 1817?](irchecks/findings.md#orbital-modulation) | Neither of two early matches among 79 binaries passed. V1043 Cen kept a strong correlation but the prediction scored 0.347 against a 0.50 threshold. |
 | [Could NEOWISE see an orbit reversed in infrared?](counterorbit/findings.md) | Only six of 3,743 precise Gaia orbits cleared the sensitivity cut. We stopped before retrieving infrared positions. |
 | [Does the power missing from a giant return as heat?](seismic/findings.md) | Seven of 7,194 giants met the dimming cuts. All seven fell below the 22 μm minimum for heat at 150–450 K. |
 | [Do both stars show infrared excess more often after a flyby?](encounters/findings.md) | Both were unusually red in 11/7,434 past and 13/7,842 future encounters. No detectable increase (p = 0.671). |
