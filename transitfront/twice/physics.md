@@ -11,3 +11,7 @@ Fit all accepted early I fluxes using a robust loss, equal exposure weights, two
 ## Conditional noise checks
 
 For each model, add draws from the centered early residuals to its prediction, sampling independently within bins of predicted flux (width 0.2 in catalog flux units, capped at the ends, pool all when fewer than 20 residuals). At fixed windows use 10,000 realizations to estimate the central 95% range of f(0) at the observed early and later cadence where covered. These conditional simulations omit time correlation, model uncertainty, the early scan for the secondary and the choice of leader among 1,900. Also compare fixed centers against a restricted search over the early central region 0.47–0.53 to diagnose selection bias. Retain the original month-block resampling for the main test. Show the effects of rejecting large reported errors at minimum. Use no model-derived significance cut.
+
+### Additional restraint, still on early I
+
+The free-shape early fit drove the mass ratio to 4.70 with roughly equal radii and made limb darkening nearly vanish. We retain it as a flexible description. Add one constrained comparison with mass ratio fixed to unity and limb coefficient 0.4, using all the same windows, scores and tests. Neither mass ratio constitutes a mass measurement. The test data remain unopened.
