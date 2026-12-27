@@ -1,0 +1,7 @@
+# Is the segment-only signal confined to the target?
+
+27 December 2026, 13:58 UTC. **Post-selection artifact check.** The [gap check](segment.md) gives a 104 h inner span only at Gaia 2253088376890879488. Its sector-referenced depth has the opposite sign. Its median-sky central estimate exceeds the predicted total starlight. This is a reason to challenge the measurement.
+
+The [cached 35″ cone](../../isolated/baseline/names.csv) gives TIC 233618579, 2MASS J18554205+6308558 and [VSX 10848420](https://www.aavso.org/vsx/index.php?view=detail.top&oid=10848420) at 0.16″. VSX lists AISV-BD J283.925+63.149 as EA with a period of 9.368 days and r = 14.92–15.17. Gaia DR4 marks it ECL. Those classifications stand. The previous [central image measurement](../../isolated/baseline/findings.md) used 10–20 h references, without measuring any multi-day displacement across the field.
+
+Before measuring the other apertures, use the same uninterrupted segment, same raw frames, both existing sky estimates and two-pixel radius. Contrast the median within ±36 h against the median outside ±72 h at the center and at eight equally spaced positions seven pixels away, beginning along +x. Report both signed differences in units of D. If either estimate has ≥2 comparison apertures losing at least D, flag shared contamination. If the measured central loss exceeds D divided by Gaia fractional loss, flag a conflict with the predicted light budget. These diagnostics cannot distinguish every blend from imperfect background removal. No timing refinement, period test or source discovery.
