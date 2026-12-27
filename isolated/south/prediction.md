@@ -1,0 +1,5 @@
+# A different 63-day prediction for TIC 375033106
+
+27 December 2026, 12:49 UTC. **Training result.** The [fixed search](plan.md) selected [63.35392572 days](locked.csv), epoch BJD TDB 2458507.059724, width 4 hours. Its score excludes the original day. Seven other covered conjunctions support it, spread across sectors and both 30-minute and 10-minute observations. The rise search reached only 3.82 on the same scale. The best-fit epoch was required to cover the Gaia observation, so phase agreement there is by construction.
+
+All eight comparison ZIPs have been retrieved. None has been unpacked. Apply the clock unchanged. For the main timing rank use 2,000 uniform phase translations, allowing at least two covered conjunctions, without recentering. Compare the original 67.00877-day solution from the [blind search](../repeat/locked.csv) at its own epoch separately. Estimate location from the within-box mean minus the local reference in each sector with at least half the expected exposures, using uncompensated per-sector images and the robust sky plane. Use the same signed count-rate scale, report the alternative position and check synthetic losses at the Gaia depth.
