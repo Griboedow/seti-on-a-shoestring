@@ -1,0 +1,7 @@
+category,window,forecast,supported,unique_supported,passes,stars_with_pass
+bright,on,1,1,1,0,0
+bright,shift,8,7,1,0,0
+suspect,on,6,5,5,0,0
+suspect,shift,48,35,6,0,0
+weak,on,1,1,1,0,0
+weak,shift,8,7,1,0,0

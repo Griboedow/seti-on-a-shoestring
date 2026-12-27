@@ -1,0 +1,4 @@
+status,stage,sha256,inputs,rows
+ok,allwise_p3as_psd,8a651567713d329a36ade733b839842c1f51cf19e3bae7207df519fef0770e70,8,8
+ok,varwisepure,15b2d2da47dfb795648d4a87602b889ae8a54636a446ecc90ddcebea1f38f482,8,0
+ok,varwiseext,b0618516d73fc908a7f4c430a29aaa60a0f90e17eef5e30b59eda75b2326dbe5,8,0

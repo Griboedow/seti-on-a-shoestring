@@ -1,0 +1,23 @@
+tic,catalog,indexed,exact_id,within_40,nearest_id,arcsec,reported_period,reported_epoch_hjd,primary_mag,confirmed_bands,ztf_id,passband,secondary_mag,secondary_phase,url
+256299188,emont_gold_v1.1_100k.csv.gz,100000.0,1.0,1.0,EMONT V54499,0.012602699538167983,40.9658047,2459588.53114,0.147,1.0,ZTF J182607.58+682223.4,r (ZTF),0.0,0.5,https://zenodo.org/api/records/24886983
+229944268,emont_gold_v1.1_100k.csv.gz,100000.0,0.0,0.0,EMONT V52582,557.5828601972286,,,,,,,,,https://zenodo.org/api/records/24886983
+256299188,emont_supplemental_v1.1.csv.gz,1806.0,0.0,0.0,EMONT-SUPP 1053,4450.632163789082,,,,,,,,,https://zenodo.org/api/records/24886983
+229944268,emont_supplemental_v1.1.csv.gz,1806.0,0.0,0.0,EMONT-SUPP 636,11722.921052808633,,,,,,,,,https://zenodo.org/api/records/24886983
+256299188,Liu et al. 2026 Table 2,20196.0,0.0,0.0,TIC 376867620,602.6213528465075,,,,,,,,,https://content.cld.iop.org/journals/0067-0049/285/1/5/revision1/apjsae6eeet2_mrt.txt
+256299188,J/A+A/704/A317,,,4.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA317&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50&-out.all=1
+256299188,J/AJ/170/356,,,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F170%2F356&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50&-out.all=1
+256299188,J/ApJS/279/50/table2,,1.0,1.0,,0.068,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50&-out.all=1
+256299188,J/ApJS/279/50/table3,,0.0,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50&-out.all=1
+256299188,J/ApJS/279/50/table4,,0.0,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50&-out.all=1
+256299188,"I/358/veb,I/358/vclassre",,,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb%2CI%2F358%2Fvclassre&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=50
+256299188,Villanova,,0.0,,,,,,,,,,,,https://tessebs.villanova.edu/256299188
+256299188,TOI,,0.0,,,,,,,,,,,,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Cpl_orbper+from+toi+where+tid%3D256299188&format=csv
+229944268,Liu et al. 2026 Table 2,20196.0,0.0,0.0,TIC 229952080,1060.0587770858162,,,,,,,,,https://content.cld.iop.org/journals/0067-0049/285/1/5/revision1/apjsae6eeet2_mrt.txt
+229944268,J/A+A/704/A317,,,1.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F704%2FA317&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50&-out.all=1
+229944268,J/AJ/170/356,,,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F170%2F356&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50&-out.all=1
+229944268,J/ApJS/279/50/table2,,0.0,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50&-out.all=1
+229944268,J/ApJS/279/50/table3,,0.0,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50&-out.all=1
+229944268,J/ApJS/279/50/table4,,0.0,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F279%2F50&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50&-out.all=1
+229944268,"I/358/veb,I/358/vclassre",,,0.0,,,,,,,,,,,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fveb%2CI%2F358%2Fvclassre&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=50
+229944268,Villanova,,0.0,,,,,,,,,,,,https://tessebs.villanova.edu/229944268
+229944268,TOI,,0.0,,,,,,,,,,,,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Cpl_orbper+from+toi+where+tid%3D229944268&format=csv

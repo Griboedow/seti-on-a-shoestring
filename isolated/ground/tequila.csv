@@ -1,0 +1,6 @@
+tic,record,arcsec,ra,dec,is_systematic,sso_contam,filename
+256299188,357314,17.67,276.523,68.3694,0,0,hlsp_tequila_tess_ffi_s0017-cam4-ccd2-x0055-y1581_tess_v1_llc.fits
+256299188,1180479,30.711,276.552,68.3772,0,0,hlsp_tequila_tess_ffi_s0022-cam4-ccd4-x0370-y1807_tess_v1_llc.fits
+256299188,3072700,25.746,276.515,68.3768,0,0,hlsp_tequila_tess_ffi_s0019-cam4-ccd1-x1773-y1686_tess_v1_llc.fits
+256299188,6117992,4.951,276.534,68.3742,0,0,hlsp_tequila_tess_ffi_s0016-cam3-ccd2-x0271-y0463_tess_v1_llc.fits
+229944268,5643570,39.641,288.282,61.609,0,0,hlsp_tequila_tess_ffi_s0022-cam4-ccd3-x1894-y0511_tess_v1_llc.fits

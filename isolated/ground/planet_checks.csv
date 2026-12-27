@@ -1,0 +1,4 @@
+targets,archive,url,sha256
+all,NASA TOI,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+toi%2Ctid%2Cpl_orbper+from+toi+where+tid+in+%28229944265%2C229944268%2C229944271%2C229944275%2C256299186%2C256299188%2C1551647656%2C1551647660%2C1717965990%2C1717965997%2C1717965998%2C1717966001%2C1717966035%2C1717966036%2C1717966037%2C1717966038%29&format=csv,18b08b718f0fba161232632ef2ddfd24022b861eb5225b9e1b601600c239261d
+256299188,ExoFOP,https://exofop.ipac.caltech.edu/tess/download_nearbytarget.php?id=256299188&output=csv,6be0602f79301740398ff488f3a1034ce88b776ef5939543dba7a578aa626200
+229944268,ExoFOP,https://exofop.ipac.caltech.edu/tess/download_nearbytarget.php?id=229944268&output=csv,35a6564cd3299c6716d689d7b49310644ebffd46f4a6f7509b02ddb0d24db74d

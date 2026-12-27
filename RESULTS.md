@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Single dips](isolated/README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -94,6 +94,18 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can Gaia outlier counts find isolated losses?](isolated/gaia/findings.md) | 12 three-band dips in 2,448 stars. None fell in TESS sectors 1–19. |
+| [What does a Gaia color-count cut miss?](isolated/sky/findings.md) | 17 of 111 three-band dips dominated by G outliers fail the color-count cut. Three longer events including January match TESS. |
+| [Did the last Gaia dates overlap TESS?](isolated/january/findings.md) | Sector 20 caught the January loss of the known binary EMONT V54499. Only the longer comparison recovered it. |
+| [Can nearby reference frames erase a dip?](isolated/baseline/findings.md) | On separate variables close references gave 0/13 recoveries and distant ones 11/13. Neither passed at 92 shifted times. |
+| [Do the Gaia dips recur?](isolated/repeat/findings.md) | Two of four blind predictions passed. A known binary missed the phase-rank cut and the 67-day sequence failed. |
+| [Which star dimmed in the T16 pair?](isolated/repeat/southern.md) | Gaia resolved a 23.4% loss on TIC 150322222. The published 10.75-day predictions work on alternate cycles. The weaker host is uncertain. |
+| [Can Palomar predict the northern eclipses?](isolated/ground/findings.md) | Both ZTF periods agree with TESS within 146 ppm. Two apparent half-flux losses were split detections. |
+| [Did TESS see both secondary minima on schedule?](isolated/secondary/findings.md) | ZTF phases 0.460 and 0.716 predicted 6/6 and 8/12 later minima. Half phase gave 0/15. |
+| [Can the Gaia time resolve a failed TESS period?](isolated/south/findings.md) | A new 63.354-day prediction for TIC 375033106 hit 2/2 withheld events. The 67-day prediction missed all four available tests. |
+| [Does the southern dip persist against quiet sky?](isolated/late/findings.md) | Sector 98 passed at the fixed 63-day prediction. Sectors 89 and 97 failed the sky limit despite the correct timing. |
+| [Did K2 and TESS both see a half-hour loss?](isolated/kepler/findings.md) | One K2 exposure triggered on 21/22 stars as their centroids moved. Two TESS exposures contradict the eclipse model. |
+| [Did a rejected ZTF exposure predict a TESS loss?](isolated/palomar/findings.md) | No match at 14 measurable times. Three other primary predictions lacked usable baselines. |
 | [Did K2 reject eclipses near the pointing cycle?](secondlook/k2/findings.md) | 29 of 25,170 rejected detections match 28 Gaia systems. Of 25 tested from the ground, 15 had support and passed, including one near the pointing cycle. |
 | [Can a TESS false alarm predict a nearby eclipse?](secondlook/tess/findings.md) | One of 98 matched a known duplicate. ZTF sees two predicted minima at TIC 452972463, 12.1″ from the target. |
 | [Do Gaia outlier flags hide real dips?](secondlook/epochs/findings.md) | Removing visits dominated by source-mean clipping alone loses every observed primary-window dip for 116 of 437 OGLE binaries with deep dips. |
@@ -309,6 +321,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do isolated infrared dips coincide with optical ones?](isolated/infrared/findings.md) | No TESS counterpart in five usable NEOWISE tests. One more was untestable. |
 | [Can combined WISE flags hide a repeat?](blind/merge/findings.md) | All three once-per-orbit repeats passed the flag cut. Only four of 19 low-flag binaries were testable and even doubled injections recovered 61% there. |
 | [Does a long optical decline pay for a thermal rise?](blind/balance/findings.md) | One of 27 stars faded in both optical bands. Its predicted 800 K gains failed in W1 and W2. |
 | [Does a debris ring cast a moving shadow across a galaxy?](blind/shadow/findings.md) | In six Hubble epochs of HD 107146, +6.2% fitted loss reversed to −12.3% in validation. Only 5.6% of favorable 25% injections passed. |

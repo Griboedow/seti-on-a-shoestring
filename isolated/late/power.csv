@@ -1,0 +1,7 @@
+sector,injected,windows,timed,localized,quiet,passed
+89,False,102,0,0,50,0
+89,True,102,102,102,50,50
+97,False,199,0,0,99,0
+97,True,199,160,155,99,97
+98,False,211,0,0,103,0
+98,True,211,192,183,103,99

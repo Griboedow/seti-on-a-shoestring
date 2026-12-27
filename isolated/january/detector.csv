@@ -1,0 +1,2 @@
+source_id,transit_id,valid,usable,mean_reject,nbase,baseline,low,floor,strict,trials,eligible,false_hits,injected,added
+2258964167029150208,124796498678687253,9,8,8,66,42724.850585938,42572.96082207,0.16784990950599,,66,53,0,53,53

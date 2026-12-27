@@ -1,0 +1,17 @@
+source_id,paired,short,long,controls,short_controls,long_controls,long_valid_controls,all_long_hits,strict
+5476618768863015424,False,False,False,5,0,0,5,0,False
+5479369437715439744,True,False,True,4,0,0,4,0,False
+5480869583892393216,True,False,True,5,0,0,5,0,True
+5484668190407357056,True,False,True,7,0,0,7,0,True
+4756133950524299904,False,False,False,3,0,0,3,0,False
+4756520944247485568,True,False,False,7,0,0,7,0,False
+4759099299006713600,False,False,False,5,0,0,5,0,False
+4759113867535959552,True,False,False,4,0,0,4,0,False
+2252599815771897344,True,False,True,6,0,0,6,0,True
+2254182253523697152,True,False,True,5,0,0,5,0,True
+1626432101279790848,True,False,True,7,0,0,7,0,True
+1629889034557453056,True,False,True,7,0,0,7,0,True
+2253088376890879488,True,False,True,7,0,0,7,0,True
+1638950487838710400,True,False,True,6,0,0,6,0,True
+1652582920194813952,True,False,True,7,0,0,7,0,True
+1656781439705207296,True,False,True,7,0,0,7,0,True

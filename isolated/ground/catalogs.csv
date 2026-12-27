@@ -1,0 +1,25 @@
+tic,source,rows,url
+256299188,J/ApJS/249/18,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=20
+256299188,B/vsx/vsx,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=20
+256299188,II/366,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=20
+256299188,J/AJ/156/241,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241&-c=276.53165599+%2B68.37312987&-c.rs=40&-out.max=20
+256299188,I/355/gaiadr3,5,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=276.53165599+%2B68.37312987&-c.rs=55&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CpmRA%2CpmDE%2CRUWE%2CVarFlag&-out.max=150
+256299188,TIC 256299188,0,https://api.openalex.org/works?search=%22TIC+256299188%22&per_page=5
+256299188,2258964167029150208,0,https://api.openalex.org/works?search=%222258964167029150208%22&per_page=5
+256299188,2MASS J18260758+6822233,0,https://api.openalex.org/works?search=%222MASS+J18260758%2B6822233%22&per_page=5
+256299188,190042765316108539,0,https://api.openalex.org/works?search=%22190042765316108539%22&per_page=5
+256299188,"""256299188"" ""40.966""",0,https://api.openalex.org/works?search=%22256299188%22+%2240.966%22&per_page=5
+256299188,"""TIC 256299188"" eclipsing binary ZTF",0,https://api.openalex.org/works?search=%22TIC+256299188%22+eclipsing+binary+ZTF&per_page=5
+256299188,"""TIC 256299188"" TESS",0,https://api.openalex.org/works?search=%22TIC+256299188%22+TESS&per_page=5
+229944268,J/ApJS/249/18,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F249%2F18&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=20
+229944268,B/vsx/vsx,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=20
+229944268,II/366,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=20
+229944268,J/AJ/156/241,0,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAJ%2F156%2F241&-c=288.27479049+%2B61.59853599&-c.rs=40&-out.max=20
+229944268,I/355/gaiadr3,20,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=288.27479049+%2B61.59853599&-c.rs=55&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CpmRA%2CpmDE%2CRUWE%2CVarFlag&-out.max=150
+229944268,TIC 229944268,0,https://api.openalex.org/works?search=%22TIC+229944268%22&per_page=5
+229944268,2251955536316460160,0,https://api.openalex.org/works?search=%222251955536316460160%22&per_page=5
+229944268,2MASS J19130595+6135546,0,https://api.openalex.org/works?search=%222MASS+J19130595%2B6135546%22&per_page=5
+229944268,181912882748388954,0,https://api.openalex.org/works?search=%22181912882748388954%22&per_page=5
+229944268,"""229944268"" ""22.463""",0,https://api.openalex.org/works?search=%22229944268%22+%2222.463%22&per_page=5
+229944268,"""TIC 229944268"" eclipsing binary ZTF",0,https://api.openalex.org/works?search=%22TIC+229944268%22+eclipsing+binary+ZTF&per_page=5
+229944268,"""TIC 229944268"" TESS",0,https://api.openalex.org/works?search=%22TIC+229944268%22+TESS&per_page=5

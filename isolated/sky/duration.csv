@@ -1,0 +1,6 @@
+source_id,kind,covered,controls,min_score,two_reductions,field_hits,centroid,usable_controls,control_hits,centered,passes_images,full_gain,seconds_needed,ccd_30s_gain
+5480795641735600896,miss,0,1,,,,,,,,,,,
+5481831003731432704,pass,0,1,,,,,,,,,,,
+2251955536316460160,pass,1,2,-0.0341874236,False,0,0.180923502,True,0,False,False,2.464731986,3618.692395,0.03695110989
+5480059965377428096,pass,1,2,0.5673238397,False,0,0.2453734238,True,0,False,False,2.679457493,2933.562847,0.03619561796
+1646031170922504832,comparison,0,1,,,,,,,,,,,

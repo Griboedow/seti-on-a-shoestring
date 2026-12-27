@@ -1,0 +1,5 @@
+source_id,kind,covered,controls,min_score,two_reductions,field_hits,centroid,usable_controls,control_hits,centered,passes_images,full_gain,seconds_needed,ccd_30s_gain
+1651083289413519488,G only,1,1,-1.003257665,False,0,0.3965615873,False,False,False,False,6.428765269,1396.68802,
+4765504018662063488,control,1,2,-2.515968524,False,0,0.8630285463,True,0,False,False,8.589553704,1439.259509,0.02544263782
+4762395153830080640,control,1,2,-0.465979462,False,0,2.03810551,True,0,False,False,0.05496839114,178989.467,0.0002710456946
+1637354409272082432,control,1,2,0.6363536441,False,0,0.6274254347,True,0,False,False,2.436397503,3223.843166,0.01525800305

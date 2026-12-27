@@ -1,0 +1,2 @@
+source_id,kind,covered,controls,min_score,two_reductions,field_hits,centroid,usable_controls,control_hits,centered,passes_images,full_gain,seconds_needed,ccd_30s_gain
+2258964167029150208,primary,1,2,-1.626756134,False,0,0.4591544585,True,0,False,False,7.794678561,1469.707142,0.1220243043
