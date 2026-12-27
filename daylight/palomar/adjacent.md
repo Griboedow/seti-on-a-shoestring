@@ -1,0 +1,8 @@
+# Filling the two-day cadence gap
+
+27 December 2026, 13:52 UTC. **Exploratory extension on reused ground data, separate TESS positions.** The [frozen ≥48 h endpoint search](plan.md) found zero uninterrupted high-significance pairs and its 48 h injections had zero recovery by geometry. The first four of six subthreshold TESS fields have been examined. No adjacent-night selection yet.
+
+The same [prior review](plan.md) applies, including [Tzanidakis et al.](https://arxiv.org/abs/2508.03964), the grey-dip proposal and the earlier one-frame study. [Capistrant et al.](https://arxiv.org/abs/2209.03379) identified dippers starting with TESS. The new question concerns whether two deep r nights closer than 48 h also predict an independently sustained 48 h loss in the space images. This is supplementary to the existing selection, not a population test.
+
+* Use the same frozen ground cuts and sign reversal except for a new span of 18–42 hours. Remove all lines of sight within 10 arcmin of the six earlier predictions, irrespective of TESS availability. Simulate the same widths and depths with the same starts. Count successes among the remaining stars.
+* Select up to eight strongest distinct ≥8% and ≥3-error pairs, without filling from below threshold. Commit positions and epochs before opening new TESS data. Use the same [TESS tests](prediction.md), now **extending** beyond both ZTF times to cover the full two days. The nearest flank is still separated by at least nine hours. Include failures of sky or time support explicitly. Check variable-star catalog context for new directions before deeper follow-up.
