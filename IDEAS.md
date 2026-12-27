@@ -4,6 +4,8 @@ Prefer many independent stars, a measurable signal and a second observation capa
 
 | Priority | Question | First decision |
 |---|---|---|
+| [Tested](daylight/README.md) | Can a deep dimming last across two days of independent observations? | Check the intervening light and the enlarged aperture. Count missed time at the edges and gaps. |
+| [Tested](daylight/survey/ramps.md) | Do the first and last bins reject slow ingress? | Moving inward improves sensitivity but allows 36-hour events into a two-day test. |
 | [Tested](isolated/README.md) | Can a single rejected visit lead to an independently observed loss? | Three extended Gaia and TESS losses coincide. Recurrence favors eclipses. |
 | [Tested](isolated/baseline/findings.md) | Does the choice of reference erase broad events? | On a separate set of variables the same 13 exposures gave zero detections with nearby frames and 11 with distant frames. |
 | [Tested](isolated/secondary/findings.md) | Can a second telescope forecast secondary eclipses away from half phase? | Ground timings predicted both sequences in later TESS seasons. |

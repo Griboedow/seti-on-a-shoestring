@@ -1,0 +1,11 @@
+kind,tic,sign,offset,nights,support,opposite,match
+continuous,63211875,rise,0,1,0,0,False
+continuous,63211875,rise,-60,1,1,0,False
+continuous,63211875,rise,-30,0,0,0,False
+continuous,63211875,rise,30,1,0,0,False
+continuous,63211875,rise,60,1,0,0,False
+continuous,27530405,rise,0,0,0,0,False
+continuous,27530405,rise,-60,0,0,0,False
+continuous,27530405,rise,-30,0,0,0,False
+continuous,27530405,rise,30,0,0,0,False
+continuous,27530405,rise,60,0,0,0,False

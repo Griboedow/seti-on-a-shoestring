@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Single dips](isolated/README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Multi-day dips](daylight/README.md) · [Single dips](isolated/README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -94,6 +94,12 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did the star stay faint between Palomar nights?](daylight/palomar/findings.md) | Five long pairs were interrupted. On adjacent nights TESS confirmed five short measurements of the known binary CSS_J172553.1+611715 and showed a return to normal. |
+| [Can TESS recover a six-day eclipse?](daylight/recovery/findings.md) | Five-day reference spacing recovered 45/92 simulated events. More than a third lacked usable comparison frames. |
+| [Did eleven Gaia dips last two days?](daylight/spans/findings.md) | Eight had brighter measurements on both sides within 10–16 h. Two were unresolved and the apparent 104 h span reversed sign with the baseline. |
+| [Do the first six hours hide a two-day dip?](daylight/survey/findings.md) | No fade in 62,654 overlapping windows. Moving the edge test inward raised 10% injection recovery from 1 to 294 of 408, admitting shorter events too. |
+| [Was KIC 11775689 faint in the TESS break?](daylight/survey/findings.md#a-crowded-exception) | SAP fell 5–6% on the edges. ZTF recorded normal light in both bands near the middle. |
+| [Where did the missing K2 light go?](daylight/k2/findings.md) | Across 204 quiet stars the strongest two-day loss reached 22.84%. The surrounding pixels gained 99.2% of the missing mean flux. |
 | [Can Gaia outlier counts find isolated losses?](isolated/gaia/findings.md) | 12 three-band dips in 2,448 stars. None fell in TESS sectors 1–19. |
 | [What does a Gaia color-count cut miss?](isolated/sky/findings.md) | 17 of 111 three-band dips dominated by G outliers fail the color-count cut. Two other regional losses coincide with TESS. |
 | [Did the last Gaia dates overlap TESS?](isolated/january/findings.md) | Sector 20 caught the January loss of the known binary EMONT V54499. Only the longer comparison recovered it. |

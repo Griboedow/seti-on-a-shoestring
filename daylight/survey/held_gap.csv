@@ -1,0 +1,9 @@
+side,group,shift,sign,n,usable,sap,pdc,both
+2,primary,0,fade,10,10,0,0,0
+2,primary,0,rise,10,10,0,0,0
+1,primary,0,fade,10,10,0,0,0
+1,primary,0,rise,10,10,0,0,0
+2,blend,0,fade,24,24,0,0,0
+2,blend,0,rise,24,24,0,0,0
+1,blend,0,fade,24,24,0,0,0
+1,blend,0,rise,24,24,0,0,0

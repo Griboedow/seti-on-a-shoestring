@@ -1,0 +1,6 @@
+kind,tic,sign,offset,nights,support,opposite,match
+exception,28226575,fade,0,1,0,0,False
+exception,28226575,fade,-60,1,0,0,False
+exception,28226575,fade,-30,1,0,0,False
+exception,28226575,fade,30,0,0,0,False
+exception,28226575,fade,60,1,0,0,False
