@@ -14,6 +14,7 @@ SCRIPTS = (
     "sky/images_check",
     "sky/independent",
     "baseline/verify",
+    "baseline/profiles",
     "repeat/verify",
     "repeat/southern_check",
     "repeat/host_check",

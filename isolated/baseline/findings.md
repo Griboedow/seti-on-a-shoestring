@@ -38,7 +38,7 @@ We added a loss at the Gaia depth to each real central image, leaving its refere
 
 On the shifted controls even an entire exposure at the predicted depth was easier to detect in the short test. Both windows have low sensitivity to events lasting only seconds. Keep both timescales explicit in future searches.
 
-[Targets](ranked.csv) · [Products and hashes](files.csv) · [Scores](windows.csv) · [Paired counts](comparison.csv) · [Equal-frame measurements](equal.csv)
+[Targets](ranked.csv) · [Products and hashes](files.csv) · [Scores](windows.csv) · [Paired counts](comparison.csv) · [Equal-frame measurements](equal.csv) · [Individual frames and selected references](profiles.csv)
 
 ## Reproduce
 
@@ -48,8 +48,11 @@ Run these commands from the repository root with [the same dependencies](../sky/
 python isolated/baseline/verify.py
 python isolated/baseline/compare.py
 python isolated/baseline/equal.py
+python isolated/baseline/profiles.py
 python isolated/baseline/plot.py
 ```
+
+The [frame profiles](profiles.py) give the flux change in e⁻/s relative to the covering exposure after median sky subtraction. The fraction column divides by the estimated loss in the aperture. The near and far columns mark the eight reference images in each calculation. Run with `--write` to recreate the table.
 
 The [verifier](verify.py) checks the selected targets and reruns the two reductions and equal-size measurements from the saved frames. Each NPZ holds the retained exposures for the corresponding sector and source ID. To refresh the catalog queries run `positions.py --names` in a working copy. To check a new archive retrieval, run `download.py` then `verify.py --zips` from this folder. TESScut can repackage a product. Check the actual selected samples as well as file hashes. These are NASA TESS data obtained through [MAST](https://mast.stsci.edu/tesscut/).
 

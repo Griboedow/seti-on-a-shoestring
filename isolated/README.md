@@ -1,8 +1,8 @@
 # When a single dip repeats
 
-**We found three dimmings recorded by Gaia and TESS at the same time.** All three have evidence of ordinary repeating eclipses. A fourth star has a repeating dimming but insufficient TESS data around the original Gaia observation. No event here establishes an artificial signal.
+**In our four-star follow-up, Gaia and TESS recorded three dimmings at the same time.** All three have evidence of ordinary repeating eclipses. A fourth star has a repeating dimming but insufficient TESS data around the original Gaia observation. No event here establishes an artificial signal.
 
-The most useful result concerns **where we looked for normal light**. A star in eclipse can still be dim in the frames just before and after a measurement. Subtracting those frames can remove the eclipse. In a separate [test on known variables](baseline/findings.md), nearby reference frames recovered 0 of 13 dimmings. Distant frames recovered 11. The effect survived equalizing the number of frames. No corresponding gain appeared at 92 shifted times.
+The most useful result concerns **where we looked for normal light**. A star in eclipse can still be dim in the frames just before and after a measurement. Subtracting those frames can remove the eclipse. In a separate [test on known variables](baseline/findings.md), nearby reference frames recovered 0 of 13 dimmings. Distant frames recovered 11. With equal numbers of frames, moving the references increased the measured deficit by at least half the predicted loss at 11 of 13 Gaia times and zero of 92 shifted times.
 
 ![Three dim scans falling inside long TESS minima, with small difference images marking the source positions.](sky/matches.png)
 
@@ -10,7 +10,7 @@ The most useful result concerns **where we looked for normal light**. A star in 
 
 | TIC | Recurrence | Independent evidence | Limit |
 |---|---|---|---|
-| [256299188](january/findings.md) | 40.966 days | Gaia and TESS saw the same loss. A ZTF forecast predicted 6/6 measurable secondary minima in later TESS data. | The primary is [EMONT V54499](https://doi.org/10.5281/zenodo.24886983). Two other suspicious ZTF points split one image into two sources. |
+| [256299188](january/findings.md) | 40.966 days | Gaia and TESS saw the same loss. A ZTF forecast predicted 6/6 measurable secondary minima in later TESS data. | The primary is [EMONT V54499](https://doi.org/10.5281/zenodo.24886983). In two other exposures ZTF split the stellar image into two detections each. |
 | [229944268](ground/findings.md) | 22.463 days | Both space telescopes saw the loss. ZTF predicted a second minimum at phase 0.716. TESS supported 8/12 events. | Six pass with hour blocks. Two marginal cases change under another sky fit. |
 | [375033106](south/findings.md) | 63.354 days | TESS agreed with the Gaia visit and recorded two predicted later dips. A further [low-background test](late/findings.md) passed in sector 98. | The initial 67-day prediction failed. Its replacement used the Gaia time in training. |
 | [150322222](repeat/southern.md) | About 21.5 days | Gaia resolves the deep loss on this star. All three reserved TESS predictions for that sequence passed. | [Roth et al.](https://doi.org/10.3847/1538-4365/ae5b6c) already list two events at two nearby positions. The weaker sequence has an uncertain host. |

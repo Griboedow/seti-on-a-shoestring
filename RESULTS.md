@@ -95,11 +95,11 @@
 | Question | Strongest check so far |
 |---|---|
 | [Can Gaia outlier counts find isolated losses?](isolated/gaia/findings.md) | 12 three-band dips in 2,448 stars. None fell in TESS sectors 1–19. |
-| [What does a Gaia color-count cut miss?](isolated/sky/findings.md) | 17 of 111 three-band dips dominated by G outliers fail the color-count cut. Three longer events including January match TESS. |
+| [What does a Gaia color-count cut miss?](isolated/sky/findings.md) | 17 of 111 three-band dips dominated by G outliers fail the color-count cut. Two other regional losses coincide with TESS. |
 | [Did the last Gaia dates overlap TESS?](isolated/january/findings.md) | Sector 20 caught the January loss of the known binary EMONT V54499. Only the longer comparison recovered it. |
 | [Can nearby reference frames erase a dip?](isolated/baseline/findings.md) | On separate variables close references gave 0/13 recoveries and distant ones 11/13. Neither passed at 92 shifted times. |
 | [Do the Gaia dips recur?](isolated/repeat/findings.md) | Two of four blind predictions passed. A known binary missed the phase-rank cut and the 67-day sequence failed. |
-| [Which star dimmed in the T16 pair?](isolated/repeat/southern.md) | Gaia resolved a 23.4% loss on TIC 150322222. The published 10.75-day predictions work on alternate cycles. The weaker host is uncertain. |
+| [Which star dimmed in the T16 pair?](isolated/repeat/southern.md) | Gaia resolved a 23.4% loss on TIC 150322222. Only even T16 cycles show recurring losses, below the rank cut. The weaker host is uncertain. |
 | [Can Palomar predict the northern eclipses?](isolated/ground/findings.md) | Both ZTF periods agree with TESS within 146 ppm. Two apparent half-flux losses were split detections. |
 | [Did TESS see both secondary minima on schedule?](isolated/secondary/findings.md) | ZTF phases 0.460 and 0.716 predicted 6/6 and 8/12 later minima. Half phase gave 0/15. |
 | [Can the Gaia time resolve a failed TESS period?](isolated/south/findings.md) | A new 63.354-day prediction for TIC 375033106 hit 2/2 withheld events. The 67-day prediction missed all four available tests. |
