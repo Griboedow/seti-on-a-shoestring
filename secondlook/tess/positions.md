@@ -1,0 +1,5 @@
+# Which position should identify the intended star?
+
+27 December 2026. **Astrometric check before reading validation values.** We inspected ExoFOP coordinates, proper motions and source counts only. Requests for photometry and eclipse models are underway. The [TIC paper](https://arxiv.org/abs/1905.10694) describes a J2000 catalog position and several coordinate products are in circulation. The ExoFOP column label alone does not establish its epoch. The median offset for the 84 provisional J2000 associations is 0.425″ after projection and 0.070″ at the Gaia reference epoch. The [plan](plan.md) calls for checking unpropagated positions too.
+
+Retain the original choice as primary, with null Gaia motions treated as zero and marked. Repeat the same aperture, quality, timing and rank test on the closest unpropagated source within 2″. A lead must survive both and identify the same source. Report how many extra objects we can test with the latter coordinates but do not promote them. Count matched stars separately from TOI rows. No data-based change to the period or phase.
