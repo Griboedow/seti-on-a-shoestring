@@ -1,0 +1,6 @@
+SELECT g.source_id, g.ra, g.dec, g.ref_epoch, e.frequency, e.frequency_error,
+       e.reference_time, e.derived_primary_ecl_phase, e.derived_secondary_ecl_phase,
+       e.derived_primary_ecl_depth, e.derived_secondary_ecl_depth
+FROM gaiadr4.vari_eclipsing_binary AS e
+JOIN gaiadr4.gaia_source AS g ON g.source_id = e.source_id
+WHERE e.source_id = 3584453574938389248

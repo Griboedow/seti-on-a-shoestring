@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -94,6 +94,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did K2 reject eclipses near the pointing cycle?](secondlook/k2/findings.md) | 29 of 25,170 rejected detections match 28 Gaia systems. Of 25 tested from the ground, 15 had support and passed, including one near the pointing cycle. |
+| [Can a TESS false alarm predict a nearby eclipse?](secondlook/tess/findings.md) | One of 98 matched a known duplicate. ZTF sees two predicted minima at TIC 452972463, 12.1″ from the target. |
+| [Do Gaia outlier flags hide real dips?](secondlook/epochs/findings.md) | Removing visits dominated by source-mean clipping alone loses every observed primary-window dip for 116 of 437 OGLE binaries with deep dips. |
+| [Do rejected ZTF images preserve eclipses?](secondlook/flags/findings.md) | At 72 known TESS binaries, 413 of 673 flagged primary-window points dipped versus 103 of 1,339 controls. Away from eclipse the flagged dip rate was eight times the clean rate. |
 | [Do rejected Kepler clocks recur in other surveys?](blind/clocks/findings.md) | The sole Gaia match among 129 points to a known binary 23.47″ away. Only five of 13 separate ground tests had adequate support. |
 | [Did a shared K2 fault cause all 28 HD 139139 dips?](resolve/neighbors/findings.md) | Other rows on column 550 gave +0.0034 where a uniform loss predicted one. The median of 22 bright stars gave −0.080. A local fault remains possible. |
 | [Could all 28 losses be on star B?](resolve/host/findings.md) | Without the saturated column the moving shape score was +0.098 against +0.892 for B. All 509 nominal B injections were recovered. |

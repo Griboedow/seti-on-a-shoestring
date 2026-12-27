@@ -1,0 +1,3 @@
+SELECT t.key_id, g.source_id, g.ra, g.dec, g.ref_epoch, g.pmra, g.pmdec, g.phot_g_mean_mag
+FROM TAP_UPLOAD.targets AS t JOIN gaiadr4.gaia_source AS g
+ON g.source_id BETWEEN t.first_id AND t.last_id WHERE g.phot_g_mean_mag < 18

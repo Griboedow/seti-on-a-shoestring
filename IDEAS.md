@@ -4,6 +4,10 @@ Prefer many independent stars, a measurable signal and a second observation capa
 
 | Priority | Question | First decision |
 |---|---|---|
+| [Tested](secondlook/k2/findings.md) | Can a real eclipse coincide with the K2 pointing period? | An eclipsing binary only 1.86 minutes away in period repeated in ZTF. |
+| [Tested](secondlook/tess/findings.md) | Can a TESS false alarm identify its source? | The one Gaia match points to a known duplicate with a nearby binary. |
+| [Tested](secondlook/epochs/findings.md) | Do rejected Gaia measurements contain real events? | In the reserved sample, 161 of 193 eligible stars showed a rejected dip in three bands at the predicted phase. |
+| [Tested](secondlook/flags/findings.md) | Are flagged ground exposures usable? | An external eclipse clock recovered a contrast. Outside eclipse the flagged dip rate was eight times as high. |
 | [Tested](blind/clocks/findings.md) | Can a rejected Kepler period recur next door? | Gaia points to the same known contaminating binary as the earlier Kepler matches. |
 | [Tested](blind/balance/findings.md) | Can we predict infrared gains from a slow optical decline? | Both thermal predictions failed at the one two-band dimmer. |
 | [Limited](blind/merge/findings.md) | Does combining WISE visits hide real repeats? | Test more low-flag stars with usable measurements at both wavelengths. |

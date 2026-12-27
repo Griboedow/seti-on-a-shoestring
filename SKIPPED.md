@@ -4,6 +4,11 @@ Before any deeper analysis we check original papers, catalog releases, public an
 
 | Existing search | Why skip this version? |
 |---|---|
+| [K2 candidate and binary contamination](https://arxiv.org/abs/2402.07903) | We [tested the rejected J group](secondlook/k2/findings.md). The [EPIC 228810481 binary](https://www.aavso.org/vsx/index.php?view=detail.top&oid=4918359) is already known. |
+| [TOI-3987.01 duplicate](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=452972453) and [TOI-3985.01 off-target signal](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=604863428) | The 2021 notes report the duplicate and an off-target loss. Our [ground test](secondlook/tess/localization.md) checks two minima at a specific neighbor. |
+| [TOI-3920.01](https://exofop.ipac.caltech.edu/tess/edit_obsnotes.php?id=2016376984) | The best nominal [Gaia dip rank](secondlook/tess/findings.md) belongs to a documented duplicate of TOI-6011.01 with earlier ground observations. |
+| [Gaia DR3 dip artifacts](https://doi.org/10.5281/zenodo.23848517) | Acri tested flags in a search for aperiodic dips. Our [DR4 test](secondlook/epochs/plan.md) asks how often bit 7 selects eclipses known before launch. |
+| [TESS M-dwarf eclipses](https://doi.org/10.3847/1538-4357/ae0c0f) | We use the [corrected positions](https://doi.org/10.3847/1538-4357/ae82f4) to [test ZTF measurements with bit 15](secondlook/flags/plan.md). |
 | [Kepler event coincidences](https://github.com/JeffLCoughlin/EphemMatch/blob/9178ff30c5916d3459c63a222abf6f6f42cd713b/AllMatchesSorted.txt#L393-L412) | KOI 4182.01 shares clocks with two targets linked in [DR25 Table 8](https://content.cld.iop.org/journals/0067-0049/235/2/38/revision1/apjsaab4f9t8_mrt.txt) to KIC 9541127. [Gaia points to the same binary](blind/clocks/findings.md). |
 | [Contardo & Hogg, p. 12](https://arxiv.org/pdf/2403.18941#page=12) | Gaia DR3 2256421065353454464 was already a possible RS CVn variable. We [tested the infrared response to optical fading](blind/balance/findings.md). |
 | [V441 Cep](https://arxiv.org/abs/astro-ph/9912270) | The EA period is known. The [two WISE visits](blind/merge/findings.md) test retention by a catalog cut. |

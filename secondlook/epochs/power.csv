@@ -1,0 +1,10 @@
+trial,subset,n,sampled,detected
+bright,accepted,29376,24984,138
+bright,all,29376,28286,1563
+bright,rejected,29376,2588,1187
+inject,accepted,29376,24984,23050
+inject,all,29376,28286,26668
+inject,rejected,29376,2588,2268
+zero,accepted,29376,24984,1565
+zero,all,29376,28286,4100
+zero,rejected,29376,2588,2105

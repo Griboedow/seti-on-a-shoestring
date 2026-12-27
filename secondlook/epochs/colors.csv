@@ -1,0 +1,5 @@
+state,reserved,eligible,any_phase,primary,rotated_mean,rotated99,rotated_ge,draws
+rejected,235,193,179,161,17.734130859375,28,0,4096
+accepted,235,193,73,8,7.646728515625,14,2036,4096
+prefilter,235,193,26,15,1.87548828125,6,0,4096
+mixed,235,193,151,100,13.67626953125,22,0,4096

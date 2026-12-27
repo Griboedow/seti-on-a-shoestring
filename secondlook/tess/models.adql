@@ -1,0 +1,7 @@
+SELECT t.key_id, e.source_id, g.ra, g.dec, g.ref_epoch, g.pmra, g.pmdec,
+e.g_median, e.frequency, e.frequency_error, e.reference_time,
+e.derived_primary_ecl_phase, e.derived_secondary_ecl_phase,
+e.derived_primary_ecl_depth, e.derived_secondary_ecl_depth, e.global_ranking
+FROM TAP_UPLOAD.targets AS t JOIN gaiadr4.vari_eclipsing_binary AS e
+ON e.source_id BETWEEN t.first_id AND t.last_id
+JOIN gaiadr4.gaia_source AS g ON e.source_id=g.source_id
