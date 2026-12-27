@@ -1,0 +1,9 @@
+tel,column,statistic,first_mag,second_mag,flux_change_pct,same_sign,stable
+2,mag,median,0.011279000,0.016550000,-0.484300506,True,True
+2,mag,nearest,0.009937000,0.014950000,-0.460650101,True,True
+2,corrected,median,0.006694500,0.015378500,-0.796635861,True,True
+2,corrected,nearest,0.005324000,0.014085000,-0.803671076,True,True
+6,mag,median,0.003408000,0.014359000,-1.003554817,True,True
+6,mag,nearest,0.002956000,0.015209000,-1.122198847,True,True
+6,corrected,median,-0.001110000,0.012688500,-1.262847127,True,True
+6,corrected,nearest,-0.001604000,0.013409000,-1.373232346,True,True

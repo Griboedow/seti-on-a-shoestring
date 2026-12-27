@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did SOHO see HD 139139 during any K2 dips?](outside/solar/findings.md) | 38 exposures landed in the windows of events 25–27. The scatter exceeded the illustrative dip by over 4,000 times. Injecting the nominal depths gave the same pass counts as no injection. |
+| [Did ASAS-SN observe a K2 dip at HD 139139?](outside/ground/findings.md) | None of 251 measurements fell in a dip. The closest came 1.67 hours after event 2. |
+| [Did NEOWISE or other space observatories overlap the original measurements?](outside/coverage/findings.md) | NEOWISE missed all 28 K2 windows. The HEASARC pointing searches missed both the K2 events and the LHS 1817 infrared scans. |
+| [Does the reported 2025 TESS dip predict a repeat of the K2 intervals?](outside/repeat/findings.md) | 273/512 controls matched or surpassed it. We recovered 2/17 simulated alignments at K2 depth and 16/17 at twice that depth. |
 | [Did both ends of the charge trail dim together on HD 139139?](pair/ends/findings.md) | 26 of 28 events showed paired losses. Exactly 127/256 injected schedules passed, below the 80% sensitivity requirement. |
 | [Can selecting deep events produce that pairing?](pair/ends/findings.md#can-selection-on-summed-light-create-the-pairing) | At matched total depth 24/25 events paired, compared with 49–52% for one-sided losses and 92% for split losses. A shared detector effect remains possible. |
 | [Can steady light hide an opaque eclipse at KIC 8633785?](five/giant/findings.md) | The required pre-fade colors differ from the observed colors. The first 100 peers missed our threshold. Two new groups of 100 and 32 closer optical matches cleared it in both bands. |
@@ -324,6 +328,11 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did the two MEarth telescopes and W2 agree about the change in brightness?](outside/coincide/findings.md) | The shortest exposure gap was about 90 s. Both optical series and W2 declined over 3.15 h. The W2 change was smaller than its uncertainty and common among 218 control pairs. |
+| [Could ZTF confirm the same infrared fluctuations?](outside/ztf/findings.md) | Two unsaturated measurements preceded W2 scans by 5.79 and 11.75 minutes. Both scans were ordinary. The shortest exposure gap was 323 s. |
+| [Which infrared period fits the later SPHEREx spectra?](outside/spectrum/findings.md) | Neither prediction improved the 14 paired differences. Recovery was 44% and 37% at 0.62% amplitude and complete at 5.7% in the simulations. |
+| [Can Gaia distinguish the two infrared peaks?](outside/gaia/findings.md) | The G estimates differ by +0.015 ± 0.425 percentage points. The known double wave remains after subtracting a nearby star. |
+| [Does the binary brighten in V at the predicted peak?](outside/ground/findings.md) | The fixed orbital cosine in 252 ASAS-SN measurements was −0.501 ± 0.309%. We recovered only 515/2,048 simulated +0.6% signals. |
 | [Does the old W2 phase prefer the orbit over nearby clocks?](pair/clock/findings.md) | The orbit led all 80 eligible resolved alternatives on the first grid. After refinement a seasonal alias scored +0.465% against +0.483% calibrated. An unresolved shift reached +0.536%. |
 | [Do the two infrared bands vary together on the same frames?](pair/color/findings.md) | At the old peak, 267 paired scans gave +0.153% at 3.4 µm and +0.621% at 4.6 µm. Their ratio of 0.246 missed the predicted range. Excluding saturated frames left eight visits. |
 | [Does the first harmonic retain a fixed faint side?](pair/floor/findings.md) | The first test missed its threshold and recovered no 2% insertions. A revised contrast exceeded all 230 controls after calibration, 229 without it. |

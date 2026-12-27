@@ -1,0 +1,5 @@
+series,epochs,nearest_scan,nearest_label,nearest_seconds,pairs_15min,scans_15min,pairs_1h,scans_1h,pairs_1d,scans_1d
+MEarth,7377,63980a,6,101.880719,20,2,60,3,836,11
+MEarth_good,6507,63980a,6,101.880719,20,2,60,3,836,11
+ASAS-SN,252,58061a,bc,1277.650483,0,0,3,3,81,71
+TESS_spans,5,14555r,20,3236211.510068,0,0,0,0,0,0

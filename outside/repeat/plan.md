@@ -6,7 +6,7 @@
 already tested detection of *individual* dips in 2025 TESS S91 and flagged
 a marginal 2.2 h event at BTJD 3778.5485. The [MAST footprint](https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=234.27555&dec=-19.143)
 returned only S91. These epochs do not overlap. The repository has tested
-[K2 timing structure](../../randomclock/) and [K2 readout](../../smear/).
+[K2 timing structure](../../randomclock/findings.md) and [K2 readout](../../smear/findings.md).
 I know the published candidate time and results. I have checked the archive
 headers but have not inspected the TESS fluxes.
 

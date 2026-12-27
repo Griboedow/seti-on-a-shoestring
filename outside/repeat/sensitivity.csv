@@ -1,0 +1,17 @@
+flux,location,scale,cut,recovered,eligible
+det,actual,0,1.319669286,0,17
+det,shifted,0,1.319669286,6,8215
+det,actual,1,1.319669286,2,17
+det,shifted,1,1.319669286,1001,8215
+det,actual,2,1.319669286,16,17
+det,shifted,2,1.319669286,8086,8215
+det,actual,5,1.319669286,17,17
+det,shifted,5,1.319669286,8215,8215
+sap,actual,0,1.792886920,0,17
+sap,shifted,0,1.792886920,6,8215
+sap,actual,1,1.792886920,1,17
+sap,shifted,1,1.792886920,135,8215
+sap,actual,2,1.792886920,16,17
+sap,shifted,2,1.792886920,6236,8215
+sap,actual,5,1.792886920,17,17
+sap,shifted,5,1.792886920,8215,8215
