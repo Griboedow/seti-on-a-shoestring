@@ -1,0 +1,7 @@
+# Sector-edge diagnostic for the 26.4 h pair
+
+27 December 2026, 13:58 UTC, before obtaining TESS images for [ZTF 825206200007452](short_nominations.csv). Two other TESS S56 products start near BTJD 2825.26. The [frozen test](prediction.md) requires four six-hour left bins ending by 2825.7068. A shortfall is probable. Its original decision and support requirements stand.
+
+The [same prior search](adjacent.md) applies. Repository and local catalog checks around 261.471283°, +61.287796° did not identify this source. External Gaia and VSX cone queries are currently returning HTTP 503. Complete the catalog check before attributing or pursuing any signal. This diagnostic only checks how the aperture behaved, independently of any existing source classification.
+
+If the early flank fails, use the median of good six-hour bins from **1 to 11 days after the second endpoint**. Require at least 24 bins of that 40-bin baseline, positive median, and six of eight covered core bins. Use the same loss and six-hour return thresholds and empirical error definition with one baseline uncertainty. Apply to comparison stars as well. This one-sided control cannot establish a detection or replace the frozen two-sided test. Measure the loss within ±15 min of both ground observations if at least five quality-zero TESS frames are available. Compare these with the six-hour bins and test 10% and 20% aperture injections on the same core. Positive short losses with intervening returns favor separate events. A weak or unsupported baseline leaves the case unresolved.
