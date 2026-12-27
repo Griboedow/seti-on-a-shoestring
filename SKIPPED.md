@@ -4,6 +4,15 @@ Before any deeper analysis we check original papers, catalog releases, public an
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Backlighting disks](https://arxiv.org/pdf/1402.7227#page=14) and [lensing minima](https://arxiv.org/abs/1807.11077) | Parallax and repeated radial approaches have precedents. We [require the same two coordinates](ideaspace/return/findings.md). |
+| [Selective transit cloaking](https://arxiv.org/abs/1603.08928) and [Ba II in WASP-121 b](https://arxiv.org/abs/2210.06892) | Both the idea and measurements of individual lines exist. Keep only the [phase-specific reversal](ideaspace/chemistry.md) for simulations. |
+| [Doppler imaging of Luhman 16 B](https://arxiv.org/abs/2408.09606) | Weather maps exist. The [isotope test](ideaspace/chemistry.md) needs a separate sensitivity check. |
+| [Deuterium in ε Indi Ab](https://arxiv.org/abs/2611.10129) | The methane and water comparison already exists. The upper limit for water permits equality. |
+| [Moving features in HD 169142](https://doi.org/10.3847/1538-3881/ae093c) | Polarized structures are known. Check the [two-ring sign prediction](ideaspace/structure.md) on synthetic images first. |
+| [AB Aur b reverberation](https://doi.org/10.3847/1538-3881/adb6a1) | Hubble already tested a star-driven echo. The [reverse direction](ideaspace/structure.md) needs a resolved driver. |
+| [V4046 Sgr shadows](https://arxiv.org/abs/1811.10621) and [thermal lags](https://arxiv.org/abs/1904.07064) | Both are precedents. The [positive excess](ideaspace/structure.md) needs adequate time resolution. |
+| [PSR J1909−3744](https://arxiv.org/abs/2009.12544) and [B1259−63](https://arxiv.org/abs/astro-ph/0403612) | Secular drift and separate orbit and spin changes have precedents. The [recoil prediction](ideaspace/dynamics.md) links both sizes and signs. |
+| [KIC 2571868](https://arxiv.org/abs/1712.00022) | Opposing direct pulsation delays were measured. [Reflected modes](ideaspace/dynamics.md) need further prior-work checks. |
 | [VSX 389861](https://www.aavso.org/vsx/index.php?view=detail.top&oid=389861), [Gaia DR3](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=I/358/veb&Source=1438998491532127488) and [ASAS-SN](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=II/366/catv2021&GaiaDR3=1438998491532127488) | CSS_J172553.1+611715 is a known 1.1309 d binary. We checked [light between the ground visits](daylight/palomar/findings.md). |
 | [V1504 Cyg](https://www.aavso.org/vsx/index.php?view=detail.top&oid=12424) and [Kepler outbursts](https://doi.org/10.1088/0004-637X/747/2/117) | The shifted [brightening control](daylight/survey/findings.md) on TIC 63211875 is a known dwarf nova. |
 | [VSX 10848420](https://www.aavso.org/vsx/index.php?view=detail.top&oid=10848420) | TIC 233618579 is an EA binary with a 9.368 d period. We checked [duration and background](daylight/spans/findings.md) at the Gaia date. |

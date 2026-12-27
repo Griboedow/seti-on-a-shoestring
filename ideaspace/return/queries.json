@@ -1,0 +1,50 @@
+[
+  {
+    "name": "gcns",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F649%2FA6%2Ftable1c&-out=GaiaEDR3%2CRA_ICRS%2CDE_ICRS%2CPlx%2CpmRA%2CpmDE%2CGmag&-out.max=unlimited&Plx=%3E%3D20&DE_ICRS=%3E%3D-30&pmRA=-50..50&pmDE=-50..50&Gmag=8..17",
+    "selected": 2106,
+    "sha256": "3686ac70e2e0fafb10671eb568b5fa93884f03b9da45a43512f65e1ab6076614"
+  },
+  {
+    "name": "0",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 2642,
+    "request": "df79a4fed2fbc40afdddd21f5f8c4b68854c6177e8c15dfbc5c999f737cdd4d8",
+    "sha256": "a03929d675562bb26d2946f77be08a37c040bc9e04c762ae741e4da569c28672"
+  },
+  {
+    "name": "400",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 2714,
+    "request": "57f3aa93169b57bcc0785e015b3c07e67fc6a9060811e0268b91025985dcf98c",
+    "sha256": "05a61aee4351e9a6f09457dcaf3177c315fcc69253e87d4a2aa7903fe99bafec"
+  },
+  {
+    "name": "800",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 3342,
+    "request": "afd08076e48f201137021440a8711d8f4dde157a94869e9699b05e21906044cb",
+    "sha256": "ced394ff25e55eb57d0d3eeac94b184c0d92601db3c4a34aa9d95496db2e89d7"
+  },
+  {
+    "name": "1200",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 2165,
+    "request": "0abd3fcfe940158c53f5ddda425b93b5682412f658f634582051a6042b507e86",
+    "sha256": "f1d4db514da639010fa1595d700b399a0ebfc25433a1987e2de7527ba478a4db"
+  },
+  {
+    "name": "1600",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 2479,
+    "request": "ef3e53127e6866210f9a912c87793975c5cd3a4e96522de6db955f56eb212f6b",
+    "sha256": "31aed07188d4e5576b18c4344ad408cacbbfc016cf1fd379513ee3b7630e0d17"
+  },
+  {
+    "name": "2000",
+    "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+    "selected": 660,
+    "request": "b74511347340ebe1d346c28c1bfcc55b35620ea2fa7d27a54a18cbb58b39d432",
+    "sha256": "b9d49e177b70ab71b964e53efe63b4a0945da77eab7fe4bb46b871d754d98a46"
+  }
+]

@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Multi-day dips](daylight/README.md) · [Single dips](isolated/README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Unusual ideas](ideaspace/README.md) · [Multi-day dips](daylight/README.md) · [Single dips](isolated/README.md) · [Rejected signals](secondlook/README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -94,6 +94,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can Earth scan the same patch of another system twice?](ideaspace/return/findings.md) | Gaia positions predict 160 crossings for 132 pairs in 2027–28. Of 160 model clouds, 43 could intercept the second ray within a month for a 0.5 solar mass host. No photometry was used. |
 | [Did the star stay faint between Palomar nights?](daylight/palomar/findings.md) | Five long pairs were interrupted. On adjacent nights TESS confirmed five short measurements of the known binary CSS_J172553.1+611715 and showed a return to normal. |
 | [Can TESS recover a six-day eclipse?](daylight/recovery/findings.md) | Five-day reference spacing recovered 45/92 simulated events. More than a third lacked usable comparison frames. |
 | [Did eleven Gaia dips last two days?](daylight/spans/findings.md) | Eight had brighter measurements on both sides within 10–16 h. Two were unresolved and the apparent 104 h span reversed sign with the baseline. |

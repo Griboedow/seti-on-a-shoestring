@@ -4,6 +4,8 @@ Prefer many independent stars, a measurable signal and a second observation capa
 
 | Priority | Question | First decision |
 |---|---|---|
+| [Forecast](ideaspace/return/findings.md) | Can slow motion give us a second scan of one point? | Check the pair and disk history before using any of the 160 predicted crossings. |
+| [Simulate](ideaspace/README.md) | Could ordinary physics imitate a barium line reversal, an extra light source in a disk or a pulsar recoil? | Measure false alarms and recovery before opening the reserved data. |
 | [Tested](daylight/README.md) | Can a deep dimming last across two days of independent observations? | Check the intervening light and the enlarged aperture. Count missed time at the edges and gaps. |
 | [Tested](daylight/survey/ramps.md) | Do the first and last bins reject slow ingress? | Moving inward improves sensitivity but allows 36-hour events into a two-day test. |
 | [Tested](isolated/README.md) | Can a single rejected visit lead to an independently observed loss? | Three extended Gaia and TESS losses coincide. Recurrence favors eclipses. |
