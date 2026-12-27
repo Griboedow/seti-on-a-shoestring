@@ -43,11 +43,11 @@ The separate prospective model used published luminosity and temperature, a whit
 
 [Pointing-centre searches](coverage.csv) in ESASky found no nearby MIRI, ISO, Herschel or pointed AKARI/IRC observations. Large footprints can extend from outside those cones. No matches appeared in the AKARI IRC/FIS, IRAS PSC/FSC or MSX cones. Typical [IRAS FSC](https://irsa.ipac.caltech.edu/IRASdocs/surveys/fsc.html) thresholds near 200 mJy and [AKARI’s](https://doi.org/10.1051/0004-6361/200913811) roughly 90 mJy single-scan limit at 18 µm are much too shallow. These empty searches give no local upper limits.
 
-I checked [50 SIMBAD references](references.csv) and searched under LHS 1817, G 249-36, LP 86-173, J06054+608, 2MASS J06052936+6049231 and the X-ray and Spitzer names. Previous work discusses [optical modulation](https://arxiv.org/abs/2004.11225), [high activity](https://doi.org/10.1051/0004-6361/202451585) and [direct UV detection of the white dwarf](https://doi.org/10.1093/mnras/stag1195). I found no prior analysis specifically reporting the variable mid-infrared excess. This search cannot establish priority.
+I checked [50 SIMBAD references](references.csv) and searched under LHS 1817, G 249-36, LP 86-173, J06054+608, 2MASS J06052936+6049231 and the X-ray and Spitzer names. Previous work discusses [optical modulation](https://arxiv.org/abs/2004.11225), [high activity](https://doi.org/10.1051/0004-6361/202451585) and [direct UV detection of the white dwarf](https://doi.org/10.1093/mnras/stag1195). A [later check of the original WISE releases](../review/precedents.md#lhs-1817) found variability flags in March W3 and September W2. The catalogs do not measure the orbital waveform. This search cannot establish priority.
 
 ## Reproduce and credit
 
-Run in this directory with the repository Python environment and network access. The scripts use the shared [GCNS reader](../twins/fetch.py), existing [neighbour positions](../shortwave/hosts/), [calibrations](../ring/inputs.py) and [prediction table](../ring/predictions.csv). The [archive manifest](products.csv) points to the original data. Raw files stay in the ignored data directory.
+Run in this directory with the repository Python environment and network access. The scripts use the shared [GCNS reader](../twins/fetch.py), existing [neighbour positions](../shortwave/hosts/allwise.csv), [calibrations](../ring/inputs.py) and [prediction table](../ring/predictions.csv). The [archive manifest](products.csv) points to the original data. Raw files stay in the ignored data directory.
 
 ```sh
 python retrieve.py

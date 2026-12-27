@@ -1,9 +1,11 @@
 # Searches we skipped
 
-We skip a repeat of an existing test. A related idea can proceed if it makes a distinct, testable prediction.
+Before any deeper analysis we check original papers, catalog releases, public analyses and earlier tests here. We cite a known result and stop that branch. A follow-up needs a distinct prediction that could change the conclusion. [Two examples](review/precedents.md) show how we apply this rule.
 
 | Existing search | Why skip this version? |
 |---|---|
+| [HD 139139 as an unusual target](https://seti.berkeley.edu/exotica/BL_Exotica_20E_Notes.pdf#page=207) | [The 28 K2 dips](https://arxiv.org/abs/1906.11268) are known. Breakthrough Listen already lists the star as Exotica 697 and [searched it at Green Bank](https://arxiv.org/abs/1910.03711). |
+| Infrared variability of LHS 1817 in [March](https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+designation%2Cvar_flg%2Ccc_flags%2Cw2mjdmin%2Cw2mjdmax+FROM+allsky_4band_p3as_psd+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C91.3742249%2C60.8206233%2C0.001%29%29%3D1) and [September](https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+designation%2Cvar_flg%2Ccc_flags%2Cw2mjdmin%2Cw2mjdmax+FROM+allsky_3band_p3as_psd+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C91.3742249%2C60.8206233%2C0.001%29%29%3D1) 2010 | WISE already flagged W3 and W2 respectively. The [orbital comparison](review/precedents.md#lhs-1817) is a retrospective measurement. |
 | [Nearby K2 stars at the HD 139139 dips](https://arxiv.org/abs/1906.11268) | The discovery team checked the ten nearest stars. Our [output controls](resolve/neighbors/findings.md) exclude those ten and test the same physical column and bright stars across the channel. |
 | [HD 139139 total-light reconstruction](halo/findings.md) | The earlier fit learned from the full image. Our [wing test](resolve/light/findings.md) hides the saturated column even during training. |
 | [WISE wings at LHS 1817](wings/findings.md) | Earlier fits removed the core. The [new measurements](resolve/detector/findings.md) directly sum unsaturated central pixels and use the field to model detector response. |

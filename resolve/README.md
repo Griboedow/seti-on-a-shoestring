@@ -2,7 +2,7 @@
 
 **27 December 2026** · [Project](../README.md) · [Independent telescopes](../outside/README.md) · [All results](../RESULTS.md)
 
-**LHS 1817 remains the stronger observing target.** Its large infrared variation in 2010 survives a different measurement of the images. A bad pixel undermines an apparent coincidence with two ground telescopes in 2015. At HD 139139 we can narrow down where the missing light might come from, but a local detector fault remains possible. Neither case establishes a sign of life or technology.
+**[Both targets have public precedents](../review/precedents.md).** We are treating these results as reanalyses. LHS 1817 remains the stronger observing target. Its large infrared variation in 2010 survives a different measurement of the images. A bad pixel undermines an apparent coincidence with two ground telescopes in 2015. At HD 139139 we can narrow down where the missing light might come from, but a local detector fault remains possible. Neither case establishes a sign of life or technology.
 
 ## LHS 1817
 
@@ -24,10 +24,10 @@ The [choice of discarded scans matters](dilution/findings.md). Widening the veto
 
 ## HD 139139
 
-The K2 camera recorded [28 irregular dips](../smear/events.csv) in a blend of two stars. The brighter star A saturates the central column. To see whether a detector effect or the fainter star B could explain the events, we tested what **other pixels** should have recorded.
+[Rappaport et al.](https://arxiv.org/abs/1906.11268) reported [28 irregular K2 dips](../smear/events.csv) in a blend of two stars. Breakthrough Listen already lists the pair as [Exotica 697](https://seti.berkeley.edu/exotica/BL_Exotica_20E_Notes.pdf#page=207). The brighter star A saturates the central column. To see whether a detector effect or the fainter star B could explain the events, we tested what **other pixels** should have recorded.
 
 * [Other rows and stars](neighbors/findings.md) fail to show the losses required by a uniform column offset or a fault common to bright stars across the same output. The uniform offset also fails for 27 of 28 individual events.
-* [The image shape](host/findings.md) outside column 550 changes much less than expected for all 28 dips on B. The disagreement holds for [43 position corrections](position/findings.md) and all six sufficiently sensitive comparisons using observed stellar images. Individual dips on B remain possible.
+* [The image shape](host/findings.md) outside column 550 changes much less than expected for all 28 dips on B. The disagreement holds for [43 position corrections](position/findings.md) and all six sufficiently sensitive comparisons using observed stellar images. Only two of the eight images passed both sensitivity and full-image consistency checks. Individual dips on B remain possible.
 * [The amount of light](light/findings.md) outside the column shows a deficit early and little late. The full sequence falls just short of the 99th percentile of the more complete timing comparison. The contrast survives [removing any two events](epochs/findings.md).
 * [Repeating the measurement on 22 stars](transfer/findings.md) gives an ordinary median at the same early times. Within each campaign half the target's early deficit exceeds all 1,623 eligible shifts and the late deficit falls below all 1,605 trials with simulated A dimming. The combined test rarely detects a true switch. These checks use the same selected events and cannot establish a change of source.
 * [Selecting deep individual events](selection/findings.md) can exaggerate the early deficit. Requiring similar total depths leaves a large mismatch early for a simulated column fault and late for a simulated loss on A. The original visual search cannot be replayed exactly.

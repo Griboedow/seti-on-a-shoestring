@@ -8,7 +8,7 @@ We take an optimistic view of the Fermi paradox. If technological life is common
 
 ## How we search
 
-We let AI suggest connections, check prior work and skip duplicate searches. We favor tests that cover many systems and can predict a measurement in independent data. We publish failed predictions and measure which simulated signals the search could recover.
+We use AI to suggest connections. Before going deeper, we [check what others already measured](review/precedents.md). We cite repeats and pursue only tests that could change a conclusion. We favor tests that cover many systems and can predict a measurement in independent data. We publish failed predictions and measure which simulated signals the search could recover.
 
 For example, one radio line predicted another **61 MHz away**. The second line landed on the predicted channel in all six scans, including three pointed at other stars. That gave us a way to identify [interference](ridges/findings.md).
 
