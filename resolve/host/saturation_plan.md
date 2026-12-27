@@ -1,0 +1,5 @@
+# Sensitivity to charge crossing rows
+
+Before fitting the [shape test](plan.md), we inspected stamp geometry and counts without projecting on the dip times. The recorded maximum in column 551 reaches 203,168 electrons per second, compared with 211,754 in the omitted column. Column 549 reaches 184,735. Charge spreading in 551 could invalidate an unsaturated response in that column.
+
+Keep the primary pixel statistic. Also collapse 551 alone to a sum before learning the weights, then collapse both 549 and 551 separately. Check a third version omitting 551 entirely. In every case repeat with exactly the same reference shapes and training method. These are sensitivity tests, with no selection by significance. Report any changed verdict. For raw data, convert counts to electron rates with the header gain and exposure, estimate a fixed offset per pixel from quiet paired raw and calibrated rates and remove the median residual in the faintest quartile of the wing on each exposure. Use that result only as a check of direction, since both streams use the same photons.
