@@ -2,7 +2,7 @@
 
 We take an optimistic view of the Fermi paradox. If technological life is common, what have we missed? We search public observations of **other stars and their planetary systems** for clues in places people may have overlooked, using methods they may never have tried.
 
-[Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
+[Five searches for missed signals](blind/README.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
 
 **No confirmed technosignature.** Our strongest open question concerns [LHS 1817](LHS1817.md), a binary outside the original quality cuts. [Direct measurements](resolve/detector/findings.md) recover its 2010 infrared variation. After [mean brightness fell by 4–5%](floor/findings.md), [a weaker signal](resolve/direct/findings.md) near the 7.44-hour orbital period became [less unusual among nearby stars](resolve/attrition/findings.md) under stricter detector cuts. At [HD 139139](resolve/README.md#hd-139139), neither a shared detector fault nor dimming of the fainter star readily explains all 28 dips.
 

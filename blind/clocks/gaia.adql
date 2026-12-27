@@ -1,0 +1,8 @@
+SELECT e.source_id, g.ra, g.dec, g.ref_epoch, g.pmra, g.pmdec,
+e.g_median, e.frequency, e.frequency_error, e.reference_time,
+e.derived_primary_ecl_phase, e.derived_secondary_ecl_phase,
+e.derived_primary_ecl_duration, e.derived_secondary_ecl_duration,
+e.global_ranking
+FROM gaiadr4.vari_eclipsing_binary AS e
+JOIN gaiadr4.gaia_source AS g ON e.source_id=g.source_id
+WHERE g.ra BETWEEN 279.7 AND 301.9 AND g.dec BETWEEN 36.4 AND 52.5

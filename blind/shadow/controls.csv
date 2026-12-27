@@ -1,0 +1,5 @@
+location,side,pixels,slope,date_q99
+west,train,3,,
+west,validation,232,0.2013270582,0.5880250011
+east,train,343,-0.3533876766,2.329025983
+east,validation,481,0.094705265,0.1911385812

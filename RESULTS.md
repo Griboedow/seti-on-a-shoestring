@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Five searches for missed signals](blind/README.md) · [Prior work on both stars](review/precedents.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -66,6 +66,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can extra light conceal part of a transit?](blind/lines/findings.md) | No transfer across 226 stellar lines in two HD 189733 b transits. An incorrect rotation speed created false agreement in 1,727 of 2,048 simulated controls. |
 | [Can a delivery history explain oxygen in planetary debris?](debrisoxygen/findings.md) | Six of 17 nominal budgets fell short at one Mg settling time. None passed the error test. At WD 1425+540, carbon raised the capacity from 34% to 72% of observed oxygen. |
 | [Does excess calcium predict excess titanium?](debrisoxygen/material.md) | WD 1551+175 gave 88.4% and 39.8% of draws above the respective mixing bounds. The two-diagram test also missed every tenfold simulated enrichment. |
 | [Do the two refractory contrasts exceed every recent mixture?](debrisoxygen/material.md#two-more-systems) | PG 1225−079 exceeded both by about 2.5 quoted errors. An additional 0.047 dex per element removes the titanium pass. Its refractory enrichment is known. |
@@ -93,6 +94,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Do rejected Kepler clocks recur in other surveys?](blind/clocks/findings.md) | The sole Gaia match among 129 points to a known binary 23.47″ away. Only five of 13 separate ground tests had adequate support. |
 | [Did a shared K2 fault cause all 28 HD 139139 dips?](resolve/neighbors/findings.md) | Other rows on column 550 gave +0.0034 where a uniform loss predicted one. The median of 22 bright stars gave −0.080. A local fault remains possible. |
 | [Could all 28 losses be on star B?](resolve/host/findings.md) | Without the saturated column the moving shape score was +0.098 against +0.892 for B. All 509 nominal B injections were recovered. |
 | [Does the inferred location of B matter?](resolve/position/findings.md) | All 43 field corrections and six sufficiently sensitive trials with real star images disagreed with a common B origin. |
@@ -303,6 +305,9 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can combined WISE flags hide a repeat?](blind/merge/findings.md) | All three once-per-orbit repeats passed the flag cut. Only four of 19 low-flag binaries were testable and even doubled injections recovered 61% there. |
+| [Does a long optical decline pay for a thermal rise?](blind/balance/findings.md) | One of 27 stars faded in both optical bands. Its predicted 800 K gains failed in W1 and W2. |
+| [Does a debris ring cast a moving shadow across a galaxy?](blind/shadow/findings.md) | In six Hubble epochs of HD 107146, +6.2% fitted loss reversed to −12.3% in validation. Only 5.6% of favorable 25% injections passed. |
 | [How much of the C48 prediction is distinct from scan angle?](five/alias/findings.md) | Order seven leaves 1.94% of the predicted power and 1.59 points of a 50.61% gain. The same test nearly erases Gaia BH1. |
 | [Can velocities test C48 without a precise orbital epoch?](five/alias/findings.md#a-phase-independent-velocity-test) | For circular periods of 128–131 days and semiamplitudes ≥5.7 km/s, four visits spaced 32 days apart with ±2 days of flexibility guarantee a true span above 6.76 km/s. |
 | [Could dust around HD 202410 B mimic a stationary source?](five/secondary/findings.md) | The nominal 12.8 µm centroid limit is 0.314″ versus 1.293″ for a fixed source in 2030. Combining three less favorable assumptions raises the limit to 1.275″. This is a forecast. |

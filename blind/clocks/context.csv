@@ -1,0 +1,3 @@
+kepid,kepoi_name,ra,dec,koi_kepmag,koi_period,koi_period_err1,koi_time0bk,koi_time0bk_err1,koi_duration,koi_depth,koi_disposition,koi_fpflag_nt,koi_fpflag_ss,koi_fpflag_co,koi_fpflag_ec,koi_comment
+9541163,K07189.01,297.29395,46.102341,15.449,0.5366497,6.267e-06,131.71771,0.00907,2.887,105.4,FALSE POSITIVE,1,0,1,1,LPP_DV---CENT_UNRESOLVED_OFFSET---HALO_GHOST---EPHEM_MATCH
+9541094,K07944.01,297.27579,46.132751,13.805,0.536654028,2.764e-06,131.70663,0.00493,2.783,41.0,FALSE POSITIVE,1,0,1,1,LPP_DV---CENT_UNRESOLVED_OFFSET---HALO_GHOST---EPHEM_MATCH

@@ -1,0 +1,14 @@
+koi,kic,disposition,listed,period_days,url
+K00068.01,8669092,FALSE POSITIVE,True,1.0008312,https://keplerebs.villanova.edu/overview/?k=8669092
+K00340.01,10616571,FALSE POSITIVE,True,23.6731066,https://keplerebs.villanova.edu/overview/?k=10616571
+K00422.01,9214713,CANDIDATE,False,,https://keplerebs.villanova.edu/overview/?k=9214713
+K00490.02,3239945,CONFIRMED,False,,https://keplerebs.villanova.edu/overview/?k=3239945
+K00771.01,11465813,FALSE POSITIVE,True,670.7,https://keplerebs.villanova.edu/overview/?k=11465813
+K01463.01,7672940,FALSE POSITIVE,True,1064.27,https://keplerebs.villanova.edu/overview/?k=7672940
+K03538.01,8668810,FALSE POSITIVE,True,313.1,https://keplerebs.villanova.edu/overview/?k=8668810
+K03744.01,11303811,FALSE POSITIVE,True,3.3794695,https://keplerebs.villanova.edu/overview/?k=11303811
+K03761.01,8308347,CANDIDATE,True,164.9498633,https://keplerebs.villanova.edu/overview/?k=8308347
+K05416.01,7731281,CONFIRMED,False,,https://keplerebs.villanova.edu/overview/?k=7731281
+K05792.01,10416390,FALSE POSITIVE,False,,https://keplerebs.villanova.edu/overview/?k=10416390
+K07968.01,9839062,FALSE POSITIVE,True,424.615,https://keplerebs.villanova.edu/overview/?k=9839062
+K08069.01,11918793,FALSE POSITIVE,False,,https://keplerebs.villanova.edu/overview/?k=11918793
