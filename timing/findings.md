@@ -36,7 +36,7 @@ The catalog ephemeris and transit templates used data from the whole mission. Ad
 | Timing estimate | Early, transits 24–26 | Late, transits 157–159 |
 |---|---:|---:|
 | Published times | +11.60 ± 3.16 min | +14.21 ± 3.27 min |
-| Simple aperture flux (SAP), own fit | +7.36 min | +0.31 min |
+| Simple aperture flux (SAP), own fit | +7.36 min | +0.30 min |
 | Corrected aperture flux (PDC), own fit | +8.13 min | +0.02 min |
 | SAP, allowing for planet c | +6.18 min | −1.51 min |
 | PDC, allowing for planet c | +6.79 min | −1.55 min |

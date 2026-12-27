@@ -2,6 +2,8 @@
 
 The [earlier pair](pair.md) missed 26 orbital periods by 11.71 minutes. Both images came from detector channel 29. At the [frozen phase](forecast.csv) we found **zero qualifying images in 202 orbital windows** with data on three different channels. The five usable later quarters on those channels gave 593 exposures within the ±1.5-cadence tolerance. This argues against a reliably repeating, detectable pulse of the specified form. It cannot exclude a transient or a signal that the cleaning pipeline removes completely.
 
+**Update, 27 December 2026.** [The two remaining stars](remainder.md) add 116 windows and no repeat. The six-host results below are included in that total.
+
 ## How many shots did the test have?
 
 We held all early cuts fixed through an [archive interruption](batches.md). The last complete early prefix contained 146 of 199 hosts, 980 retrieved image series and 405 usable quarters on 78 stars. The comparison below counts each exposure once. The 71- and 115-host checkpoints are subsets and include three already tested forecasts.

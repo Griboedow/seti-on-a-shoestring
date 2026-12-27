@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,7 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did the two remaining Kepler flash candidates repeat?](dropped/remainder.md) | No match in 95 new windows at Kepler-731 or 21 at Kepler-856. All eight forecasts now have coverage on different channels, with zero matches in 715 windows. At 2% added light, partial removal gave 672/672 recoveries and complete removal gave zero. |
 | [Did Kepler-718 repeat on another detector?](dropped/extended.md) | No match in 202 orbital windows on three other channels. We recovered 193/193 artificial 2% flashes at that phase if only the brightest pixel was clipped. |
 | [Did TESS lose a brief blackout in the slow sum?](shutterloss/findings.md) | None in 10,001,760 fast samples. With a 2% fast deficit and full clipping we recovered 12,922/19,200 bright-star pairs and 0/7,168 white dwarf program pairs. |
 | [Can motion predict opposed jumps in different stars?](shutterloss/findings.md#two-stars-opposite-excursions) | Nine comparison stars on other CCDs predicted all four signs and over half of both stars’ excursions on two simultaneous exposures. |
@@ -118,7 +119,7 @@
 | [Can a passing clock predict the wrong period?](hiddenclock/findings.md#how-a-good-score-predicts-the-wrong-clock) | Of 375 simulated transfers only one had correct timing. On a new set of 1,600 stable clocks, fitting exposure intervals raised correct transfers from zero to 1,343. |
 | [Do delayed eclipses exchange colors?](transitfront/farside/findings.md) | Two of eight pairs repeated in I. Neither passed V. OGLE-SMC-ECL-01194 also repeated in older data, but modeling the stellar disks reduced its larger historical loss from 2.15% to 0.29%. |
 | [Did the Kepler-491 field flash a fifth time?](offaxis/findings.md#was-the-fifth-image-light) | A loose match on one later channel missed the calibrated corner measurement by five local scales. The full error was exceeded by 159/2,048 simulated point sources. |
-| [Did the pipeline remove a flash shaped like the host?](dropped/extended.md) | Ten of 1,388,222 early images passed. Six of eight nominees had follow-up on other channels. None repeated. Two lacked follow-up. |
+| [Did the pipeline remove a flash shaped like the host?](dropped/extended.md) | Ten of 1,388,222 early images passed. None of six nominees repeated on other channels in the first follow-up. [The remaining two](dropped/remainder.md) were checked later. |
 | [Does restored light compensate a transit?](dropped/extended.md#was-there-enough-sensitivity) | No central match in 7,925 early and 2,672 later measurements. Brightest-pixel removal allowed 930/2,104 artificial replacements through. |
 | [Do flashes repeat beside the target?](offaxis/findings.md) | Two of 49 testable sky forecasts matched on four channels, against 1.87 expected from swapped fields. Neither passed all four in Q10–13 or Q14–17. |
 | [Does the flash spill into the star’s aperture?](offaxis/findings.md#the-withheld-pixels) | Near Kepler-7 the model predicted 20.60 noise scales and gave 1.85 measured. Near Kepler-491 it predicted only 0.16. |

@@ -34,6 +34,6 @@ For each of [12 possible pairs of visits in 2027](radioclock/findings.md), that 
 
 ## Limits on negative results
 
-The [Kepler manifest](dropped/early_files.csv) reached 146 of 199 planned hosts, with 78 usable for the image comparison. Six of eight early nominees had later coverage. The [TESS cohorts](shutterloss/cohorts.csv) reached 212 of 240 planned targets initially, 134 on the return visit and 131 with both visits usable. Public archive interruptions limited both samples. No missing exposure counts as a nondetection.
+The [Kepler manifest](dropped/early_files.csv) reached 146 of 199 planned hosts, with 78 usable for the image comparison. Six of eight early nominees had later coverage at this checkpoint. [All eight](dropped/remainder.md) were covered on 27 December. The [TESS cohorts](shutterloss/cohorts.csv) reached 212 of 240 planned targets initially, 134 on the return visit and 131 with both visits usable. Public archive interruptions limited both samples. No missing exposure counts as a nondetection.
 
 The TESS survey had little reach on faint compact targets. On TRAPPIST-1 e the [noise model](limbpair/noise.md) strongly changed the recovery of simulated asymmetries. On the [white dwarfs](debrisoxygen/audit.md) the uncertainty in settling and reported abundances mattered more than numerical precision. Read the individual plans and injections before interpreting any count as a constraint.

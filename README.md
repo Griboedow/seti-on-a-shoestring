@@ -2,7 +2,7 @@
 
 We take an optimistic view of the Fermi paradox. If technological life is common, what have we missed? We search public observations of **other stars and their planetary systems** for clues in places people may have overlooked, using methods they may never have tried.
 
-[Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
+[Candidate review](review/README.md) · [Results by question](RESULTS.md) · [Ideas](IDEAS.md) · [Searches we skipped](SKIPPED.md) · [Earlier work](ARCHIVE.md)
 
 **No confirmed technosignature.** Our strongest open question concerns [LHS 1817](LHS1817.md), a binary outside the original quality cuts. Its 2010 infrared variations fit the 7.44-hour orbit, though other periods also fit. The variation weakened and [mean brightness fell by 4–5%](floor/findings.md) at 4.6 µm. [Thermal models](radiance/findings.md) can fit the strongest bands. The cause remains open.
 
