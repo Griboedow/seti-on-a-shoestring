@@ -38,6 +38,23 @@ def fit(g, order):
                 sine=b[2]/b[0], leakage=delta[-1])
 
 
+def reference(scans):
+    """Field-only medians at exactly the scan IDs of the target."""
+    late = scans[scans.visit >= 2]
+    keys = ['visit', 'scan_id']
+    table = late.loc[late.star == 0, keys].copy()
+    field = late[late.star != 0].merge(pd.read_csv(OLD / 'fits.csv')[['star','visit','mean']],
+                                        on=['star','visit'], validate='many_to_one')
+    assert not field.duplicated(keys + ['star']).any()
+    field['ratio'] = field.y / field['mean']
+    for name, group in [('all', field), ('even', field[field.star%2==0]),
+                        ('odd', field[field.star%2==1])]:
+        factors = group.groupby(keys).ratio.agg(['median','size']).rename(
+            columns={'median':name, 'size':'n_'+name})
+        table = table.merge(factors, how='left', on=keys, validate='one_to_one')
+    table.to_csv(HERE / 'scales.csv', index=False, float_format='%.12g')
+
+
 def main():
     scratch = HERE / 'scratch'
     scratch.mkdir(exist_ok=True)
@@ -52,6 +69,7 @@ def main():
                                   rtol=1e-10, atol=1e-10)
     measure.ROOT = scratch
     scans = match.assign(measure.data(folder=scratch))
+    reference(scans)
     rows = []
     for (star, visit), group in scans[scans.visit >= 2].groupby(['star','visit']):
         for order in (1, 2):

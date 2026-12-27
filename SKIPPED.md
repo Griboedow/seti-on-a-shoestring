@@ -4,6 +4,10 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [The spectroscopic binary LHS 1817](https://arxiv.org/abs/2004.11225) | Its orbital period is known. We [test later infrared light](five/remnant/plan.md) against the 2010 phase across two seasons and two time intervals. |
+| [HD 139139 pointing and pixel tests](https://mysteriesdept.com/mysteries/hd-139139-random-transiter/sessions/SES0DD2HD6KQY7P/session-1-the-2025-tess-data-searched-and-the-k2-dips-put) | Pointing correlations and a free column loss were studied. We [test a proportional gain change within the column](five/irregular/plan.md) against confirmed transits. |
+| [Gaia scan-angle artifacts](https://arxiv.org/abs/2212.11971) | The spurious periods are known. We [separate the C48 validation gain](five/alias/plan.md) into a part shared with scan angle and a residual. |
+| [Estimating disk radii from unresolved spectra](https://arxiv.org/abs/1509.04032) | Grain-dependent radius estimates exist. We [maximize the 12.8 µm centroid shift](five/secondary/plan.md) over mixtures under W3, W4 and energy constraints. |
 | [Gaia eclipse localization](https://doi.org/10.5281/zenodo.25537876) | We [predict shifts in separate NEOWISE seasons from the dilution needed to hide a gray eclipse](transitfront/veil/centroid.md). |
 | [TRAPPIST-1 e atmosphere fits](https://arxiv.org/abs/2509.05414) | The four transmission spectra have been analyzed. We [transfer an odd contact profile](limbpair/plan.md) and [predict the visit ordering in a separate band](limbpair/stellar.md). |
 | [AS-049 KIC 8633785](https://doi.org/10.5281/zenodo.25618859) and [the J1812 correction](https://github.com/macrogrants/skydex/blob/f205d7195f75d4dc7d2f4ef040277e73ab3c698f/findings/followups/j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip.md) | Earlier reports identified long dimmings. We [bound every gray mask and test two late infrared forecasts](transitfront/veil/plan.md). |

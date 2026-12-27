@@ -4,6 +4,8 @@
 
 **No case yet identifies a technosignature or biosignature.** Our first choice for further observing is LHS 1817. The infrared variation changed substantially, appears close to the binary and can be tested across wavelengths. An active binary has several ways to produce a real anomaly.
 
+**Follow-up** · [New tests for all five observing priorities](../five/README.md) include a weaker infrared signal at LHS 1817 and a detector check on HD 139139. The table below records the starting assessment.
+
 ## New evidence since the previous review
 
 [Kepler-731 and Kepler-856](../dropped/remainder.md) were the two untested predictions for flashes partly removed by the pipeline. We retrieved all 16 remaining quarterly image series. **Neither repeated** in 95 and 21 orbital windows on different channels. That brings all eight nominees to **0 matches in 715 windows**, including the previous 599. The test recovered 672/672 simulated 2% flashes if only the core was removed and 0/672 after complete removal.

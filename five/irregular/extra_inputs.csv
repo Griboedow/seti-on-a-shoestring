@@ -1,0 +1,24 @@
+name,campaign,url,sha256
+HD 3167 b,c08,https://stpubdata.s3.amazonaws.com/k2/public/target_pixel_files/c8/220300000/83000/ktwo220383386-c08_lpd-targ.fits.gz,dc467128d21a5bfde24984bef7ac7f627b2e90a680835c11d00aee19cd72eb22
+K2-232 b,c13,https://stpubdata.s3.amazonaws.com/k2/public/target_pixel_files/c13/247000000/98000/ktwo247098361-c13_lpd-targ.fits.gz,4f04006648decd671a57b09d5fd7dd5c0040d3ee4d9867fb351ca3ac433726e5
+WASP-85 A b,c01,https://stpubdata.s3.amazonaws.com/k2/public/target_pixel_files/c1/201800000/62000/ktwo201862715-c01_lpd-targ.fits.gz,90ee33c00f651e7ce809a39808d79425dff27f3c02034fdc1a1c9435ecf85bac
+Kepler-21 b,q05,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0036/003632418/kplr003632418-2010174085026_lpd-targ.fits.gz,91a3f2e8c86434cba3b56c50cd371f4cc1dc04f6cb45132e4cec4d6b8c221c2f
+Kepler-21 b,q06,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0036/003632418/kplr003632418-2010265121752_lpd-targ.fits.gz,0806d508d78cea8cb7abaf399eed93408bc6e748f9bd69db46bc13631d29ecd5
+Kepler-21 b,q07,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0036/003632418/kplr003632418-2010355172524_lpd-targ.fits.gz,b678b86e00856762a998e3ae4e76225cf9841dceecc4f2ef1bd31d5670b52ab6
+Kepler-21 b,q08,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0036/003632418/kplr003632418-2011073133259_lpd-targ.fits.gz,635d2d602682e32e5e4922837d3e14989a84356ebfdc91f512ccff7de8b1c99c
+Kepler-3 b,q05,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0107/010748390/kplr010748390-2010174085026_lpd-targ.fits.gz,729a286177f03e1db3f49ac79fdeee4d0e3b81f44c2db711252e5abb9de31659
+Kepler-3 b,q06,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0107/010748390/kplr010748390-2010265121752_lpd-targ.fits.gz,085d306066c9e427400633deb7ff62cd375affb092c8d281503bd013e53e88b5
+Kepler-3 b,q07,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0107/010748390/kplr010748390-2010355172524_lpd-targ.fits.gz,unavailable
+Kepler-3 b,q08,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0107/010748390/kplr010748390-2011073133259_lpd-targ.fits.gz,5dfa548fba9356042f3718bf32990477a4e5211f55c73645ecbc43cb1834d0c1
+Kepler-410 A b,q05,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0088/008866102/kplr008866102-2010174085026_lpd-targ.fits.gz,4768f61707321845bf213f85745a89520d39663f330d508400750711c00bbe03
+Kepler-410 A b,q06,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0088/008866102/kplr008866102-2010265121752_lpd-targ.fits.gz,107b4e2b0f19c3261b084d3bd2ea9986be4028417083d734f7f046a5b86666cd
+Kepler-410 A b,q07,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0088/008866102/kplr008866102-2010355172524_lpd-targ.fits.gz,4b0ae8c9bca574a0c63c43ffd94e77c82b821be103b7f1166bd79050afdcc6a4
+Kepler-410 A b,q08,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0088/008866102/kplr008866102-2011073133259_lpd-targ.fits.gz,15c6ddfd34e1446d59c9357783b898f7b81c6300c9b6add965a6f6f194819517
+Kepler-93 b,q05,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0035/003544595/kplr003544595-2010174085026_lpd-targ.fits.gz,adc4cd431fb26792e702c94506b1d1b02fdbee6c2dfb288581a6b10930bfbfcd
+Kepler-93 b,q06,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0035/003544595/kplr003544595-2010265121752_lpd-targ.fits.gz,d52e03070415587e2122d814a692bbdc06bd849c1f1200e93ab03e1eb844d36c
+Kepler-93 b,q07,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0035/003544595/kplr003544595-2010355172524_lpd-targ.fits.gz,fab0e471e77baaee09a79c0d35e0c19ffba618377a6936aa362c70bd5fa18038
+Kepler-93 b,q08,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0035/003544595/kplr003544595-2011073133259_lpd-targ.fits.gz,fdc029724cdfb4e8bb92d2f5e080d74a912bac0cb6de036d3bda6b14dd8e2bbd
+Kepler-13 b,q05,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0099/009941662/kplr009941662-2010174085026_lpd-targ.fits.gz,a63240b4e1b141b4b2e0159e8e416eaac01b3a9cb3eb7a038a0dae698a453b7e
+Kepler-13 b,q06,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0099/009941662/kplr009941662-2010265121752_lpd-targ.fits.gz,613614ad08e5e84c8925ec70b4bbd11e7fce781bef9b8d3d85e1880a83ec207b
+Kepler-13 b,q07,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0099/009941662/kplr009941662-2010355172524_lpd-targ.fits.gz,ff817ce0981fa60b4b83fbccf250407b5ead6f08cc21c4996ccabd2aa53e6c12
+Kepler-13 b,q08,https://stpubdata.s3.amazonaws.com/kepler/public/target_pixel_files/0099/009941662/kplr009941662-2011073133259_lpd-targ.fits.gz,8d8a2b9fa64ea0f10ea1506b0145dd0bbc2e8a8de6fe79a279a9e6ee0c7303b2

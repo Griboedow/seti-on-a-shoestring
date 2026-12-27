@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Can steady light hide an opaque eclipse at KIC 8633785?](five/giant/findings.md) | The required pre-fade colors differ from the observed colors. The first 100 peers missed our threshold. Two new groups of 100 and 32 closer optical matches cleared it in both bands. |
+| [Did a uniform gain drop cause the dips at HD 139139?](five/irregular/findings.md) | Three rows holding 48.8% of the saturated column's light carried 1.6% of the full dip. All 16 eligible campaigns on six transiting hosts also disagreed with this gain model. Other detector faults remain possible. |
 | [Did the two remaining Kepler flash candidates repeat?](dropped/remainder.md) | No match in 95 new windows at Kepler-731 or 21 at Kepler-856. All eight forecasts now have coverage on different channels, with zero matches in 715 windows. At 2% added light, partial removal gave 672/672 recoveries and complete removal gave zero. |
 | [Did Kepler-718 repeat on another detector?](dropped/extended.md) | No match in 202 orbital windows on three other channels. We recovered 193/193 artificial 2% flashes at that phase if only the brightest pixel was clipped. |
 | [Did TESS lose a brief blackout in the slow sum?](shutterloss/findings.md) | None in 10,001,760 fast samples. With a 2% fast deficit and full clipping we recovered 12,922/19,200 bright-star pairs and 0/7,168 white dwarf program pairs. |
@@ -288,6 +290,9 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [How much of the C48 prediction is distinct from scan angle?](five/alias/findings.md) | Order seven leaves 1.94% of the predicted power and 1.59 points of a 50.61% gain. The same test nearly erases Gaia BH1. |
+| [Can velocities test C48 without a precise orbital epoch?](five/alias/findings.md#a-phase-independent-velocity-test) | For circular periods of 128–131 days and semiamplitudes ≥5.7 km/s, four visits spaced 32 days apart with ±2 days of flexibility guarantee a true span above 6.76 km/s. |
+| [Could dust around HD 202410 B mimic a stationary source?](five/secondary/findings.md) | The nominal 12.8 µm centroid limit is 0.314″ versus 1.293″ for a fixed source in 2030. Combining three less favorable assumptions raises the limit to 1.275″. This is a forecast. |
 | [Can one stellar pattern predict the longer wavelengths of TRAPPIST-1 e?](limbpair/spectra.md) | The visit ordering ranked first in only one of six reductions. Allowing one visit to differ singled out July in four and October in two. |
 | [Can cold thermal emission supply stellar radio flux?](heatfront/cold/findings.md#what-planck-sees) | In 20 of 50 cases Planck maps fall below both predictions for a substantial constant 5–28 K contribution at 3 GHz with ≥95% injection recovery. Only 11 pass at 4 GHz. |
 | [Can a companion return pulsed GeV power?](heatfront/spiders/findings.md) | Six of seven contrasts exceed the nominal intercepted wind power, none in a favorable case. A prompt point relay would retain at most 1.32% of spin amplitude at the nominal orbits. |
@@ -317,6 +322,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did any of the 2010 infrared wave survive?](five/remnant/findings.md) | The smallest of four group projections was +0.422%, above all 230 field stars. Four of the last six visits were negative. |
+| [Does the sign survive local scan corrections?](five/remnant/findings.md#could-calibration-or-the-clock-explain-it) | With all references the minimum rose to +0.462%. All 3,996 usable clock draws gave positive minima even with two separate reference groups. |
 | [Do flares predict the shape of the orbital image?](heatfront/pixels/findings.md) | After removing total light and both position terms, a flare template reduced the first-harmonic squared error by 15–67% in all five TESS visits. Outside the aperture four predictions made it worse. |
 | [Can cool regions explain the displaced optical wave?](heatfront/quadrature/coverage.md) | Two cool spot temperatures fit the camera-aligned fundamental in all five visits. Examples need 19–23% mean coverage with PHOENIX or 31–36% after matching the measured Gaia spectrum. |
 | [Do the TESS position and flux oscillate together at LHS 1817?](heatfront/quadrature/findings.md) | Four of five 99% block intervals exclude one fixed response. The Gaia orbit is too small to account for the measured phases. Two cool patch temperatures can fit the camera-aligned component. |
