@@ -1,0 +1,5 @@
+level,trials,positive,wins,compatible_wins,positive_wins
+0,256,11,0,1,1
+0.005,256,148,10,19,19
+0.01,256,256,57,66,66
+0.02,256,256,156,156,156

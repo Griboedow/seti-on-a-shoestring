@@ -20,7 +20,7 @@ def main():
     chosen = pd.read_csv(OLD/'coefficients.csv.gz').query('order==2 and star in @ids')
     keys = ['star','visit']
     z = scans.merge(chosen[keys], on=keys, validate='many_to_one')
-    rows = []
+    rows, split = [], []
     for (star,v), block in z.groupby(keys):
         phi = (block.phase.to_numpy()-measure.A.combined_W2)*(2*np.pi)
         a = np.column_stack([np.ones(len(phi)),np.cos(phi),np.sin(phi),
@@ -36,6 +36,18 @@ def main():
         np.testing.assert_allclose((trial-b)/b[0],[.01,.01,0,0,0],atol=1e-12)
         rows.append((int(star),int(v),block.mjd.mean(),*b[:3],*cov.diagonal()[:3],
                      cov[0,1],cov[0,2]))
+        # Phase ordering is fixed by the orbit and does not use the fluxes.
+        if len(phi)>=12:
+            order = np.argsort(phi%(2*np.pi))
+            parts = (order[::2],order[1::2])
+            if all(np.linalg.cond(design[j])<=10 for j in parts):
+                both = [np.linalg.lstsq(design[j],(block.y.to_numpy()*w)[j],
+                                        rcond=None)[0][:3] for j in parts]
+                split.append([int(star),int(v),len(phi),*both[0],*both[1]])
+    halves = pd.DataFrame(split,columns=keys+['scans','MA','CA','SA','MB','CB','SB'])
+    halves.to_csv(HERE/'halves.csv.gz',index=False,float_format='%.12g',
+                  compression={'method':'gzip','mtime':0})
+    print('Split fits',len(halves),'target',sum(halves.star==0))
     out = pd.DataFrame(rows,columns=keys+['mjd','M','C','S','vM','vC','vS','covC','covS'])
     original = chosen.set_index(keys).loc[pd.MultiIndex.from_frame(out[keys])]
     assert len(out)==len(chosen)

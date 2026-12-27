@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,8 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did both ends of the charge trail dim together on HD 139139?](pair/ends/findings.md) | 26 of 28 events showed paired losses. Exactly 127/256 injected schedules passed, below the 80% sensitivity requirement. |
+| [Can selecting deep events produce that pairing?](pair/ends/findings.md#can-selection-on-summed-light-create-the-pairing) | At matched total depth 24/25 events paired, compared with 49–52% for one-sided losses and 92% for split losses. A shared detector effect remains possible. |
 | [Can steady light hide an opaque eclipse at KIC 8633785?](five/giant/findings.md) | The required pre-fade colors differ from the observed colors. The first 100 peers missed our threshold. Two new groups of 100 and 32 closer optical matches cleared it in both bands. |
 | [Did a uniform gain drop cause the dips at HD 139139?](five/irregular/findings.md) | Three rows holding 48.8% of the saturated column's light carried 1.6% of the full dip. All 16 eligible campaigns on six transiting hosts also disagreed with this gain model. Other detector faults remain possible. |
 | [Did the two remaining Kepler flash candidates repeat?](dropped/remainder.md) | No match in 95 new windows at Kepler-731 or 21 at Kepler-856. All eight forecasts now have coverage on different channels, with zero matches in 715 windows. At 2% added light, partial removal gave 672/672 recoveries and complete removal gave zero. |
@@ -322,6 +324,10 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Does the old W2 phase prefer the orbit over nearby clocks?](pair/clock/findings.md) | The orbit led all 80 eligible resolved alternatives on the first grid. After refinement a seasonal alias scored +0.465% against +0.483% calibrated. An unresolved shift reached +0.536%. |
+| [Do the two infrared bands vary together on the same frames?](pair/color/findings.md) | At the old peak, 267 paired scans gave +0.153% at 3.4 µm and +0.621% at 4.6 µm. Their ratio of 0.246 missed the predicted range. Excluding saturated frames left eight visits. |
+| [Does the first harmonic retain a fixed faint side?](pair/floor/findings.md) | The first test missed its threshold and recovered no 2% insertions. A revised contrast exceeded all 230 controls after calibration, 229 without it. |
+| [Do separate scans confirm the brightness correlation?](pair/floor/findings.md#three-checks-in-order) | A mean correlation of +0.320 on 18 visits fell short. Eight of 148 field stars matched or exceeded it. The test detected 113/148 simulated 1% changes. |
 | [Did any of the 2010 infrared wave survive?](five/remnant/findings.md) | The smallest of four group projections was +0.422%, above all 230 field stars. Four of the last six visits were negative. |
 | [Does the sign survive local scan corrections?](five/remnant/findings.md#could-calibration-or-the-clock-explain-it) | With all references the minimum rose to +0.462%. All 3,996 usable clock draws gave positive minima even with two separate reference groups. |
 | [Do flares predict the shape of the orbital image?](heatfront/pixels/findings.md) | After removing total light and both position terms, a flare template reduced the first-harmonic squared error by 15–67% in all five TESS visits. Outside the aperture four predictions made it worse. |
