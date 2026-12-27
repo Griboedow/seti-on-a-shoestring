@@ -1,0 +1,7 @@
+# Does a signed contrast recover the imposed signals?
+
+On the [first check](plan.md) the binary beat 223 of 230 field gains and failed. None of the 230 added 2% signals passed. Three field stars with large changes of mean dominate the ranking. Q1 can be small relative to Q0 even if only the mean changes because its error budget also includes the fitted cosine. We keep the original outcome and all stars. This exploratory repair concerns the same question and uses the same prior search and sources.
+
+Replace the gain by D = (Q at −1 minus Q at +1)/(Q at −1 plus Q at +1). This bounded contrast compares the first-harmonic bright and faint sides symmetrically. Q includes the fitted covariance. A positive D favors a steadier faint side. Also report the sine control, which effectively compares the two quadratures. Use the same calibration, parity constants, positive sign in each parity and every single deletion, ≥99% field rank for the cosine and failure of that rank for the sine. Report excessive Q1 separately. Repeat the same injections for every field star. Regard this diagnostic as sensitive at a given amplitude only when ≥80% of paired signals pass and ≤5% of each separate negative control pass at that amplitude.
+
+Report the target contrast and position among peers under the original and corrected reductions. These data have already informed the choice of contrast. Do not treat either outcome as a discovery statistic.
