@@ -22,10 +22,9 @@ def prep():
     return d
 
 
-def score(y,x,vm,vx,cov,parity):
+def score(y,x,vm,vx,cov,parity,signed):
     # y and x have one row per trial. A visit belongs to one of two seasons.
     fits = {}
-    sides = {}
     for q in (0,1,-1,.8):
         v = vm+q*q*vx-2*q*cov
         assert np.all(v>0)
@@ -46,13 +45,21 @@ def score(y,x,vm,vx,cov,parity):
     gain = fits[0][0]-fits[1][0]
     by_season = fits[0][1]-fits[1][1]
     worst = (gain[:,None]-fits[0][2]+fits[1][2]).min(axis=1)/(n-3)
+    if signed:
+        plus, minus = fits[1], fits[-1]
+        def contrast(a,b):
+            return (a-b)/(a+b)
+        sides = contrast(minus[1],plus[1])
+        deleted = contrast(minus[0][:,None]-minus[2],plus[0][:,None]-plus[2])
+        return dict(gain=contrast(minus[0],plus[0]),even=sides[0],odd=sides[1],
+                    min_delete=deleted.min(axis=1),q1=plus[0]/(n-2),opposite=minus[0]/(n-2))
     return dict(q0=fits[0][0]/(n-2),q1=fits[1][0]/(n-2),
                 opposite=fits[-1][0]/(n-2),q08=fits[.8][0]/(n-2),gain=gain/(n-2),
                 even=by_season[0]/((parity==0).sum()-1),odd=by_season[1]/((parity==1).sum()-1),
                 min_delete=worst)
 
 
-def table(d,correct=True):
+def table(d,correct=True,signed=False):
     rng = np.random.default_rng(1817)
     rows = []
     for star, g in d.groupby('star'):
@@ -71,7 +78,7 @@ def table(d,correct=True):
             X = g[term].to_numpy()/scale
             x = X + np.outer([c[3] if term=='C' else 0 for c in cases],wave)
             v = [g[col].to_numpy()/scale**2 for col in ('vM','v'+term,'cov'+term)]
-            result = score(y,x,*v,g.parity.to_numpy())
+            result = score(y,x,*v,g.parity.to_numpy(),signed)
             for key,vals in result.items():
                 out[term+'_'+key] = vals
         rows.append(out)
@@ -92,20 +99,22 @@ def table(d,correct=True):
     return trials
 
 
-def main():
+def run(signed):
     d = prep()
+    prefix = "signed_" if signed else ""
     d[d.star==0].drop(columns='relative').to_csv(HERE/'target.csv',index=False,float_format='%.13g')
     for correct,key in [(False,'raw'),(True,'corrected')]:
-        u = table(d,correct)
+        u = table(d,correct,signed)
         base = u[u.case=='none'].drop(columns=['case','added'])
-        base.to_csv(HERE/(key+'.csv'),float_format='%.10g',index=False)
+        base.to_csv(HERE/(prefix+key+'.csv'),float_format='%.10g',index=False)
         print(key,base.iloc[0].to_dict())
         if correct:
             r = u[u.star!=0].groupby(['case','added']).agg(
                 stars=('star','size'), passes=('passes','sum'), high_scatter=('high_scatter','sum'))
-            r.to_csv(HERE/'recovery.csv')
+            r.to_csv(HERE/(prefix+'recovery.csv'))
             print(r)
 
 
 if __name__=='__main__':
-    main()
+    run(False)
+    run(True)

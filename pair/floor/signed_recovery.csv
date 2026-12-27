@@ -1,0 +1,14 @@
+case,added,stars,passes,high_scatter
+cosine,0.005,230,4,3
+cosine,0.01,230,3,3
+cosine,0.02,230,0,3
+mean,0.005,230,2,3
+mean,0.01,230,1,3
+mean,0.02,230,0,3
+none,0.0,230,2,3
+opposed,0.005,230,0,3
+opposed,0.01,230,0,3
+opposed,0.02,230,0,4
+paired,0.005,230,73,3
+paired,0.01,230,212,3
+paired,0.02,230,226,3
