@@ -4,6 +4,9 @@ We skip a repeat of an existing test. A related idea can proceed if it makes a d
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Nearby K2 stars at the HD 139139 dips](https://arxiv.org/abs/1906.11268) | The discovery team checked the ten nearest stars. Our [output controls](resolve/neighbors/findings.md) exclude those ten and test the same physical column and bright stars across the channel. |
+| [HD 139139 total-light reconstruction](halo/findings.md) | The earlier fit learned from the full image. Our [wing test](resolve/light/findings.md) hides the saturated column even during training. |
+| [WISE wings at LHS 1817](wings/findings.md) | Earlier fits removed the core. The [new measurements](resolve/detector/findings.md) directly sum unsaturated central pixels and use the field to model detector response. |
 | [HD 139139 in ASAS-SN](https://arxiv.org/abs/1906.11268) | The discovery team checked general variability. We [matched exact observation times](outside/ground/plan.md) to all 28 dip windows. |
 | [Individual TESS dips at HD 139139](https://mysteriesdept.com/mysteries/hd-139139-random-transiter/sessions/SES0DD2HD6KQY7P/session-1-the-2025-tess-data-searched-and-the-k2-dips-put) | A search already reported a marginal event. We [tested the other predicted spacings](outside/repeat/plan.md) while masking that event. |
 | [The spectroscopic binary LHS 1817](https://arxiv.org/abs/2004.11225) | Its orbital period is known. We [test later infrared light](five/remnant/plan.md) against the 2010 phase across two seasons and two time intervals. |

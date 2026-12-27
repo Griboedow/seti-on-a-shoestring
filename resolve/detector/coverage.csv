@@ -1,0 +1,13 @@
+run,mode,radius,frames,scans,calibration,max_missing
+four,strict,3.5,6,5,337,0
+four,strict,2,8,7,663,0
+four,strict,5,3,3,91,0
+four,filled,3.5,12,11,874,0.04203544459
+four,filled,2,12,11,869,0.04122849969
+four,filled,5,12,11,875,0.04081323915
+three,strict,3.5,4,4,45,0
+three,strict,2,9,9,373,0
+three,strict,5,0,0,,
+three,filled,3.5,12,12,710,0.04228600285
+three,filled,2,12,12,709,0.03568577789
+three,filled,5,12,12,707,0.03887991917

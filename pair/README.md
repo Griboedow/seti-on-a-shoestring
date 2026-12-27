@@ -1,6 +1,6 @@
 # Two signals worth observing again
 
-**27 December 2026** · [Independent telescopes](../outside/README.md) · [Project](../README.md) · [Five earlier checks](../five/README.md) · [All results](../RESULTS.md)
+**27 December 2026** · [Testing artifacts](../resolve/README.md) · [Independent telescopes](../outside/README.md) · [Project](../README.md) · [Five earlier checks](../five/README.md) · [All results](../RESULTS.md)
 
 **LHS 1817** shows a weak infrared variation close to its orbital period. **HD 139139** dimmed at both ends of a saturated detector column in 26 of 28 events. These measurements sharpen the observing questions. The same archival observations still admit ordinary stellar activity or detector effects. We have no evidence identifying technology.
 

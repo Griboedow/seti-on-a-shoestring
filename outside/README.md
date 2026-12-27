@@ -1,12 +1,14 @@
 # Did another telescope see the same signal?
 
-**27 December 2026** · [Project](../README.md) · [Why these two targets](../pair/README.md) · [All results](../RESULTS.md)
+**27 December 2026** · [Testing artifacts](../resolve/README.md) · [Project](../README.md) · [Why these two targets](../pair/README.md) · [All results](../RESULTS.md)
 
 **A camera aboard SOHO caught three of the HD 139139 time windows. Two telescopes on the ground measured LHS 1817 within minutes of the infrared satellite.** Timing alone cannot settle either case. We found no independent measurement precise enough to confirm the proposed anomalies or exclude instrumental effects.
 
-## LHS 1817 · Three instruments saw a decline on one night
+## LHS 1817 · One night with three instruments
 
-On 24 September 2015, [two MEarth telescopes and NEOWISE](coincide/findings.md) measured the binary twice, about 3 h 9 min apart. Both optical series faded, by 0.48% and 1.00%. Infrared flux at 4.6 µm (W2) fell by 1.37%. The shortest gap between optical and infrared exposures was about 90 seconds.
+On 24 September 2015, [two MEarth telescopes and NEOWISE](coincide/findings.md) measured the binary twice, about 3 h 9 min apart. Both optical series faded, by 0.48% and 1.00%. The catalog gives a 1.37% decline at 4.6 µm (W2). The shortest gap between optical and infrared exposures was about 90 seconds.
+
+**Image check** · A [missing pixel at the center](../resolve/visit/findings.md) makes the infrared direction uncertain. [Other nights](../resolve/night/findings.md) predict the two optical declines well.
 
 The infrared change was **smaller than its formal error**. In 114 of 218 other pairs at similar time separations W2 changed by at least as much. The two optical telescopes share observing conditions and two frames have calibration warnings. This single comparison tells us little about the [faint wave seen at the old WISE peak](../five/remnant/findings.md).
 

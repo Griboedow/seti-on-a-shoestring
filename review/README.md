@@ -1,6 +1,6 @@
 # Which candidates still deserve telescope time?
 
-**27 December 2026** · [Independent telescopes](../outside/README.md) · [Two observing priorities](../pair/README.md) · [Project](../README.md) · [All results](../RESULTS.md) · [Earlier work](../ARCHIVE.md)
+**27 December 2026** · [Testing artifacts](../resolve/README.md) · [Independent telescopes](../outside/README.md) · [Two observing priorities](../pair/README.md) · [Project](../README.md) · [All results](../RESULTS.md) · [Earlier work](../ARCHIVE.md)
 
 **No case yet identifies a technosignature or biosignature.** Our first choice for further observing is LHS 1817. The infrared variation changed substantially, appears close to the binary and can be tested across wavelengths. An active binary has several ways to produce a real anomaly.
 

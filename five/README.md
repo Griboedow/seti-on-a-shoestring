@@ -1,6 +1,6 @@
 # Five candidates after closer checks
 
-**27 December 2026** · [Independent telescopes](../outside/README.md) · [Two observing priorities](../pair/README.md) · [Project](../README.md) · [Candidate review](../review/README.md) · [All results](../RESULTS.md)
+**27 December 2026** · [Testing artifacts](../resolve/README.md) · [Independent telescopes](../outside/README.md) · [Two observing priorities](../pair/README.md) · [Project](../README.md) · [Candidate review](../review/README.md) · [All results](../RESULTS.md)
 
 **LHS 1817 remains our first observing priority.** A much weaker version of its infrared variation may have survived the decline in mean light. HD 139139 also deserves follow-up because a simple detector explanation failed. None of these results establishes an extraterrestrial technology or a sign of life.
 

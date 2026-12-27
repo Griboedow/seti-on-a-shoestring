@@ -1,0 +1,10 @@
+data,signal,n,orbit,seasonal,undecided
+primary,neither,4096,99,96,3901
+primary,orbit,4096,1950,833,1313
+primary,seasonal,4096,797,1857,1442
+catalog,neither,4096,126,56,3914
+catalog,orbit,4096,2214,791,1091
+catalog,seasonal,4096,826,2119,1151
+small,neither,4096,91,126,3879
+small,orbit,4096,1466,672,1958
+small,seasonal,4096,653,1376,2067

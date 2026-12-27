@@ -1,6 +1,6 @@
 # Results by question
 
-[Project](README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
+[Project](README.md) · [Testing artifacts](resolve/README.md) · [Independent telescopes](outside/README.md) · [LHS 1817 and HD 139139](pair/README.md) · [Five follow-ups](five/README.md) · [Candidate review](review/README.md) · [26 December search notes](ROUNDUP.md) · [Ideas](IDEAS.md) · [Prior work](SKIPPED.md) · [Archive](ARCHIVE.md)
 
 [Radio](#radio-signals) · [Spectra](#optical-spectra-and-reflections) · [Timing](#timing-transits-and-multiple-planets) · [Infrared](#infrared-surveys-and-other-systems) · [LHS 1817](LHS1817.md)
 
@@ -93,6 +93,13 @@
 
 | Question | Strongest check so far |
 |---|---|
+| [Did a shared K2 fault cause all 28 HD 139139 dips?](resolve/neighbors/findings.md) | Other rows on column 550 gave +0.0034 where a uniform loss predicted one. The median of 22 bright stars gave −0.080. A local fault remains possible. |
+| [Could all 28 losses be on star B?](resolve/host/findings.md) | Without the saturated column the moving shape score was +0.098 against +0.892 for B. All 509 nominal B injections were recovered. |
+| [Does the inferred location of B matter?](resolve/position/findings.md) | All 43 field corrections and six sufficiently sensitive trials with real star images disagreed with a common B origin. |
+| [Is light missing beyond the saturated column?](resolve/light/findings.md) | The pooled scale +0.495 fell below the 99th percentile +0.514 across 4,291 eligible time shifts. The first half gave +1.220 and the second +0.075. |
+| [Do a few dips cause the contrast between halves?](resolve/epochs/findings.md) | The difference fell from 1.145 to 0.662 after removing the most influential pair. Unusual pointing had little effect. |
+| [Do other stars show the early wing deficit?](resolve/transfer/findings.md) | 17 of 22 signs were positive, but the median was ordinary among shifted times. Matching event coverage preserved the early target deficit. A change in mechanism remains unproven. |
+| [Does selection by depth bias HD 139139 wing measurements?](resolve/selection/findings.md) | Selecting the deepest tenth raises the early median for a column fault from +0.030 to +0.589. Matching observed total depths gives +0.055 against +1.220 observed. |
 | [Did SOHO see HD 139139 during any K2 dips?](outside/solar/findings.md) | 38 exposures landed in the windows of events 25–27. The scatter exceeded the illustrative dip by over 4,000 times. Injecting the nominal depths gave the same pass counts as no injection. |
 | [Did ASAS-SN observe a K2 dip at HD 139139?](outside/ground/findings.md) | None of 251 measurements fell in a dip. The closest came 1.67 hours after event 2. |
 | [Did NEOWISE or other space observatories overlap the original measurements?](outside/coverage/findings.md) | NEOWISE missed all 28 K2 windows. The HEASARC pointing searches missed both the K2 events and the LHS 1817 infrared scans. |
@@ -328,7 +335,16 @@
 
 | Question | Strongest check so far |
 |---|---|
-| [Did the two MEarth telescopes and W2 agree about the change in brightness?](outside/coincide/findings.md) | The shortest exposure gap was about 90 s. Both optical series and W2 declined over 3.15 h. The W2 change was smaller than its uncertainty and common among 218 control pairs. |
+| [Does the 2010 wave survive direct sums of W2 pixels?](resolve/detector/findings.md) | Yes, +3.80 ± 1.18% in March and +5.04 ± 0.35% in September. A stricter frame veto weakens March. |
+| [Does W2 predict each simultaneous W3 change?](resolve/colors/findings.md) | Doubling W2 changes cut squared error by 25% on ten scans. Omitting one scan raised it 85% above constant W3. |
+| [Was the 2015 optical decline unusual?](resolve/night/findings.md) | Other nights predicted −0.80 log points against −0.75 observed. The W2 forecast missed by −2.83 points, a common discrepancy. |
+| [Did W2 really fade alongside MEarth?](resolve/visit/findings.md) | A missing pixel 0.19 pixel from the stellar center makes the direction aperture-dependent. Reconstruction errors reached 2.18% at the 90th percentile. |
+| [Did damaged centers cause the weak later signal?](resolve/remnant/findings.md) | Removing 27 nearest-pixel failures preserves all four signs. A 1.5-pixel veto leaves insufficient coverage. The separate pooled projection falls from +0.639% to +0.427%, then +0.191% at 2 pixels. |
+| [How unusual is the masked W2 signal?](resolve/attrition/findings.md) | LHS 1817 led all 39 controls before masking. At 1.5 and 2 pixels, 3/39 and 8/39 reached its projection. Both comparisons missed the planned rank. |
+| [Would random scan deletions weaken W2 as much?](resolve/dilution/findings.md) | Only 14/8,192 reassignments per method matched the catalog decrease at 2 pixels. The direct sums retained +0.416% on 127 scans. |
+| [Do the late images recover the old phase?](resolve/direct/findings.md) | Direct W2 sums on 148 scans gave +0.471% against +0.327% in the catalog on those dates. Only four controls met the coverage rule. |
+| [Can one period predict the other visits?](resolve/direct/findings.md#which-clock-predicts-other-visits) | The orbit cut prediction error by 11.3% against 9.9% for a seasonal alias. Omitting visit 18 reversed their order. The forecasts oppose each other in June and December 2027. |
+| [Did the two MEarth telescopes and W2 agree about the change in brightness?](outside/coincide/findings.md) | The shortest exposure gap was about 90 s. Both optical series and the W2 catalog show declines over 3.15 h. The W2 change was smaller than its uncertainty and common among 218 control pairs. |
 | [Could ZTF confirm the same infrared fluctuations?](outside/ztf/findings.md) | Two unsaturated measurements preceded W2 scans by 5.79 and 11.75 minutes. Both scans were ordinary. The shortest exposure gap was 323 s. |
 | [Which infrared period fits the later SPHEREx spectra?](outside/spectrum/findings.md) | Neither prediction improved the 14 paired differences. Recovery was 44% and 37% at 0.62% amplitude and complete at 5.7% in the simulations. |
 | [Can Gaia distinguish the two infrared peaks?](outside/gaia/findings.md) | The G estimates differ by +0.015 ± 0.425 percentage points. The known double wave remains after subtracting a nearby star. |

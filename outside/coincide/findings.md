@@ -26,6 +26,8 @@ W2 fell from 124.33 to 122.63 mJy. The difference was **−1.71 ± 1.93 mJy**, u
 
 [All 20 optical measurements](optical.csv) retained the same segment, instrument version and meridian side within each telescope. Airmass fell from about 1.52 to 1.17 and image widths grew. Two later telescope 6 frames have zero-point corrections below −0.5 mag, a [survey caution](https://lweb.cfa.harvard.edu/MEarth/DR11/README.txt). We kept both as planned. The survey-corrected medians also [give declines](changes.csv), but their correction assumes constant brightness. One night, shared atmospheric conditions and the system's ordinary orbital variation leave the sign agreement inconclusive.
 
+**Follow-up** · [Direct images](../../resolve/visit/findings.md) show that the earlier of the two W2 measurements has a missing central pixel. The direction of the infrared change depends on the aperture. The [optical changes](../../resolve/night/findings.md) agree with a forecast using other nights.
+
 ## Timing and checks
 
 We converted UTC scan means to BJD TDB with Earth's projected barycentric position. [MEarth](https://lweb.cfa.harvard.edu/MEarth/DR11/README.txt) supplies BJD TDB midpoints accurate to a few seconds. NEOWISE clock uncertainty and the omitted satellite position are small relative to 90 seconds. [ASAS-SN](https://asas-sn.osu.edu/photometry/dd3471e0-4c1b-5a21-88ef-b6d27997f551) reports field-center HJD. We assumed UTC and added the Sun's projected barycentric delay. The nearest epoch was 21.3 minutes away, beyond the archive's roughly 200 s timing caution. Individual shutter intervals are unavailable here. Even treating the five [previously studied TESS sectors](../../tides/findings.md) as continuous, the minimum gap is 37.46 days.
