@@ -98,6 +98,7 @@
 | [What does a Gaia color-count cut miss?](isolated/sky/findings.md) | 17 of 111 three-band dips dominated by G outliers fail the color-count cut. Two other regional losses coincide with TESS. |
 | [Did the last Gaia dates overlap TESS?](isolated/january/findings.md) | Sector 20 caught the January loss of the known binary EMONT V54499. Only the longer comparison recovered it. |
 | [Can nearby reference frames erase a dip?](isolated/baseline/findings.md) | On separate variables close references gave 0/13 recoveries and distant ones 11/13. Neither passed at 92 shifted times. |
+| [When do the comparison images hide the event?](isolated/baseline/findings.md#when-do-both-methods-miss-the-event) | In 92 centered simulations the short test recovered 85 one-hour and zero four-hour events. The long test recovered 80 at each duration. Neither recovered a 48-hour event. |
 | [Do the Gaia dips recur?](isolated/repeat/findings.md) | Two of four blind predictions passed. A known binary missed the phase-rank cut and the 67-day sequence failed. |
 | [Which star dimmed in the T16 pair?](isolated/repeat/southern.md) | Gaia resolved a 23.4% loss on TIC 150322222. Only even T16 cycles show recurring losses, below the rank cut. The weaker host is uncertain. |
 | [Can Palomar predict the northern eclipses?](isolated/ground/findings.md) | Both ZTF periods agree with TESS within 146 ppm. Two apparent half-flux losses were split detections. |

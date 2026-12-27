@@ -4,6 +4,7 @@ Before any deeper analysis we check original papers, catalog releases, public an
 
 | Existing search | Why skip this version? |
 |---|---|
+| [Hippke et al., Wōtan](https://arxiv.org/abs/1906.00966) | Detrending losses are established. Our [simulations](isolated/baseline/durations.md) change the reference pixels along with the central exposure in two fixed tests. |
 | [EMONT V54499 in Montes, EMONT GOLD v1.1](https://doi.org/10.5281/zenodo.24886983) | TIC 256299188 already has a 40.9658047-day primary. Our [test](isolated/secondary/findings.md) asks if the ZTF secondary timing transfers to TESS. |
 | [Roth et al., T16 Planet Hunt](https://doi.org/10.3847/1538-4365/ae5b6c) | [Table 1](https://content.cld.iop.org/journals/0067-0049/284/1/19/revision1/apjsae5b6ct1_mrt.txt) already reports the two sector 8 transits against TIC 150322222 and TIC 150322220. Our [cycle and position test](isolated/repeat/southern.md) checks the alias. |
 | [Kostov et al. unvetted targets](https://vizier.idia.ac.za/viz-bin/VizieR?-source=J/ApJS/279/50/table2) and [TEQUILA](https://doi.org/10.1051/0004-6361/202555521) | Prior target lists and nearby signals are recorded in the [northern](isolated/ground/findings.md) and [southern](isolated/repeat/southern.md) reviews. Inclusion alone supplies no eclipse clock. |

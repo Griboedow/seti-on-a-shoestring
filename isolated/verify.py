@@ -15,6 +15,7 @@ SCRIPTS = (
     "sky/independent",
     "baseline/verify",
     "baseline/profiles",
+    "baseline/duration_check",
     "repeat/verify",
     "repeat/southern_check",
     "repeat/host_check",

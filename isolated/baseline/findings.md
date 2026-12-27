@@ -40,6 +40,19 @@ On the shifted controls even an entire exposure at the predicted depth was easie
 
 [Targets](ranked.csv) · [Products and hashes](files.csv) · [Scores](windows.csv) · [Paired counts](comparison.csv) · [Equal-frame measurements](equal.csv) · [Individual frames and selected references](profiles.csv)
 
+## When do both methods miss the event?
+
+The first sensitivity test only changed one image. We then [fixed a simulation](durations.md) that dims every affected exposure, **including the references**. [Hippke et al.](https://arxiv.org/abs/1906.00966) studied this general detrending problem. Here we test the two specific image comparisons on the same 92 control times. We keep all four hours of totality in an eight-hour trapezoid, with two hours each for ingress and egress. The other shapes use the same proportions. Each insertion uses the observed Gaia depth of that star and a fixed Gaussian image model.
+
+![Simulated eclipses of one to 48 hours at 92 shifted times. Close comparisons fail for all centered events at four hours and longer. The distant comparison also misses every 48-hour injection.](durations.png)
+
+* **Centered on the prediction.** At one hour the short comparison recovered 85/92 and the long one 80/92. At two hours the counts were 79 and 80. At each tested duration from four through twelve hours the short comparison gave zero, the long one 80. All 16 stars gained at least one recovery at eight hours. At 24 hours the distant count fell to 76. At 48 hours both counts reached zero.
+* **At the end of ingress.** With the same two-hour eclipse, moving the prediction from the midpoint to the start of full depth reduced short-window recoveries from 79 to 31. Long-window recovery changed from 80 to 76. A full day of dimming at this phase left just 26 long-window recoveries. One comparison flank can itself fall inside the eclipse.
+
+All three directional predictions passed. All 1,564 trials had usable fits, including 92 zero-injection checks. The simulated signal does not change pixel uncertainties or recreate the instrument pipeline. The same stellar fluxes and dates enter repeatedly. These numbers characterize deep dips under the tested shapes, with no universal duration cutoff. **For a future search, test both short and distant frames and keep their controls separate.** A day-scale event may need still more distant references.
+
+[Simulation code](durations.py) · [Trial table](durations.csv) · [Counts by phase and duration](duration_counts.csv) · [Independent check](duration_check.py)
+
 ## Reproduce
 
 Run these commands from the repository root with [the same dependencies](../sky/methods.md).
@@ -50,7 +63,11 @@ python isolated/baseline/compare.py
 python isolated/baseline/equal.py
 python isolated/baseline/profiles.py
 python isolated/baseline/plot.py
+python isolated/baseline/duration_check.py
+python isolated/baseline/duration_figure.py
 ```
+
+The [duration check](duration_check.py) independently integrates the model, checks the zero-injection controls and recounts the table. Use `--pixels` for all 85 trials on the first star. To regenerate all injected results run `python isolated/baseline/durations.py` with `OPENBLAS_NUM_THREADS=1`.
 
 The [frame profiles](profiles.py) give the flux change in e⁻/s relative to the covering exposure after median sky subtraction. The fraction column divides by the estimated loss in the aperture. The near and far columns mark the eight reference images in each calculation. Run with `--write` to recreate the table.
 

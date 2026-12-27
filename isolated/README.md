@@ -4,6 +4,8 @@
 
 The most useful result concerns **where we looked for normal light**. A star in eclipse can still be dim in the frames just before and after a measurement. Subtracting those frames can remove the eclipse. In a separate [test on known variables](baseline/findings.md), nearby reference frames recovered 0 of 13 dimmings. Distant frames recovered 11. With equal numbers of frames, moving the references increased the measured deficit by at least half the predicted loss at 11 of 13 Gaia times and zero of 92 shifted times.
 
+A [simulation on the same images](baseline/findings.md#when-do-both-methods-miss-the-event) found that nearby frames worked well at one hour. At four hours the nearby test missed every simulated eclipse and the distant test found 80 of 92. Both missed every 48-hour event.
+
 ![Three dim scans falling inside long TESS minima, with small difference images marking the source positions.](sky/matches.png)
 
 ## What happened to each star?
