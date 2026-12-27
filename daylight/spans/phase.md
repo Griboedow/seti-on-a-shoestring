@@ -1,0 +1,5 @@
+# Did the narrow loss return at the catalog period?
+
+27 December 2026, 13:59 UTC. The [field check](field.md) showed inconsistent broad deficits. The archived [VSX row for AISV-BD J283.925+63.149](https://www.aavso.org/vsx/index.php?view=detail.top&oid=10848420) gives an existing EA period of 9.368 days. We have inspected the sector and segment results. This is a descriptive reanalysis of an already classified binary.
+
+Before comparing cycles, project the central Gaia BJD by every integer and half-integer multiple of 9.368 days falling in the same sector. No fitted shift or new period. Apply the [spacecraft light-time correction](../../footprints/vectors.csv) to TESS. Require ≥4 good samples within ±2 hours and ≥8 each at 10–20 hours either side. Use the dimmer reference median minus the in-window median in both existing reductions. Flag local deficits reaching half the predicted Gaia loss in both. Report every usable and unavailable case. This tests the local change, independently of any long change in level. A return does not resolve a background shift or establish the duration. No new source or period claim.
