@@ -13,3 +13,7 @@ Only **Gaia DR4 2258964167029150208** qualifies, from the targeted test. Positio
 * Apply the [original cuts](../gaia/plan.md) and [geometry](../gaia/coverage.py) to **all** events from the two selections in sector 20. Preserve the earlier tables. Report primary and comparison counts in this sector separately. If the projection misses the detector, stop.
 * If covered, freeze the rank and use the exact [TESS frame rule](../sky/frames.md), including two date shifts, eight neighbors, two reductions and duration injections. Use [the detector and field checks](../sky/detectors.md) unchanged. A shared loss at TESS would be an astronomical lead only after resolving time alignment, source localization, known variables and comparable control losses.
 * Before following any positive signal into repeat searches, check previous measurements and record a separate discriminating prediction. The timing window was extended after seeing the Gaia event. Do not combine its results with the original sample as if the wider window had been chosen in advance.
+
+## Locked prediction
+
+12:24 UTC. [The projection](coverage.csv) gives camera 4, CCD 1, about 160 pixels from the closest edge. [One target](ranked.csv), SHA-256 `b152ff1f578c085b3ca2e02954d771a009c05d94eae6c8f551efd8609efa2554`. Its TESS spacecraft time is JD 2458851.224714 TDB. Test the central frame and both one-day shifts without searching adjacent frames for a better match. Four additional sector 20 positions on silicon fail the frozen catalog screen. No sector 20 images have been read.
