@@ -1,0 +1,7 @@
+# Recover detections lost by the light-curve association
+
+The first timing pass yielded two images within 15 minutes. LHS 1817 disappears from the associated light curve in spring 2020, but at both encounters the core masks have bit 11 and no saturation flag. The September r image is therefore worth checking directly. We know the February g catalog light curve value and have seen cutout peaks. This follow-up tests a data gap, with no change to the original correlation gate.
+
+Use the [single-epoch PSF catalogs](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_explanatory_supplement.pdf) for both encounters and up to 30 nearest clean images per encounter within the original 1–90 d interval in the same field, quadrant and filter. Use 30 s images, INFOBITS below 33554432, closest centroid within 1.5 arcsec on the moving path, flags zero, chi ≤ 4 and 0 < magnitude error < 0.1. Use instrumental magnitude plus the delivered zero point, checking against published light-curve rows where they exist.
+
+For a separate local check select up to 20 nearest same-image stars 20 arcsec to 10 arcmin away, within 1.0 mag of the target and with the same cuts. Require at least 15 comparison exposures per star. Remove each star's own baseline and use the per-exposure median of at least five as a local adjustment. Report the adjusted target shift and the larger of empirical 1.4826 MAD and formal error with ≥15 comparison exposures. Include the preselected faint control separately. No significance claim from two dates.
